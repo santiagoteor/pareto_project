@@ -1,0 +1,27 @@
+{
+  "repository": "https://github.com/santiagoteor/GLIMS",
+  "commit": "451e6d87038f78296feede3726d8c0155eec83a6",
+  "functions": [
+    {
+      "path": "glims/routing/cws.py",
+      "function": "_biased_candidate_positions",
+      "ast_matches": true,
+      "source_sha256": "a3bcb1e39adbe85c897979f720dd3246040a83f17a8588c86d0e13dc9c7c64b7",
+      "ast_sha256": "78200e87e7fb241087b742d51e29c639987db82280e895f608114ec19c338bed"
+    },
+    {
+      "path": "glims/routing/ils.py",
+      "function": "_select_routes_to_destroy",
+      "ast_matches": true,
+      "source_sha256": "6e1b534aaf120cae61fd305ac5aaef17865549bae27b97fb6d6bb911d09d141c",
+      "ast_sha256": "02a671528d5b56409af70163f7b7fc584a3d0e7b401d595cc9a44d48f956caea"
+    },
+    {
+      "path": "glims/common/cost_utils.py",
+      "function": "calculate_direct_route_operating_cost",
+      "ast_matches": true,
+      "source_sha256": "2cdfc55342cac8c2afef8ac4912bea137f31852876b1da77a7e25e637e53c923",
+      "ast_sha256": "eee4a0828825f68730f7132e871b3ca0ef6d938374c4df2206f2ec2c08a4ea10"
+    }
+  ]
+}

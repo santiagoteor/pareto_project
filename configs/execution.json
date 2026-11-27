@@ -1,0 +1,6 @@
+{
+  "workers": "auto",
+  "headroom_mb": 1536,
+  "memory_mb": 3072,
+  "batch_size": 2
+}

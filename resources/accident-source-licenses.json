@@ -1,0 +1,18 @@
+{
+  "accidents-vehicles-gu-bcn": {
+    "url": "https://opendata-ajuntament.barcelona.cat/data/api/3/action/package_show?id=accidents-vehicles-gu-bcn",
+    "success": true,
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "Vehicles involved in accidents handled by the police in the city of Barcelona ",
+    "metadata_modified": "2026-05-19T16:00:47.690620"
+  },
+  "accidents-persones-gu-bcn": {
+    "url": "https://opendata-ajuntament.barcelona.cat/data/api/3/action/package_show?id=accidents-persones-gu-bcn",
+    "success": true,
+    "license_id": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "People involved in accidents managed by the Police in the city of Barcelona ",
+    "metadata_modified": "2026-04-28T07:07:29.323136"
+  }
+}

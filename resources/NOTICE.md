@@ -1,0 +1,3 @@
+# Prepared input provenance
+
+Official address/boundary/nomenclature and accident datasets are supplied by Barcelona City Council (Open Data BCN), CC-BY-4.0; see accident-source-licenses.json and the metadata included in the reference input bundle. OSM-derived geometry/topology must retain OpenStreetMap contributors attribution and ODbL terms (https://www.openstreetmap.org/copyright). The bundle contains validated input/tour/spatial-association contracts, no optimizer results or fitted models. It is not a raw-to-U2 reconstruction claim. GLIMS source is not vendored: setup fetches three version-pinned public source files and verifies complete-file and function AST hashes. No GLIMS open-source license is asserted; private research use only.

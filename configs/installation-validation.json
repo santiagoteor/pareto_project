@@ -1,0 +1,63 @@
+{
+  "size": 20,
+  "neighborhoods": [
+    "B10"
+  ],
+  "modes": [
+    "driving"
+  ],
+  "models": [
+    "observed",
+    "poisson"
+  ],
+  "historical_periods": [
+    "2024-2025",
+    "2023-2025"
+  ],
+  "scientific": {
+    "exploration": {
+      "rounds": [
+        {
+          "proposals": {
+            "8": 3,
+            "20": 3,
+            "50": 3
+          },
+          "screenings": 2000,
+          "seeds": [
+            42
+          ]
+        },
+        {
+          "proposals": {
+            "8": 3,
+            "20": 3,
+            "50": 3
+          },
+          "screenings": 2000,
+          "seeds": [
+            101,
+            202
+          ]
+        },
+        {
+          "proposals": {
+            "8": 3,
+            "20": 3,
+            "50": 3
+          },
+          "screenings": 2000,
+          "seeds": [
+            307,
+            509
+          ]
+        }
+      ],
+      "minimum_relative_hv_improvement": 1e-06,
+      "stagnant_rounds": 1
+    }
+  },
+  "execution": {
+    "workers": "1"
+  }
+}

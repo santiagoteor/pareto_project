@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-27",
+  "platform": "Windows / Python 3.12 / fresh isolated venv",
+  "reference_archive_verified": true,
+  "original_project_and_external_roots_denied_in_validation_children": true,
+  "fresh_sqlite": {
+    "namespaces": 3,
+    "intervals": 5040
+  },
+  "fresh_model_tasks_completed": 4,
+  "consecutive_optimization": {
+    "tasks": [
+      "optimization-2024-2025-observed-N20-B10-driving",
+      "optimization-2023-2025-observed-N20-B10-driving"
+    ],
+    "passed": true,
+    "batches": [
+      {
+        "log": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\cache\\distribution-clean\\outputs\\N20\\installation-check-3\\execution\\969de53c9aba.log",
+        "seconds": 169.25458335876465,
+        "peak_resident_bytes": 708218880,
+        "tasks": 2
+      }
+    ]
+  },
+  "validation_only_budget": {
+    "proposals": 3,
+    "screenings": 2000
+  },
+  "resume_completed": true,
+  "unit_tests": {
+    "count": 7,
+    "passed": true
+  },
+  "not_validated": [
+    "Linux",
+    "real SMTP delivery",
+    "full production N20 campaign",
+    "full arbitrary-size physical domain generation"
+  ],
+  "n20_full_status": "Stopped before optimization; frozen location proof fix/relaunch blocked by approval review",
+  "publication": "Not performed; awaiting direct approval"
+}

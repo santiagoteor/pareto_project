@@ -1,0 +1,16 @@
+{
+  "campaign": "extension-007",
+  "seeds": [42, 101, 202],
+  "proposal_budgets": {"20": 250, "50": 400},
+  "screening_budgets": {"20": 150000, "50": 300000},
+  "global_orders": 8,
+  "nearest_neighbor_pairs": 3,
+  "epsilon_initial_intervals": 4,
+  "epsilon_refinement_rounds": 1,
+  "exact_time_limit_seconds": 10,
+  "path_options": {"parents_per_group": 2, "legs_per_parent": 1, "alternative_indices": [1, 2], "via_fractions": [0.5], "maximum_requests": 12, "parent_selection": "count_hash"},
+  "bootstrap_replicates": 200,
+  "bootstrap_seed": 20261124,
+  "profiles": {"driving": "http://localhost:5010", "cycling": "http://localhost:5011", "walking": "http://localhost:5012"},
+  "selection": "Single customers; all prefixes of capacity blocks from8 outcome-independent orders (forward/reverse, bearing sweeps, nearest-neighbor, seeded permutations);3 directed nearest neighbors/customer. No selection by crash history or favorable cost."
+}

@@ -1,0 +1,10 @@
+{
+  "asset": "reference-inputs-v1.zip",
+  "bytes": 75317091,
+  "sha256": "a5e2c403cbccfaec03bb043cf71c63b4f3b0b3ec795b9b64bfc396442fa434e0",
+  "prepared_sizes": [
+    8,
+    20
+  ],
+  "url": "https://github.com/santiagoteor/pareto_project/releases/download/reference-inputs-v1/reference-inputs-v1.zip"
+}

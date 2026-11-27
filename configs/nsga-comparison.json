@@ -1,0 +1,8 @@
+{
+  "size": 20,
+  "algorithms": {
+    "br_ils": false,
+    "nsga2": true,
+    "exact": false
+  }
+}

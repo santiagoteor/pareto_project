@@ -1,0 +1,53 @@
+{
+  "size": 12,
+  "neighborhoods": [
+    "B10",
+    "B04",
+    "B08"
+  ],
+  "modes": [
+    "driving",
+    "cycling",
+    "walking"
+  ],
+  "historical_periods": [
+    "2024-2025",
+    "2023-2025"
+  ],
+  "models": [
+    "observed",
+    "poisson",
+    "negative_binomial",
+    "gamma_poisson",
+    "kde",
+    "nkde"
+  ],
+  "algorithms": {
+    "br_ils": true,
+    "nsga2": false,
+    "exact": true,
+    "exact_threshold": 10
+  },
+  "demand": {
+    "source": "generated",
+    "seed": 20261118,
+    "packages_per_customer": 7.5
+  },
+  "seeds": [
+    42,
+    101,
+    202,
+    307,
+    509
+  ],
+  "execution": {
+    "workers": "auto",
+    "headroom_mb": 1536,
+    "memory_mb": 3072,
+    "batch_size": 2
+  },
+  "notifications": {
+    "enabled": false,
+    "prompt_password": false
+  }
+}
