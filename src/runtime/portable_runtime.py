@@ -200,7 +200,7 @@ def compatible_fitting(c,sha):
 
 
 def scientific_mapper_sha(path):
- p=Path(path);name=('src/'+p.name) if p.is_relative_to(PROJECT/'src/spatial') else p.relative_to(EXPERIMENT).as_posix();receipt=read_receipt()
+ p=Path(path);name=('src/'+p.name) if p.is_relative_to(NativePath(__file__).resolve().parents[1]/'spatial') else p.relative_to(EXPERIMENT).as_posix();receipt=read_receipt()
  proof=receipt['namespace_ast_equivalence'].get(name)
  actual=hashlib.sha256(p.read_bytes()).hexdigest()
  if not proof or actual!=proof['portable_sha256']:raise RuntimeError('Namespace compatibility proof missing or changed: '+name)

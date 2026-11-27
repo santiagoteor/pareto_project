@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scope": "Reviewed clean-worker original-access guard",
+  "scope": "Authorized frozen-runtime spatial path correction; scientific identities unchanged",
   "sources": {
     "run.py": "d9ace92fd13e0d47946ad76fd3aa51af65d13da7a3010e32f4dad6aca4006caa",
     "bootstrap.py": "fc86995ab16842466402484fb27d62929adfadc0f879631e0bb329ffe39511f1",
@@ -15,7 +15,7 @@
     "src/reporting/summaries.py": "a76d68d9f11be271648bbf9fffa44fe2bdb196844085a35b5c9d848611cf0d7f",
     "src/runtime/glims_dependency.py": "2782790f62211294d938d07d440b363f542a5da1669f9d9313893e9088ab7147",
     "src/runtime/notification.py": "4af4f6ed1a6cce9353a6a89e5c67c3f324e9d21ec7e7c9e666450c3bc3a61e5d",
-    "src/runtime/portable_runtime.py": "2eb3e8c0164d8947df70764eeaf32e024a5b567b3080e2f7cd0694a615091ab3",
+    "src/runtime/portable_runtime.py": "958da82c6cc355379649d4e38f872b0e2ae2cea6ff4460bd6819eb52036dffee",
     "src/science/controlled.py": "f8c322dc82a41d295cbc88bdb721f10b423941fb2e6a17499f2d3d8b196fb30d",
     "src/science/evaluator.py": "b92beb18eff90b97ff85b1a216204c115d1ed4dbd8d9ec1994e24131e204e8f4",
     "src/science/expansion.py": "e3ae85d406d28131d37aa3d448c02252b8808103d1189cdab2975cf6eef80a56",
