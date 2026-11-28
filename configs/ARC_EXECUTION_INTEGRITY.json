@@ -2,7 +2,7 @@
   "scope": "separate arc architecture; no mutation of legacy scientific fingerprint",
   "date": "2026-11-28",
   "sources": {
-    "experiments/arc_pilot.py": "825d114d9b7f5c27d3ac350df4601b42907b0d07dd1f49f7ede5bb170caf2f31",
+    "experiments/arc_pilot.py": "4d899c49d9cdcbfaae4906e2a19624faec60fc0a2e1d377997e8dc3c956955e9",
     "experiments/report_arc.py": "4037835ecf28b04887a5e44475e6786d5da62a3b2f9e8ce2f96f9f030da091bb",
     "configs/arc-pilot.json": "e698f9f7709269967918a6caf4e4d3452fb467324944e06b09761f983c845fcb",
     "tests/test_arc_routing.py": "e5359aa0f510dc70791c0f25f1915df48d9e056de6085c41e37eef8267dfeecd",
@@ -17,7 +17,7 @@
     "configs/arc-definitive.json": "1cbac3647253ff34361b8c4208fbed648d2e5f54a1ca6090d7bc1d87d4817593",
     "experiments/arc_extension.py": "17ae13fb6214fc8f05e72b9616ed2f94be8fa855ae6145b16b3a4201f29d28ab",
     "experiments/report_arc_extension.py": "5900fb1c2594d246c9d7a61669d9d5fc09d1d28692b517204c881f61ff960d4b",
-    "experiments/arc_campaign.py": "c35f021e53f3a465c7359283e072baf1001618a4c14b58dbb5289743f2827aea",
+    "experiments/arc_campaign.py": "e9f4103736e9d3fbfd128ad360781e204ae4a92d6e673dd4db8c4548ae525610",
     "experiments/arc_robustness.py": "3ad22c9effd1c73528b0ba3a629a34d67992bf3367340654b70c9e9b5be0a09f"
   },
   "python": "3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]",
@@ -46,7 +46,7 @@
       {
         "file": "experiments/arc_pilot.py",
         "previous_sha256": "407cbe694cd915d57504deaa530a4cc95fed9810dd24a8224905e647b70cc264",
-        "current_sha256": "825d114d9b7f5c27d3ac350df4601b42907b0d07dd1f49f7ede5bb170caf2f31"
+        "current_sha256": "4d899c49d9cdcbfaae4906e2a19624faec60fc0a2e1d377997e8dc3c956955e9"
       },
       {
         "file": "tests/test_arc_routing.py",
@@ -86,7 +86,7 @@
       {
         "file": "experiments/arc_campaign.py",
         "previous_sha256": null,
-        "current_sha256": "c35f021e53f3a465c7359283e072baf1001618a4c14b58dbb5289743f2827aea"
+        "current_sha256": "e9f4103736e9d3fbfd128ad360781e204ae4a92d6e673dd4db8c4548ae525610"
       },
       {
         "file": "experiments/arc_robustness.py",
@@ -94,5 +94,6 @@
         "current_sha256": "3ad22c9effd1c73528b0ba3a629a34d67992bf3367340654b70c9e9b5be0a09f"
       }
     ]
-  }
+  },
+  "startup_correction": "Removed unavailable psutil dependency in favour of existing portable_runtime.available_memory; first failed launch had zero completed tasks. Corrected retained-portfolio legend and added iteration CSV/discovery SVG/compact result table, without scientific changes."
 }

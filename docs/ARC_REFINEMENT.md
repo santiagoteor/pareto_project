@@ -34,3 +34,5 @@ Output: outputs/arc/definitive/<UTC timestamp>/N<size>/<neighborhood>/<mode>/<fi
 ## Remaining interpretation limits
 
 Single-path coordinate descent misses jointly beneficial moves and multi-change compatibility repairs. Native additive guide screens may reject sequences that a different path assignment could support. Short endpoint witnesses do not certify arbitrary via-way states or legal/loaded-cargo-bike feasibility; stock cycling/foot restriction policy is unchanged. Support is partial and exposure is absent. No probability, exact global Pareto or GLIMS superiority claim is made. Definitive campaigns and robustness are not complete merely because their configuration is prepared.
+
+Startup correction: the first definitive launch stopped before any optimization because psutil was unavailable. It remains preserved at outputs/arc/definitive/20261128T125109Z/ with zero completed stages. The runner now reuses the existing native available_memory monitor, requiring no installation. New figures explicitly label retained portfolios; per-job iteration CSVs and discovery SVGs accompany compact progress tables.

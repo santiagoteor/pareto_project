@@ -15,8 +15,8 @@ LAST_OUT=None
 def wait_pressure():
  # Sequential execution and ordinary OS/virtual-memory management. Never kill a
  # worker for exceeding an estimate; wait only during genuinely critical pressure.
- import psutil
- while psutil.virtual_memory().available<256*1024**2 and psutil.virtual_memory().percent>98:
+ from portable_runtime import available_memory
+ while available_memory()<256*1024**2:
   print('Temporary critical memory pressure; waiting30s, checkpoint preserved',flush=True);time.sleep(30)
 
 def main():
@@ -24,15 +24,24 @@ def main():
  ap=argparse.ArgumentParser();ap.add_argument('--config',default='configs/arc-definitive.json');ap.add_argument('--resume');a=ap.parse_args();cfg=read(PROJECT/a.config)
  gate=read(PROJECT/cfg['readiness_receipt']);assert gate['passed'],'Definitive gate not passed'
  out=Path(a.resume) if a.resume else PROJECT/'outputs/arc/definitive'/datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ');out.mkdir(parents=True,exist_ok=bool(a.resume));print('Output directory:',out,flush=True);LAST_OUT=out
- files=[Path(__file__),PROJECT/'experiments/arc_pilot.py',PROJECT/'experiments/arc_extension.py',PROJECT/'experiments/arc_robustness.py',PROJECT/a.config,*list((PROJECT/'src/arc_routing').glob('*.py'))];sources={str(p.relative_to(PROJECT)):sha(p) for p in files}
+ files=[Path(__file__),PROJECT/'experiments/arc_pilot.py',PROJECT/'experiments/report_arc.py',PROJECT/'experiments/arc_extension.py',PROJECT/'experiments/arc_robustness.py',PROJECT/a.config,*list((PROJECT/'src/arc_routing').glob('*.py'))];sources={str(p.relative_to(PROJECT)):sha(p) for p in files}
  if (out/'sources.json').exists():assert read(out/'sources.json')==sources,'Source/config changed since start'
  else:
   save(out/'sources.json',sources);save(out/'config.json',cfg)
   with zipfile.ZipFile(out/'sources.zip','w',zipfile.ZIP_DEFLATED) as z:
    for f in files:z.write(f,str(f.relative_to(PROJECT)))
- state=read(out/'CHECKPOINT.json') if (out/'CHECKPOINT.json').exists() else {'completed':[],'status':'running'};summary=read(out/'summary.json') if (out/'summary.json').exists() else [];state['status']='running'
+ if (out/'COMPLETE.json').exists():
+  print('Verified completed campaign:',out,flush=True);return
+ state=read(out/'CHECKPOINT.json') if (out/'CHECKPOINT.json').exists() else {'completed':[],'status':'running'};summary=read(out/'summary.json') if (out/'summary.json').exists() else [];state['status']='running';save(out/'CHECKPOINT.json',state);save(PROJECT/'docs/ARC_EXTENSION_PROGRESS.json',dict(state,output=str(out),definitive_started=True))
  def checkpoint(name,info):
-  state['completed'].append(name);state['last']=name;state['python_peak_rss_bytes']=peak_rss();save(out/'CHECKPOINT.json',state);save(out/'summary.json',summary);csvout(out/'summary.csv',summary);save(PROJECT/'docs/ARC_EXTENSION_PROGRESS.json',dict(state,output=str(out),definitive_started=True));print(name,info,flush=True)
+  state['completed'].append(name);state['last']=name;state['python_peak_rss_bytes']=peak_rss();save(out/'CHECKPOINT.json',state);save(out/'summary.json',summary);csvout(out/'summary.csv',summary)
+  lines=['# Arc experiment results (partial until COMPLETE.json)', '', 'Exploratory fronts conditioned on partial spatial support; no exact global certificate. Nodal contributions remain separate. Missing support is not zero.', '', '| N | Neighborhood | Mode | Field | Vectors | Cost range EUR | Partial H range | Front support range |', '|---:|---|---|---|---:|---|---|---|']
+  for row in summary:
+   def interval(v):return 'unavailable' if not v else f'{min(v):.6g}?{max(v):.6g}'
+   lines.append(f"|{row['size']}|{row['neighborhood']}|{row['mode']}|{row['field']}|{row['nondominated_vectors']}|{interval(row['cost_range'])}|{interval(row.get('historical_range'))}|{interval(row['front_coverage'])}|")
+  lines+=['', 'Blocked cases: '+', '.join(state.get('blocked_cases',{})), 'Budgets are bounded; inspect per-job cap diagnostics and histories before interpreting convergence.']
+  (out/'summary.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+  save(PROJECT/'docs/ARC_EXTENSION_PROGRESS.json',dict(state,output=str(out),definitive_started=True));print(name,info,flush=True)
  _,_,rules,cost=load_rules();context=load_context();trans,tmeta=transfer(context,PROJECT/'cache/arc/transfer');context._arc_transfer_identity=trans['identity']
  fields,excluded,provenance=model_fields(cfg['models'],cfg['periods'],cfg['modes']);save(out/'excluded_models.json',excluded);save(out/'fields_provenance.json',provenance);save(out/'transfer.json',tmeta)
  from statistical_data import population
@@ -93,7 +102,7 @@ def main():
       started=time.perf_counter();run_robustness(cat,instance,label,provenance[label],dest,dest/'robustness',data,cfg['robustness']);checkpoint(stage,{'seconds':time.perf_counter()-started});gc.collect()
     del cat;gc.collect()
  assert all(sha(PROJECT/k)==v for k,v in sources.items()),'Sources changed while running'
- state['status']='completed with explicitly blocked cases' if state.get('blocked_cases') else 'complete';save(out/'COMPLETE.json',state);save(out/'CHECKPOINT.json',state);save(PROJECT/'docs/ARC_EXTENSION_PROGRESS.json',dict(state,output=str(out),definitive_started=True));(out/'summary.md').write_text('# Definitive arc experiments\n\n'+str(len(summary))+' field cases completed. See summary.csv, per-case Pareto SVG, selected-path validated front.json, bootstrap/temporal/LOO/coverage sensitivity outputs. All fronts are exploratory and conditioned on partial support; no exact global certificate.\n',encoding='utf-8');print('Completed:',out,flush=True)
+ state['status']='completed with explicitly blocked cases' if state.get('blocked_cases') else 'complete';save(out/'COMPLETE.json',state);save(out/'CHECKPOINT.json',state);save(PROJECT/'docs/ARC_EXTENSION_PROGRESS.json',dict(state,output=str(out),definitive_started=True));print('Completed:',out,flush=True)
 if __name__=='__main__':
  try:main()
  except BaseException as error:
