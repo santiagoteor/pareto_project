@@ -1,5 +1,17 @@
 # pareto_project ? reproducible biobjective last-mile experiments
 
+## Separate arc-based routing architecture ? validated pilot
+
+See [arc routing](docs/ARC_ROUTING.md) and [measured results](outputs/arc/reports/20261128T112807Z/SUMMARY.md). New work uses directed OD alternatives and native GLIMS BR-CWS/ILS, with no predefined complete-tour catalogues. The registered-tour commands below remain available as the preserved older architecture.
+
+```powershell
+python -B -m experiments.arc_pilot --size 8
+python -B -m experiments.arc_pilot --size 20
+```
+
+These create fresh outputs under outputs/arc/, reuse compatible preprocessing only, and do not resume old campaigns. N20 is a bounded driving benchmark gated by an actual N8 arc receipt; N50 is not enabled by this pilot CLI. Native GLIMS still requires temporary square stop-duration arrays; historical objectives remain partial, with nodal diagnostics separate. The supported Lua path preferences alter weights, not travel times or monetary cost.
+
+
 Private research software for modelled operating cost versus a **partial historical crash-involvement index**, comparing vans (`driving`), cargo bicycles (`cycling`) and walking couriers in Barcelona. The historical index is not an individual crash/injury probability, an exposure-adjusted risk rate or a complete safety score. Nodal/intersection evidence stays separate. No algorithm superiority is claimed.
 
 ## What is implemented

@@ -1,0 +1,22 @@
+{
+  "status": "BLOCKED: definitive readiness not established; validated arc architecture retained",
+  "output": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\readiness\\20261128T122140Z",
+  "summary": {
+    "cases": 38,
+    "cases_with_unsupported_od_paths": 10,
+    "epsilon_jobs": 284,
+    "epsilon_return_failures": 103,
+    "epsilon_targets": 86,
+    "targets_missed_by_all_jobs": 18
+  },
+  "definitive_started": false,
+  "report": "docs/ARC_READINESS.md",
+  "restriction_evidence": "outputs/arc/readiness/20261128T121433Z/RELATIONS.json",
+  "focused_tests_passed": 5,
+  "remaining": [
+    "Resolve/accept epsilon guide path-choice limitation",
+    "Per-job convergence calibration",
+    "Actual acquisition/guard/model path-set and paired-front sensitivity",
+    "Definitive N8/N20/N50 and robustness after gate"
+  ]
+}

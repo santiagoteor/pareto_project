@@ -1,0 +1,36 @@
+{
+  "status": "COMPLETE: separate arc architecture, N8 pilots, bounded N20 benchmark, consolidated report",
+  "output": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\N20\\20261128T112156Z_arc-pilot",
+  "passed": true,
+  "size": 20,
+  "cases": 10,
+  "python_tracemalloc_peak_bytes": 95139997,
+  "python_peak_rss_bytes": 928706560,
+  "preprocessing_total_seconds": 209.11924999999974,
+  "setup_seconds": 14.464814800001932,
+  "optimization_seconds": 53.40419199999815,
+  "method": "Native GLIMS BR-CWS/ILS, finite directed OD alternatives; no predefined complete-tour domain",
+  "report": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\reports\\20261128T112807Z",
+  "reported_cases": 38,
+  "independent_historical_objective_checks": 226,
+  "completed_runs": [
+    "outputs\\arc\\N8\\20261128T105526Z_arc-pilot",
+    "outputs\\arc\\N8\\20261128T110536Z_arc-pilot",
+    "outputs\\arc\\N20\\20261128T112156Z_arc-pilot"
+  ],
+  "focused_tests_passed": 4,
+  "historical_objective_checks": 226,
+  "old_campaigns_resumed": false,
+  "n50_launched": false,
+  "external_glims_modified": false,
+  "manuscript_modified": false,
+  "committed_or_pushed": false,
+  "release_integrity_manifest": "configs/ARC_EXECUTION_INTEGRITY.json",
+  "pending_scientific_limits": [
+    "Partial support and acquisition-guard sensitivity",
+    "Cycling/foot inherited restriction handling; legal/loaded-cargo feasibility not certified",
+    "Heuristic guided path choice/epsilon targeting; no global Pareto certificate",
+    "Native GLIMS still materializes temporary square stop-duration arrays"
+  ],
+  "restriction_erratum": "See docs/ARC_READINESS.md: source has3931 restrictions; driving retains relation processing, cycling/foot profiles disable it."
+}

@@ -1,0 +1,55 @@
+"""Focused arc-adapter invariants; fixture is not a scientific instance."""
+import unittest,copy,contextlib,io
+from types import SimpleNamespace
+from bootstrap import activate
+activate()
+from src.arc_routing.search import MatrixView,Oracle,solve_native,nondominated
+from src.arc_routing.catalogue import terminal
+from src.arc_routing.common import key
+import numpy as np
+def fixture():
+ n=4;paths={};pairs=[];trans={}
+ for i in range(n+1):
+  for j in range(n+1):
+   if i==j:continue
+   pid=str((i,j));p={'id':pid,'body':{'routes':[{'geometry':{'coordinates':[[i,0],[j,0]]},'legs':[{'annotation':{'nodes':[i+1,j+1]}}]}]},'travel_cost_eur':1+abs(i-j)*.1,'duration_s':30.,'distance_m':100.,'unit_lengths_m':{'C':100.},'valid_linear_m':100.,'unknown_m':0.,'intersection_m':0.,'invalid_denominator_m':0.,'confirmed_m':100.,'contextual_m':0.,'pushing_bike_m':0.}
+   paths[pid]=p;pairs.append({'u':i,'v':j,'paths':[pid]})
+ for stop in range(1,n+1):
+  for i in range(n+1):
+   for j in range(n+1):
+    if i==stop or j==stop:continue
+    trans[key([stop,terminal(paths[str((i,stop))],True),terminal(paths[str((stop,j))],False)])]={'valid':True}
+ return {'paths':paths,'pairs':pairs,'transitions':trans},{'clients':[{'Demand':1} for _ in range(n)]},SimpleNamespace(capacity=2,preparation_min=5.,service_min=5.,maximum_duration_min=480.,cost_per_km=.25,labor_per_hour=12.)
+class ArcTests(unittest.TestCase):
+ def test_directed_sparse(self):
+  m=MatrixView(3,{(0,1):2.,(1,0):7.})
+  self.assertEqual(m[0,1],2);self.assertEqual(m[1,0],7);self.assertTrue(np.isinf(m[1,2]));self.assertEqual(m[np.ix_([0,1],[0,1])].shape,(2,2))
+ def test_native_and_integrity(self):
+  from src.arc_routing.search import native_modules
+  _,ils=native_modules()
+  original=ils.calculate_routes_matrix_cost
+  cat,inst,rule=fixture();o=Oracle(cat,inst,rule,{'C':2.},.5)
+  with contextlib.redirect_stdout(io.StringIO()):res=solve_native(o,42,3)
+  self.assertIs(original,ils.calculate_routes_matrix_cost)
+  r=o.evaluate(res[1]);self.assertTrue(r['feasible']);self.assertEqual(sum(r['tours'][i]['load'] for i in range(len(r['tours']))),4)
+  with self.assertRaises(ValueError):o.evaluate([[1,1,2],[3,4]])
+  self.assertGreater(o.stats['solution_cache_hits'],0)
+ def test_epsilon_and_bad_turn(self):
+  cat,inst,rule=fixture();o=Oracle(cat,inst,rule,{'C':2.},.5,epsilon=.01)
+  r=o.evaluate([[1,2],[3,4]]);self.assertGreater(o.score(MatrixView(5,o.arcscore),r['plan']),1000)
+  for t in cat['transitions'].values():t['valid']=False
+  self.assertFalse(Oracle(cat,inst,rule,{'C':2.},.5).evaluate([[1,2],[3,4]])['feasible'])
+ def test_guide_envelope_blind_spot(self):
+  from experiments.arc_readiness import interval
+  # A nondominated point can never minimize a weighted sum. Epsilon=6
+  # nevertheless admits the middle point at lower cost than the last.
+  terms={'a':(0.,10.),'b':(6.,6.),'c':(10.,0.)}
+  result=interval(list(terms),terms)
+  self.assertIsNone(result['b'])
+  self.assertIsNotNone(result['a']);self.assertIsNotNone(result['c'])
+  self.assertEqual(min((v for v in terms.values() if v[1]<=6),key=lambda v:v[0]),terms['b'])
+  self.assertEqual(interval(['x','y'],{'x':(1.,1.),'y':(2.,2.)})['y'],None)
+ def test_pareto(self):
+  rows=[{'feasible':True,'objectives':v} for v in [[1,3],[2,2],[3,3]]]
+  self.assertEqual(len(nondominated(rows)),2)
+if __name__=='__main__':unittest.main()
