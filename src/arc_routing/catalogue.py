@@ -63,8 +63,12 @@ def acquire(instance,mode,hosts,context,fields,cache,rule,baseline,neighborhood=
      paths[pid]={'id':pid,'body_file':str(body_file),'support_file':str(support_file),'origin':i,'destination':j,'body':body,'distance_m':r['distance'],'duration_s':r['duration'],'routing_weight':r['weight'],'preferences':[pref],'pushing_bike_m':pushing,'travel_cost_eur':r['distance']/1000*rule.cost_per_km+r['duration']/3600*rule.labor_per_hour,**support}
     if pid not in pairs[(i,j)]:pairs[(i,j)].append(pid)
     attempts.append({'preference':pref,'origin':i,'destination':j,'path_id':pid,'cache_hit':hit})
- # Only small distinct terminal-direction combinations are probed, not every route.
- transition={};groups=defaultdict(lambda:{'in':{},'out':{}})
+ transition,more_http,more_hits=continuations(paths,snaps,mode,cache,baseline)
+ http+=more_http;hits+=more_hits
+ return {'paths':paths,'pairs':[{'u':i,'v':j,'paths':ids} for (i,j),ids in pairs.items()],'snaps':snaps,'transitions':transition,'attempts':attempts,'http_requests':http,'http_cache_hits':hits,'identical_path_duration_checks':duplicate_checks}
+
+def continuations(paths,snaps,mode,cache,baseline,existing=None):
+ transition=dict(existing or {});http=hits=0;groups=defaultdict(lambda:{'in':{},'out':{}})
  for p in paths.values():
   groups[p['destination']]['in'].setdefault(terminal(p,True),p)
   groups[p['origin']]['out'].setdefault(terminal(p,False),p)
@@ -72,6 +76,7 @@ def acquire(instance,mode,hosts,context,fields,cache,rule,baseline,neighborhood=
   if stop==0:continue # tours are independently prepared; no fleet/shift coupling
   for tin,inc in g['in'].items():
    for tout,out in g['out'].items():
+    if key([stop,tin,tout]) in transition:continue
     a=anchor(inc,True);b=anchor(out,False);s=snaps[stop]['location']
     body,hit=route(cache,baseline,mode,[a,s,b]);http+=not hit;hits+=hit
     legs=body['routes'][0]['legs'];expected=[inc['body']['routes'][0]['legs'][0]['annotation']['nodes'][-2:],out['body']['routes'][0]['legs'][0]['annotation']['nodes'][:2]]
@@ -79,4 +84,4 @@ def acquire(instance,mode,hosts,context,fields,cache,rule,baseline,neighborhood=
     # Exact directed node-pair evidence, no nearest-corridor inference.
     okay=len(legs)==2 and all(v==e for v,e in zip(actual,expected)) and body['routes'][0]['distance']<10.
     transition[key([stop,tin,tout])]={'valid':okay,'expected_nodes':expected,'witness_nodes':actual,'witness_distance_m':body['routes'][0]['distance'],'witness_body_sha256':key(body),'scope':'OSRM profile-continuation witness, not legal/cargo-bike certification'}
- return {'paths':paths,'pairs':[{'u':i,'v':j,'paths':ids} for (i,j),ids in pairs.items()],'snaps':snaps,'transitions':transition,'attempts':attempts,'http_requests':http,'http_cache_hits':hits,'identical_path_duration_checks':duplicate_checks}
+ return transition,http,hits

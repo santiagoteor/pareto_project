@@ -2,22 +2,28 @@
   "scope": "separate arc architecture; no mutation of legacy scientific fingerprint",
   "date": "2026-11-28",
   "sources": {
-    "experiments/arc_pilot.py": "407cbe694cd915d57504deaa530a4cc95fed9810dd24a8224905e647b70cc264",
+    "experiments/arc_pilot.py": "825d114d9b7f5c27d3ac350df4601b42907b0d07dd1f49f7ede5bb170caf2f31",
     "experiments/report_arc.py": "4037835ecf28b04887a5e44475e6786d5da62a3b2f9e8ce2f96f9f030da091bb",
     "configs/arc-pilot.json": "e698f9f7709269967918a6caf4e4d3452fb467324944e06b09761f983c845fcb",
-    "tests/test_arc_routing.py": "a1d3159dd7f9064af25dcfe67cbf0e18aa24f0b493dcaf2ab8eb4ead0541c677",
-    "src/arc_routing/catalogue.py": "272b0c00b402eb9b3aaf86daca6b83ad2ab668f90e6e396634ee3f9a8715f5aa",
+    "tests/test_arc_routing.py": "e5359aa0f510dc70791c0f25f1915df48d9e056de6085c41e37eef8267dfeecd",
+    "src/arc_routing/catalogue.py": "bfb483d7c11b748d7f70c88bee5e4f5d4c94f392182cf2034f5c75bd78c6114c",
     "src/arc_routing/common.py": "e675ee9dd5e64009c6e195c86dd7b8bb0f7492ca9d9dd05140892b5d82baba7f",
     "src/arc_routing/osrm.py": "f39dfd23ab8045628e85a283e05047aa049aaac858c07173ef3ea5730f7202ec",
-    "src/arc_routing/search.py": "0f620163610673a1bc10f8ad7ba143fdaa615fd767b6c9f8a5783d9455b84712",
+    "src/arc_routing/search.py": "b695947527c154112273c8f41978cb7194afafe2ea4342bce5723afe7fdeb06a",
     "src/arc_routing/spatial.py": "c2e286d4b20c160236307f8d5e232e27648ab0b90b76c2e0c49447d2ce23013f",
     "src/arc_routing/__init__.py": "a7bdac3d60520ed7a06af0071454d31dae40405f4fea32a8e074a348b7dc36c9",
-    "experiments/arc_readiness.py": "51e68d464d52294dc2040539b4caaaa499201369ccd6172fe0b65df0cbaf6673"
+    "experiments/arc_readiness.py": "51e68d464d52294dc2040539b4caaaa499201369ccd6172fe0b65df0cbaf6673",
+    "configs/arc-readiness-study.json": "08bb4d195279fb3a9370f54c71504adb8654554f9d50ee83725c4ebcf6feed91",
+    "configs/arc-definitive.json": "1cbac3647253ff34361b8c4208fbed648d2e5f54a1ca6090d7bc1d87d4817593",
+    "experiments/arc_extension.py": "17ae13fb6214fc8f05e72b9616ed2f94be8fa855ae6145b16b3a4201f29d28ab",
+    "experiments/report_arc_extension.py": "5900fb1c2594d246c9d7a61669d9d5fc09d1d28692b517204c881f61ff960d4b",
+    "experiments/arc_campaign.py": "c35f021e53f3a465c7359283e072baf1001618a4c14b58dbb5289743f2827aea",
+    "experiments/arc_robustness.py": "3ad22c9effd1c73528b0ba3a629a34d67992bf3367340654b70c9e9b5be0a09f"
   },
   "python": "3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]",
   "platform": "Windows-11-10.0.26300-SP0",
   "executed_results": "outputs/arc/reports/20261128T112807Z/SOURCES.json",
-  "post_execution_changes": "Previous reporting/assertion corrections plus read-only readiness diagnostics and analytical regression test; no pilot search/algorithm/budget/objective changed. Executed source snapshots remain immutable. Report generator restriction erratum and line-ending cleanup; frozen pilot outputs not rewritten.",
+  "post_execution_changes": "Post-study conservative payload/profiling amendment checked against identical seeded winner/proposals/moves; old executed snapshots unchanged. Definitive runner/config and robustness adapter distinct from frozen study.",
   "git_commit_created": false,
   "intentional_runtime_updates": [
     {
@@ -31,5 +37,62 @@
       "current_sha256": "51e68d464d52294dc2040539b4caaaa499201369ccd6172fe0b65df0cbaf6673"
     }
   ],
-  "publication_authorized": true
+  "publication_authorized": true,
+  "refinement_amendment": {
+    "previous_published_commit": "84d301c",
+    "scope": "Approved fixed-order OD substitutions, profiling, conservative payload retention, focused study, separate gated campaign and unchanged-procedure robustness adapter",
+    "executed_study_sources": "outputs/arc/refinement/20261128T123210Z/sources.zip",
+    "changed_files": [
+      {
+        "file": "experiments/arc_pilot.py",
+        "previous_sha256": "407cbe694cd915d57504deaa530a4cc95fed9810dd24a8224905e647b70cc264",
+        "current_sha256": "825d114d9b7f5c27d3ac350df4601b42907b0d07dd1f49f7ede5bb170caf2f31"
+      },
+      {
+        "file": "tests/test_arc_routing.py",
+        "previous_sha256": "a1d3159dd7f9064af25dcfe67cbf0e18aa24f0b493dcaf2ab8eb4ead0541c677",
+        "current_sha256": "e5359aa0f510dc70791c0f25f1915df48d9e056de6085c41e37eef8267dfeecd"
+      },
+      {
+        "file": "src/arc_routing/catalogue.py",
+        "previous_sha256": "272b0c00b402eb9b3aaf86daca6b83ad2ab668f90e6e396634ee3f9a8715f5aa",
+        "current_sha256": "bfb483d7c11b748d7f70c88bee5e4f5d4c94f392182cf2034f5c75bd78c6114c"
+      },
+      {
+        "file": "src/arc_routing/search.py",
+        "previous_sha256": "0f620163610673a1bc10f8ad7ba143fdaa615fd767b6c9f8a5783d9455b84712",
+        "current_sha256": "b695947527c154112273c8f41978cb7194afafe2ea4342bce5723afe7fdeb06a"
+      },
+      {
+        "file": "configs/arc-readiness-study.json",
+        "previous_sha256": null,
+        "current_sha256": "08bb4d195279fb3a9370f54c71504adb8654554f9d50ee83725c4ebcf6feed91"
+      },
+      {
+        "file": "configs/arc-definitive.json",
+        "previous_sha256": null,
+        "current_sha256": "1cbac3647253ff34361b8c4208fbed648d2e5f54a1ca6090d7bc1d87d4817593"
+      },
+      {
+        "file": "experiments/arc_extension.py",
+        "previous_sha256": null,
+        "current_sha256": "17ae13fb6214fc8f05e72b9616ed2f94be8fa855ae6145b16b3a4201f29d28ab"
+      },
+      {
+        "file": "experiments/report_arc_extension.py",
+        "previous_sha256": null,
+        "current_sha256": "5900fb1c2594d246c9d7a61669d9d5fc09d1d28692b517204c881f61ff960d4b"
+      },
+      {
+        "file": "experiments/arc_campaign.py",
+        "previous_sha256": null,
+        "current_sha256": "c35f021e53f3a465c7359283e072baf1001618a4c14b58dbb5289743f2827aea"
+      },
+      {
+        "file": "experiments/arc_robustness.py",
+        "previous_sha256": null,
+        "current_sha256": "3ad22c9effd1c73528b0ba3a629a34d67992bf3367340654b70c9e9b5be0a09f"
+      }
+    ]
+  }
 }

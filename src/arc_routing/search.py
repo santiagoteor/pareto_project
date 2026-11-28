@@ -26,8 +26,9 @@ def clone_module_functions(module,overrides):
    g=types.FunctionType(f.__code__,scope,f.__name__,f.__defaults__,f.__closure__);g.__kwdefaults__=f.__kwdefaults__;scope[name]=g
  scope.update(overrides);return scope
 class Oracle:
- def __init__(self,catalogue,instance,rule,rates,alpha,epsilon=None,cscale=1,hscale=1):
+ def __init__(self,catalogue,instance,rule,rates,alpha,epsilon=None,cscale=1,hscale=1,path_substitution=True):
   self.cat=catalogue;self.instance=instance;self.rule=rule;self.rates=rates;self.alpha=alpha;self.epsilon=epsilon;self.cscale=cscale;self.hscale=hscale;self.n=len(instance['clients']);self.stats=Counter();self.cache={};self.route_cache={};self.evaluated={};self.chosen={};self.arcscore={};self.times={}
+  self.path_substitution=path_substitution;self.alternatives={(p['u'],p['v']):p['paths'] for p in catalogue['pairs']};self.path_history={pid:sum(l/1000*rates[k] for k,l in p['unit_lengths_m'].items()) for pid,p in catalogue['paths'].items()};self.terminals={pid:(terminal(p,True),terminal(p,False)) for pid,p in catalogue['paths'].items()};self.profile_history=[];self.discovery_front=[]
   for pair in catalogue['pairs']:
    u,v=pair['u'],pair['v'];choices=[]
    for pid in pair['paths']:
@@ -46,18 +47,74 @@ class Oracle:
    self.route_cache[k]={'order':list(r),'path_ids':[p['id'] for p in legs],'cost_eur':c,'historical_partial':h,'duration_min':duration,'load':load,'feasible':load<=self.rule.capacity and duration<=self.rule.maximum_duration_min+1e-8 and all(joins),'continuations_valid':all(joins)}
   else:self.stats['route_cache_hits']+=1
   return self.route_cache[k]
+ def assemble(self,plan,rr):
+  full=Counter(i for r in plan for i in r)==Counter(range(1,self.n+1))
+  ids=[pid for r in rr for pid in r['path_ids']];paths=[self.cat['paths'][pid] for pid in ids]
+  row={'id':key([list(plan),ids]),'plan':[list(r) for r in plan],'tours':rr,'path_ids':ids,'objectives':[sum(r['cost_eur'] for r in rr),sum(r['historical_partial'] for r in rr)],'feasible':full and all(r['feasible'] for r in rr),'distance_m':sum(p['distance_m'] for p in paths),'duration_min':sum(r['duration_min'] for r in rr),'travel_duration_s':sum(p['duration_s'] for p in paths),'historical_objective_is_partial':True,'unsupported_is_zero':False,'full_route_historical_index':None}
+  for name in ('valid_linear_m','unknown_m','intersection_m','invalid_denominator_m','confirmed_m','contextual_m','pushing_bike_m'):row[name]=sum(p[name] for p in paths)
+  row['coverage']=row['valid_linear_m']/row['distance_m'] if row['distance_m'] else None
+  return row
+ def record(self,row):
+  if not row['feasible']:return
+  self.stats['operationally_feasible_path_evaluations']+=1
+  v=row['objectives']
+  # Discard only payloads with an already retained componentwise-no-worse
+  # witness and a strict > scientific-tolerance improvement. This conservative
+  # condition preserves all nondominated discoveries and search decisions.
+  def strict(a,b):return all(x<=y for x,y in zip(a,b)) and any(x<y-1e-9 for x,y in zip(a,b))
+  if any(strict(r['objectives'],v) for r in self.discovery_front):
+   self.stats['dominated_path_payloads_not_retained']+=1;return
+  self.discovery_front=[r for r in self.discovery_front if not strict(v,r['objectives']) and r['id']!=row['id']]+[row]
+  self.evaluated[row['id']]=row
+  if getattr(self,'observer',None):self.observer(row)
+ def preference(self,row):
+  if not row['feasible']:return (float('inf'),float('inf'),float('inf'))
+  c,h=row['objectives']
+  if self.epsilon is not None:return (max(0.,h-self.epsilon-1e-8),c,h)
+  return ((1-self.alpha)*c/self.cscale+self.alpha*h/self.hscale,c,h)
+ @staticmethod
+ def improves(a,b):
+  for x,y in zip(a,b):
+   if x<y-1e-10:return True
+   if x>y+1e-10:return False
+  return False
+ def substitute(self,row):
+  # Best improvement over one physical OD path at a time. Customer order,
+  # deliveries and tour partition never change here. No GIS/HTTP/DB in moves.
+  seen={tuple(row['path_ids'])}
+  while True:
+   best=row;best_key=self.preference(row)
+   for ti,tour in enumerate(row['tours']):
+    chain=[0,*tour['order'],0]
+    for li,(u,v) in enumerate(zip(chain,chain[1:])):
+     old=self.cat['paths'][tour['path_ids'][li]]
+     for pid in self.alternatives[u,v]:
+      if pid==old['id']:continue
+      self.stats['path_proposals']+=1;p=self.cat['paths'][pid]
+      rr=list(row['tours']);t=dict(tour);t['path_ids']=list(tour['path_ids']);t['path_ids'][li]=pid
+      t['cost_eur']+=p['travel_cost_eur']-old['travel_cost_eur']
+      t['historical_partial']+=self.path_history[pid]-self.path_history[old['id']]
+      t['duration_min']+=(p['duration_s']-old['duration_s'])/60
+      joins=all(self.cat['transitions'].get(key([stop,self.terminals[a][0],self.terminals[b][1]]),{}).get('valid',False) for stop,a,b in zip(t['order'],t['path_ids'],t['path_ids'][1:]))
+      t['continuations_valid']=joins
+      t['feasible']=t['load']<=self.rule.capacity and t['duration_min']<=self.rule.maximum_duration_min+1e-8 and joins
+      rr[ti]=t
+      # Require complete operational feasibility, not merely shared endpoints.
+      if not all(r['feasible'] for r in rr):continue
+      candidate=self.assemble(row['plan'],rr);self.record(candidate)
+      pref=self.preference(candidate)
+      if tuple(candidate['path_ids']) not in seen and self.improves(pref,best_key):best,best_key=candidate,pref
+   if best is row:return row
+   row=best;seen.add(tuple(row['path_ids']));self.stats['path_moves_accepted']+=1
  def evaluate(self,routes):
   plan=tuple(sorted(tuple(r) for r in routes if r));self.stats['requests']+=1
   flat=[i for r in plan for i in r]
   if len(flat)!=len(set(flat)) or any(i<1 or i>self.n for i in flat):raise ValueError('Duplicate or invalid customer identity')
   if plan not in self.cache:
    self.stats['distinct_plans']+=1
-   rr=[self.one_route(r) for r in plan];full=Counter(i for r in plan for i in r)==Counter(range(1,self.n+1))
-   ids=[pid for r in rr for pid in r['path_ids']];paths=[self.cat['paths'][pid] for pid in ids]
-   row={'id':key([list(plan),ids]),'plan':[list(r) for r in plan],'tours':rr,'path_ids':ids,'objectives':[sum(r['cost_eur'] for r in rr),sum(r['historical_partial'] for r in rr)],'feasible':full and all(r['feasible'] for r in rr),'distance_m':sum(p['distance_m'] for p in paths),'duration_min':sum(r['duration_min'] for r in rr),'travel_duration_s':sum(p['duration_s'] for p in paths),'valid_linear_m':sum(p['valid_linear_m'] for p in paths),'unknown_m':sum(p['unknown_m'] for p in paths),'intersection_m':sum(p['intersection_m'] for p in paths),'invalid_denominator_m':sum(p['invalid_denominator_m'] for p in paths),'confirmed_m':sum(p['confirmed_m'] for p in paths),'contextual_m':sum(p['contextual_m'] for p in paths),'pushing_bike_m':sum(p['pushing_bike_m'] for p in paths),'historical_objective_is_partial':True,'unsupported_is_zero':False,'full_route_historical_index':None}
-   row['coverage']=row['valid_linear_m']/row['distance_m'] if row['distance_m'] else None
+   row=self.assemble(plan,[self.one_route(r) for r in plan]);self.record(row)
+   if self.path_substitution and len(flat)==self.n:row=self.substitute(row)
    self.cache[plan]=row
-   if full:self.evaluated[row['id']]=row
   else:self.stats['solution_cache_hits']+=1
   row=self.cache[plan]
   if getattr(self,'observer',None):self.observer(row)
@@ -70,7 +127,9 @@ class Oracle:
   if not row['feasible']:return 1e12
   c,h=row['objectives']
   if self.epsilon is not None:
-   return c/self.cscale+1e6*max(0,h-self.epsilon)/self.hscale
+   if not self.path_substitution:return c/self.cscale+1e6*max(0,h-self.epsilon)/self.hscale
+   # Operational feasibility first; every epsilon-feasible score is below1.
+   return 2+max(0,h-self.epsilon)/self.hscale if h>self.epsilon+1e-8 else c/(self.cscale+c)
   return (1-self.alpha)*c/self.cscale+self.alpha*h/self.hscale
 def native_modules():
  import sys
@@ -78,7 +137,7 @@ def native_modules():
  if str(GLIMS) not in sys.path:sys.path.insert(0,str(GLIMS))
  from glims.routing import cws,ils
  return cws,ils
-def solve_native(oracle,seed,iterations):
+def solve_native(oracle,seed,iterations,patience=None):
  cws,ils=native_modules()
  n=oracle.n
  cs=clone_module_functions(cws,{})
@@ -89,6 +148,10 @@ def solve_native(oracle,seed,iterations):
  # The native duration validator explicitly requires this small temporary square
  # stop array. It is not the durable network/path representation.
  matrix=MatrixView(n+1,oracle.arcscore);times=np.asarray(MatrixView(n+1,oracle.times))
- result=scope['iterated_local_search'](matrix,n,oracle.rule.capacity,[float(c['Demand']) for c in oracle.instance['clients']],duration_matrix=times,max_route_duration_min=oracle.rule.maximum_duration_min,route_start_time_per_route_min=oracle.rule.preparation_min,max_iterations=iterations,max_iterations_without_improvement=iterations,random_seed=seed,show_progress=False)
+ def profile(event):
+  record=copy.deepcopy(event)
+  record['arc_monitor']={'requests':oracle.stats['requests'],'path_proposals':oracle.stats['path_proposals'],'retained_discoveries':len(oracle.evaluated),'current_front_objectives':[r['objectives'] for r in oracle.discovery_front]}
+  oracle.profile_history.append(record)
+ result=scope['iterated_local_search'](matrix,n,oracle.rule.capacity,[float(c['Demand']) for c in oracle.instance['clients']],duration_matrix=times,max_route_duration_min=oracle.rule.maximum_duration_min,route_start_time_per_route_min=oracle.rule.preparation_min,max_iterations=iterations,max_iterations_without_improvement=iterations if patience is None else patience,random_seed=seed,show_progress=False,return_stats=True,profiling_callback=profile)
  oracle.evaluate(result[1]);return result
 def nondominated(rows):return [r for r in rows if r['feasible'] and not any(s['feasible'] and dominates(s['objectives'],r['objectives']) for s in rows)]

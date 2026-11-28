@@ -64,7 +64,8 @@ def optimize(cat,instance,rule,rates,cfg,out,mode,context,events,years,cost):
  n=len(instance['clients']);allrows={};jobs=[];curves=[];counter=0;start=time.perf_counter()
  cscale=max(p['travel_cost_eur'] for p in cat['paths'].values())*2*n+rule.service_min/60*rule.labor_per_hour*n+1
  hscale=max(sum(l/1000*rates[u] for u,l in p['unit_lengths_m'].items()) for p in cat['paths'].values())*2*n+1
- ref=[cscale*1.01,hscale*1.01]
+ cscale,hscale=cfg.get('scales',[cscale,hscale])
+ ref=cfg.get('reference',[cscale*1.01,hscale*1.01])
  archive=[]
  def observe(row):
   nonlocal counter,archive
@@ -79,23 +80,23 @@ def optimize(cat,instance,rule,rates,cfg,out,mode,context,events,years,cost):
  def job(alpha,epsilon=None):
   nonlocal counter
   for seed in cfg['seeds']:
-   oracle=Oracle(cat,instance,rule,rates,alpha,epsilon,cscale,hscale)
+   oracle=Oracle(cat,instance,rule,rates,alpha,epsilon,cscale,hscale,path_substitution=cfg.get('path_substitution',True))
    oracle.observer=observe
    t=time.perf_counter()
    with (out/'native_glims.log').open('a',encoding='utf-8') as f,contextlib.redirect_stdout(f):
-    returned=solve_native(oracle,seed,cfg['iterations'])
+    returned=solve_native(oracle,seed,cfg['iterations'],cfg.get('patience'))
    returned_row=oracle.evaluate(returned[1])
    # Evaluation counter is updated by the in-memory full-candidate observer.
    for r in oracle.evaluated.values():allrows.setdefault(r['id'],r)
    front=nondominated(list(allrows.values()))
    curves.append({'seconds':time.perf_counter()-start,'evaluation_calls':counter,'unique_solutions':len(allrows),'feasible_solutions':sum(r['feasible'] for r in allrows.values()),'vectors':len(__import__('extension_projection').distinct_vectors(front)),'hypervolume':hypervolume(front,ref)})
-   jobs.append({'method':'epsilon_penalty_ils' if epsilon is not None else 'weighted_sum','alpha':alpha,'epsilon':epsilon,'seed':seed,'seconds':time.perf_counter()-t,'stats':dict(oracle.stats),'feasible_distinct':sum(r['feasible'] for r in oracle.evaluated.values()),'returned_id':returned_row['id'],'returned_feasible':returned_row['feasible'],'returned_epsilon_feasible':(returned_row['feasible'] and returned_row['objectives'][1]<=epsilon+1e-8) if epsilon is not None else None,'epsilon_feasible_discovered':sum(r['feasible'] and r['objectives'][1]<=epsilon+1e-8 for r in oracle.evaluated.values()) if epsilon is not None else None})
+   jobs.append({'method':('epsilon_feasibility_first_ils' if cfg.get('path_substitution',True) else 'epsilon_penalty_ils') if epsilon is not None else 'weighted_sum','alpha':alpha,'epsilon':epsilon,'seed':seed,'seconds':time.perf_counter()-t,'native_iterations_completed':returned[2],'native_stagnation_at_return':returned[3],'improvement_history':oracle.profile_history,'stats':dict(oracle.stats),'feasible_distinct':sum(r['feasible'] for r in oracle.evaluated.values()),'returned_id':returned_row['id'],'returned_feasible':returned_row['feasible'],'returned_epsilon_feasible':(returned_row['feasible'] and returned_row['objectives'][1]<=epsilon+1e-8) if epsilon is not None else None,'epsilon_feasible_discovered':sum(r['feasible'] and r['objectives'][1]<=epsilon+1e-8 for r in oracle.evaluated.values()) if epsilon is not None else None})
  for alpha in cfg['weights']:job(alpha)
  front=nondominated(list(allrows.values()))
  if front:
   lo=min(r['objectives'][1] for r in front);hi=max(r['objectives'][1] for r in front)
   if hi-lo>1e-10:
-   for epsilon in np.linspace(lo,hi,cfg['epsilon_targets']):
+   for epsilon in cfg.get('epsilon_values',np.linspace(lo,hi,cfg['epsilon_targets'])):
     for alpha in cfg['epsilon_guides']:job(alpha,float(epsilon))
  frontier=nondominated(list(allrows.values()))
  for r in frontier:final_validate(r,cat,rule,cost,context,events,years,mode,rates)
@@ -104,7 +105,7 @@ def optimize(cat,instance,rule,rates,cfg,out,mode,context,events,years,cost):
  save(out/'evaluated.json',list(allrows.values()));save(out/'front.json',frontier);save(out/'search_jobs.json',jobs);save(out/'convergence.json',{'reference':ref,'definition':'1.01*(2N*maximum acquired OD coefficient + constant service cost + 1); prospective within case','curves':curves,'sampling':'every 25 full-candidate evaluations, nondominated discovery and solve endpoints; full unique population retained'})
  csvout(out/'solutions.csv',[dict(id=r['id'],cost_eur=r['objectives'][0],historical_partial=r['objectives'][1],distance_m=r['distance_m'],duration_min=r['duration_min'],valid_linear_m=r['valid_linear_m'],unknown_m=r['unknown_m'],coverage=r['coverage'],feasible=r['feasible'],plan=r['plan'],path_ids=r['path_ids']) for r in allrows.values()])
  plot(out/'pareto.svg',[r for r in allrows.values() if r['feasible']],frontier,out.name)
- return {'optimization_seconds':elapsed,'native_calls_seconds':sum(j['seconds'] for j in jobs),'other_validation_archive_report_seconds':validation_overhead,'evaluated_calls':counter,'unique_evaluated_solutions':len(allrows),'feasible_distinct_solutions':sum(r['feasible'] for r in allrows.values()),'nondominated_solutions':len(frontier),'nondominated_vectors':len(__import__('extension_projection').distinct_vectors(frontier)),'cost_range':[min(r['objectives'][0] for r in frontier),max(r['objectives'][0] for r in frontier)] if frontier else None,'front_coverage':[r['coverage'] for r in frontier],'final_canonical_validations':len(frontier),'jobs':len(jobs)}
+ return {'native_jobs_reaching_iteration_cap':sum(j.get('native_iterations_completed')==cfg['iterations'] for j in jobs),'native_jobs_improving_at_cap':sum(any(e['stage']=='m3_ils_iteration' and e['detail']['iteration']==cfg['iterations'] and e['detail']['accepted'] for e in j.get('improvement_history',[])) for j in jobs),'portfolio_scope':'All native full-plan evaluations plus conservatively retained nondominated path discoveries; dominated trial payloads may be omitted without changing search','optimization_seconds':elapsed,'native_calls_seconds':sum(j['seconds'] for j in jobs),'other_validation_archive_report_seconds':validation_overhead,'evaluated_calls':counter,'unique_evaluated_solutions':len(allrows),'feasible_distinct_solutions':sum(r['feasible'] for r in allrows.values()),'nondominated_solutions':len(frontier),'nondominated_vectors':len(__import__('extension_projection').distinct_vectors(frontier)),'cost_range':[min(r['objectives'][0] for r in frontier),max(r['objectives'][0] for r in frontier)] if frontier else None,'front_coverage':[r['coverage'] for r in frontier],'final_canonical_validations':len(frontier),'jobs':len(jobs)}
 def main():
  p=argparse.ArgumentParser();p.add_argument('--config',default='configs/arc-pilot.json');p.add_argument('--size',type=int,choices=(8,20),default=8);p.add_argument('--run-id');p.add_argument('--modes',nargs='+');a=p.parse_args()
  cfg=read(PROJECT/a.config);modes=a.modes or cfg['modes']

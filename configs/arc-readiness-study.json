@@ -1,0 +1,56 @@
+{
+  "paired": [
+    {
+      "run": "outputs/arc/N8/20261128T105526Z_arc-pilot",
+      "field": "2024-2025-observed-driving"
+    },
+    {
+      "run": "outputs/arc/N8/20261128T110536Z_arc-pilot",
+      "field": "2024-2025-observed-cycling"
+    },
+    {
+      "run": "outputs/arc/N8/20261128T110536Z_arc-pilot",
+      "field": "2024-2025-gamma_poisson-cycling"
+    }
+  ],
+  "continuation": {
+    "run": "outputs/arc/N20/20261128T112156Z_arc-pilot",
+    "field": "2024-2025-observed-driving",
+    "iterations": 40,
+    "seed": 42,
+    "alpha": 0.5,
+    "epsilon": null,
+    "report_caps": [
+      5,
+      10,
+      20,
+      40
+    ]
+  },
+  "acquisition": {
+    "run": "outputs/arc/N8/20261128T110536Z_arc-pilot",
+    "mode": "cycling",
+    "field": "2024-2025-observed-cycling",
+    "variants": [
+      {
+        "name": "weight_075",
+        "alpha": 0.75,
+        "guard": 600,
+        "selector": "2024-2025-observed-cycling"
+      },
+      {
+        "name": "guard_300",
+        "alpha": 0.9,
+        "guard": 300,
+        "selector": "2024-2025-observed-cycling"
+      },
+      {
+        "name": "gamma_selector",
+        "alpha": 0.9,
+        "guard": 600,
+        "selector": "2024-2025-gamma_poisson-cycling"
+      }
+    ]
+  },
+  "scope": "Predeclared limited sensitivity, not exhaustive calibration; preserve original pools. Equal sequence iterations do not imply equal path evaluations or CPU budgets. No front-size selection criterion."
+}
