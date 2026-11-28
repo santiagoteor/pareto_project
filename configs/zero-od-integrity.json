@@ -1,0 +1,15 @@
+{
+  "scope": "Isolated supplemental runtime; active campaign source fingerprint unchanged",
+  "sources": {
+    "scripts/prepare_zero_od_runtime.py": "90f3fd4ace178ffc96fea14d2e46f72aec468c522d5bf1598cd568f3dd526eee",
+    "scripts/zero_od_support.py": "5ca88e614b705401e7196ca922449ae3e5297c4a8b753d2bdcb445ddf6cc2ccf",
+    "scripts/run_zero_od_after.py": "1e25c1a67e0ed5b798ca8ff0b6f366e79c3a6985d5e72f566f3b3cd29d9a2d44",
+    "scripts/finalize_arc_reports.py": "e278f66fca4e3a9fbf07b0c1a4e12f64c8ea2b784cd71ff25a154153f3126540",
+    "scripts/finalize_arc_after_queue.ps1": "f87b8e290ffc07d8bc9d8bb5b274200ebdf501594e8b4155daa83a980e3cbdf6",
+    "tests/test_zero_od.py": "591d54e3f258e78781ea6cb3e25dc43736c82b71820b6905712a3cc60b817c2a",
+    "configs/arc-zero-od.json": "68b0c6f51f4333fa73bc5b511dfec722423a98be471371d30407364e1854a2bd"
+  },
+  "runtime_manifest": "research/runtime-snapshots/zero-od-v1/MANIFEST.json",
+  "validation": "outputs/arc/zero-od/VALIDATION.json",
+  "parent_root": "outputs/arc/definitive/20261128T125420Z"
+}
