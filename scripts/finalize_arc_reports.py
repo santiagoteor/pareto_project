@@ -27,10 +27,11 @@ def main():
  with (out/'summary.csv').open('w',newline='',encoding='utf-8') as f:
   w=csv.DictWriter(f,keys);w.writeheader();w.writerows({k:json.dumps(v) if isinstance(v,(list,dict)) else v for k,v in r.items()} for r in rows)
  missing=sorted(expected-found);complete=not missing and all((r/'COMPLETE.json').exists() for r in roots) and len(roots)==2
- status={'complete_matrix':complete,'rows':len(rows),'expected_cases':len(expected),'missing_cases':missing,'source_roots':list(map(str,roots)),'figure_traceability':trace,'scientific_recalculation':False}
+ empty=[{k:r[k] for k in ['size','neighborhood','mode','field']} for r in rows if not r.get('nondominated_solutions')]
+ status={'all_expected_execution_records_present':complete,'all_cases_have_feasible_portfolios':complete and not empty,'empty_cases':empty,'complete_matrix_semantics':'Legacy field counts records, not feasibility', 'complete_matrix':complete,'rows':len(rows),'expected_cases':len(expected),'missing_cases':missing,'source_roots':list(map(str,roots)),'figure_traceability':trace,'scientific_recalculation':False}
  (out/'MANIFEST.json').write_text(json.dumps(status,indent=2),encoding='utf-8')
- lines=['# Arc study consolidated results','',f'Complete validated matrix: {complete}. Available{len(rows)} of{len(expected)} admissible field cases. Missing cases are listed in MANIFEST.json.','', '|N|Neighborhood|Mode|Field|Vectors|Cost EUR range|Partial H range|','|---:|---|---|---|---:|---|---|']
+ lines=['# Arc study consolidated results','',f'All expected execution records present: {complete}. Available {len(rows)} of {len(expected)} admitted field cases; {len(empty)} have no feasible retained portfolio. Record completeness does not certify a usable comparison matrix. Missing and empty cases are listed in MANIFEST.json.','', '|N|Neighborhood|Mode|Field|Vectors|Cost EUR range|Partial H range|','|---:|---|---|---|---:|---|---|']
  for r in rows:lines.append(f"|{r['size']}|{r['neighborhood']}|{r['mode']}|{r['field']}|{r['nondominated_vectors']}|{r['cost_range']}|{r.get('historical_range')}|")
  lines+=['','Exploratory fronts conditioned on partial spatial support. Nodal terms stay separate; unknown support is not zero. No global optimality or algorithm-superiority claim. Raw runs and their checkpoints remain unchanged.']
- (out/'summary.md').write_text('\n'.join(lines)+'\n',encoding='utf-8');(P/'outputs/arc/zero-od/FINAL_REPORT.json').write_text(json.dumps({'output':str(out),'complete_matrix':complete}),encoding='utf-8');print(out,flush=True)
+ (out/'summary.md').write_text('\n'.join(lines)+'\n',encoding='utf-8');(P/'outputs/arc/zero-od/FINAL_REPORT.json').write_text(json.dumps({'output':str(out),'complete_matrix':complete,'all_cases_have_feasible_portfolios':complete and not empty,'empty_case_count':len(empty)}),encoding='utf-8');print(out,flush=True)
 if __name__=='__main__':main()

@@ -11,12 +11,17 @@
     "English manuscript and MDPI source revision",
     "84-case N8 analysis and all saved-bootstrap summaries",
     "Tie-invariant support diagnostics",
-    "Actual isolated Tectonic/BibTeX compilation; visual review in editorial records"
+    "Actual isolated Tectonic/BibTeX compilation; visual review in editorial records",
+    "All usable N8/N20 controlled pools and support-conditioned diagnostics",
+    "Independent three-case walking acquired-path references",
+    "Model parameter/admission/fold consolidation and saved sensitivity summaries",
+    "Independent retained-solution replay with empty-cell diagnosis"
   ],
   "pending": [
-    "remaining campaign cases and final robustness synthesis",
-    "author declarations and resource release",
-    "canonical integration of recovery after frozen campaign finishes"
+    "Finish N50 and stationary supplement without duplicate execution",
+    "Researcher disposition N20/B08/driving empty cell",
+    "Final N50 reporting and robustness review",
+    "Author declarations and approved reproducibility release"
   ],
   "handover": "docs/ARC_HANDOVER.md",
   "previous_article_snapshot_preserved": 59,
@@ -63,5 +68,19 @@
       "last_stage": []
     }
   ],
-  "complete_N8_analysis": "outputs/arc/article-n8-complete-20261129"
+  "complete_N8_analysis": "outputs/arc/article-n8-complete-20261129",
+  "submission_analysis": "outputs/arc/submission-evidence-20261129",
+  "submission_final_collector_pid": 17872,
+  "submission_sensitivity_collector_pid": 2488,
+  "scientific_blocker": "N20/B08/driving: no accepted continuation at customer8;10 empty fields; researcher disposition required",
+  "submission_status": "Review candidate: N8 84 usable; N20 74 usable of84; N50 unfinished; ten empty N20 fields need researcher disposition",
+  "submission_evidence_counts": {
+    "completed_records_N8_N20": 168,
+    "usable_portfolios": 158,
+    "common_groups": 36,
+    "common_fronts_changed_N8": 15,
+    "common_fronts_changed_N20": 70,
+    "independent_exact_vectors": 5
+  },
+  "submission_review_bundle": "Scientific-Papers/Paper_Vehicles/03_methodology/chatgpt/research-evidence/submission-20261129/submission-review-evidence.zip"
 }
