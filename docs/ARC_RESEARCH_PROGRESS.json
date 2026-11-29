@@ -1,20 +1,67 @@
 {
   "date": "2026-11-29",
   "recovery_wrapper_pid": 5168,
-  "frozen_article_cases": 59,
-  "frozen_article_robustness": 58,
+  "frozen_article_cases": 84,
+  "frozen_article_robustness": 84,
   "completed": [
     "qualified source-amended recovery",
     "common-portfolio vector regression",
     "one convergence sentinel",
     "four verified references",
-    "English manuscript and MDPI source revision"
+    "English manuscript and MDPI source revision",
+    "84-case N8 analysis and all saved-bootstrap summaries",
+    "Tie-invariant support diagnostics",
+    "Actual isolated Tectonic/BibTeX compilation; visual review in editorial records"
   ],
   "pending": [
     "remaining campaign cases and final robustness synthesis",
-    "TeX compile on an equipped machine",
     "author declarations and resource release",
     "canonical integration of recovery after frozen campaign finishes"
   ],
-  "handover": "docs/ARC_HANDOVER.md"
+  "handover": "docs/ARC_HANDOVER.md",
+  "previous_article_snapshot_preserved": 59,
+  "latest_observation": "2026-11-29T10:52:24.848637+00:00",
+  "current_evidence": [
+    {
+      "root": "outputs\\arc\\definitive\\20261128T125420Z",
+      "status": "running",
+      "counts": {
+        "8": {
+          "search": 84,
+          "robustness": 84
+        },
+        "20": {
+          "search": 84,
+          "robustness": 84
+        },
+        "50": {
+          "search": 17,
+          "robustness": 17
+        }
+      },
+      "last_stage": [
+        "N50/B10/cycling/2023-2025-poisson-cycling/robustness"
+      ]
+    },
+    {
+      "root": "outputs\\arc\\definitive\\20261128T190431Z",
+      "status": "failed; completed stages preserved",
+      "counts": {
+        "8": {
+          "search": 0,
+          "robustness": 0
+        },
+        "20": {
+          "search": 0,
+          "robustness": 0
+        },
+        "50": {
+          "search": 0,
+          "robustness": 0
+        }
+      },
+      "last_stage": []
+    }
+  ],
+  "complete_N8_analysis": "outputs/arc/article-n8-complete-20261129"
 }
