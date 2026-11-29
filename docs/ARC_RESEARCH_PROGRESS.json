@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-29",
+  "recovery_wrapper_pid": 5168,
+  "frozen_article_cases": 59,
+  "frozen_article_robustness": 58,
+  "completed": [
+    "qualified source-amended recovery",
+    "common-portfolio vector regression",
+    "one convergence sentinel",
+    "four verified references",
+    "English manuscript and MDPI source revision"
+  ],
+  "pending": [
+    "remaining campaign cases and final robustness synthesis",
+    "TeX compile on an equipped machine",
+    "author declarations and resource release",
+    "canonical integration of recovery after frozen campaign finishes"
+  ],
+  "handover": "docs/ARC_HANDOVER.md"
+}

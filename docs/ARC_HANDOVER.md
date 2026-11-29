@@ -1,34 +1,28 @@
-# Unattended arc execution handover
+# Arc recovery and research handover - 29 November 2026
 
-Parent campaign remains running: wrapper PID9860, computing Python PID5708. Latest observed completed stages: 10 search cases, 9 robustness cases. No completed case was repeated. Authoritative live state: outputs/arc/definitive/20261128T125420Z/CHECKPOINT.json; outputs and figures remain under that root. Logs: outputs/arc/launch-20261128T125418Z/.
+Current recovery wrapper PID 5168; inspect its descendants rather than assuming a fixed child PID. It resumes only unfinished parent stages, then the already-started stationary-OD supplement, then final read-only reporting. Original sources and completed results remain preserved. Old PIDs 9860/5708/7356/21424 are historical and no longer the active chain.
 
-Zero-OD fix: 10 real archived-hint routes verify stationary movement; 2 new +6 existing tests pass in frozen runtime. All customers/demands/service operations retained; zero legs preserve incoming direction. Active source hashes AND resumed source-file set verified unchanged. Helper lives under scripts/, not the active arc source glob. Snapshot: research/runtime-snapshots/zero-od-v1; manifest records exact sources. No external GLIMS/data/instance changes.
+Roots: parent outputs/arc/definitive/20261128T125420Z; supplement outputs/arc/definitive/20261128T190431Z. Expected admissible matrix: 252 field cases (242 parent + 10 supplement), each with search and robustness. NKDE is excluded by existing admission. The supplement fills the parent's blocked N50/B04/driving cell; do not erase its blocked record.
 
-Supplement queue PID7356 waits for parent9860 before running ONLY N50/B04/driving with the frozen runtime and configs/arc-zero-od.json. Its actual output directory will appear in outputs/arc/zero-od/queue.stdout.log. The parent still records that cell as blocked; the separate supplement supplies it without rewriting parent records. Full-cell execution is pending, not claimed validated by unit tests.
+Recovery provenance: each root/source_amendments/20261129-distance/ contains the previous manifest, recovery source ZIP and explicit amendment. Runtime snapshots: research/runtime-snapshots/distance-parent-20261129 and distance-supplement-20261129. Only positive scalar distance residuals verified against every annotation/geometry interval are recorded as unknown; no crash information or costs are invented. Canonical scientific source remains untouched. Root CHECKPOINT.error can retain a historical exception; read current status and logs together.
 
-Final report waiter PID21424 waits for queue7356. It then reads both roots, copies publication SVGs, creates consolidated CSV/Markdown with figure/source/config hashes, and explicitly lists missing cases if either execution failed. Final report pointer: outputs/arc/zero-od/FINAL_REPORT.json. Every optimizer already checkpoints, validates reported fronts, writes iteration/discovery figures and runs the existing200-draw robustness procedure. No Codex supervision is required for these queued steps.
-
-Run commands below from E:\UPV\Proyectos\Vehicles\pareto_project. Resume ONLY after the corresponding process has exited; do not launch duplicate workers.
+Run from E:\UPV\Proyectos\Vehicles\pareto_project:
 
 ```powershell
-Get-Process -Id 9860,5708,7356,21424 -ErrorAction SilentlyContinue
+Get-Process -Id 5168 -ErrorAction SilentlyContinue
+Get-CimInstance Win32_Process -Filter "ParentProcessId=5168" | Select-Object ProcessId,CommandLine
+Get-Content outputs/arc/recovery-20261129/stdout.log -Tail 4
+Get-Content outputs/arc/recovery-20261129/stderr.log -Tail 10
 Get-Content outputs/arc/definitive/20261128T125420Z/CHECKPOINT.json
-Get-Content outputs/arc/launch-20261128T125418Z/stdout.log -Tail 5
-Get-Content outputs/arc/launch-20261128T125418Z/stderr.log -Tail 10
-Get-Content outputs/arc/zero-od/queue.stdout.log -Tail 5
-Get-Content outputs/arc/zero-od/queue.stderr.log -Tail 10
-
-# Resume parent from unchanged canonical source, if needed:
-.\.venv\Scripts\python.exe -B -m experiments.arc_campaign --config configs/arc-definitive.json --resume outputs/arc/definitive/20261128T125420Z
-
-# Restart deferred supplement if its waiter has exited before launch:
-.\.venv\Scripts\python.exe -B scripts/run_zero_od_after.py --parent-pid 9860
-
-# Resume a started supplement using its own frozen runtime:
-.\.venv\Scripts\python.exe -B scripts/run_zero_od_after.py --parent-pid 9860 --resume "<absolute supplement output from queue.stdout.log>"
-
-# Regenerate read-only consolidated report after both have stopped:
+Get-Content outputs/arc/definitive/20261128T190431Z/CHECKPOINT.json
+# STATUS.json appears only after a resumed campaign exits:
+Get-Content outputs/arc/recovery-20261129/STATUS.json -ErrorAction SilentlyContinue
+# ONLY if the wrapper and its children have exited, resume the same frozen runtimes:
+.\.venv\Scripts\python.exe -B scripts/recover_arc_campaigns.py
+# After both campaigns have exited, the reporter may safely be rerun independently:
 .\.venv\Scripts\python.exe -B scripts/finalize_arc_reports.py
 ```
 
-No global optimality, complete historical safety or algorithm-superiority claim. The original finite experiments and interrupted campaigns remain intact. Canonical integration of zero-OD semantics can wait until the parent is finished; do not edit its frozen files now.
+Do not launch another recovery wrapper concurrently. No fresh full campaign is needed. Completed stages are skipped by existing checkpoints and source checks remain active. Final report pointer: outputs/arc/zero-od/FINAL_REPORT.json. A failure is logged, not silently converted to completion.
+
+The frozen publication analysis is outputs/arc/article-progress-20261129 (59 search/58 robustness cases); do not rerun its analyzer into this location after new cases arrive. Scripts are read-only with respect to official campaign results. The common-portfolio and sentinel receipts are diagnostic, not replacements for official fronts. Editorial source: Scientific-Papers/Paper_Vehicles/03_methodology/chatgpt/paper/ARTICLE_COMPLETE.md. Its 59-case scope intentionally differs from current live progress. Larger-instance/robustness synthesis and author declarations remain unfinished. Full-text and metadata reading limits are explicit; prior Claude reviews unavailable. No global optimality, complete-route safety or algorithm-superiority claim.
