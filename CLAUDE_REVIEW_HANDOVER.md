@@ -1,4 +1,4 @@
-# Collaborative scientific review â€” Mario, Claude and researchers
+# Collaborative scientific review — Mario, Claude and researchers
 
 Read this snapshot before suggesting a replacement methodology. **No new methodology is approved by publication of this review.** The original purpose is biobjective urban last-mile planning: operating-cost versus historical crash-involvement Pareto alternatives, premiums and operational changes using Barcelona open data. It is not algorithm superiority, crash prediction or an individual-safety guarantee.
 
@@ -28,10 +28,10 @@ Frozen manuscript:84usableN8 and84usableN20 cases. Ten N20 continuity-corrected 
 2. **Statistical specification:** NB OSM covariate aggregation/admission, shape versus overdispersion, EB posterior versus predictive/parameter uncertainty, temporal transfer, and whether fractional uncertain-event allocation has a coherent likelihood. Existing length-only fits cannot certify this proposal.
 3. **Intersections and optimization:** unique physical junctions and visit-episode boundary rules before node/linear aggregation; exact compatible-state pathDP and global epsilon across tours; boundedN8references and search adequacy before budget/demand changes. No automatic100mwindow, newNSGA-IIcompetition or campaign replacement.
 
-The PDF's N20empty-cell assertion is outdated. Its free-length test, per-path intersection additions, guaranteed equal-budget front improvement, quasi-likelihood-to-conjugateEB step, two-line cost estimate and service/parking claims need correction or evidence; see the assessment. New1â€“3package demand changes the scientific instances and cannot overwrite the frozen ones. Literature supports an incremental urban empirical planning contribution, not first crash-informed VRP.
+The PDF's N20empty-cell assertion is outdated. Its free-length test, per-path intersection additions, guaranteed equal-budget front improvement, quasi-likelihood-to-conjugateEB step, two-line cost estimate and service/parking claims need correction or evidence; see the assessment. New1–3package demand changes the scientific instances and cannot overwrite the frozen ones. Literature supports an incremental urban empirical planning contribution, not first crash-informed VRP.
 
 ## Access check
 
 Git transport access by the current operator does not establish Claude's connector permissions. The connected GitHub app returned404 for a known existing private file during preparation; its access is **not verified**. After publication the operator verifies remote objects through authenticated Git separately. Claude/Mario must test an immutable link in their own authorized GitHub connection. No visibility change, invitation or external message has been sent.
 
-Transport provenance: initial export8d25b1f and initial handoverb12620d remain preserved. Commitc211d34 disables transport line-ending normalization for the frozen snapshot and restores exact source SHA256 bytes; scientific text/data are unchanged.
+Transport provenance: initial export8d25b1f and initial handoverb12620d remain preserved. Commitc211d34 restores exact original frozen bytes under snapshot-local -text attributes; scientific text and data are unchanged.
