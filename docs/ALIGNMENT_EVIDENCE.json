@@ -7,47 +7,20 @@
     {
       "root": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z",
       "status": "running",
-      "last": "N50/B04/walking/2023-2025-poisson-walking/robustness",
-      "searches": {
-        "8": 84,
-        "20": 84,
-        "50": 43
-      },
-      "robustness": {
-        "8": 84,
-        "20": 84,
-        "50": 43
-      }
+      "last": "N50/B04/walking/2023-2025-kde-walking/robustness",
+      "sealed_searches": 214
     },
     {
       "root": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T190431Z",
       "status": "failed; completed stages preserved",
       "last": null,
-      "searches": {
-        "8": 0,
-        "20": 0,
-        "50": 0
-      },
-      "robustness": {
-        "8": 0,
-        "20": 0,
-        "50": 0
-      }
+      "sealed_searches": 0
     },
     {
       "root": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\continuity-20261130\\N20",
-      "status": "running",
-      "last": "N20/B08/driving/2023-2025-gamma_poisson-driving/search",
-      "searches": {
-        "8": 0,
-        "20": 9,
-        "50": 0
-      },
-      "robustness": {
-        "8": 0,
-        "20": 8,
-        "50": 0
-      }
+      "status": "complete",
+      "last": "N20/B08/driving/2023-2025-kde-driving/robustness",
+      "sealed_searches": 10
     }
   ],
   "processes": {
@@ -220,5 +193,66 @@
   "N20_combined_lower_coverage": 74,
   "N20_combined_more_unknown": 72,
   "N20_combined_minH_family_all_draws": 34,
-  "source_aware_final_index_pid": 10904
+  "source_aware_final_index_pid": 10904,
+  "prior_status_at_first_capture": [
+    {
+      "root": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z",
+      "status": "running",
+      "last": "N50/B04/walking/2023-2025-poisson-walking/robustness",
+      "searches": {
+        "8": 84,
+        "20": 84,
+        "50": 43
+      },
+      "robustness": {
+        "8": 84,
+        "20": 84,
+        "50": 43
+      }
+    },
+    {
+      "root": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T190431Z",
+      "status": "failed; completed stages preserved",
+      "last": null,
+      "searches": {
+        "8": 0,
+        "20": 0,
+        "50": 0
+      },
+      "robustness": {
+        "8": 0,
+        "20": 0,
+        "50": 0
+      }
+    },
+    {
+      "root": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\continuity-20261130\\N20",
+      "status": "running",
+      "last": "N20/B08/driving/2023-2025-gamma_poisson-driving/search",
+      "searches": {
+        "8": 0,
+        "20": 9,
+        "50": 0
+      },
+      "robustness": {
+        "8": 0,
+        "20": 8,
+        "50": 0
+      }
+    }
+  ],
+  "complete_N8_N20_common_controls": {
+    "corrected_fields": 10,
+    "fronts_changed": 10,
+    "pool_minimum_lost": {
+      "A": 10,
+      "B": 10
+    },
+    "combined_N20_fronts_changed": 80,
+    "combined_N20_A": 79,
+    "combined_N20_B": 80,
+    "combined_usable_cases_N8_N20": 168,
+    "method_unchanged": true
+  },
+  "reporting_implementation_commit": "a158716 plus current completed comparison extension"
 }

@@ -73,7 +73,7 @@
   "submission_final_collector_pid": 17872,
   "submission_sensitivity_collector_pid": 2488,
   "scientific_blocker": null,
-  "submission_status": "Review candidate: N8 84 usable; N20 74 usable of84; N50 unfinished; ten empty N20 fields need researcher disposition",
+  "submission_status": "Aligned review candidate:168 usable N8/N20 cases, complete source-qualified pooled controls; N50 running",
   "submission_evidence_counts": {
     "completed_records_N8_N20": 168,
     "usable_portfolios": 158,
@@ -100,10 +100,24 @@
     },
     "continuity_evidence": "All10 corrected N20 searches and robustness complete;343 strict full-path pairs;2,000 estimable bootstrap draws; N20 now84 usable cases from94 executions. N50 correction waits for original catalogue.",
     "additional_validation": "Common-portfolio cycling bootstrap200/3/29 efficient draws of200; no refit. Fixed-order exact4/2592 combinations,2/5 vectors, all covered/dominated by existing common fronts; not full-order exactness. Initial validator cost mistake preserved as invalid, corrected GLIMS replay error0.",
-    "editorial": "Application-centered manuscript, supplied authors,48-reference bibliography and publication figures prepared; final compilation/visual checks in writing repository",
+    "editorial": "Primary planning narrative and full168-case controls integrated; final PDF/package verification pending",
     "original_results_unchanged": true
   },
   "previous_scientific_blocker": "N20/B08/driving: no accepted continuation at customer8;10 empty fields; researcher disposition required",
   "N20_corrected_complete": true,
-  "N8_N20_usable_cases": 168
+  "N8_N20_usable_cases": 168,
+  "prior_submission_status": "Review candidate: N8 84 usable; N20 74 usable of84; N50 unfinished; ten empty N20 fields need researcher disposition",
+  "corrected_common_controls": {
+    "corrected_fields": 10,
+    "fronts_changed": 10,
+    "pool_minimum_lost": {
+      "A": 10,
+      "B": 10
+    },
+    "combined_N20_fronts_changed": 80,
+    "combined_N20_A": 79,
+    "combined_N20_B": 80,
+    "combined_usable_cases_N8_N20": 168,
+    "method_unchanged": true
+  }
 }
