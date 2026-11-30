@@ -35,3 +35,6 @@ The PDF's N20empty-cell assertion is outdated. Its free-length test, per-path in
 Git transport access by the current operator does not establish Claude's connector permissions. The connected GitHub app returned404 for a known existing private file during preparation; its access is **not verified**. After publication the operator verifies remote objects through authenticated Git separately. Claude/Mario must test an immutable link in their own authorized GitHub connection. No visibility change, invitation or external message has been sent.
 
 Transport provenance: initial export8d25b1f and initial handoverb12620d remain preserved. Commitc211d34 restores exact original frozen bytes under snapshot-local -text attributes; scientific text and data are unchanged.
+
+## Latest execution handoff -30 November2026,13:05CET
+Read the new top section of docs/ARC_HANDOVER.md before acting. ParentN50 remains active with57search/57robustness stages; workerCPU advances and stderr is empty. Both continuity supplements are complete. Existing reporting chain stays alive. Mario proposals remain under review; no replacement campaign is approved. Root AGENTS.md and RESEARCH_CHARTER.md remain mandatory. Recovery commands and all output/log locations are in the execution handover.

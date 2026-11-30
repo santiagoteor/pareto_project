@@ -1,3 +1,55 @@
+# Latest execution handover -30 November2026,13:05CET
+
+READ FIRST: root AGENTS.md, RESEARCH_CHARTER.md, this latest section and CLAUDE_REVIEW_HANDOVER.md. Older sections below are historical snapshots; their PIDs/counts may be superseded. Keep biobjective logistics Pareto alternatives central. Mario's PDF and DOCX are under collaborative scientific review, NOT an approved replacement methodology or campaign. Do not change demand, models, objectives, assignment, node aggregation, search budgets or path rules on that basis.
+
+## Minimal health check completed
+Parent wrapper1184/20816 and scientific process23720/11884 are alive. Worker11884 CPU rose from5755.75 to5767.58seconds during two lightweight checks, working set about1.96GB. Parent stderr is0bytes; checkpoint JSON parses. N50 parent has57search+57robustness stages and7acquisition cells; last sealed fieldB08/cycling/2024-2025-observed. Last checkpoint12:51CET; later tasks can run for minutes without a new sealed checkpoint. Stage counts are not usable portfolios. No restart, interruption or duplicate execution occurred.
+
+Both separate B08driving continuity supplements N20 andN50 have10search+10robustness stages COMPLETE. Original failed records remain preserved. The Ribera stationary-OD supplement still has its old28November failure checkpoint and no completed stages; the existing recovery wrapper is designed to run it after the parent. Do not confuse that historical failure with a new parent failure. Do not launch it concurrently.
+
+Existing collectors: matrix7924/9740; source-aware finalizer10904/16312; sensitivity PowerShell27428. The finalizer waits for parent1184; continuity23212 has already completed. No collector has been restarted. Do not edit scripts/finalize_aligned_matrix.py, submission_matrix.py, submission_comparisons.py or submission_robustness.py while their existing source-guarded processes are waiting.
+
+## Files and preservation
+Root: E:/UPV/Proyectos/Vehicles/pareto_project
+- Parent: outputs/arc/definitive/20261128T125420Z/{CHECKPOINT.json,config.json,sources.json,summary.json}; per-case COMPLETE.json/search/robustness artifacts.
+- Stationary-OD: outputs/arc/definitive/20261128T190431Z; wrapper updates outputs/arc/recovery-20261129/STATUS.json after campaign exits.
+- Separate completed corrections: outputs/arc/continuity-20261130/{N20,N50}; runtime research/runtime-snapshots/continuity-20261130.
+- Active parent logs: outputs/arc/alignment-20261130/drive-20261130T103639-parent.{stdout,stderr}.log.
+- Source-aware final index destination: outputs/arc/aligned-matrix-20261130/{MANIFEST.json,CASES.csv}; source-specific lineage and completeness must be reviewed before final conclusions.
+- Older collector destination: outputs/arc/submission-evidence-20261129; preserve its original scope and source identities.
+- Frozen current article:84usableN8+84usableN20, including10explicit N20replacements. All168 pooled controls complete. N50 is not yet silently incorporated.
+- Review snapshotc211d34069ad23ad65151e2e4499094a809dd790; latest published review handover before this update8ba1b0465e7d5b31b5e7b908dabc4dca7c5350f2.240remote snapshot blobs verified previously; do not repeat this verification routinely. Claude's private-repository access remains unverified.
+- Authoritative editorial sources remain Scientific-Papers/Paper_Vehicles/03_methodology/chatgpt/paper/{ARTICLE_COMPLETE.md,references.bib}; review exports are not independently editable manuscripts. Current24page MDPI proof and sources already compile; native Overleaf and declarations remain pending.
+
+## Monitoring and recovery
+From PowerShell in the computational root:
+```powershell
+Get-Process -Id 1184,20816,23720,11884,7924,9740,10904,16312,27428 -ErrorAction SilentlyContinue | Select-Object Id,CPU,WorkingSet64
+Get-Content outputs/arc/alignment-20261130/drive-20261130T103639-parent.stderr.log -Tail 8
+Get-Content outputs/arc/alignment-20261130/drive-20261130T103639-parent.stdout.log -Tail 1
+Get-Content outputs/arc/definitive/20261128T125420Z/CHECKPOINT.json
+```
+Do not start any recovery while the wrapper or its scientific descendants are alive. PIDs can be reused after a reboot; verify command/start time before concluding a process is the original. If all related scientific workers have genuinely exited and completion receipts show unfinished stages, use the existing frozen-source recovery:
+```powershell
+.\.venv\Scripts\python.exe -B scripts/recover_arc_campaigns.py
+```
+This resumes original parent then stationary supplement from checkpoints; it is not a fresh campaign. Both continuity roots are already complete: do not rerun their searches. Existing finalizer should run automatically after parent/wrapper exits. Only if it has exited without writing its frozen MANIFEST and all required roots are complete:
+```powershell
+.\.venv\Scripts\python.exe -B scripts/finalize_aligned_matrix.py
+```
+If process identities changed after another interruption, inspect/update the existing waiting-PID receipt safely before restarting a dead collector. Never run two collectors against the same destination or overwrite a sealed manifest. An incomplete manifest is evidence of unfinished/failed roots, not permission to fabricate completion.
+
+## Outstanding work for next session
+1. Let parent and queued stationary supplement finish; inspect exit receipts and source-aware matrix for missing/empty cells, then summarize finalN50 robustness without changing current scientific configuration.
+2. Keep finalN50 evidence separate from current168case manuscript freeze until source-aware completion and scientific interpretation are reviewed. Reuse existing summaries; do not repeat sealed experiments.
+3. Discuss the independent proposal assessment with Mario/Claude before approving revised methodology. No replacement campaign is authorized.
+4. Finish final numerical synthesis, human affiliations/declarations/release decisions and nativeOverleaf check. Do not reinterpret historicalH as individual risk or complete-route safety.
+
+Only documentation was changed for this handoff. Live docs/ARC_EXTENSION_PROGRESS.json and unrelated .editorconfig remain unstaged. Preserve all existing results, logs, checkpoints, frozen runtime sources and previous commits.
+
+---
+# Earlier handover history (preserved below)
+
 # Arc recovery and research handover - 29 November 2026
 
 Current recovery wrapper PID 5168; inspect its descendants rather than assuming a fixed child PID. It resumes only unfinished parent stages, then the already-started stationary-OD supplement, then final read-only reporting. Original sources and completed results remain preserved. Old PIDs 9860/5708/7356/21424 are historical and no longer the active chain.
