@@ -3,7 +3,7 @@ import copy,importlib,types,time,math
 from collections import Counter
 import numpy as np
 from .common import key
-from .catalogue import terminal
+from .catalogue import terminal,continuation_valid
 from framework import dominates
 class MatrixView:
  """No persistent square network matrix; GLIMS may request temporary stop subarrays."""
@@ -43,7 +43,7 @@ class Oracle:
    chain=[0,*r,0];legs=[self.cat['paths'][self.chosen[u,v][0]] for u,v in zip(chain,chain[1:])]
    c=sum(self.chosen[u,v][1] for u,v in zip(chain,chain[1:]));h=sum(self.chosen[u,v][2] for u,v in zip(chain,chain[1:]));duration=self.rule.preparation_min+self.rule.service_min*len(r)+sum(p['duration_s'] for p in legs)/60
    load=sum(float(self.instance['clients'][i-1]['Demand']) for i in r)
-   joins=[self.cat['transitions'][key([stop,terminal(a,True),terminal(b,False)])]['valid'] for stop,a,b in zip(r,legs,legs[1:])]
+   joins=[continuation_valid(self.cat,stop,a['id'],b['id']) for stop,a,b in zip(r,legs,legs[1:])]
    self.route_cache[k]={'order':list(r),'path_ids':[p['id'] for p in legs],'cost_eur':c,'historical_partial':h,'duration_min':duration,'load':load,'feasible':load<=self.rule.capacity and duration<=self.rule.maximum_duration_min+1e-8 and all(joins),'continuations_valid':all(joins)}
   else:self.stats['route_cache_hits']+=1
   return self.route_cache[k]
@@ -95,7 +95,7 @@ class Oracle:
       t['cost_eur']+=p['travel_cost_eur']-old['travel_cost_eur']
       t['historical_partial']+=self.path_history[pid]-self.path_history[old['id']]
       t['duration_min']+=(p['duration_s']-old['duration_s'])/60
-      joins=all(self.cat['transitions'].get(key([stop,self.terminals[a][0],self.terminals[b][1]]),{}).get('valid',False) for stop,a,b in zip(t['order'],t['path_ids'],t['path_ids'][1:]))
+      joins=all(continuation_valid(self.cat,stop,a,b) for stop,a,b in zip(t['order'],t['path_ids'],t['path_ids'][1:]))
       t['continuations_valid']=joins
       t['feasible']=t['load']<=self.rule.capacity and t['duration_min']<=self.rule.maximum_duration_min+1e-8 and joins
       rr[ti]=t

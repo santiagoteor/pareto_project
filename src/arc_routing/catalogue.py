@@ -85,3 +85,11 @@ def continuations(paths,snaps,mode,cache,baseline,existing=None):
     okay=len(legs)==2 and all(v==e for v,e in zip(actual,expected)) and body['routes'][0]['distance']<10.
     transition[key([stop,tin,tout])]={'valid':okay,'expected_nodes':expected,'witness_nodes':actual,'witness_distance_m':body['routes'][0]['distance'],'witness_body_sha256':key(body),'scope':'OSRM profile-continuation witness, not legal/cargo-bike certification'}
  return transition,http,hits
+
+
+def continuation_valid(cat, stop, incoming, outgoing):
+ """Legacy witness or an exact full-path-pair certificate; never a proximity rule."""
+ a,b=cat['paths'][incoming],cat['paths'][outgoing]
+ if cat['transitions'].get(key([stop,terminal(a,True),terminal(b,False)]),{}).get('valid',False):return True
+ cert=cat.get('path_transitions',{}).get(key([stop,incoming,outgoing]),{})
+ return cert.get('valid',False) and cert.get('kind')=='exact_full_path_pair'

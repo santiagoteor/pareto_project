@@ -1,0 +1,224 @@
+{
+  "date": "2026-11-30",
+  "charter": "RESEARCH_CHARTER.md",
+  "original_proposal": "docs/ORIGINAL_PROPOSAL.md",
+  "closest_precedents": "docs/LITERATURE_GAP.md",
+  "status": [
+    {
+      "root": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z",
+      "status": "running",
+      "last": "N50/B04/walking/2023-2025-poisson-walking/robustness",
+      "searches": {
+        "8": 84,
+        "20": 84,
+        "50": 43
+      },
+      "robustness": {
+        "8": 84,
+        "20": 84,
+        "50": 43
+      }
+    },
+    {
+      "root": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T190431Z",
+      "status": "failed; completed stages preserved",
+      "last": null,
+      "searches": {
+        "8": 0,
+        "20": 0,
+        "50": 0
+      },
+      "robustness": {
+        "8": 0,
+        "20": 0,
+        "50": 0
+      }
+    },
+    {
+      "root": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\continuity-20261130\\N20",
+      "status": "running",
+      "last": "N20/B08/driving/2023-2025-gamma_poisson-driving/search",
+      "searches": {
+        "8": 0,
+        "20": 9,
+        "50": 0
+      },
+      "robustness": {
+        "8": 0,
+        "20": 8,
+        "50": 0
+      }
+    }
+  ],
+  "processes": {
+    "stamp": "20261130T103639",
+    "continuity": 23212,
+    "sensitivity": 27428,
+    "matrix": 7924,
+    "parent": 1184,
+    "reason": "All prior workers terminated by external-drive disconnection; source hashes and checkpoints valid",
+    "completed_cases_preserved": true
+  },
+  "certificate_correction": {
+    "explicit_pairs": 343,
+    "original_eligible_pairs": 913,
+    "full_path_evidence": "outputs/arc/alignment-20261130/FULL_PATH_CHECK.json",
+    "cost_or_customer_changes": false,
+    "applied_only_in_separate_supplement": true
+  },
+  "common_bootstrap": [
+    {
+      "area": "B04",
+      "size": 8,
+      "mode": "cycling",
+      "field": "2024-2025-observed-cycling",
+      "common_portfolio": 9370,
+      "draws": 200,
+      "minimum_index_family_size": 1,
+      "efficient_draws": 200,
+      "fraction": 1.0,
+      "original_draw_linkage_max_error": 0,
+      "scope": "Fixed retained common portfolio; conditional within-year resampling; no global or safety probability"
+    },
+    {
+      "area": "B08",
+      "size": 8,
+      "mode": "cycling",
+      "field": "2024-2025-observed-cycling",
+      "common_portfolio": 14480,
+      "draws": 200,
+      "minimum_index_family_size": 1,
+      "efficient_draws": 3,
+      "fraction": 0.015,
+      "original_draw_linkage_max_error": 8.881784197001252e-16,
+      "scope": "Fixed retained common portfolio; conditional within-year resampling; no global or safety probability"
+    },
+    {
+      "area": "B10",
+      "size": 8,
+      "mode": "cycling",
+      "field": "2024-2025-observed-cycling",
+      "common_portfolio": 12941,
+      "draws": 200,
+      "minimum_index_family_size": 1,
+      "efficient_draws": 29,
+      "fraction": 0.145,
+      "original_draw_linkage_max_error": 1.7763568394002505e-15,
+      "scope": "Fixed retained common portfolio; conditional within-year resampling; no global or safety probability"
+    }
+  ],
+  "fixed_order_references": [
+    {
+      "neighborhood": "B10",
+      "mode": "driving",
+      "order": [
+        1,
+        5,
+        8,
+        6,
+        2,
+        7,
+        4,
+        3
+      ],
+      "capacity": 300.0,
+      "deliveries": 8,
+      "total_demand": 60,
+      "path_combinations": 4,
+      "feasible_combinations": 4,
+      "rejected": 0,
+      "exact_fixed_order_vectors": 2,
+      "reference_vectors_equal_or_dominated_by_common_front": 2,
+      "front": [
+        [
+          14.885933333333337,
+          23.057498485583952
+        ],
+        [
+          14.911158333333333,
+          22.057143677436272
+        ]
+      ],
+      "seconds": 0.22954680000020744,
+      "maximum_cost_replay_error": 0,
+      "scope": "Exact physical-path choice for these fixed one-tour orders ONLY; not joint customer-order or global road-network exactness",
+      "catalogue_sha256": "5e04407dd76118df15bbe1b2c1d9050951acc1fa764f853f4c9324be98e510cd"
+    },
+    {
+      "neighborhood": "B08",
+      "mode": "cycling",
+      "order": [
+        8,
+        4,
+        6,
+        5,
+        1,
+        3,
+        7,
+        2
+      ],
+      "capacity": 60.0,
+      "deliveries": 8,
+      "total_demand": 60,
+      "path_combinations": 2592,
+      "feasible_combinations": 2592,
+      "rejected": 0,
+      "exact_fixed_order_vectors": 5,
+      "reference_vectors_equal_or_dominated_by_common_front": 5,
+      "front": [
+        [
+          17.181014666666666,
+          2.2121625316308013
+        ],
+        [
+          17.189320666666667,
+          2.150446506648114
+        ],
+        [
+          17.238848666666666,
+          2.1454936966081952
+        ],
+        [
+          17.247154666666667,
+          2.0837776716255076
+        ],
+        [
+          17.336112,
+          2.0829060637514925
+        ]
+      ],
+      "seconds": 1.0990449999999328,
+      "maximum_cost_replay_error": 0,
+      "scope": "Exact physical-path choice for these fixed one-tour orders ONLY; not joint customer-order or global road-network exactness",
+      "catalogue_sha256": "71ac4b5a576a37480b19ce7cd46fade9c87c15ed976b279bfa9dedeb8ffc7589"
+    }
+  ],
+  "regressions": {
+    "tests": 9,
+    "passed": true,
+    "scope": "Existing arc adapter and strict full-pair certificate tests; completed before drive failure, frozen source hashes verified after recovery"
+  },
+  "scope": "Interim scientific evidence; N50 and corrected matrix unfinished",
+  "corrected_N20": {
+    "corrected_cases": 10,
+    "all_nonempty": true,
+    "positive_premiums": 10,
+    "estimable_draws": 2000,
+    "minH_family_all_draws": 4,
+    "min_survival": 0.51,
+    "lower_coverage_all_pairs": 9,
+    "lower_coverage_any_pair": 9,
+    "more_unknown_all_pairs": 7,
+    "more_unknown_any_pair": 7,
+    "originals_preserved": true,
+    "source_manifest_sha256": "6a8fb022ff8b617118ff5d30d5cc5521c44a241a6fa54816748f8df84c22f6f3",
+    "config_sha256": "b7cf8f193f97044f97ce1bec4d2b3652a9d0d3e2c97960e1a680005acd7fb654"
+  },
+  "primary_unique_valid_cases_N8_N20": 168,
+  "original_control_subset_cases": 158,
+  "N20_combined_positive_premiums": 79,
+  "N20_combined_lower_coverage": 74,
+  "N20_combined_more_unknown": 72,
+  "N20_combined_minH_family_all_draws": 34,
+  "source_aware_final_index_pid": 10904
+}

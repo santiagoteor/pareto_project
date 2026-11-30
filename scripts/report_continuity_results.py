@@ -1,0 +1,17 @@
+"""Freeze completed corrected N20 results; no fitting/search/reassignment."""
+import csv,json
+from pathlib import Path
+from bootstrap import PROJECT
+from src.arc_routing.common import read,save,sha
+P=PROJECT;ROOT=P/'outputs/arc/continuity-20261130/N20';OUT=P/'outputs/arc/alignment-20261130/corrected-N20';OUT.mkdir(exist_ok=True)
+assert (ROOT/'COMPLETE.json').exists()
+rows=[]
+for s in read(ROOT/'summary.json'):
+ d=OUT/s['field'];d.mkdir(exist_ok=True)
+ if (d/'COMPLETE.json').exists():rows.append(read(d/'ROW.json'));continue
+ f=ROOT/'N20/B08/driving'/s['field'];front=read(f/'front.json');a=min(front,key=lambda x:(*x['objectives'],x['id']));b=min(front,key=lambda x:(x['objectives'][1],x['objectives'][0],x['id']));family={x['id'] for x in front if all(abs(u-v)<=1e-9 for u,v in zip(x['objectives'],b['objectives']))};cost_family=[x for x in front if all(abs(u-v)<=1e-9 for u,v in zip(x['objectives'],a['objectives']))];low_family=[x for x in front if x['id'] in family];boot=read(f/'robustness/bootstrap.json');estimable=[x for x in boot if x['estimable']];survives=sum(any(i in x['front'] for i in family) for x in estimable)
+ row=dict(size=20,neighborhood='B08',mode='driving',field=s['field'],vectors=s['nondominated_vectors'],cost_min_eur=a['objectives'][0],cost_at_min_index_eur=b['objectives'][0],premium_eur=b['objectives'][0]-a['objectives'][0],premium_percent=100*(b['objectives'][0]/a['objectives'][0]-1),H_at_cost=a['objectives'][1],H_min=b['objectives'][1],reduction_percent=100*(1-b['objectives'][1]/a['objectives'][1]) if a['objectives'][1]>0 else None,cost_coverage=a['coverage'],low_coverage=b['coverage'],cost_unknown_m=a['unknown_m'],low_unknown_m=b['unknown_m'],lower_coverage_all_pairs=all(l['coverage']<c['coverage']-1e-9 for l in low_family for c in cost_family),lower_coverage_any_pair=any(l['coverage']<c['coverage']-1e-9 for l in low_family for c in cost_family),more_unknown_all_pairs=all(l['unknown_m']>c['unknown_m']+1e-6 for l in low_family for c in cost_family),more_unknown_any_pair=any(l['unknown_m']>c['unknown_m']+1e-6 for l in low_family for c in cost_family),bootstrap_draws=len(boot),estimable_draws=len(estimable),efficient_draws=survives,efficient_fraction=survives/len(estimable) if estimable else None,source_root=str(ROOT),source_identity=read(f/'COMPLETE.json')['source_identity'])
+ save(d/'ROW.json',row);save(d/'COMPLETE.json',dict(front_sha256=sha(f/'front.json'),bootstrap_sha256=sha(f/'robustness/bootstrap.json'),script_sha256=sha(Path(__file__))));rows.append(row)
+with (OUT/'CASES.csv').open('w',newline='') as f:w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+summary=dict(corrected_cases=len(rows),all_nonempty=all(r['vectors']>0 for r in rows),positive_premiums=sum(r['premium_eur']>1e-9 for r in rows),estimable_draws=sum(r['estimable_draws'] for r in rows),minH_family_all_draws=sum(r['efficient_draws']==r['estimable_draws'] and r['estimable_draws']>0 for r in rows),min_survival=min(r['efficient_fraction'] for r in rows),lower_coverage_all_pairs=sum(r['lower_coverage_all_pairs'] for r in rows),lower_coverage_any_pair=sum(r['lower_coverage_any_pair'] for r in rows),more_unknown_all_pairs=sum(r['more_unknown_all_pairs'] for r in rows),more_unknown_any_pair=sum(r['more_unknown_any_pair'] for r in rows),originals_preserved=True,source_manifest_sha256=sha(ROOT/'sources.json'),config_sha256=sha(ROOT/'config.json'))
+save(OUT/'SUMMARY.json',summary);save(OUT/'COMPLETE.json',dict(files={f.name:sha(f) for f in OUT.iterdir() if f.is_file()}));print(summary)

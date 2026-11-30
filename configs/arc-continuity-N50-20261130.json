@@ -1,0 +1,205 @@
+{
+  "models": [
+    "observed",
+    "poisson",
+    "negative_binomial",
+    "gamma_poisson",
+    "kde",
+    "nkde"
+  ],
+  "periods": [
+    "2024-2025",
+    "2023-2025"
+  ],
+  "profiles": {
+    "driving": "http://127.0.0.1:5010",
+    "cycling": "http://127.0.0.1:5011",
+    "walking": "http://127.0.0.1:5012"
+  },
+  "glims_root": "E:/UPV/Proyectos/GLIMS",
+  "osrm_threads": 2,
+  "sizes": [
+    50
+  ],
+  "neighborhoods": [
+    "B08"
+  ],
+  "modes": [
+    "driving"
+  ],
+  "readiness_receipt": "outputs/arc/refinement/20261128T123210Z/READINESS.json",
+  "acquisition_preferences": [
+    {
+      "name": "economic_priority",
+      "alpha": 0,
+      "guard": 600,
+      "selector": "2024-2025-observed-{mode}"
+    },
+    {
+      "name": "balanced",
+      "alpha": 0.5,
+      "guard": 600,
+      "selector": "2024-2025-observed-{mode}"
+    },
+    {
+      "name": "historical_priority",
+      "alpha": 0.9,
+      "guard": 600,
+      "selector": "2024-2025-observed-{mode}"
+    },
+    {
+      "name": "weight_075",
+      "alpha": 0.75,
+      "guard": 600,
+      "selector": "2024-2025-observed-{mode}"
+    },
+    {
+      "name": "guard_300",
+      "alpha": 0.9,
+      "guard": 300,
+      "selector": "2024-2025-observed-{mode}"
+    },
+    {
+      "name": "gamma_selector",
+      "alpha": 0.9,
+      "guard": 600,
+      "selector": "2024-2025-gamma_poisson-{mode}"
+    }
+  ],
+  "search": {
+    "iterations": 40,
+    "patience": 20,
+    "seeds": [
+      42,
+      101,
+      202,
+      307,
+      509
+    ],
+    "weights": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "epsilon_targets": 3,
+    "epsilon_guides": [
+      0.25,
+      0.75
+    ],
+    "path_substitution": true
+  },
+  "robustness": {
+    "weights": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "epsilon_intervals": 8,
+    "maximum_epsilon_targets": 16,
+    "adaptive_weights": true,
+    "maximum_adaptive_weights": 12,
+    "exploration": {
+      "rounds": [
+        {
+          "proposals": {
+            "8": 50,
+            "20": 50,
+            "50": 50
+          },
+          "screenings": 20000,
+          "seeds": [
+            42
+          ]
+        },
+        {
+          "proposals": {
+            "8": 150,
+            "20": 150,
+            "50": 150
+          },
+          "screenings": 60000,
+          "seeds": [
+            101,
+            202
+          ]
+        },
+        {
+          "proposals": {
+            "8": 400,
+            "20": 400,
+            "50": 400
+          },
+          "screenings": 150000,
+          "seeds": [
+            307,
+            509
+          ]
+        }
+      ],
+      "minimum_relative_hv_improvement": 1e-06,
+      "stagnant_rounds": 1
+    },
+    "extended_rounds": [
+      {
+        "proposals": {
+          "8": 800,
+          "20": 800,
+          "50": 800
+        },
+        "screenings": 300000,
+        "seeds": [
+          701,
+          907
+        ]
+      }
+    ],
+    "validation": {
+      "spatial_folds": 4,
+      "purge_km": 0.1,
+      "bandwidths_km": [
+        0.05,
+        0.1,
+        0.2
+      ]
+    },
+    "quadrature_relative_tolerance": 1e-05,
+    "bootstrap_replicates": 200,
+    "bootstrap_seed": 20261125,
+    "maximum_event_deletions": 64,
+    "exact_label_limit": 20000,
+    "solver_seconds": 10,
+    "exact_epsilon_samples": 3,
+    "future_catalogue_request_cap": 60,
+    "network_queries": 0,
+    "exact_n8_robustness": true,
+    "maximum_exact_plans": 100000,
+    "blas_threads": 1,
+    "solver_threads": 1
+  },
+  "execution": {
+    "workers": 1,
+    "reason": "Sequential, shared preprocessing and bounded memory; no CPU/memory reservation barrier",
+    "wait_only_critical_pressure": true
+  },
+  "scope": "Conditional arc-domain definitive configuration, pending focused readiness receipt. Search stopping is empirical, not a convergence certificate. Common path pool across all admissible fields within each instance/mode. No exact-domain claim."
+}

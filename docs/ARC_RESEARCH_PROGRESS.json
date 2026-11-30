@@ -18,10 +18,10 @@
     "Independent retained-solution replay with empty-cell diagnosis"
   ],
   "pending": [
-    "Finish N50 and stationary supplement without duplicate execution",
-    "Researcher disposition N20/B08/driving empty cell",
-    "Final N50 reporting and robustness review",
-    "Author declarations and approved reproducibility release"
+    "Finish original N50, stationary-OD and B08 driving continuity supplement",
+    "Inspect final source-aware matrix and N50 robustness",
+    "Complete final scientific synthesis with frozen control scopes explicit",
+    "Researcher declarations, release rights and submission approval"
   ],
   "handover": "docs/ARC_HANDOVER.md",
   "previous_article_snapshot_preserved": 59,
@@ -72,7 +72,7 @@
   "submission_analysis": "outputs/arc/submission-evidence-20261129",
   "submission_final_collector_pid": 17872,
   "submission_sensitivity_collector_pid": 2488,
-  "scientific_blocker": "N20/B08/driving: no accepted continuation at customer8;10 empty fields; researcher disposition required",
+  "scientific_blocker": null,
   "submission_status": "Review candidate: N8 84 usable; N20 74 usable of84; N50 unfinished; ten empty N20 fields need researcher disposition",
   "submission_evidence_counts": {
     "completed_records_N8_N20": 168,
@@ -82,5 +82,28 @@
     "common_fronts_changed_N20": 70,
     "independent_exact_vectors": 5
   },
-  "submission_review_bundle": "Scientific-Papers/Paper_Vehicles/03_methodology/chatgpt/research-evidence/submission-20261129/submission-review-evidence.zip"
+  "submission_review_bundle": "Scientific-Papers/Paper_Vehicles/03_methodology/chatgpt/research-evidence/submission-20261129/submission-review-evidence.zip",
+  "alignment_20261130": {
+    "charter": "RESEARCH_CHARTER.md",
+    "original_proposal": "docs/ORIGINAL_PROPOSAL.md",
+    "literature_gap": "docs/LITERATURE_GAP.md",
+    "literature_records": 48,
+    "recovery": "External drive reconnected; no live prior Python worker;14 checkpoint/config JSONs valid and frozen scientific source hashes match;70 continuity-runtime Python hashes match; one valid unpromoted temp preserved",
+    "processes": {
+      "stamp": "20261130T103639",
+      "continuity": 23212,
+      "sensitivity": 27428,
+      "matrix": 7924,
+      "parent": 1184,
+      "reason": "All prior workers terminated by external-drive disconnection; source hashes and checkpoints valid",
+      "completed_cases_preserved": true
+    },
+    "continuity_evidence": "All10 corrected N20 searches and robustness complete;343 strict full-path pairs;2,000 estimable bootstrap draws; N20 now84 usable cases from94 executions. N50 correction waits for original catalogue.",
+    "additional_validation": "Common-portfolio cycling bootstrap200/3/29 efficient draws of200; no refit. Fixed-order exact4/2592 combinations,2/5 vectors, all covered/dominated by existing common fronts; not full-order exactness. Initial validator cost mistake preserved as invalid, corrected GLIMS replay error0.",
+    "editorial": "Application-centered manuscript, supplied authors,48-reference bibliography and publication figures prepared; final compilation/visual checks in writing repository",
+    "original_results_unchanged": true
+  },
+  "previous_scientific_blocker": "N20/B08/driving: no accepted continuation at customer8;10 empty fields; researcher disposition required",
+  "N20_corrected_complete": true,
+  "N8_N20_usable_cases": 168
 }
