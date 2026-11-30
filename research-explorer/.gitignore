@@ -1,0 +1,4 @@
+qa/profile-*/
+qa/*-browser-error.txt
+__pycache__/
+*.pyc

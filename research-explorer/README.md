@@ -1,0 +1,53 @@
+# Vehicles · Un atlas de decisiones
+
+Private, offline research companion in Spanish. **Open `index.html` directly in a browser.** No server, framework, npm, CDN, account, API key or network access is required for the experience. Optional source links/DOIs require access when clicked. This folder is intended for the existing private pareto_project repository; it is not a public deployment.
+
+## What is real, what is illustrative
+
+- Saved168 usableN8/N20 **common retained portfolio** fronts are exported, including the ten separately correctedN20 positions. These are not a fresh optimization or the entire feasible domain. The plot does not merge modes or compare model scales as interchangeable units.
+- All nine N8 neighborhood–mode maps retain actual saved OSRM vertices, official boundaries and postal/snapped points. Twenty-one representative labels come from the article export; the two remaining driving views select saved common-front endpoint/midpoint vectors and recover their existing physical payloads. These are display selections, not new routes, evaluations or publication results. Labels may coincide.
+- N50 is **checkpoint status at export**, not a live process monitor or final evidence. No unsealed result is promoted into the manuscript. A stored old failure in the queued stationary supplement is distinguished from the active parent.
+- Learning sliders use clearly labeled **didactic examples**, not fitted Barcelona parameters. They perform small browser arithmetic only. They never call the scientific engine.
+- All31 Mario topics are a Spanish guide to the suppliedPDF plus the independent assessment; proposals remain under review. Implemented conventions are distinguished from proposals. A PDF conclusion does not authorize a methodological change.
+- The full English manuscript, charter, decisions, gap, handover and review are read-only embedded exports. Authoritative scientific/editorial files remain in their original locations. This site is not an alternative charter or bibliography.
+
+## Files and editing with Claude
+
+`index.html` is the **standalone portable artifact**: CSS, application code and research data are embedded. You may give Claude this file for inspection or isolated prototyping without React/build tooling. For maintainable edits use:
+
+| File | Purpose |
+|---|---|
+| `template.html` | Semantic section structure, navigation and Spanish narrative |
+| `style.css` | Responsive editorial design, light/dark and reduced-motion support |
+| `content.js` |31 proposal explanations and conceptual glossary |
+| `app.js` | Maps, plots, teaching labs, accessible dialogs and filtering |
+| `build.py` | Read-only evidence extraction and generation of standaloneHTML |
+| `data.json` | Machine-readable exported evidence, geometry and reading limits |
+| `SOURCE_MANIFEST.json` | Exact source hashes, export time and computational commit |
+| `assets/` | Compiled manuscript and original proposalPDF for local reading |
+| `validate.py`, `qa/VALIDATION.json` | Offline static/browser regression receipt |
+
+Do not manually alter scientific numbers in `index.html` or `data.json`. Modify explanatory code only where consistent with the charter. Add new scientific evidence through the exporter after it is sealed/approved; preserve case identity and source qualifications. Do not reinterpret uncertainty as0, equate modal groups with couriers, combine nodal and linear indices, or adopt any proposal via a website edit. The31 topic statuses must follow actual approved records. RootAGENTS andRESEARCH_CHARTER apply.
+
+## Refresh from the computational repository
+
+The root scientific environment already provides `shapely`, used only to read the saved official boundaryWKT. No new environment/dependency is installed. From PowerShell in `E:\UPV\Proyectos\Vehicles\pareto_project`:
+
+```powershell
+.\.venv\Scripts\python.exe -B research-explorer/build.py --project . --editorial "E:/UPV/Proyectos/Otros/ClaudeGPT/test/Scientific-Papers/Paper_Vehicles/03_methodology/chatgpt/paper"
+Start-Process research-explorer/index.html
+# Focused website validation only; does not run research experiments:
+.\.venv\Scripts\python.exe -B research-explorer/validate.py
+```
+
+Paths are CLI-configurable. On a different computer use its own interpreter and `--project`/`--editorial` paths. `--out PATH` can export a separate review directory. The builder reads archived caches/outputs and four small checkpoints; it does not queryOSRM, update caches, fit models, replay routes or write outside its output directory. It intentionally guards the168 case scope: finalN50 scientific inclusion needs an explicit documented exporter update, not automatic discovery of fresh results. The fallback source for Mario'sPDF is the already committed private review snapshot.
+
+## Browser verification
+
+`validate.py` uses an installedChrome in headless mode, isolated **website-only** browser profiles, no background networking and no scientific process control. Supply `--browser PATH` for another Chromium installation, e.g.Edge. It checks desktop/mobile rendering, proposals/search, map switching, learning arithmetic, correctedN20 selection, dialog, theme, export integrity, anchors and horizontal overflow. Screenshots and receipts are inqa/. Temporary browser profiles are ignored and must never be committed. No browser is downloaded.
+
+## Attribution and limitations
+
+Geometry derives from existingOSRM/OpenStreetMap resources: ©OpenStreetMap contributors, ODbL, https://www.openstreetmap.org/copyright . Boundaries/addresses/crashes: officialOpenDataBCN sources referenced by the authoritative paper/register. This is a private collaborative research view, not an assertion of new data rights. Map projection is a local display approximation, not a new spatial analysis. No new crash microdata is exposed; only published/open locations, aggregate saved metrics and saved route geometry are exported. Release permissions and human publication requirements remain governed by the project records.
+
+Current review source links are pinned in the rootCLAUDE_REVIEW_HANDOVER.md. Private GitHub access for an author/Claude still requires their own authorized account. No external account is connected by this site. The canonical website source is `pareto_project/research-explorer/`; an editorial preparation copy is not a second source to maintain.

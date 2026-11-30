@@ -1,0 +1,60 @@
+{
+  "static_checks": "pass",
+  "scientific_evaluations": 0,
+  "html_sha256": "1a7446c4ac188e7aec51b1ee209443473cf3225aeb79ac9f5195f3fa50dc6f86",
+  "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "screens": [
+    {
+      "passed": true,
+      "checks": [
+        "31proposal entries",
+        "168saved front cases",
+        "actual route geometry",
+        "references48",
+        "proposal search filters",
+        "zeroobservations distinct",
+        "rate example10",
+        "correctedN20front",
+        "charter dialog",
+        "darktheme",
+        "maparea switching",
+        "toyunsupported pointC",
+        "NBmeanparameter",
+        "document local assets"
+      ],
+      "viewport": 1440,
+      "overflow": false,
+      "viewport_requested": [
+        1440,
+        1080
+      ],
+      "screenshot": "desktop.png"
+    },
+    {
+      "passed": true,
+      "checks": [
+        "31proposal entries",
+        "168saved front cases",
+        "actual route geometry",
+        "references48",
+        "proposal search filters",
+        "zeroobservations distinct",
+        "rate example10",
+        "correctedN20front",
+        "charter dialog",
+        "darktheme",
+        "maparea switching",
+        "toyunsupported pointC",
+        "NBmeanparameter",
+        "document local assets"
+      ],
+      "viewport": 390,
+      "overflow": false,
+      "viewport_requested": [
+        390,
+        844
+      ],
+      "screenshot": "mobile.png"
+    }
+  ]
+}
