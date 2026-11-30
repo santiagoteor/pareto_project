@@ -1,7 +1,7 @@
 {
   "static_checks": "pass",
   "scientific_evaluations": 0,
-  "html_sha256": "1a7446c4ac188e7aec51b1ee209443473cf3225aeb79ac9f5195f3fa50dc6f86",
+  "html_sha256": "80e5f17d5eeb6c81b99806864ecda695a59248f21aa0ee2f1fba49150356dd5f",
   "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
   "screens": [
     {
@@ -22,13 +22,271 @@
         "NBmeanparameter",
         "document local assets"
       ],
-      "viewport": 1440,
+      "viewport": 1366,
       "overflow": false,
       "viewport_requested": [
-        1440,
+        1366,
+        768
+      ],
+      "screenshot": "laptop-light.png",
+      "dark_theme": false,
+      "typography": {
+        "body": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 16.5,
+          "lineHeight": "27.225px"
+        },
+        "paragraph": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 17,
+          "lineHeight": "28.9px"
+        },
+        "navigation": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 14,
+          "lineHeight": "19.6px"
+        },
+        "controls": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 15,
+          "lineHeight": "22.5px"
+        },
+        "caption": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 13,
+          "lineHeight": "21.45px"
+        },
+        "chartPixels": [
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681
+        ],
+        "zoom": 1,
+        "overflow": false
+      },
+      "document_tables": true
+    },
+    {
+      "passed": true,
+      "checks": [
+        "31proposal entries",
+        "168saved front cases",
+        "actual route geometry",
+        "references48",
+        "proposal search filters",
+        "zeroobservations distinct",
+        "rate example10",
+        "correctedN20front",
+        "charter dialog",
+        "darktheme",
+        "maparea switching",
+        "toyunsupported pointC",
+        "NBmeanparameter",
+        "document local assets"
+      ],
+      "viewport": 1366,
+      "overflow": false,
+      "viewport_requested": [
+        1366,
+        768
+      ],
+      "screenshot": "laptop-dark.png",
+      "dark_theme": true,
+      "typography": {
+        "body": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 16.5,
+          "lineHeight": "27.225px"
+        },
+        "paragraph": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 17,
+          "lineHeight": "28.9px"
+        },
+        "navigation": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 14,
+          "lineHeight": "19.6px"
+        },
+        "controls": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 15,
+          "lineHeight": "22.5px"
+        },
+        "caption": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 13,
+          "lineHeight": "21.45px"
+        },
+        "chartPixels": [
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681,
+          13.000034720744681
+        ],
+        "zoom": 1,
+        "overflow": false
+      },
+      "document_tables": true
+    },
+    {
+      "passed": true,
+      "checks": [
+        "31proposal entries",
+        "168saved front cases",
+        "actual route geometry",
+        "references48",
+        "proposal search filters",
+        "zeroobservations distinct",
+        "rate example10",
+        "correctedN20front",
+        "charter dialog",
+        "darktheme",
+        "maparea switching",
+        "toyunsupported pointC",
+        "NBmeanparameter",
+        "document local assets"
+      ],
+      "viewport": 1920,
+      "overflow": false,
+      "viewport_requested": [
+        1920,
         1080
       ],
-      "screenshot": "desktop.png"
+      "screenshot": "desktop-light.png",
+      "dark_theme": false,
+      "typography": {
+        "body": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 16.5,
+          "lineHeight": "27.225px"
+        },
+        "paragraph": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 17,
+          "lineHeight": "28.9px"
+        },
+        "navigation": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 14,
+          "lineHeight": "19.6px"
+        },
+        "controls": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 15,
+          "lineHeight": "22.5px"
+        },
+        "caption": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 13,
+          "lineHeight": "21.45px"
+        },
+        "chartPixels": [
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576
+        ],
+        "zoom": 1,
+        "overflow": false
+      },
+      "document_tables": true
+    },
+    {
+      "passed": true,
+      "checks": [
+        "31proposal entries",
+        "168saved front cases",
+        "actual route geometry",
+        "references48",
+        "proposal search filters",
+        "zeroobservations distinct",
+        "rate example10",
+        "correctedN20front",
+        "charter dialog",
+        "darktheme",
+        "maparea switching",
+        "toyunsupported pointC",
+        "NBmeanparameter",
+        "document local assets"
+      ],
+      "viewport": 1920,
+      "overflow": false,
+      "viewport_requested": [
+        1920,
+        1080
+      ],
+      "screenshot": "desktop-dark.png",
+      "dark_theme": true,
+      "typography": {
+        "body": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 16.5,
+          "lineHeight": "27.225px"
+        },
+        "paragraph": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 17,
+          "lineHeight": "28.9px"
+        },
+        "navigation": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 14,
+          "lineHeight": "19.6px"
+        },
+        "controls": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 15,
+          "lineHeight": "22.5px"
+        },
+        "caption": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 13,
+          "lineHeight": "21.45px"
+        },
+        "chartPixels": [
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576,
+          13.000002127659576
+        ],
+        "zoom": 1,
+        "overflow": false
+      },
+      "document_tables": true
     },
     {
       "passed": true,
@@ -54,7 +312,58 @@
         390,
         844
       ],
-      "screenshot": "mobile.png"
+      "screenshot": "mobile.png",
+      "dark_theme": false,
+      "typography": {
+        "body": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 16.5,
+          "lineHeight": "27.225px"
+        },
+        "paragraph": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 17,
+          "lineHeight": "28.9px"
+        },
+        "navigation": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 14,
+          "lineHeight": "19.6px"
+        },
+        "controls": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 15,
+          "lineHeight": "22.5px"
+        },
+        "caption": {
+          "font": "Inter, \"Source Sans 3\", \"Segoe UI\", Arial, sans-serif",
+          "size": 13,
+          "lineHeight": "21.45px"
+        },
+        "chartPixels": [
+          12.999997041223402,
+          12.999997041223402,
+          12.999997041223402,
+          12.999997041223402,
+          12.999997041223402,
+          12.999997041223402,
+          12.999997041223402,
+          12.999997041223402,
+          12.999997041223402,
+          12.999997041223402,
+          12.999997041223402,
+          12.999997041223402
+        ],
+        "zoom": 1,
+        "overflow": false
+      },
+      "document_tables": true
     }
-  ]
+  ],
+  "preserved_evidence_sha256": {
+    "data.json": "3dbabe66f23df621b2142021c829f3957e245ae35bffc93ad1658f23d99f5fd2",
+    "SOURCE_MANIFEST.json": "dc4908d28484c109ef94aa73388878c3305c4896471cc4ba27eb09d15a7177dc",
+    "assets/manuscript.pdf": "ada0d29fee421de833693846da0a25796a24d5ed4c40748d9eae43c728cf033a",
+    "assets/propuestas.pdf": "6e08a68809656c423d6100cc76c1ab094344847ca6687d79c12ce9196ae4b385"
+  }
 }

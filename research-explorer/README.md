@@ -1,4 +1,4 @@
-# Vehicles · Un atlas de decisiones
+# Vehicles · Research Explorer
 
 Private, offline research companion in Spanish. **Open `index.html` directly in a browser.** No server, framework, npm, CDN, account, API key or network access is required for the experience. Optional source links/DOIs require access when clicked. This folder is intended for the existing private pareto_project repository; it is not a public deployment.
 
@@ -51,3 +51,26 @@ Paths are CLI-configurable. On a different computer use its own interpreter and 
 Geometry derives from existingOSRM/OpenStreetMap resources: ©OpenStreetMap contributors, ODbL, https://www.openstreetmap.org/copyright . Boundaries/addresses/crashes: officialOpenDataBCN sources referenced by the authoritative paper/register. This is a private collaborative research view, not an assertion of new data rights. Map projection is a local display approximation, not a new spatial analysis. No new crash microdata is exposed; only published/open locations, aggregate saved metrics and saved route geometry are exported. Release permissions and human publication requirements remain governed by the project records.
 
 Current review source links are pinned in the rootCLAUDE_REVIEW_HANDOVER.md. Private GitHub access for an author/Claude still requires their own authorized account. No external account is connected by this site. The canonical website source is `pareto_project/research-explorer/`; an editorial preparation copy is not a second source to maintain.
+
+
+## Presentation-only refinement
+
+The interface uses descriptive Spanish headings and an offline sans-serif stack
+(Inter / Source Sans3 when installed, otherwise SegoeUI / Arial). Normal text is
+16–17px, controls14–15px, captions12–13px; SVG labels are fitted to13screen pixels.
+Both themes are checked at1366×768 and1920×1080 at100% zoom, plus390px mobile.
+The document reader renders source Markdown tables with contained horizontal scrolling.
+No scientific data or source documents are edited by these presentation changes.
+
+For wording, CSS or JavaScript edits, regenerate without refreshing any evidence:
+
+```powershell
+.\.venv\Scripts\python.exe -B research-explorer/build.py --reuse-data
+.\.venv\Scripts\python.exe -B research-explorer/validate.py
+```
+
+This preserves data.json, SOURCE_MANIFEST.json, source timestamps and PDFs byte for
+byte. Source templates, CSS and dynamic UI wording remain authoritative for the
+generated index.html. A normal evidence refresh with --editorial remains an
+explicit separate operation. qa/VALIDATION.json records viewport/theme checks,
+computed typography and scientific-export preservation hashes.

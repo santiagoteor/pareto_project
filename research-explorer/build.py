@@ -3,13 +3,26 @@ from pathlib import Path
 import argparse, csv, datetime, hashlib, json, shutil, subprocess
 
 HERE = Path(__file__).resolve().parent
+def render_html(dataset,out):
+    serialized=json.dumps(dataset,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+    html=(HERE/'template.html').read_text(encoding='utf-8').replace('/*__CSS__*/',(HERE/'style.css').read_text(encoding='utf-8')).replace('/*__DATA__*/',serialized).replace('/*__CONTENT__*/',(HERE/'content.js').read_text(encoding='utf-8')).replace('/*__APP__*/',(HERE/'app.js').read_text(encoding='utf-8'))
+    (out/'index.html').write_text(html,encoding='utf-8')
+    return html
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--project', type=Path, default=HERE.parent)
-    parser.add_argument('--editorial', type=Path, required=True, help='Authoritative chatgpt/paper directory')
+    parser.add_argument('--editorial', type=Path, help='Authoritative chatgpt/paper directory; required for a fresh evidence export')
     parser.add_argument('--out', type=Path, default=HERE)
-    args = parser.parse_args(); P=args.project.resolve(); E=args.editorial.resolve(); O=args.out.resolve()
+    parser.add_argument('--reuse-data', action='store_true', help='Rebuild presentation only from existing data.json; preserve all evidence and timestamps')
+    args = parser.parse_args(); O=args.out.resolve()
     O.mkdir(parents=True,exist_ok=True); (O/'assets').mkdir(exist_ok=True)
+    if args.reuse_data:
+        dataset=json.loads((O/'data.json').read_text(encoding='utf-8'))
+        html=render_html(dataset,O)
+        print(json.dumps(dict(out=str(O/'index.html'),data_reused=True,evidence_refreshed=False,bytes=len(html.encode()))))
+        return
+    if not args.editorial:parser.error('--editorial is required unless --reuse-data is used')
+    P=args.project.resolve(); E=args.editorial.resolve()
     sources={}
     def track(p):
         p=Path(p); raw=p.read_bytes()
@@ -104,9 +117,7 @@ def main():
         if not src.exists() and name=='propuestas.pdf':src=P/'review-snapshots/2026-11-30-collaborative/collaborator-inputs/Vehicles conclusiones por tema.pdf'
         track(src); shutil.copy2(src,O/'assets'/name)
     dataset['sources']=sources
-    serialized=json.dumps(dataset,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-    html=(HERE/'template.html').read_text(encoding='utf-8').replace('/*__CSS__*/',(HERE/'style.css').read_text(encoding='utf-8')).replace('/*__DATA__*/',serialized).replace('/*__CONTENT__*/',(HERE/'content.js').read_text(encoding='utf-8')).replace('/*__APP__*/',(HERE/'app.js').read_text(encoding='utf-8'))
-    (O/'index.html').write_text(html,encoding='utf-8')
+    html=render_html(dataset,O)
     (O/'data.json').write_text(json.dumps(dataset,ensure_ascii=False,indent=2),encoding='utf-8')
     (O/'SOURCE_MANIFEST.json').write_text(json.dumps(dict(generated=dataset['generated'],computational_commit=commit,files=sources,scope='Frozen168 usableN8/N20 common portfolios; liveN50 status only, no finalN50 interpretation',scientific_evaluations=0),indent=2),encoding='utf-8')
     print(json.dumps({'out':str(O/'index.html'),'front_cases':len(fronts),'maps':len(maps),'source_files':len(sources),'bytes':len(html.encode())}))
