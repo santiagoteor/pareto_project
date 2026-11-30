@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2024-2025-observed-cycling\\evaluated.json",
+      "sha256": "b0454a5a742639c27adbda923a9c7762cbb66e3bbfff55d62f98e44450612c36"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2024-2025-poisson-cycling\\evaluated.json",
+      "sha256": "26a45cb537b94d138b8c7ff24add9b4315cf312590753ac799bd8c6e7f5f3870"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2024-2025-negative_binomial-cycling\\evaluated.json",
+      "sha256": "21081cc40ca97307e56789378819984e51ff512536bfad49018719a758643086"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2024-2025-gamma_poisson-cycling\\evaluated.json",
+      "sha256": "1f6a7ab877134960c92294bc5f10aa1e295e13fccb03cc330bb03c617c3fd1fb"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2024-2025-kde-cycling\\evaluated.json",
+      "sha256": "71201ef6394137258fab564f11b847192799ad50b8ba7b5a49ae6a8279473c68"
+    }
+  ],
+  "catalogue_sha256": "55fb9709ac50457286464827140dadee930767b77648e7f7909f5fddb7b3d971",
+  "max_monetary_replay_error_eur": 7.105427357601002e-15,
+  "scope": "Finite union of retained feasible discoveries, not exhaustive routes or global optimum",
+  "new_routes": 0,
+  "refits": 0
+}

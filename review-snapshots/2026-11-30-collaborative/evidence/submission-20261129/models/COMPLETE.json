@@ -1,0 +1,13 @@
+{
+  "planned": 36,
+  "admitted": 28,
+  "excluded": 8,
+  "script_sha256": "02b0748778dbd0eb7caa3d12536de13d03cabceeee8d9a448f79331e8cd6a00c",
+  "files": {
+    "CRITERIA.json": "bd7a460a6b0014756f95385fe63a1662166ffcef3e099004575fd73d1f9f96b2",
+    "MODEL_PARAMETERS.csv": "e3c4425df418ce03a3a7fbdbf47c7f2686bfeb66691508a39b15f48b56301b30",
+    "SOURCES.json": "16edf2505ff752ecfc006a1b8aa578d96008e26eb85adaabbcf57bcc377082ed",
+    "VALIDATION_RECORDS.csv": "f222d8cc982b4643932065857cf98296ecccd2857657caa4e91d05d5297c733f",
+    "VALIDATION_SUMMARY.csv": "4e1fceecf52a8fc9c3c68389d3304d7a0d7bbff1b83fb042fb9c38317916fec9"
+  }
+}

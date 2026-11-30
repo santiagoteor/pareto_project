@@ -1,0 +1,6 @@
+field,original_vectors,physical_front_solutions,shared_portfolio_solutions,shared_portfolio_vectors,units
+2024-2025-observed-cycling,1,1,9370,1,observed-assigned-event-equivalents/year
+2024-2025-poisson-cycling,8,8,9370,8,estimated-assigned-event-equivalents/year
+2024-2025-negative_binomial-cycling,18,18,9370,18,estimated-assigned-event-equivalents/year
+2024-2025-gamma_poisson-cycling,6,6,9370,6,estimated-assigned-event-equivalents/year
+2024-2025-kde-cycling,18,18,9370,18,estimated-assigned-events/km/year

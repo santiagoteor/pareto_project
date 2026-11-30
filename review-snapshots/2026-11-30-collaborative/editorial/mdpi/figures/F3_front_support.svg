@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="112.0000mm" viewBox="0 0 1800 1120">
+<metadata>{&quot;source&quot;: &quot;final_reference_support.csv&quot;, &quot;representatives&quot;: 16}</metadata>
+<rect width="100%" height="100%" fill="white"/>
+<text x="900.00000" y="45.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="34" fill="#25313b">Spatial support of exact-front physical representatives</text>
+<text x="600.00000" y="90.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b">0%</text>
+<text x="875.00000" y="90.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b">25%</text>
+<text x="1150.00000" y="90.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b">50%</text>
+<text x="1425.00000" y="90.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b">75%</text>
+<text x="1700.00000" y="90.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b">100%</text>
+<text x="570.00000" y="138.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Ribera / cycling #1</text>
+<rect x="600.00000" y="115.00000" width="572.01565" height="29.00000" fill="#176b98"/>
+<rect x="1172.01565" y="115.00000" width="314.42055" height="29.00000" fill="#6fa5b4"/>
+<rect x="1486.43619" y="115.00000" width="0.03679" height="29.00000" fill="#d7a140"/>
+<rect x="1486.47298" y="115.00000" width="213.52702" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="191.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Ribera / driving #1</text>
+<rect x="600.00000" y="168.00000" width="530.97434" height="29.00000" fill="#176b98"/>
+<rect x="1130.97434" y="168.00000" width="316.20562" height="29.00000" fill="#6fa5b4"/>
+<rect x="1447.17996" y="168.00000" width="0.00000" height="29.00000" fill="#d7a140"/>
+<rect x="1447.17996" y="168.00000" width="252.82004" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="244.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Ribera / driving #2</text>
+<rect x="600.00000" y="221.00000" width="527.76891" height="29.00000" fill="#176b98"/>
+<rect x="1127.76891" y="221.00000" width="296.78639" height="29.00000" fill="#6fa5b4"/>
+<rect x="1424.55531" y="221.00000" width="0.00000" height="29.00000" fill="#d7a140"/>
+<rect x="1424.55531" y="221.00000" width="275.44469" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="297.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Ribera / walking #1</text>
+<rect x="600.00000" y="274.00000" width="515.67160" height="29.00000" fill="#176b98"/>
+<rect x="1115.67160" y="274.00000" width="269.14011" height="29.00000" fill="#6fa5b4"/>
+<rect x="1384.81171" y="274.00000" width="6.30181" height="29.00000" fill="#d7a140"/>
+<rect x="1391.11352" y="274.00000" width="308.88648" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="350.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Ribera / walking #2</text>
+<rect x="600.00000" y="327.00000" width="519.80789" height="29.00000" fill="#176b98"/>
+<rect x="1119.80789" y="327.00000" width="291.65340" height="29.00000" fill="#6fa5b4"/>
+<rect x="1411.46129" y="327.00000" width="6.16911" height="29.00000" fill="#d7a140"/>
+<rect x="1417.63040" y="327.00000" width="282.36960" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="403.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Antiga Esquerra / cycling #1</text>
+<rect x="600.00000" y="380.00000" width="793.87931" height="29.00000" fill="#176b98"/>
+<rect x="1393.87931" y="380.00000" width="121.41819" height="29.00000" fill="#6fa5b4"/>
+<rect x="1515.29750" y="380.00000" width="0.00000" height="29.00000" fill="#d7a140"/>
+<rect x="1515.29750" y="380.00000" width="184.70250" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="456.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Antiga Esquerra / cycling #2</text>
+<rect x="600.00000" y="433.00000" width="794.45520" height="29.00000" fill="#176b98"/>
+<rect x="1394.45520" y="433.00000" width="121.18586" height="29.00000" fill="#6fa5b4"/>
+<rect x="1515.64106" y="433.00000" width="0.00000" height="29.00000" fill="#d7a140"/>
+<rect x="1515.64106" y="433.00000" width="184.35894" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="509.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Antiga Esquerra / driving #1</text>
+<rect x="600.00000" y="486.00000" width="897.22612" height="29.00000" fill="#176b98"/>
+<rect x="1497.22612" y="486.00000" width="166.67226" height="29.00000" fill="#6fa5b4"/>
+<rect x="1663.89838" y="486.00000" width="0.00000" height="29.00000" fill="#d7a140"/>
+<rect x="1663.89838" y="486.00000" width="36.10162" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="562.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Antiga Esquerra / driving #2</text>
+<rect x="600.00000" y="539.00000" width="900.40968" height="29.00000" fill="#176b98"/>
+<rect x="1500.40968" y="539.00000" width="164.67993" height="29.00000" fill="#6fa5b4"/>
+<rect x="1665.08962" y="539.00000" width="0.00000" height="29.00000" fill="#d7a140"/>
+<rect x="1665.08962" y="539.00000" width="34.91038" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="615.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Antiga Esquerra / walking #1</text>
+<rect x="600.00000" y="592.00000" width="841.46019" height="29.00000" fill="#176b98"/>
+<rect x="1441.46019" y="592.00000" width="54.35403" height="29.00000" fill="#6fa5b4"/>
+<rect x="1495.81422" y="592.00000" width="0.00000" height="29.00000" fill="#d7a140"/>
+<rect x="1495.81422" y="592.00000" width="204.18578" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="668.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Antiga Esquerra / walking #2</text>
+<rect x="600.00000" y="645.00000" width="836.30678" height="29.00000" fill="#176b98"/>
+<rect x="1436.30678" y="645.00000" width="61.34774" height="29.00000" fill="#6fa5b4"/>
+<rect x="1497.65452" y="645.00000" width="0.00000" height="29.00000" fill="#d7a140"/>
+<rect x="1497.65452" y="645.00000" width="202.34548" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="721.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Antiga Esquerra / walking #3</text>
+<rect x="600.00000" y="698.00000" width="814.54317" height="29.00000" fill="#176b98"/>
+<rect x="1414.54317" y="698.00000" width="94.88656" height="29.00000" fill="#6fa5b4"/>
+<rect x="1509.42973" y="698.00000" width="0.00000" height="29.00000" fill="#d7a140"/>
+<rect x="1509.42973" y="698.00000" width="190.57027" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="774.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Sant Antoni / cycling #1</text>
+<rect x="600.00000" y="751.00000" width="737.94905" height="29.00000" fill="#176b98"/>
+<rect x="1337.94905" y="751.00000" width="106.61929" height="29.00000" fill="#6fa5b4"/>
+<rect x="1444.56833" y="751.00000" width="0.00000" height="29.00000" fill="#d7a140"/>
+<rect x="1444.56833" y="751.00000" width="255.43167" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="827.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Sant Antoni / driving #1</text>
+<rect x="600.00000" y="804.00000" width="862.25613" height="29.00000" fill="#176b98"/>
+<rect x="1462.25613" y="804.00000" width="185.10370" height="29.00000" fill="#6fa5b4"/>
+<rect x="1647.35983" y="804.00000" width="0.00000" height="29.00000" fill="#d7a140"/>
+<rect x="1647.35983" y="804.00000" width="52.64017" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="880.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Sant Antoni / driving #2</text>
+<rect x="600.00000" y="857.00000" width="858.63627" height="29.00000" fill="#176b98"/>
+<rect x="1458.63627" y="857.00000" width="182.52474" height="29.00000" fill="#6fa5b4"/>
+<rect x="1641.16101" y="857.00000" width="0.00000" height="29.00000" fill="#d7a140"/>
+<rect x="1641.16101" y="857.00000" width="58.83899" height="29.00000" fill="#e0e3e6"/>
+<text x="570.00000" y="933.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Sant Antoni / walking #1</text>
+<rect x="600.00000" y="910.00000" width="687.24835" height="29.00000" fill="#176b98"/>
+<rect x="1287.24835" y="910.00000" width="86.68233" height="29.00000" fill="#6fa5b4"/>
+<rect x="1373.93068" y="910.00000" width="0.07042" height="29.00000" fill="#d7a140"/>
+<rect x="1374.00110" y="910.00000" width="325.99890" height="29.00000" fill="#e0e3e6"/>
+<rect x="90.00000" y="1030.00000" width="22.00000" height="22.00000" fill="#176b98"/>
+<text x="122.00000" y="1051.00000" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Valid linear</text>
+<rect x="530.00000" y="1030.00000" width="22.00000" height="22.00000" fill="#6fa5b4"/>
+<text x="562.00000" y="1051.00000" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Intersection</text>
+<rect x="970.00000" y="1030.00000" width="22.00000" height="22.00000" fill="#d7a140"/>
+<text x="1002.00000" y="1051.00000" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Invalid denominator</text>
+<rect x="1410.00000" y="1030.00000" width="22.00000" height="22.00000" fill="#e0e3e6"/>
+<text x="1442.00000" y="1051.00000" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Unassociated</text>
+<text x="900.00000" y="1100.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Traversal fractions; each bar is one representative, not every tied route. Nodal history excluded.</text>
+</svg>

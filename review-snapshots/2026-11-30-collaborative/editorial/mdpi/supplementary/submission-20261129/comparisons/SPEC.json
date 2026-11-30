@@ -1,0 +1,27 @@
+{
+  "sizes": [
+    8,
+    20
+  ],
+  "areas": [
+    "B10",
+    "B04",
+    "B08"
+  ],
+  "modes": [
+    "driving",
+    "cycling",
+    "walking"
+  ],
+  "periods": [
+    "2024-2025",
+    "2023-2025"
+  ],
+  "selection": "All complete N8/N20 group-windows, not chosen by outcomes",
+  "coverage_conditions": [
+    "A: valid fraction at least cheapest-vector anchor; unknown metres no greater",
+    "B: A and total linear omission no greater"
+  ],
+  "anchors": "All distinct coverage/unknown/omission signatures among original cheapest objective-vector ties",
+  "scope": "Diagnostic finite subsets; original objectives/results unchanged; no safety-equivalence claim"
+}

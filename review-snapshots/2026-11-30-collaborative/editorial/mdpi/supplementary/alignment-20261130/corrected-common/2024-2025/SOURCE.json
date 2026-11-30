@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\continuity-20261130\\N20\\N20\\B08\\driving\\2024-2025-observed-driving\\evaluated.json",
+      "sha256": "7ccddac93cbc313a337a0c14a882fbf2dd8fada676f39a8795d9add660b6274c"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\continuity-20261130\\N20\\N20\\B08\\driving\\2024-2025-poisson-driving\\evaluated.json",
+      "sha256": "dac8e42cbef9f10670f3ba27e5d7d2b4909e6f3847bf9c652a0eed514e572de6"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\continuity-20261130\\N20\\N20\\B08\\driving\\2024-2025-negative_binomial-driving\\evaluated.json",
+      "sha256": "e19e09ac3b67a3d5a2f0957c641fb5f9a9c5e88ce91ab39bbb26167cf3bed05e"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\continuity-20261130\\N20\\N20\\B08\\driving\\2024-2025-gamma_poisson-driving\\evaluated.json",
+      "sha256": "57eec019a3007ed05e6e795b13b21a2b5544e6f8f0dc8da138c2a3f606c4c01c"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\continuity-20261130\\N20\\N20\\B08\\driving\\2024-2025-kde-driving\\evaluated.json",
+      "sha256": "68c3b9b945dfd80eefd4e3f43c128f69fafe30eddd608d3b4b13fee1defb381b"
+    }
+  ],
+  "catalogue_sha256": "f6d6aefc83af755723d545bf9ddf516cf1c51864dc39ad4cb0978044dcf7fea4",
+  "pool_identity_sha256": "b0e1274227463d218f104b162da5fa33c39078d4d0167beebe621b3d78810710",
+  "solutions_checked": 25037,
+  "service_continuations_checked": 500740,
+  "maximum_cost_replay_error": 1.4210854715202004e-14,
+  "no_new_routes_or_fits": true
+}

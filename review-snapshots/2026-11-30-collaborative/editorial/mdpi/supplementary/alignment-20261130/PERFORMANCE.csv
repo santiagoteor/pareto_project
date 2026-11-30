@@ -1,0 +1,7 @@
+size,mode,usable_field_cases,optimization_seconds_min,optimization_seconds_median,optimization_seconds_max,validation_report_seconds_median,scope
+8,driving,30,2.8544184999991558,8.20901049999793,18.224769799999194,0.7676541499959058,"Original usable sealed cases; wall times, not hardware-controlled benchmark; N50 unfinished"
+8,cycling,30,20.026978300000337,83.36066059999939,356.4416252999981,7.6776595000064844,"Original usable sealed cases; wall times, not hardware-controlled benchmark; N50 unfinished"
+8,walking,24,4.776100000002771,14.84593324999878,434.149755800001,7.211038899999039,"Original usable sealed cases; wall times, not hardware-controlled benchmark; N50 unfinished"
+20,driving,20,5.493594600004144,25.096209149996866,56.6837016999998,3.6108808499884617,"Original usable sealed cases; wall times, not hardware-controlled benchmark; N50 unfinished"
+20,cycling,30,7.202232800002093,178.72928215000138,430.5348881999962,28.285018599995965,"Original usable sealed cases; wall times, not hardware-controlled benchmark; N50 unfinished"
+20,walking,24,36.48307869999553,116.65365880000172,258.0591285999981,32.32134714998756,"Original usable sealed cases; wall times, not hardware-controlled benchmark; N50 unfinished"

@@ -1,0 +1,22 @@
+{
+  "scope": "Final frozen 84-case N8 analysis; prior59-case snapshot unchanged",
+  "analyzer_sha256": "a3d96afb4b00b91fef2003026bab69ced306f29e676209954940476333fb8dc8",
+  "renderer_sha256": "2d615cca25df9b084ccbf9b1cc9a1c997fe4dd12ef684e9736eeb41bf14ea3e4",
+  "files": {
+    "ENDPOINTS.csv": "be7b1fbd5d2424b525ab6f69c7a42b762a9e670aa4034fe3bfc341693cafe51d",
+    "ENDPOINTS.json": "fb227975e80dd98acea7ab3c7d70f721ff23ad2e396bf3d1d2d65da0f8781030",
+    "ENDPOINT_TIES.csv": "db85833765a8d6c5261139271f0aeca25dcaebc9178971c2870947cbcada51ad",
+    "FRONT_SUPPORT.csv": "dd20deabf510ec2b2cdea43dab0091781da25615ba1084d50da7f640e372eb64",
+    "F_N8_OBSERVED_ALL.png": "a62864a62b4363a051407c9c43b10c500dfcf597e005dab65741aa22ff6d6aec",
+    "F_N8_OBSERVED_ALL.svg": "0ec775bd00b585d4753da88cddaba632e58dc7e13d73af9ac37a1af1f25febee",
+    "F_N8_SUPPORT_STABILITY.png": "54ec503a026d0adf23f07173a5a9b449875bdde6a49de879609bdcea0763ce26",
+    "F_N8_SUPPORT_STABILITY.svg": "095c3ac322f2fb5b6898b14bc71599964294c4eccde88b2f225458af20ad068e",
+    "GROUP_SUMMARY.csv": "d65df60bcffdd19e79e92c92aed845a4166f5a69892ff8e3c62a0a2cd014b972",
+    "MANIFEST.json": "d9c4319f1d6c75ed99dfc239a499fc99b14301880f031c684add11ea504f7e31",
+    "PRIOR_SNAPSHOT_HASHES.json": "d8e957e5ed643292834049733fc35c5e45db042167d0a868ba4625296707ebc3",
+    "README.md": "671b7adb73d891230ecbd561224bd851e53386b9e6796add562e6e3adb01baa6",
+    "ROBUSTNESS.csv": "a550be9e082babb8bb1140fbe8bc897c63eaf1c1a7ef100ec794dd5601af4283",
+    "SOURCES.json": "67a82bdf1d94350f968e74195c7cd3c2ed036d2e9ff9fdef68ee9eb3da91ceac",
+    "SUMMARY.json": "d8554f157d84e56cbd8e917ef4f765867328c2da1447de6bc02d4bf741cebc32"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\src\\science\\statistical_validation.py",
+  "source_sha256": "ae978dbaaac96a972bbbf892a12239cdad7d191a32d9fb28632c92d0ec0b9766",
+  "count_validation": "Finite eligible spatial/forward records; reject if every recorded benchmark logscore gain is below -1e-9; incomplete/failed count records rejected",
+  "KDE_validation": "Bandwidth minimizes held-out conditional location-density loss; temporal bandwidth is selected inside earlier-year training; no Poisson count-score benchmark",
+  "observed": "Descriptive, not a validated predictor",
+  "NKDE": "Excluded without topology/branching/kernel-mass certificate",
+  "fit_validation": "Existing finite/numerical identification gates; parameter SE, where available, from saved full-fit observed-information covariance",
+  "units": "Length-time offsets are not traffic exposure",
+  "new_fits": 0
+}

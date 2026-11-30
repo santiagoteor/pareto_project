@@ -1,0 +1,13 @@
+{
+  "area": "B04",
+  "size": 8,
+  "mode": "cycling",
+  "field": "2024-2025-observed-cycling",
+  "common_portfolio": 9370,
+  "draws": 200,
+  "minimum_index_family_size": 1,
+  "efficient_draws": 200,
+  "fraction": 1.0,
+  "original_draw_linkage_max_error": 0,
+  "scope": "Fixed retained common portfolio; conditional within-year resampling; no global or safety probability"
+}

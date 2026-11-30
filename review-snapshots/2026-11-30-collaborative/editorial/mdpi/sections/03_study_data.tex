@@ -1,0 +1,25 @@
+\section{Problem setting, instances, and data}\label{sec:study-data}
+
+\subsection{Reconstructible scenarios}\label{reconstructible-scenarios}
+
+The areas are Sant Antoni (B10), Sant Pere, Santa Caterina i la Ribera (B04), and l'Antiga Esquerra de l'Eixample (B08). Ecopol at Mercat del Ninot is the computational origin for B10 and B08; Vanapedal at Estacio de Franca is the origin for B04. These are documented locations, not assertions of operator participation or vehicle availability.
+
+Official addresses and administrative boundaries provide spatial inputs \cite{R34,R35,R36}. Prepared instances retain source identifiers, seeded sampling and demand-generation code, and hashes. Sizes are 8 customers/60 parcels, 20/150, and 50/375. Demand is synthetic. Earlier records document the nested construction of larger instances, but changed demand and geometry still prevent causal attribution to customer count alone. No instance is regenerated for the present evaluation.
+
+The original Sant Antoni 8-customer, 61-parcel experiment and its 153 alternatives remain separate. Exact results from an earlier complete-tour catalogue apply only to that catalogue. They neither augment the present portfolios nor certify the expanded arc domain.
+
+\subsection{Event identity and spatial evidence}\label{event-identity-and-spatial-evidence}
+
+Official vehicle- and person-involvement records \cite{R32,R33} are reconciled by unique year/expedient identifiers before aggregation. Motorized, cycling, and pedestrian groups overlap. Each accident is counted at most once within a group. Participation alone does not identify the installation occupied at impact, and injuries are not attributed to all participating vehicles.
+
+Primary windows are 2024-2025 and 2023-2025. The established representation separates physical street corridors, intersections, and uncertain events. An event is not divided among candidate units. Original OSM lineage, direction, geometry, and available level evidence constrain associations. Sidewalks, carriageways, and cycle facilities retain their identities even where contextual street-environment associations are accepted; equal exposure is not implied.
+
+Current-network geometry and existing assignments are reused. The regional inventory contains 4,013 unique events in 2024-2025: 641 corridor-assigned, 924 intersection-assigned, 1,906 uncertain, 436 unassignable, and 106 outside the current support. For 2023-2025 it contains 6,209 events, including 955 corridor-assigned. The coefficient population has 2,562 eligible corridor units. These are regional inventory counts, not Barcelona-wide totals or counts of events on a route. The 2022 series remains excluded because of geographical incompatibility. The existing sensitivity involving 2021 is qualified, not a homogeneous primary series. Reporting and network changes limit temporal interpretation even when geometry is held fixed.
+
+\begin{figure}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\includegraphics[width=1\linewidth,height=\textheight,keepaspectratio]{figures/alignment-20261130/F_STUDY_AREAS.png}
+\caption{N8 case-study areas, documented origins and fixed customer postal locations. Outlines use the frozen municipal boundary source; panels have separate metric scales. Postal coordinates do not certify door access.}\label{fig:study-areas}
+\end{adjustwidth}
+\end{figure}

@@ -1,0 +1,328 @@
+{
+  "date": "2026-11-30",
+  "queries": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "tool call error: tool call failed for `asta/search_papers_by_relevance`\n\nCaused by:\n    timed out awaiting tools/call after 120s"
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"paperId\": \"483bc3bcff61ce3410a6841171e3c1c070e428b2\",\n  \"url\": \"https://www.semanticscholar.org/paper/483bc3bcff61ce3410a6841171e3c1c070e428b2\",\n  \"title\": \"A Novel Optimization Method and Its Application for Hazardous Materials Vehicle Routing Problem Under Different Road Conditions\",\n  \"year\": 2025,\n  \"openAccessPdf\": {\n    \"url\": \"https://www.mdpi.com/2227-7390/13/16/2690/pdf?version=1755772285\",\n    \"status\": \"GOLD\",\n    \"license\": \"CCBY\",\n    \"disclaimer\": \"Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/math13162690?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/math13162690, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.\"\n  },\n  \"journal\": {\n    \"name\": \"Mathematics\"\n  },\n  \"authors\": [\n    {\n      \"authorId\": \"2275025751\",\n      \"name\": \"Fangwei Zhang\"\n    },\n    {\n      \"authorId\": \"2336031930\",\n      \"name\": \"Lu Ding\"\n    },\n    {\n      \"authorId\": \"2336830549\",\n      \"name\": \"Jun Jiang\"\n    },\n    {\n      \"authorId\": \"2293997219\",\n      \"name\": \"Fan-Yi Kong\"\n    },\n    {\n      \"authorId\": \"2378818271\",\n      \"name\": \"Xiaoyu Liu\"\n    }\n  ],\n  \"abstract\": \"With the increasing demand for hazardous materials (hazmat) from enterprises, port chemical industrial parks face growing risks in hazardous material transportation. By using internal road network information of parks, this study investigates the hazmat vehicle routing problem (HVRP) under different road conditions, with a bi-objective of minimizing total transportation risk and cost. The two main innovations are as follows. First, according to the grid-like road conditions in parks, the research scope of transportation segments of hazmat vehicles is divided into straight segments and curved segments. Second, the potential affected area of an accident is defined as a type of geometric shape associated with a series of factors refined from transportation situations. Finally, the effectiveness of the proposed two-stage ant colony optimization (TSACO) algorithm is verified through one instance using field data from a real port chemical industry park, and twelve instances from the classical capacitated vehicle routing problem (CVRP) resource.\"\n}"
+          },
+          {
+            "type": "text",
+            "text": "{\n  \"paperId\": \"b38f0f41e7bcc40919b0a1f306aaf8223ffbcb3f\",\n  \"url\": \"https://www.semanticscholar.org/paper/b38f0f41e7bcc40919b0a1f306aaf8223ffbcb3f\",\n  \"title\": \"Solving Bi-Objective Vehicle Routing Problems with Driving Risk Consideration for Hazardous Materials Transportation\",\n  \"year\": 2023,\n  \"openAccessPdf\": {\n    \"url\": \"https://www.mdpi.com/2071-1050/15/9/7619/pdf?version=1683343097\",\n    \"status\": \"GOLD\",\n    \"license\": \"CCBY\",\n    \"disclaimer\": \"Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/su15097619?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/su15097619, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.\"\n  },\n  \"journal\": {\n    \"name\": \"Sustainability\"\n  },\n  \"authors\": [\n    {\n      \"authorId\": \"104434288\",\n      \"name\": \"Huo Chai\"\n    },\n    {\n      \"authorId\": \"2417042\",\n      \"name\": \"Rui-Chun He\"\n    },\n    {\n      \"authorId\": \"2313100477\",\n      \"name\": \"Rong Kang\"\n    },\n    {\n      \"authorId\": \"39449294\",\n      \"name\": \"Xiao-Yan Jia\"\n    },\n    {\n      \"authorId\": \"103981838\",\n      \"name\": \"Cun-Jie Dai\"\n    }\n  ],\n  \"abstract\": \"Driving behavior is an important factor affecting the risk of hazardous materials transportation. In this paper, we propose a transport risk evaluation method that considers driving risk. We consider driving risk and establish a model of vehicle routing problems with a soft time window for the transportation of hazardous materials and design a non-dominated genetic algorithm to solve the bi-objective optimization model. Taking a network of 23 nodes and 38 road segments as an example, 59 pareto-optimal solutions were obtained for six drivers on nine different paths. Comparing different solutions, it was found that driving risk, road population density, and transportation distance have different impacts on transport cost and risk. Choosing drivers and routes can adjust the propensity of cost and risk, allowing the decision-maker to select a solution for allocating drivers and routing vehicles according to their risk preference.\"\n}"
+          },
+          {
+            "type": "text",
+            "text": "{\n  \"paperId\": \"47e06225916df996a7f6871d1de88155df2af480\",\n  \"url\": \"https://www.semanticscholar.org/paper/47e06225916df996a7f6871d1de88155df2af480\",\n  \"title\": \"Improved Routing Model with Traffic Accident Prediction Using Machine Learning in Vehicular Communication\",\n  \"year\": 2025,\n  \"openAccessPdf\": {\n    \"url\": \"\",\n    \"status\": \"CLOSED\",\n    \"license\": null,\n    \"disclaimer\": \"Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICFTS62006.2025.11031499?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICFTS62006.2025.11031499, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.\"\n  },\n  \"journal\": {\n    \"name\": \"2025 International Conference on Frontier Technologies and Solutions (ICFTS)\",\n    \"pages\": \"1-6\"\n  },\n  \"authors\": [\n    {\n      \"authorId\": \"2345713498\",\n      \"name\": \"D. Kalpana\"\n    },\n    {\n      \"authorId\": \"2393625184\",\n      \"name\": \"P. Thenmozhi\"\n    },\n    {\n      \"authorId\": \"2367610478\",\n      \"name\": \"Ala H. Jaber\"\n    },\n    {\n      \"authorId\": \"2349622121\",\n      \"name\": \"SK.Anjaneyulu Babu\"\n    },\n    {\n      \"authorId\": \"31273525\",\n      \"name\": \"R. Chadge\"\n    },\n    {\n      \"authorId\": \"2367609481\",\n      \"name\": \"S. Sundaram\"\n    }\n  ],\n  \"abstract\": \"An innovative approach, IRTPML, aims to enhance both routing efficiency and road safety in vehicular networks. The proposed model integrates geometric particle swarm optimization for routing and convolutional neural networks (CNNs) for traffic accident prediction, leveraging vehicle-to-vehicle communication. By dynamically adapting routing paths based on network conditions and issuing early warnings for potential traffic accidents, the IRTPML model demonstrates significant improvements in energy efficiency, energy consumption, average delay, network throughput, and data delivery ratio compared to existing protocols. Extensive simulations and comparative performance analysis validate the efficacy of the proposed model, suggesting its promising potential for optimizing VANETs and enhancing transportation safety.\"\n}"
+          },
+          {
+            "type": "text",
+            "text": "{\n  \"paperId\": \"26e1fc37083753f44be0d2975e32d7430f4875c0\",\n  \"url\": \"https://www.semanticscholar.org/paper/26e1fc37083753f44be0d2975e32d7430f4875c0\",\n  \"title\": \"Integrated Accident Risk Analysis: KDE-based Hotspot Detection and XGBoost Severity Classification for Safer Urban Mobility\",\n  \"year\": 2026,\n  \"openAccessPdf\": {\n    \"url\": \"\",\n    \"status\": \"CLOSED\",\n    \"license\": null,\n    \"disclaimer\": \"Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICICV68925.2026.11554854?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICICV68925.2026.11554854, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.\"\n  },\n  \"journal\": {\n    \"name\": \"2026 7th International Conference on Intelligent Communication Technologies and Virtual Mobile Networks (ICICV)\",\n    \"pages\": \"1749-1755\"\n  },\n  \"authors\": [\n    {\n      \"authorId\": \"2466525466\",\n      \"name\": \"P. Lakshmi\"\n    },\n    {\n      \"authorId\": \"2533318319\",\n      \"name\": \"A. N. V. Sailu Sri\"\n    },\n    {\n      \"authorId\": \"2365404416\",\n      \"name\": \"K. P. Kumar\"\n    },\n    {\n      \"authorId\": \"2446838645\",\n      \"name\": \"D. Sujith\"\n    },\n    {\n      \"authorId\": \"2442165828\",\n      \"name\": \"A. P. Reddy\"\n    }\n  ],\n  \"abstract\": \"Road accidents remain a critical threat to public safety, causing severe human and economic losses in rapidly urbanizing regions. Traditional accident analysis methods depend on static summaries that fail to capture evolving spatial–temporal risk patterns and do not support real-time decision-making. This study presents an integrated accident risk analysis framework combining Kernel Density Estimation (KDE) for hotspot detection and XGBoost for accident severity classification, enabling dynamic and interpretable risk assessment. KDE is used to generate continuous spatial risk surfaces that highlight high-density crash zones, while XGBoost predicts severity levels—Slight, Serious, or Fatal—using roadway, environmental, and temporal attributes. The severity predictions and hotspot intensities are fused into a Composite Risk Score (CRS), which powers a risk-aware routing engine capable of recommending safer travel paths. Experimental evaluations demonstrate high predictive performance, accurate hotspot localization, and effective risk-informed route optimization, contributing to safer and more resilient urban mobility.\"\n}"
+          },
+          {
+            "type": "text",
+            "text": "{\n  \"paperId\": \"7f7a3701cccb94ea4b85084042c5a1c08f70dc28\",\n  \"url\": \"https://www.semanticscholar.org/paper/7f7a3701cccb94ea4b85084042c5a1c08f70dc28\",\n  \"title\": \"Hybrid PSO–RRT* Routing Algorithm for Multi-Vehicle Path Planning and Road Coverage Optimization in Smart Cities\",\n  \"year\": 2025,\n  \"openAccessPdf\": {\n    \"url\": \"\",\n    \"status\": \"CLOSED\",\n    \"license\": null,\n    \"disclaimer\": \"Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/INDISCON66021.2025.11254291?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/INDISCON66021.2025.11254291, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.\"\n  },\n  \"journal\": {\n    \"name\": \"2025 IEEE 6th India Council International Subsections Conference (INDISCON)\",\n    \"pages\": \"1-6\"\n  },\n  \"authors\": [\n    {\n      \"authorId\": \"2329243960\",\n      \"name\": \"S. Harecharan\"\n    },\n    {\n      \"authorId\": \"2309517690\",\n      \"name\": \"R. Vishnuvarthan\"\n    },\n    {\n      \"authorId\": \"48604261\",\n      \"name\": \"V. Ananthanarayanan\"\n    }\n  ],\n  \"abstract\": \"Efficient multi-vehicle route planning plays a vital role in smart city services such as road surveillance, waste collection, emergency broadcasting, mobile health units, and localized environmental monitoring. Currently, most of the existing algorithms struggle to scale in urban road networks and also produce redundant vehicle routes. This work addresses these issues, by reducing overlapping paths while maximizing road coverage in urban road networks. This paper proposes a hybrid PSO-RRT* algorithm designed to address these shortcomings. To improve practicality and efficiency, the method introduces a coverage radius parameter to account for adjacent streets, reducing the need to traverse every narrow lane, and enforcing an overlap constraint that limits redundant routing between vehicles. Experimental evaluations were conducted on urban cities (India) road network, comparing the hybrid method with PSO-RRT, ACO-RRT, and ACO-RRT*. The results show that the PSO-RRT* algorithm consistently achieved more total coverage 30% than the ACO-based alternatives. These findings highlight the potential of PSO-RRT* as a scalable and efficient solution for multi-vehicle coverage tasks in real-world smart city environments.\"\n}"
+          },
+          {
+            "type": "text",
+            "text": "{\n  \"paperId\": \"dbd0442c4e2301e852219ac64891a112de5f63ce\",\n  \"url\": \"https://www.semanticscholar.org/paper/dbd0442c4e2301e852219ac64891a112de5f63ce\",\n  \"title\": \"Traffic-Aware Emergency Vehicle Routing Using Deep Reinforcement Learning\",\n  \"year\": 2026,\n  \"openAccessPdf\": {\n    \"url\": \"\",\n    \"status\": \"CLOSED\",\n    \"license\": null,\n    \"disclaimer\": \"Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CLICK68749.2026.11741869?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CLICK68749.2026.11741869, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.\"\n  },\n  \"journal\": {\n    \"name\": \"2026 Conference on Latest Innovations in Computing and Knowledge (CLICK)\",\n    \"pages\": \"1-5\"\n  },\n  \"authors\": [\n    {\n      \"authorId\": \"2341524404\",\n      \"name\": \"Tejinder Kaur\"\n    },\n    {\n      \"authorId\": \"2309387162\",\n      \"name\": \"Sudeep Mungara\"\n    },\n    {\n      \"authorId\": \"2309291191\",\n      \"name\": \"Vinothkumar Kolluru\"\n    },\n    {\n      \"authorId\": \"2212260485\",\n      \"name\": \"Rimpi Bhandari\"\n    },\n    {\n      \"authorId\": \"2405913556\",\n      \"name\": \"Kiran Rani Panwar\"\n    },\n    {\n      \"authorId\": \"2287171069\",\n      \"name\": \"P. Krishnanjaneyulu\"\n    }\n  ],\n  \"abstract\": \"The proposed system, overall, can be considered as a strong, extensible and context sensitive approach to the problem of navigation of emergency vehicles in smart cities. It bridges the gap between the learning-based routing and the real-world operational constraints, thus, making it very appropriate for the next generation intelligent transportation and emergency response systems. In SUMO, the training is carried out via consecutive simulation episodes where the agent: Observes the environment makes a decision by an, greedy or stochastic policy is awarded a reward based on routing outcome performs updates of network parameters through backpropagation to make the training process stable experienced replay and target networks are also part of it. For safety and legality, a route generated by an A* planner is used to validate each action selected by the RL system. Strictly enforce one-way streets and turn restrictions Avoid blocked or accident- prone road segments Generate collision free and feasible paths Follow maximum speed and lane constraints If an RL decision is found to violate constraints, the A* planner.\"\n}"
+          }
+        ],
+        "structuredContent": {
+          "result": [
+            {
+              "paperId": "483bc3bcff61ce3410a6841171e3c1c070e428b2",
+              "url": "https://www.semanticscholar.org/paper/483bc3bcff61ce3410a6841171e3c1c070e428b2",
+              "title": "A Novel Optimization Method and Its Application for Hazardous Materials Vehicle Routing Problem Under Different Road Conditions",
+              "year": 2025,
+              "openAccessPdf": {
+                "url": "https://www.mdpi.com/2227-7390/13/16/2690/pdf?version=1755772285",
+                "status": "GOLD",
+                "license": "CCBY",
+                "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/math13162690?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/math13162690, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+              },
+              "journal": {
+                "name": "Mathematics"
+              },
+              "authors": [
+                {
+                  "authorId": "2275025751",
+                  "name": "Fangwei Zhang"
+                },
+                {
+                  "authorId": "2336031930",
+                  "name": "Lu Ding"
+                },
+                {
+                  "authorId": "2336830549",
+                  "name": "Jun Jiang"
+                },
+                {
+                  "authorId": "2293997219",
+                  "name": "Fan-Yi Kong"
+                },
+                {
+                  "authorId": "2378818271",
+                  "name": "Xiaoyu Liu"
+                }
+              ],
+              "abstract": "With the increasing demand for hazardous materials (hazmat) from enterprises, port chemical industrial parks face growing risks in hazardous material transportation. By using internal road network information of parks, this study investigates the hazmat vehicle routing problem (HVRP) under different road conditions, with a bi-objective of minimizing total transportation risk and cost. The two main innovations are as follows. First, according to the grid-like road conditions in parks, the research scope of transportation segments of hazmat vehicles is divided into straight segments and curved segments. Second, the potential affected area of an accident is defined as a type of geometric shape associated with a series of factors refined from transportation situations. Finally, the effectiveness of the proposed two-stage ant colony optimization (TSACO) algorithm is verified through one instance using field data from a real port chemical industry park, and twelve instances from the classical capacitated vehicle routing problem (CVRP) resource."
+            },
+            {
+              "paperId": "b38f0f41e7bcc40919b0a1f306aaf8223ffbcb3f",
+              "url": "https://www.semanticscholar.org/paper/b38f0f41e7bcc40919b0a1f306aaf8223ffbcb3f",
+              "title": "Solving Bi-Objective Vehicle Routing Problems with Driving Risk Consideration for Hazardous Materials Transportation",
+              "year": 2023,
+              "openAccessPdf": {
+                "url": "https://www.mdpi.com/2071-1050/15/9/7619/pdf?version=1683343097",
+                "status": "GOLD",
+                "license": "CCBY",
+                "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/su15097619?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/su15097619, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+              },
+              "journal": {
+                "name": "Sustainability"
+              },
+              "authors": [
+                {
+                  "authorId": "104434288",
+                  "name": "Huo Chai"
+                },
+                {
+                  "authorId": "2417042",
+                  "name": "Rui-Chun He"
+                },
+                {
+                  "authorId": "2313100477",
+                  "name": "Rong Kang"
+                },
+                {
+                  "authorId": "39449294",
+                  "name": "Xiao-Yan Jia"
+                },
+                {
+                  "authorId": "103981838",
+                  "name": "Cun-Jie Dai"
+                }
+              ],
+              "abstract": "Driving behavior is an important factor affecting the risk of hazardous materials transportation. In this paper, we propose a transport risk evaluation method that considers driving risk. We consider driving risk and establish a model of vehicle routing problems with a soft time window for the transportation of hazardous materials and design a non-dominated genetic algorithm to solve the bi-objective optimization model. Taking a network of 23 nodes and 38 road segments as an example, 59 pareto-optimal solutions were obtained for six drivers on nine different paths. Comparing different solutions, it was found that driving risk, road population density, and transportation distance have different impacts on transport cost and risk. Choosing drivers and routes can adjust the propensity of cost and risk, allowing the decision-maker to select a solution for allocating drivers and routing vehicles according to their risk preference."
+            },
+            {
+              "paperId": "47e06225916df996a7f6871d1de88155df2af480",
+              "url": "https://www.semanticscholar.org/paper/47e06225916df996a7f6871d1de88155df2af480",
+              "title": "Improved Routing Model with Traffic Accident Prediction Using Machine Learning in Vehicular Communication",
+              "year": 2025,
+              "openAccessPdf": {
+                "url": "",
+                "status": "CLOSED",
+                "license": null,
+                "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICFTS62006.2025.11031499?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICFTS62006.2025.11031499, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+              },
+              "journal": {
+                "name": "2025 International Conference on Frontier Technologies and Solutions (ICFTS)",
+                "pages": "1-6"
+              },
+              "authors": [
+                {
+                  "authorId": "2345713498",
+                  "name": "D. Kalpana"
+                },
+                {
+                  "authorId": "2393625184",
+                  "name": "P. Thenmozhi"
+                },
+                {
+                  "authorId": "2367610478",
+                  "name": "Ala H. Jaber"
+                },
+                {
+                  "authorId": "2349622121",
+                  "name": "SK.Anjaneyulu Babu"
+                },
+                {
+                  "authorId": "31273525",
+                  "name": "R. Chadge"
+                },
+                {
+                  "authorId": "2367609481",
+                  "name": "S. Sundaram"
+                }
+              ],
+              "abstract": "An innovative approach, IRTPML, aims to enhance both routing efficiency and road safety in vehicular networks. The proposed model integrates geometric particle swarm optimization for routing and convolutional neural networks (CNNs) for traffic accident prediction, leveraging vehicle-to-vehicle communication. By dynamically adapting routing paths based on network conditions and issuing early warnings for potential traffic accidents, the IRTPML model demonstrates significant improvements in energy efficiency, energy consumption, average delay, network throughput, and data delivery ratio compared to existing protocols. Extensive simulations and comparative performance analysis validate the efficacy of the proposed model, suggesting its promising potential for optimizing VANETs and enhancing transportation safety."
+            },
+            {
+              "paperId": "26e1fc37083753f44be0d2975e32d7430f4875c0",
+              "url": "https://www.semanticscholar.org/paper/26e1fc37083753f44be0d2975e32d7430f4875c0",
+              "title": "Integrated Accident Risk Analysis: KDE-based Hotspot Detection and XGBoost Severity Classification for Safer Urban Mobility",
+              "year": 2026,
+              "openAccessPdf": {
+                "url": "",
+                "status": "CLOSED",
+                "license": null,
+                "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICICV68925.2026.11554854?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICICV68925.2026.11554854, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+              },
+              "journal": {
+                "name": "2026 7th International Conference on Intelligent Communication Technologies and Virtual Mobile Networks (ICICV)",
+                "pages": "1749-1755"
+              },
+              "authors": [
+                {
+                  "authorId": "2466525466",
+                  "name": "P. Lakshmi"
+                },
+                {
+                  "authorId": "2533318319",
+                  "name": "A. N. V. Sailu Sri"
+                },
+                {
+                  "authorId": "2365404416",
+                  "name": "K. P. Kumar"
+                },
+                {
+                  "authorId": "2446838645",
+                  "name": "D. Sujith"
+                },
+                {
+                  "authorId": "2442165828",
+                  "name": "A. P. Reddy"
+                }
+              ],
+              "abstract": "Road accidents remain a critical threat to public safety, causing severe human and economic losses in rapidly urbanizing regions. Traditional accident analysis methods depend on static summaries that fail to capture evolving spatial–temporal risk patterns and do not support real-time decision-making. This study presents an integrated accident risk analysis framework combining Kernel Density Estimation (KDE) for hotspot detection and XGBoost for accident severity classification, enabling dynamic and interpretable risk assessment. KDE is used to generate continuous spatial risk surfaces that highlight high-density crash zones, while XGBoost predicts severity levels—Slight, Serious, or Fatal—using roadway, environmental, and temporal attributes. The severity predictions and hotspot intensities are fused into a Composite Risk Score (CRS), which powers a risk-aware routing engine capable of recommending safer travel paths. Experimental evaluations demonstrate high predictive performance, accurate hotspot localization, and effective risk-informed route optimization, contributing to safer and more resilient urban mobility."
+            },
+            {
+              "paperId": "7f7a3701cccb94ea4b85084042c5a1c08f70dc28",
+              "url": "https://www.semanticscholar.org/paper/7f7a3701cccb94ea4b85084042c5a1c08f70dc28",
+              "title": "Hybrid PSO–RRT* Routing Algorithm for Multi-Vehicle Path Planning and Road Coverage Optimization in Smart Cities",
+              "year": 2025,
+              "openAccessPdf": {
+                "url": "",
+                "status": "CLOSED",
+                "license": null,
+                "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/INDISCON66021.2025.11254291?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/INDISCON66021.2025.11254291, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+              },
+              "journal": {
+                "name": "2025 IEEE 6th India Council International Subsections Conference (INDISCON)",
+                "pages": "1-6"
+              },
+              "authors": [
+                {
+                  "authorId": "2329243960",
+                  "name": "S. Harecharan"
+                },
+                {
+                  "authorId": "2309517690",
+                  "name": "R. Vishnuvarthan"
+                },
+                {
+                  "authorId": "48604261",
+                  "name": "V. Ananthanarayanan"
+                }
+              ],
+              "abstract": "Efficient multi-vehicle route planning plays a vital role in smart city services such as road surveillance, waste collection, emergency broadcasting, mobile health units, and localized environmental monitoring. Currently, most of the existing algorithms struggle to scale in urban road networks and also produce redundant vehicle routes. This work addresses these issues, by reducing overlapping paths while maximizing road coverage in urban road networks. This paper proposes a hybrid PSO-RRT* algorithm designed to address these shortcomings. To improve practicality and efficiency, the method introduces a coverage radius parameter to account for adjacent streets, reducing the need to traverse every narrow lane, and enforcing an overlap constraint that limits redundant routing between vehicles. Experimental evaluations were conducted on urban cities (India) road network, comparing the hybrid method with PSO-RRT, ACO-RRT, and ACO-RRT*. The results show that the PSO-RRT* algorithm consistently achieved more total coverage 30% than the ACO-based alternatives. These findings highlight the potential of PSO-RRT* as a scalable and efficient solution for multi-vehicle coverage tasks in real-world smart city environments."
+            },
+            {
+              "paperId": "dbd0442c4e2301e852219ac64891a112de5f63ce",
+              "url": "https://www.semanticscholar.org/paper/dbd0442c4e2301e852219ac64891a112de5f63ce",
+              "title": "Traffic-Aware Emergency Vehicle Routing Using Deep Reinforcement Learning",
+              "year": 2026,
+              "openAccessPdf": {
+                "url": "",
+                "status": "CLOSED",
+                "license": null,
+                "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CLICK68749.2026.11741869?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CLICK68749.2026.11741869, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+              },
+              "journal": {
+                "name": "2026 Conference on Latest Innovations in Computing and Knowledge (CLICK)",
+                "pages": "1-5"
+              },
+              "authors": [
+                {
+                  "authorId": "2341524404",
+                  "name": "Tejinder Kaur"
+                },
+                {
+                  "authorId": "2309387162",
+                  "name": "Sudeep Mungara"
+                },
+                {
+                  "authorId": "2309291191",
+                  "name": "Vinothkumar Kolluru"
+                },
+                {
+                  "authorId": "2212260485",
+                  "name": "Rimpi Bhandari"
+                },
+                {
+                  "authorId": "2405913556",
+                  "name": "Kiran Rani Panwar"
+                },
+                {
+                  "authorId": "2287171069",
+                  "name": "P. Krishnanjaneyulu"
+                }
+              ],
+              "abstract": "The proposed system, overall, can be considered as a strong, extensible and context sensitive approach to the problem of navigation of emergency vehicles in smart cities. It bridges the gap between the learning-based routing and the real-world operational constraints, thus, making it very appropriate for the next generation intelligent transportation and emergency response systems. In SUMO, the training is carried out via consecutive simulation episodes where the agent: Observes the environment makes a decision by an, greedy or stochastic policy is awarded a reward based on routing outcome performs updates of network parameters through backpropagation to make the training process stable experienced replay and target networks are also part of it. For safety and legality, a route generated by an A* planner is used to validate each action selected by the RL system. Strictly enforce one-way streets and turn restrictions Avoid blocked or accident- prone road segments Generate collision free and feasible paths Follow maximum speed and lane constraints If an RL decision is found to violate constraints, the A* planner."
+            }
+          ]
+        },
+        "isError": false
+      }
+    }
+  ],
+  "rural_exact_match": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"paperId\": \"8c75f007aa2bc51a1a0017815d44eaa4e6940b1b\",\n  \"url\": \"https://www.semanticscholar.org/paper/8c75f007aa2bc51a1a0017815d44eaa4e6940b1b\",\n  \"title\": \"A Multi-Objective Inventory Routing Framework for Rural Freight Logistics\",\n  \"year\": 2026,\n  \"openAccessPdf\": {\n    \"url\": \"https://www.mdpi.com/2071-1050/18/4/1717/pdf?version=1770456895\",\n    \"status\": \"GOLD\",\n    \"license\": \"CCBY\",\n    \"disclaimer\": \"Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/su18041717?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/su18041717, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.\"\n  },\n  \"journal\": {\n    \"name\": \"Sustainability\"\n  },\n  \"authors\": [\n    {\n      \"authorId\": \"2311551276\",\n      \"name\": \"Soheila Saeidi\"\n    },\n    {\n      \"authorId\": \"3353938\",\n      \"name\": \"E. Kaisar\"\n    },\n    {\n      \"authorId\": \"2365197466\",\n      \"name\": \"Mahnaz Babapour\"\n    }\n  ],\n  \"abstract\": \"Rural freight mobility and logistics face persistent challenges, including inadequate road infrastructure, high transportation costs, safety risks, tolls at link access points, and dispersed demand. Traditional inventory routing models often fail to address these complexities, especially in rural contexts where alternative routing options and integrated in-haul/back-haul operations are essential for improving efficiency and reducing empty miles. This study proposes a bi-objective mathematical model for the inventory routing problem in rural logistics, incorporating multiple routing attributes (transportation costs, risks, link-access tolls, and distances) and inventory dynamics (integrated in-haul and back-haul visits). The model aims to minimize total logistics costs and accident risk while balancing operational expenses and safety considerations. Risk estimation is derived from crash data along rural road links connecting distribution nodes. A real-world case study involving Walmart distribution centers in Macclenny, Baker County, Florida, and several rural Supercenters is conducted to validate the model. A modified Non-Dominated Sorting Genetic Algorithm II (NSGA-II) is developed and compared with CPLEX for solution efficiency across small and large-scale problem instances. Results indicate that the proposed approach outperforms classical methods, improves routing decisions in rural logistics systems, and achieves cost savings of up to 17% for the evaluated objectives, emphasizing the importance of using multi-attribute, multi-route network structures in rural logistics optimization.\",\n  \"matchScore\": 247.96799\n}"
+      }
+    ],
+    "structuredContent": {
+      "result": {
+        "paperId": "8c75f007aa2bc51a1a0017815d44eaa4e6940b1b",
+        "url": "https://www.semanticscholar.org/paper/8c75f007aa2bc51a1a0017815d44eaa4e6940b1b",
+        "title": "A Multi-Objective Inventory Routing Framework for Rural Freight Logistics",
+        "year": 2026,
+        "openAccessPdf": {
+          "url": "https://www.mdpi.com/2071-1050/18/4/1717/pdf?version=1770456895",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/su18041717?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/su18041717, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "journal": {
+          "name": "Sustainability"
+        },
+        "authors": [
+          {
+            "authorId": "2311551276",
+            "name": "Soheila Saeidi"
+          },
+          {
+            "authorId": "3353938",
+            "name": "E. Kaisar"
+          },
+          {
+            "authorId": "2365197466",
+            "name": "Mahnaz Babapour"
+          }
+        ],
+        "abstract": "Rural freight mobility and logistics face persistent challenges, including inadequate road infrastructure, high transportation costs, safety risks, tolls at link access points, and dispersed demand. Traditional inventory routing models often fail to address these complexities, especially in rural contexts where alternative routing options and integrated in-haul/back-haul operations are essential for improving efficiency and reducing empty miles. This study proposes a bi-objective mathematical model for the inventory routing problem in rural logistics, incorporating multiple routing attributes (transportation costs, risks, link-access tolls, and distances) and inventory dynamics (integrated in-haul and back-haul visits). The model aims to minimize total logistics costs and accident risk while balancing operational expenses and safety considerations. Risk estimation is derived from crash data along rural road links connecting distribution nodes. A real-world case study involving Walmart distribution centers in Macclenny, Baker County, Florida, and several rural Supercenters is conducted to validate the model. A modified Non-Dominated Sorting Genetic Algorithm II (NSGA-II) is developed and compared with CPLEX for solution efficiency across small and large-scale problem instances. Results indicate that the proposed approach outperforms classical methods, improves routing decisions in rural logistics systems, and achieves cost savings of up to 17% for the evaluated objectives, emphasizing the importance of using multi-attribute, multi-route network structures in rural logistics optimization.",
+        "matchScore": 247.96799
+      }
+    },
+    "isError": false
+  },
+  "scope": "Focused narrative search; one query timed out; no systematic completeness claim"
+}

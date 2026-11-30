@@ -1,0 +1,18 @@
+{
+  "cases": 84,
+  "robustness_cases": 84,
+  "positive_premium": 70,
+  "lower_coverage_selected": 59,
+  "greater_unknown_selected": 54,
+  "both_selected": 53,
+  "lower_coverage_all_ties": 59,
+  "lower_coverage_some_ties": 59,
+  "greater_unknown_all_ties": 54,
+  "greater_unknown_some_ties": 54,
+  "more_linear_missing_all_ties": 64,
+  "endpoint_ties": 26,
+  "max_premium_eur": 4.296508666666668,
+  "min_cheap_coverage": 0.3937945926992837,
+  "max_cheap_coverage": 0.8155479473436802,
+  "cases_improving_at_cap": 5
+}

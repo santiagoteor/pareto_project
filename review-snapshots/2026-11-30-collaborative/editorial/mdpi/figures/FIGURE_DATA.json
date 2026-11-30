@@ -1,0 +1,1583 @@
+{
+  "final_domain": true,
+  "sources": {
+    "biobjective\\runs\\contribution-004\\closure\\exact.json": "4f8b5fc7322c6d1dc53a09f51ee3856040fb04f0da0db6d74100f761789dfa00",
+    "biobjective\\runs\\contribution-004\\closure\\runs.json": "9a761793fb1681281cc076bb66448b659ae66d63586d3894c902f39bc2125e90",
+    "biobjective\\runs\\contribution-004\\closure\\tour_domain.json": "99d19181d2a8bc6f059ab6abe5e8ee6e85a5095a5f57329b687e6b2c95a80803",
+    "biobjective\\runs\\pareto-focus-005\\refinement\\runs.json": "1142591828a0e1023674357609dd63a5c4164de8696a9b6df7d51dc6830c91eb",
+    "biobjective\\runs\\pareto-focus-005\\SUMMARY.json": "e2a0f410c67cdd8acf496ebadbe27f9b8d13c298cc1ba8cf1715fdc538aaef79"
+  },
+  "panels": {
+    "BCN-H60-B04-N8-20261118|cycling": {
+      "front": [
+        {
+          "objectives": [
+            15.871215999999999,
+            0.0
+          ],
+          "physical_multiplicity": 1,
+          "plan": [
+            1
+          ],
+          "physical_identity": "d753d6840907576de8133755ace01defffea3dff85ea18c7cccd3683cc2da817",
+          "lengths": {
+            "annotated_m": 2664.808673990434,
+            "valid_linear_m": 1385.738417985441,
+            "invalid_denominator_m": 0.08912159314116712,
+            "intersection_m": 761.7005444074836,
+            "unassociated_m": 517.2805900043683,
+            "strict_m": 1871.062357625042,
+            "contextual_m": 2147.5280839860657,
+            "residual_m": -2.2737367544323206e-13,
+            "route_reported_m": 2664.8
+          },
+          "nodal": {
+            "confirmed_distinct_units": 58,
+            "confirmed_visits": 66,
+            "pending_visits": 16,
+            "confirmed_event_counts": {
+              "all": 8,
+              "motorised": 7,
+              "cycling": 4,
+              "pedestrian": 1,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 0,
+              "motorised": 0,
+              "cycling": 0,
+              "pedestrian": 0,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 6,
+              "motorised": 6,
+              "cycling": 0,
+              "pedestrian": 3,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 0.06896551724137931,
+              "motorised": 0.0603448275862069,
+              "cycling": 0.034482758620689655,
+              "pedestrian": 0.008620689655172414,
+              "unclassifiable": 0.0
+            }
+          }
+        }
+      ],
+      "available_evaluated_vectors": [
+        {
+          "objectives": [
+            17.341116666666665,
+            0.0
+          ],
+          "dominated": true,
+          "physical_identity": "08ab3b403ea549650b822019d83d77b51f2bf62ab8b1c338d70fc67ecdf67e6c"
+        },
+        {
+          "objectives": [
+            17.997754666666665,
+            0.0
+          ],
+          "dominated": true,
+          "physical_identity": "724785c6330f1e52b259fca8c2cb5f61a7e2c4b6910eed1f0971299522ee5eb1"
+        },
+        {
+          "objectives": [
+            16.156693333333333,
+            0.0
+          ],
+          "dominated": true,
+          "physical_identity": "800ef1cff1aa25e22325bc552a152fefe57e1d8833b985fc9bb22325ae0ab5f9"
+        },
+        {
+          "objectives": [
+            19.790989333333332,
+            0.0
+          ],
+          "dominated": true,
+          "physical_identity": "0d14be4560d1633eaa1632328bded145d3c0c64726bf877266fa220d089067e3"
+        },
+        {
+          "objectives": [
+            16.250980666666667,
+            0.0
+          ],
+          "dominated": true,
+          "physical_identity": "95ea315737bb3219614c499d48a2e9a7d3af6dfb596b9786a184ae47008bd703"
+        },
+        {
+          "objectives": [
+            15.970255333333334,
+            0.0
+          ],
+          "dominated": true,
+          "physical_identity": "980b15df209d0f69d1790a275ebd7e3978645661c20e9775c0a3d867c29c26b7"
+        },
+        {
+          "objectives": [
+            17.358779333333338,
+            0.0
+          ],
+          "dominated": true,
+          "physical_identity": "864881177f718d181aabfe043024ea59fb53c3ef0454031973f0fee91e474905"
+        },
+        {
+          "objectives": [
+            15.871215999999999,
+            0.0
+          ],
+          "dominated": false,
+          "physical_identity": "d753d6840907576de8133755ace01defffea3dff85ea18c7cccd3683cc2da817"
+        },
+        {
+          "objectives": [
+            18.782670000000003,
+            0.0
+          ],
+          "dominated": true,
+          "physical_identity": "508857c1dd36a0031fc2472861e9845d17cea5933214d43400e2bf0e042d29e1"
+        },
+        {
+          "objectives": [
+            16.349477333333333,
+            0.0
+          ],
+          "dominated": true,
+          "physical_identity": "56d339f636b76244ddb8a7ff528be36ba410ec4f28586ccfd09d0042926f9dba"
+        }
+      ]
+    },
+    "BCN-H60-B04-N8-20261118|driving": {
+      "front": [
+        {
+          "objectives": [
+            12.68915,
+            3.5000321370330614
+          ],
+          "physical_multiplicity": 1,
+          "plan": [
+            1
+          ],
+          "physical_identity": "fcc99c83ec965a0e06eeb3726608e82fc9b5a9ba1163e2bd3efa11e61b23af50",
+          "lengths": {
+            "annotated_m": 4408.59765098907,
+            "valid_linear_m": 2128.0474888322055,
+            "invalid_denominator_m": 0,
+            "intersection_m": 1267.2939415089625,
+            "unassociated_m": 1013.2562206479012,
+            "strict_m": 3362.1279736405777,
+            "contextual_m": 3395.3414303411682,
+            "residual_m": 5.684341886080801e-13,
+            "route_reported_m": 4408.6
+          },
+          "nodal": {
+            "confirmed_distinct_units": 80,
+            "confirmed_visits": 95,
+            "pending_visits": 17,
+            "confirmed_event_counts": {
+              "all": 12,
+              "motorised": 10,
+              "cycling": 5,
+              "pedestrian": 3,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 0,
+              "motorised": 0,
+              "cycling": 0,
+              "pedestrian": 0,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 31,
+              "motorised": 31,
+              "cycling": 3,
+              "pedestrian": 5,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 0.075,
+              "motorised": 0.0625,
+              "cycling": 0.03125,
+              "pedestrian": 0.01875,
+              "unclassifiable": 0.0
+            }
+          }
+        },
+        {
+          "objectives": [
+            13.226958333333332,
+            2.500676930692229
+          ],
+          "physical_multiplicity": 1,
+          "plan": [
+            0
+          ],
+          "physical_identity": "855432848d6684aa79e085c2d225f01c8aa41781cab1f50d782d897df4186b38",
+          "lengths": {
+            "annotated_m": 5190.509668992714,
+            "valid_linear_m": 2490.354212629167,
+            "invalid_denominator_m": 0,
+            "intersection_m": 1400.4296821662822,
+            "unassociated_m": 1299.7257741972649,
+            "strict_m": 3796.509756949573,
+            "contextual_m": 3890.7838947954488,
+            "residual_m": 2.2737367544323206e-13,
+            "route_reported_m": 5190.5
+          },
+          "nodal": {
+            "confirmed_distinct_units": 94,
+            "confirmed_visits": 108,
+            "pending_visits": 21,
+            "confirmed_event_counts": {
+              "all": 15,
+              "motorised": 13,
+              "cycling": 6,
+              "pedestrian": 3,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 0,
+              "motorised": 0,
+              "cycling": 0,
+              "pedestrian": 0,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 47,
+              "motorised": 47,
+              "cycling": 6,
+              "pedestrian": 6,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 0.0797872340425532,
+              "motorised": 0.06914893617021277,
+              "cycling": 0.031914893617021274,
+              "pedestrian": 0.015957446808510637,
+              "unclassifiable": 0.0
+            }
+          }
+        }
+      ],
+      "available_evaluated_vectors": [
+        {
+          "objectives": [
+            13.226958333333332,
+            2.500676930692229
+          ],
+          "dominated": false,
+          "physical_identity": "855432848d6684aa79e085c2d225f01c8aa41781cab1f50d782d897df4186b38"
+        },
+        {
+          "objectives": [
+            15.662941666666669,
+            7.502030792076686
+          ],
+          "dominated": true,
+          "physical_identity": "8ff4e29fc996ee1a4bef30b3eaba3a801c1d13839b851738fdcb85540485a190"
+        },
+        {
+          "objectives": [
+            21.100108333333335,
+            7.000064274066123
+          ],
+          "dominated": true,
+          "physical_identity": "70e3f5dac7079bb3c735c1ce0ed4675ab4342a9a5e058bbe264f61a5323fb2d4"
+        },
+        {
+          "objectives": [
+            13.466033333333332,
+            2.500676930692229
+          ],
+          "dominated": true,
+          "physical_identity": "6bb87e59835e1d5b95114b4aa82f9d58a6df81b3cc24e8f0c3612ebaf0734f85"
+        },
+        {
+          "objectives": [
+            14.495908333333333,
+            3.000354533862645
+          ],
+          "dominated": true,
+          "physical_identity": "1bc7431682b57b65b3197954fa4cc852b90ebe775c17355344062257a14f9e05"
+        },
+        {
+          "objectives": [
+            14.801466666666668,
+            3.000354533862645
+          ],
+          "dominated": true,
+          "physical_identity": "5c1d23b24a8ddaf5395ef4b174172708077640ccb16845a040366c64e0a18935"
+        },
+        {
+          "objectives": [
+            13.77159166666667,
+            2.500676930692229
+          ],
+          "dominated": true,
+          "physical_identity": "fe3b4fc2b15468b5f03e2de4fa3e8a273a9a7a2ae7f280fbda2b4e54fb54d4ff"
+        },
+        {
+          "objectives": [
+            13.356700000000002,
+            2.500676930692229
+          ],
+          "dominated": true,
+          "physical_identity": "2c2c371cee301624863de00bb038fe5bfc5a4ce48790095255922d1bd7305c1b"
+        },
+        {
+          "objectives": [
+            15.520391666666669,
+            3.000354533862645
+          ],
+          "dominated": true,
+          "physical_identity": "53c1070190676f88943192817dafa77cd755f82b732d9148869e6a9ce7dfadfa"
+        },
+        {
+          "objectives": [
+            15.792683333333336,
+            7.502030792076686
+          ],
+          "dominated": true,
+          "physical_identity": "32444df18dd24411b913704bd4200319d7559f14cf3b4c360fea4c2c736e30e7"
+        }
+      ]
+    },
+    "BCN-H60-B04-N8-20261118|walking": {
+      "front": [
+        {
+          "objectives": [
+            20.718333333333334,
+            1.7394354357207913
+          ],
+          "physical_multiplicity": 8,
+          "plan": [
+            0,
+            1,
+            7,
+            8
+          ],
+          "physical_identity": "7dafd2f5cd5df6da2bd8d4d3ddd765805a820cffd9fe84c89e48f0620cba1dc0",
+          "lengths": {
+            "annotated_m": 5287.471622980539,
+            "valid_linear_m": 2478.726315670858,
+            "invalid_denominator_m": 30.291502178434616,
+            "intersection_m": 1293.7006415437907,
+            "unassociated_m": 1484.7531635874552,
+            "strict_m": 2915.246354409157,
+            "contextual_m": 3802.7184593930833,
+            "residual_m": 2.2737367544323206e-13,
+            "route_reported_m": 5287.4
+          },
+          "nodal": {
+            "confirmed_distinct_units": 59,
+            "confirmed_visits": 108,
+            "pending_visits": 28,
+            "confirmed_event_counts": {
+              "all": 0,
+              "motorised": 0,
+              "cycling": 0,
+              "pedestrian": 0,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 0,
+              "motorised": 0,
+              "cycling": 0,
+              "pedestrian": 0,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 6,
+              "motorised": 5,
+              "cycling": 1,
+              "pedestrian": 2,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 0.0,
+              "motorised": 0.0,
+              "cycling": 0.0,
+              "pedestrian": 0.0,
+              "unclassifiable": 0.0
+            }
+          }
+        },
+        {
+          "objectives": [
+            20.983,
+            1.3045765767905932
+          ],
+          "physical_multiplicity": 4,
+          "plan": [
+            0,
+            1,
+            2,
+            63
+          ],
+          "physical_identity": "1b41830f4e50cc95331d2c501ef203108c59730e4d61824ab6947e850ba15e72",
+          "lengths": {
+            "annotated_m": 5401.212720976348,
+            "valid_linear_m": 2552.357283720149,
+            "invalid_denominator_m": 30.291502178434616,
+            "intersection_m": 1432.0745952121204,
+            "unassociated_m": 1386.4893398656434,
+            "strict_m": 3113.9778117923133,
+            "contextual_m": 4014.7233811107035,
+            "residual_m": 0.0,
+            "route_reported_m": 5401.099999999999
+          },
+          "nodal": {
+            "confirmed_distinct_units": 68,
+            "confirmed_visits": 110,
+            "pending_visits": 23,
+            "confirmed_event_counts": {
+              "all": 2,
+              "motorised": 2,
+              "cycling": 1,
+              "pedestrian": 0,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 0,
+              "motorised": 0,
+              "cycling": 0,
+              "pedestrian": 0,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 6,
+              "motorised": 5,
+              "cycling": 1,
+              "pedestrian": 2,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 0.014705882352941176,
+              "motorised": 0.014705882352941176,
+              "cycling": 0.007352941176470588,
+              "pedestrian": 0.0,
+              "unclassifiable": 0.0
+            }
+          }
+        }
+      ],
+      "available_evaluated_vectors": [
+        {
+          "objectives": [
+            20.787333333333333,
+            1.7394354357207913
+          ],
+          "dominated": true,
+          "physical_identity": "8363e3196c3d9dfa41ccc775e9867e7a65a5b9ba54484a791bbfa123af24957b"
+        },
+        {
+          "objectives": [
+            20.983,
+            1.3045765767905932
+          ],
+          "dominated": false,
+          "physical_identity": "1aa345070eb2f847cad96e125a9044f2146f243082dd8cfe3c90c0614f9fe375"
+        },
+        {
+          "objectives": [
+            20.718333333333334,
+            1.7394354357207913
+          ],
+          "dominated": false,
+          "physical_identity": "7dafd2f5cd5df6da2bd8d4d3ddd765805a820cffd9fe84c89e48f0620cba1dc0"
+        }
+      ]
+    },
+    "BCN-H60-B08-N8-20261118|cycling": {
+      "front": [
+        {
+          "objectives": [
+            17.180348,
+            2.2121625316308013
+          ],
+          "physical_multiplicity": 1,
+          "plan": [
+            0
+          ],
+          "physical_identity": "4d633c9c408f198b9c3dd841f1d246e7bb6bee1963238a59a4fd69b2be961d8a",
+          "lengths": {
+            "annotated_m": 4479.4168399982545,
+            "valid_linear_m": 3232.833056243079,
+            "invalid_denominator_m": 0,
+            "intersection_m": 494.43879209532173,
+            "unassociated_m": 752.1449916598531,
+            "strict_m": 3482.568266028256,
+            "contextual_m": 3727.271848338401,
+            "residual_m": 4.547473508864641e-13,
+            "route_reported_m": 4479.4
+          },
+          "nodal": {
+            "confirmed_distinct_units": 30,
+            "confirmed_visits": 32,
+            "pending_visits": 8,
+            "confirmed_event_counts": {
+              "all": 79,
+              "motorised": 77,
+              "cycling": 20,
+              "pedestrian": 8,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 37,
+              "motorised": 36,
+              "cycling": 3,
+              "pedestrian": 3,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 15,
+              "motorised": 14,
+              "cycling": 3,
+              "pedestrian": 1,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 1.3166666666666667,
+              "motorised": 1.2833333333333334,
+              "cycling": 0.3333333333333333,
+              "pedestrian": 0.13333333333333333,
+              "unclassifiable": 0.0
+            }
+          }
+        },
+        {
+          "objectives": [
+            17.208668666666668,
+            2.197628722391763
+          ],
+          "physical_multiplicity": 1,
+          "plan": [
+            15
+          ],
+          "physical_identity": "c95aceab25e2b260611cdac7a4f2568b4c684112a97ff80860fb9b8d89f3a9c0",
+          "lengths": {
+            "annotated_m": 4488.008935998079,
+            "valid_linear_m": 3241.383663250565,
+            "invalid_denominator_m": 0,
+            "intersection_m": 494.43930508766135,
+            "unassociated_m": 752.1859676598531,
+            "strict_m": 3491.1193860280796,
+            "contextual_m": 3735.8229683382265,
+            "residual_m": 0.0,
+            "route_reported_m": 4488.1
+          },
+          "nodal": {
+            "confirmed_distinct_units": 30,
+            "confirmed_visits": 32,
+            "pending_visits": 8,
+            "confirmed_event_counts": {
+              "all": 79,
+              "motorised": 77,
+              "cycling": 20,
+              "pedestrian": 8,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 37,
+              "motorised": 36,
+              "cycling": 3,
+              "pedestrian": 3,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 15,
+              "motorised": 14,
+              "cycling": 3,
+              "pedestrian": 1,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 1.3166666666666667,
+              "motorised": 1.2833333333333334,
+              "cycling": 0.3333333333333333,
+              "pedestrian": 0.13333333333333333,
+              "unclassifiable": 0.0
+            }
+          }
+        }
+      ],
+      "available_evaluated_vectors": [
+        {
+          "objectives": [
+            18.876512666666667,
+            4.603682367316479
+          ],
+          "dominated": true,
+          "physical_identity": "dd8d03911b7497486460431e0ae278c1a5951a512a4608b90c2c5ad5d93d0bd0"
+        },
+        {
+          "objectives": [
+            20.798423333333332,
+            3.8179184693241415
+          ],
+          "dominated": true,
+          "physical_identity": "bfe882f7ca8df835620226f198429ca392ec10753168297d3240c239c433b0ed"
+        },
+        {
+          "objectives": [
+            19.55479533333333,
+            4.236469694687802
+          ],
+          "dominated": true,
+          "physical_identity": "d7630a78302ce85d4dbe96951d250a1a52d84564a4fc6d4d8af7e8040dfce560"
+        },
+        {
+          "objectives": [
+            23.10979,
+            3.616653093276658
+          ],
+          "dominated": true,
+          "physical_identity": "a9ac6cfbc566d32e0493872d8309d2669d666f431e6914f5d47a40148f1ef20a"
+        },
+        {
+          "objectives": [
+            17.5456,
+            2.197628722391763
+          ],
+          "dominated": true,
+          "physical_identity": "42f7df96452d44ef6f3654bfbf6b869341d8fea1ecb0c4f56837b7170502f8de"
+        },
+        {
+          "objectives": [
+            17.208668666666668,
+            2.197628722391763
+          ],
+          "dominated": false,
+          "physical_identity": "c95aceab25e2b260611cdac7a4f2568b4c684112a97ff80860fb9b8d89f3a9c0"
+        },
+        {
+          "objectives": [
+            17.180348,
+            2.2121625316308013
+          ],
+          "dominated": false,
+          "physical_identity": "4d633c9c408f198b9c3dd841f1d246e7bb6bee1963238a59a4fd69b2be961d8a"
+        },
+        {
+          "objectives": [
+            20.263284000000002,
+            2.813038887406263
+          ],
+          "dominated": true,
+          "physical_identity": "b08344b3a91e6304f471a4ab474332f007cd593e43d803a652217f7f35af5883"
+        },
+        {
+          "objectives": [
+            19.284004,
+            2.2972528985748535
+          ],
+          "dominated": true,
+          "physical_identity": "1b3d29822864d02974a3b71223aff66825606227f0f18f8e3e5067d587620781"
+        },
+        {
+          "objectives": [
+            17.857630666666665,
+            3.297358011321732
+          ],
+          "dominated": true,
+          "physical_identity": "952bb9d4685280a4cf742c4d2635958d841223aaaabd99f2a161a0a4606f5d3c"
+        },
+        {
+          "objectives": [
+            17.670077333333335,
+            3.454332874312084
+          ],
+          "dominated": true,
+          "physical_identity": "14fed9ee0b0763bece2ac5741af322750065b4fe2841a6811c49243083241b38"
+        },
+        {
+          "objectives": [
+            17.724517333333335,
+            2.615393576911778
+          ],
+          "dominated": true,
+          "physical_identity": "383ad20e52f5638c43cbe3d11fbae06758c6fad9d166aed2cc92e75ad1930299"
+        },
+        {
+          "objectives": [
+            18.01317733333333,
+            3.5415041645370455
+          ],
+          "dominated": true,
+          "physical_identity": "56308e17cf091ed2b05c8bd6129db0c174f4f702f52478a6b526f7a50973f47a"
+        },
+        {
+          "objectives": [
+            19.562391333333334,
+            2.6233955363066523
+          ],
+          "dominated": true,
+          "physical_identity": "26cb82799e58d14091379706a865ed35e67476fd7054adc001d853ff1bb34c93"
+        }
+      ]
+    },
+    "BCN-H60-B08-N8-20261118|driving": {
+      "front": [
+        {
+          "objectives": [
+            12.628083333333333,
+            28.995836519169234
+          ],
+          "physical_multiplicity": 1,
+          "plan": [
+            12
+          ],
+          "physical_identity": "9888f5b99e4ce745c64aee10121edc7dfe16f7c058d4df6617ec93188f471dc8",
+          "lengths": {
+            "annotated_m": 6706.0776999889285,
+            "valid_linear_m": 5469.880082834063,
+            "invalid_denominator_m": 0,
+            "intersection_m": 1016.106451954863,
+            "unassociated_m": 220.0911652000027,
+            "strict_m": 6465.201672655729,
+            "contextual_m": 6485.986534788925,
+            "residual_m": 1.1368683772161603e-13,
+            "route_reported_m": 6707.0
+          },
+          "nodal": {
+            "confirmed_distinct_units": 52,
+            "confirmed_visits": 63,
+            "pending_visits": 3,
+            "confirmed_event_counts": {
+              "all": 194,
+              "motorised": 191,
+              "cycling": 33,
+              "pedestrian": 18,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 0,
+              "motorised": 0,
+              "cycling": 0,
+              "pedestrian": 0,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 41,
+              "motorised": 41,
+              "cycling": 3,
+              "pedestrian": 4,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 1.8653846153846154,
+              "motorised": 1.8365384615384615,
+              "cycling": 0.3173076923076923,
+              "pedestrian": 0.17307692307692307,
+              "unclassifiable": 0.0
+            }
+          }
+        },
+        {
+          "objectives": [
+            12.722066666666668,
+            28.49666913033273
+          ],
+          "physical_multiplicity": 1,
+          "plan": [
+            67
+          ],
+          "physical_identity": "25bc8fa331e5c5348c6363143fea4132df87aab9a49c8a604c2bf2189904b484",
+          "lengths": {
+            "annotated_m": 6776.624337987242,
+            "valid_linear_m": 5547.0347039977705,
+            "invalid_denominator_m": 0,
+            "intersection_m": 1014.5218509944705,
+            "unassociated_m": 215.06778299500166,
+            "strict_m": 6540.771692859049,
+            "contextual_m": 6561.556554992241,
+            "residual_m": -5.115907697472721e-13,
+            "route_reported_m": 6777.6
+          },
+          "nodal": {
+            "confirmed_distinct_units": 50,
+            "confirmed_visits": 62,
+            "pending_visits": 3,
+            "confirmed_event_counts": {
+              "all": 201,
+              "motorised": 198,
+              "cycling": 36,
+              "pedestrian": 19,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 0,
+              "motorised": 0,
+              "cycling": 0,
+              "pedestrian": 0,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 29,
+              "motorised": 29,
+              "cycling": 2,
+              "pedestrian": 3,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 2.01,
+              "motorised": 1.98,
+              "cycling": 0.36,
+              "pedestrian": 0.19,
+              "unclassifiable": 0.0
+            }
+          }
+        }
+      ],
+      "available_evaluated_vectors": [
+        {
+          "objectives": [
+            12.722066666666668,
+            28.49666913033273
+          ],
+          "dominated": false,
+          "physical_identity": "25bc8fa331e5c5348c6363143fea4132df87aab9a49c8a604c2bf2189904b484"
+        },
+        {
+          "objectives": [
+            12.628108333333333,
+            28.995836519169234
+          ],
+          "dominated": true,
+          "physical_identity": "0e8700a393f0039a196efb10b83b510246ab91961e02a01278ddac659ec6b4ec"
+        },
+        {
+          "objectives": [
+            14.181491666666666,
+            40.99298256382447
+          ],
+          "dominated": true,
+          "physical_identity": "1eb803ed3551c2e8a3ff64e47c903c71f64232061ba25c985639f5db87ef585b"
+        },
+        {
+          "objectives": [
+            13.960858333333334,
+            42.61725149391249
+          ],
+          "dominated": true,
+          "physical_identity": "57fcb5075380b76d176186c504584d64ad00bf7f826eb9b69ff92565a2f91d71"
+        },
+        {
+          "objectives": [
+            12.628083333333333,
+            28.995836519169234
+          ],
+          "dominated": false,
+          "physical_identity": "9888f5b99e4ce745c64aee10121edc7dfe16f7c058d4df6617ec93188f471dc8"
+        },
+        {
+          "objectives": [
+            14.592041666666667,
+            39.99409135954314
+          ],
+          "dominated": true,
+          "physical_identity": "58285417660f160a8c19d91f92dbeca587bae74c893593c0d5a74a04feadcf0b"
+        },
+        {
+          "objectives": [
+            13.463600000000001,
+            36.49557055867005
+          ],
+          "dominated": true,
+          "physical_identity": "07cb13ebdf9d1acac99fcf7c0a9d47810a85bc8a50bfed2bbbefc75ba4e7b090"
+        },
+        {
+          "objectives": [
+            13.020308333333332,
+            31.495766505599825
+          ],
+          "dominated": true,
+          "physical_identity": "54045dbf05dbe1c67a64285f82e7fca4d489ae9922cfdba1e2e78a69116df66b"
+        },
+        {
+          "objectives": [
+            13.339224999999999,
+            31.494640318251246
+          ],
+          "dominated": true,
+          "physical_identity": "654b77148d8c0ad285ca3cca7cd2f46ff635e3dafab71ae8871969b0e0e7d747"
+        },
+        {
+          "objectives": [
+            12.947025,
+            28.994710331820656
+          ],
+          "dominated": true,
+          "physical_identity": "2847a4eabe636ed0aa52f391a0b6e15fc4035b88e716927f726b16e08a019ab1"
+        },
+        {
+          "objectives": [
+            14.983066666666666,
+            49.11543652376677
+          ],
+          "dominated": true,
+          "physical_identity": "c5a41d04a35866607e3dcba84e881d176ef2e221f440f36690374e6c37a3f218"
+        },
+        {
+          "objectives": [
+            13.443816666666667,
+            34.993741206241374
+          ],
+          "dominated": true,
+          "physical_identity": "559aed60905b2843b4d25f28b3a6a5a9657b1b4c72948a40c0c6568cb0602274"
+        }
+      ]
+    },
+    "BCN-H60-B08-N8-20261118|walking": {
+      "front": [
+        {
+          "objectives": [
+            22.161333333333335,
+            4.1403837411880255
+          ],
+          "physical_multiplicity": 8,
+          "plan": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "physical_identity": "d2c0b28aa614ad99660a9c72e4a4b77217f863bd9e9ed2e6143408c98253a1bd",
+          "lengths": {
+            "annotated_m": 5861.7800189972995,
+            "valid_linear_m": 4484.049583793828,
+            "invalid_denominator_m": 0,
+            "intersection_m": 289.6466999784967,
+            "unassociated_m": 1088.0837352249753,
+            "strict_m": 2758.9359066257102,
+            "contextual_m": 4773.696283772325,
+            "residual_m": -2.2737367544323206e-13,
+            "route_reported_m": 5861.8
+          },
+          "nodal": {
+            "confirmed_distinct_units": 13,
+            "confirmed_visits": 18,
+            "pending_visits": 7,
+            "confirmed_event_counts": {
+              "all": 59,
+              "motorised": 57,
+              "cycling": 15,
+              "pedestrian": 4,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 6,
+              "motorised": 5,
+              "cycling": 1,
+              "pedestrian": 1,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 10,
+              "motorised": 9,
+              "cycling": 3,
+              "pedestrian": 1,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 2.269230769230769,
+              "motorised": 2.1923076923076925,
+              "cycling": 0.5769230769230769,
+              "pedestrian": 0.15384615384615385,
+              "unclassifiable": 0.0
+            }
+          }
+        },
+        {
+          "objectives": [
+            22.278000000000002,
+            3.687582212258866
+          ],
+          "physical_multiplicity": 12,
+          "plan": [
+            1,
+            2,
+            6,
+            7
+          ],
+          "physical_identity": "28c43ead9da823b1549bc3f6a6009e6d0586128ea58e0eebd9e282c904b04688",
+          "lengths": {
+            "annotated_m": 5910.63904299637,
+            "valid_linear_m": 4493.73409626935,
+            "invalid_denominator_m": 0,
+            "intersection_m": 329.6403292845013,
+            "unassociated_m": 1087.2646174425183,
+            "strict_m": 2827.258240235595,
+            "contextual_m": 4823.374425553851,
+            "residual_m": 9.094947017729282e-13,
+            "route_reported_m": 5910.700000000001
+          },
+          "nodal": {
+            "confirmed_distinct_units": 15,
+            "confirmed_visits": 20,
+            "pending_visits": 7,
+            "confirmed_event_counts": {
+              "all": 59,
+              "motorised": 57,
+              "cycling": 15,
+              "pedestrian": 4,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 6,
+              "motorised": 5,
+              "cycling": 1,
+              "pedestrian": 1,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 10,
+              "motorised": 9,
+              "cycling": 3,
+              "pedestrian": 1,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 1.9666666666666666,
+              "motorised": 1.9,
+              "cycling": 0.5,
+              "pedestrian": 0.13333333333333333,
+              "unclassifiable": 0.0
+            }
+          }
+        },
+        {
+          "objectives": [
+            23.983333333333334,
+            3.2494905544096695
+          ],
+          "physical_multiplicity": 2,
+          "plan": [
+            6,
+            13,
+            58,
+            68
+          ],
+          "physical_identity": "48d20261840f96da266331c6392cba437b22f5722a70af0238341d05b4f16fe6",
+          "lengths": {
+            "annotated_m": 6607.892991995955,
+            "valid_linear_m": 4893.103733024713,
+            "invalid_denominator_m": 0,
+            "intersection_m": 570.0002126842003,
+            "unassociated_m": 1144.7890462870416,
+            "strict_m": 3178.828592192883,
+            "contextual_m": 5463.103945708913,
+            "residual_m": 0.0,
+            "route_reported_m": 6607.8
+          },
+          "nodal": {
+            "confirmed_distinct_units": 22,
+            "confirmed_visits": 35,
+            "pending_visits": 9,
+            "confirmed_event_counts": {
+              "all": 50,
+              "motorised": 48,
+              "cycling": 14,
+              "pedestrian": 4,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 6,
+              "motorised": 5,
+              "cycling": 1,
+              "pedestrian": 1,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 10,
+              "motorised": 9,
+              "cycling": 3,
+              "pedestrian": 1,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 1.1363636363636365,
+              "motorised": 1.0909090909090908,
+              "cycling": 0.3181818181818182,
+              "pedestrian": 0.09090909090909091,
+              "unclassifiable": 0.0
+            }
+          }
+        }
+      ],
+      "available_evaluated_vectors": [
+        {
+          "objectives": [
+            22.161333333333335,
+            4.1403837411880255
+          ],
+          "dominated": false,
+          "physical_identity": "dbe0b1bc9e511a2e10b0a1194f3f3ee3879e799ffe7a4ff8c769307cd6993b8a"
+        },
+        {
+          "objectives": [
+            25.257666666666672,
+            3.6767034108547954
+          ],
+          "dominated": true,
+          "physical_identity": "76fccfcbf6a815b2bf8829f759787f42ea733d102f6e75fd647cca03c3deaf60"
+        },
+        {
+          "objectives": [
+            22.317333333333327,
+            3.6875822122588664
+          ],
+          "dominated": true,
+          "physical_identity": "a272d65adcc2d8c8ad042ae629bfb79277e754a1287f29a536022714ff638431"
+        },
+        {
+          "objectives": [
+            22.278000000000002,
+            3.687582212258866
+          ],
+          "dominated": false,
+          "physical_identity": "24a07600b9c700b5d55cee0ab30b84ae9bda9be79535c8a445fd85de7350e657"
+        },
+        {
+          "objectives": [
+            24.545333333333332,
+            3.24949055440967
+          ],
+          "dominated": true,
+          "physical_identity": "3ddb07a8879923825614a96208e9c880da89019875d9da8e0d29ff427260becb"
+        },
+        {
+          "objectives": [
+            22.757666666666672,
+            3.6875822122588664
+          ],
+          "dominated": true,
+          "physical_identity": "b262a4f945dd375db0482b3c1b19bf3aa45275c8b6eb97a9e0d92746de94c493"
+        },
+        {
+          "objectives": [
+            24.267666666666663,
+            3.24949055440967
+          ],
+          "dominated": true,
+          "physical_identity": "e5df269d6f0602f95100f8bbf597755b2c3fada861f3cc36f50e2faf7eef49fe"
+        },
+        {
+          "objectives": [
+            24.032000000000007,
+            4.114795068703992
+          ],
+          "dominated": true,
+          "physical_identity": "08ccf29cea08da735897e8ec5d59ca9ca915707a0e789df79f64913512ed6fd9"
+        },
+        {
+          "objectives": [
+            25.49033333333333,
+            3.6875822122588664
+          ],
+          "dominated": true,
+          "physical_identity": "dff11c1097d7e3426af6a52c35cdc1218090504ba205d302b0e6d6c8e2da21c1"
+        },
+        {
+          "objectives": [
+            23.983333333333334,
+            3.2494905544096695
+          ],
+          "dominated": false,
+          "physical_identity": "48d20261840f96da266331c6392cba437b22f5722a70af0238341d05b4f16fe6"
+        }
+      ]
+    },
+    "BCN-H60-B10-N8-20261118|cycling": {
+      "front": [
+        {
+          "objectives": [
+            19.120906,
+            2.1237203328267946
+          ],
+          "physical_multiplicity": 1,
+          "plan": [
+            1
+          ],
+          "physical_identity": "3edc47ded92ceb2e4f9059a1f5fac882f0e11ef5c86f1d883fa932173ea84137",
+          "lengths": {
+            "annotated_m": 5559.392113990542,
+            "valid_linear_m": 3729.5892023132756,
+            "invalid_denominator_m": 0,
+            "intersection_m": 538.853105166428,
+            "unassociated_m": 1290.9498065108385,
+            "strict_m": 3830.326503417848,
+            "contextual_m": 4268.442307479703,
+            "residual_m": 2.2737367544323206e-13,
+            "route_reported_m": 5559.3
+          },
+          "nodal": {
+            "confirmed_distinct_units": 39,
+            "confirmed_visits": 40,
+            "pending_visits": 14,
+            "confirmed_event_counts": {
+              "all": 107,
+              "motorised": 105,
+              "cycling": 21,
+              "pedestrian": 12,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 11,
+              "motorised": 11,
+              "cycling": 3,
+              "pedestrian": 0,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 8,
+              "motorised": 8,
+              "cycling": 1,
+              "pedestrian": 0,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 1.3717948717948718,
+              "motorised": 1.3461538461538463,
+              "cycling": 0.2692307692307692,
+              "pedestrian": 0.15384615384615385,
+              "unclassifiable": 0.0
+            }
+          }
+        }
+      ],
+      "available_evaluated_vectors": [
+        {
+          "objectives": [
+            23.412508,
+            3.636275490202978
+          ],
+          "dominated": true,
+          "physical_identity": "49b65e4ab2bbcc73cb97c71e93c4f76468fc956280ab9a266952cc076bb0fbf5"
+        },
+        {
+          "objectives": [
+            23.931153333333334,
+            3.6562081056924955
+          ],
+          "dominated": true,
+          "physical_identity": "1964ba6f0e017000b121d3f79df089e57f11a4d33187d18ea21aef3cd365a0e6"
+        },
+        {
+          "objectives": [
+            19.120906,
+            2.1237203328267946
+          ],
+          "dominated": false,
+          "physical_identity": "3edc47ded92ceb2e4f9059a1f5fac882f0e11ef5c86f1d883fa932173ea84137"
+        },
+        {
+          "objectives": [
+            20.229884,
+            2.48409137332544
+          ],
+          "dominated": true,
+          "physical_identity": "eff9f62753d6ea077ba3fc84d938000bf2d3631acef32979cdc8ed418be773d5"
+        },
+        {
+          "objectives": [
+            19.17308733333333,
+            2.48409137332544
+          ],
+          "dominated": true,
+          "physical_identity": "38f19da22c1b00f1abd1540dd8f6809c25e1d1c662531292b69d850c38890ce9"
+        },
+        {
+          "objectives": [
+            21.249274666666665,
+            3.4972918623951452
+          ],
+          "dominated": true,
+          "physical_identity": "c9f0ec94572ff77a8096f8b6f65bc273d9fd65020c6909dddec91d7489adac9a"
+        },
+        {
+          "objectives": [
+            23.444439333333335,
+            4.5173685958464445
+          ],
+          "dominated": true,
+          "physical_identity": "d9e2fbee9923e4c61325f3fcd9e4af6a7172becf266b26a3e0d78a1b2696b3ce"
+        },
+        {
+          "objectives": [
+            21.583325333333335,
+            8.258877790870578
+          ],
+          "dominated": true,
+          "physical_identity": "71367bff9d3006e0ece184e96f614d4e2049155c61ddd008c8a621c0ad7a825d"
+        },
+        {
+          "objectives": [
+            24.04871066666667,
+            3.6761709905054776
+          ],
+          "dominated": true,
+          "physical_identity": "166c4783b442a6a7044bbfc9d8c6da34d4246a046253669f2d30a5e36e604d68"
+        },
+        {
+          "objectives": [
+            24.122635333333335,
+            4.835909845414873
+          ],
+          "dominated": true,
+          "physical_identity": "18a103bba63f5d0ac7d9d0cbd0daf717570f22821525116084d6ef323a67a203"
+        },
+        {
+          "objectives": [
+            24.289809333333334,
+            3.696269344129999
+          ],
+          "dominated": true,
+          "physical_identity": "a25edb2a402e271b2411ca707f6b57c09ac474350e425a083ce5b44264987f0f"
+        },
+        {
+          "objectives": [
+            19.19459066666667,
+            2.6235611877901697
+          ],
+          "dominated": true,
+          "physical_identity": "36b899443fe1e0c2e1ad25aaea74e0048966d449c60f9897968ea5cac8856de8"
+        }
+      ]
+    },
+    "BCN-H60-B10-N8-20261118|driving": {
+      "front": [
+        {
+          "objectives": [
+            14.897475,
+            23.417831087950468
+          ],
+          "physical_multiplicity": 1,
+          "plan": [
+            0
+          ],
+          "physical_identity": "4933d54ed67a88cb6c92170d4d1061197f6e8860db3c1536586bdda80616412a",
+          "lengths": {
+            "annotated_m": 8505.838639981617,
+            "valid_linear_m": 6667.464982689523,
+            "invalid_denominator_m": 0,
+            "intersection_m": 1431.3292809211118,
+            "unassociated_m": 407.0443763709825,
+            "strict_m": 8072.092236011301,
+            "contextual_m": 8098.7942636106345,
+            "residual_m": 0.0,
+            "route_reported_m": 8505.9
+          },
+          "nodal": {
+            "confirmed_distinct_units": 70,
+            "confirmed_visits": 84,
+            "pending_visits": 2,
+            "confirmed_event_counts": {
+              "all": 179,
+              "motorised": 175,
+              "cycling": 31,
+              "pedestrian": 20,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 0,
+              "motorised": 0,
+              "cycling": 0,
+              "pedestrian": 0,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 29,
+              "motorised": 28,
+              "cycling": 5,
+              "pedestrian": 4,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 1.2785714285714285,
+              "motorised": 1.25,
+              "cycling": 0.22142857142857142,
+              "pedestrian": 0.14285714285714285,
+              "unclassifiable": 0.0
+            }
+          }
+        },
+        {
+          "objectives": [
+            15.638033333333333,
+            22.418071337796725
+          ],
+          "physical_multiplicity": 1,
+          "plan": [
+            8
+          ],
+          "physical_identity": "5d43cc4fd19cbc40febb4f7a17fd129342ce6062a541a391cece40aa68e2037b",
+          "lengths": {
+            "annotated_m": 9638.740893977169,
+            "valid_linear_m": 7523.793188518049,
+            "invalid_denominator_m": 0,
+            "intersection_m": 1599.3715612165684,
+            "unassociated_m": 515.5761442425517,
+            "strict_m": 9075.677860002072,
+            "contextual_m": 9123.164749734617,
+            "residual_m": -2.2737367544323206e-13,
+            "route_reported_m": 9638.8
+          },
+          "nodal": {
+            "confirmed_distinct_units": 77,
+            "confirmed_visits": 98,
+            "pending_visits": 5,
+            "confirmed_event_counts": {
+              "all": 189,
+              "motorised": 185,
+              "cycling": 33,
+              "pedestrian": 21,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 0,
+              "motorised": 0,
+              "cycling": 0,
+              "pedestrian": 0,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 42,
+              "motorised": 41,
+              "cycling": 5,
+              "pedestrian": 5,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 1.2272727272727273,
+              "motorised": 1.2012987012987013,
+              "cycling": 0.21428571428571427,
+              "pedestrian": 0.13636363636363635,
+              "unclassifiable": 0.0
+            }
+          }
+        }
+      ],
+      "available_evaluated_vectors": [
+        {
+          "objectives": [
+            16.620716666666667,
+            34.417178344191356
+          ],
+          "dominated": true,
+          "physical_identity": "c445b4a0b187a0c8664a40bc70ce0caa563586df6e4a43fa0ca1233d0ca930b8"
+        },
+        {
+          "objectives": [
+            17.140208333333334,
+            30.916916750422107
+          ],
+          "dominated": true,
+          "physical_identity": "3e4ae4b14a05be0bffc3a75a7500562f8cfe7f0e087d6463cc678cf1a2d216f6"
+        },
+        {
+          "objectives": [
+            15.638033333333333,
+            22.418071337796725
+          ],
+          "dominated": false,
+          "physical_identity": "5d43cc4fd19cbc40febb4f7a17fd129342ce6062a541a391cece40aa68e2037b"
+        },
+        {
+          "objectives": [
+            14.897475,
+            23.417831087950468
+          ],
+          "dominated": false,
+          "physical_identity": "4933d54ed67a88cb6c92170d4d1061197f6e8860db3c1536586bdda80616412a"
+        },
+        {
+          "objectives": [
+            15.611883333333333,
+            24.416970374579307
+          ],
+          "dominated": true,
+          "physical_identity": "0daf11f1c1547547420133b65a880e92b7f0066b369c3620036f11781f260a61"
+        }
+      ]
+    },
+    "BCN-H60-B10-N8-20261118|walking": {
+      "front": [
+        {
+          "objectives": [
+            37.61966666666667,
+            5.663489045448387
+          ],
+          "physical_multiplicity": 4,
+          "plan": [
+            0,
+            1,
+            5,
+            8
+          ],
+          "physical_identity": "ddc3515e3a160100290199f0ce481eeb6b53983a62be338a870580e5321c59aa",
+          "lengths": {
+            "annotated_m": 12227.949272984815,
+            "valid_linear_m": 7639.6708354304055,
+            "invalid_denominator_m": 0.7828384334162717,
+            "intersection_m": 963.5882930890889,
+            "unassociated_m": 3623.9073060319056,
+            "strict_m": 5768.978603326739,
+            "contextual_m": 8604.041966952911,
+            "residual_m": -9.094947017729282e-13,
+            "route_reported_m": 12227.8
+          },
+          "nodal": {
+            "confirmed_distinct_units": 24,
+            "confirmed_visits": 66,
+            "pending_visits": 38,
+            "confirmed_event_counts": {
+              "all": 60,
+              "motorised": 59,
+              "cycling": 11,
+              "pedestrian": 6,
+              "unclassifiable": 0
+            },
+            "confirmed_events_at_pending_visit_units": {
+              "all": 2,
+              "motorised": 1,
+              "cycling": 1,
+              "pedestrian": 2,
+              "unclassifiable": 0
+            },
+            "candidate_only_event_counts": {
+              "all": 15,
+              "motorised": 15,
+              "cycling": 0,
+              "pedestrian": 1,
+              "unclassifiable": 0
+            },
+            "confirmed_events_per_distinct_intersection_year": {
+              "all": 1.25,
+              "motorised": 1.2291666666666667,
+              "cycling": 0.22916666666666666,
+              "pedestrian": 0.125,
+              "unclassifiable": 0.0
+            }
+          }
+        }
+      ],
+      "available_evaluated_vectors": [
+        {
+          "objectives": [
+            37.61966666666667,
+            5.663489045448387
+          ],
+          "dominated": false,
+          "physical_identity": "431fe786efb4ea312668d0560157e6b1ac8e2cb433e50671557ef879d6ae7dcd"
+        }
+      ]
+    }
+  },
+  "png_dpi": 600,
+  "svg_width_mm": 180,
+  "scientific_evaluations": 0
+}

@@ -1,0 +1,11 @@
+{
+  "cases": [
+    "N8/B04/walking/2024-2025-observed-walking",
+    "N8/B08/walking/2024-2025-observed-walking",
+    "N8/B10/walking/2024-2025-observed-walking"
+  ],
+  "selection": "All three N8 areas, capacity-limited walking, primary observed period; fixed before computation",
+  "label_cap_per_subset": 100000,
+  "seconds_per_case": 60,
+  "scope": "Finite acquired physical-path set and recorded continuation constraints only; no unrestricted-road or complete-safety certificate"
+}

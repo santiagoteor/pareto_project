@@ -1,0 +1,36 @@
+{
+  "neighborhood": "B10",
+  "mode": "driving",
+  "order": [
+    1,
+    5,
+    8,
+    6,
+    2,
+    7,
+    4,
+    3
+  ],
+  "capacity": 300.0,
+  "deliveries": 8,
+  "total_demand": 60,
+  "path_combinations": 4,
+  "feasible_combinations": 4,
+  "rejected": 0,
+  "exact_fixed_order_vectors": 2,
+  "reference_vectors_equal_or_dominated_by_common_front": 2,
+  "front": [
+    [
+      14.885933333333337,
+      23.057498485583952
+    ],
+    [
+      14.911158333333333,
+      22.057143677436272
+    ]
+  ],
+  "seconds": 0.22954680000020744,
+  "maximum_cost_replay_error": 0,
+  "scope": "Exact physical-path choice for these fixed one-tour orders ONLY; not joint customer-order or global road-network exactness",
+  "catalogue_sha256": "5e04407dd76118df15bbe1b2c1d9050951acc1fa764f853f4c9324be98e510cd"
+}

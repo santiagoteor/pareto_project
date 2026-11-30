@@ -1,0 +1,7 @@
+{
+  "2024-2025-observed-cycling": true,
+  "2024-2025-poisson-cycling": true,
+  "2024-2025-negative_binomial-cycling": true,
+  "2024-2025-gamma_poisson-cycling": true,
+  "2024-2025-kde-cycling": true
+}

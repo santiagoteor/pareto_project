@@ -1,0 +1,76 @@
+{
+  "checks": [
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\CHECKPOINT.json",
+      "json_valid": true,
+      "sha256": "68e4a65442ac5ab2de500920b79274dbf0ef7d37fa4b6b0ff3c84a41f9ca6ea1"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\summary.json",
+      "json_valid": true,
+      "sha256": "6b478553912fddb79c802315b1164b715923a975c706dcc7a9985b811ace1206"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\config.json",
+      "json_valid": true,
+      "sha256": "1cbac3647253ff34361b8c4208fbed648d2e5f54a1ca6090d7bc1d87d4817593"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\sources.json",
+      "json_valid": true,
+      "sha256": "069e4c149ee61353806e3a366bd8f0e561e1e0dd00fe877f2533876e17a33a1a"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\input_identity.json",
+      "json_valid": true,
+      "sha256": "30626ef9c1d70869841a2d3971d6e9fb6218715f1760c9000e7d7a4dbde1d651"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T190431Z\\CHECKPOINT.json",
+      "json_valid": true,
+      "sha256": "d86435ae365562c468cd401508242aae29174747e3c8b688a591190190448eba"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T190431Z\\config.json",
+      "json_valid": true,
+      "sha256": "68b0c6f51f4333fa73bc5b511dfec722423a98be471371d30407364e1854a2bd"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T190431Z\\sources.json",
+      "json_valid": true,
+      "sha256": "5782ee41ca4e0108aea08302f3553ec2b5077cd8b1c626db6e464434b029dee3"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T190431Z\\input_identity.json",
+      "json_valid": true,
+      "sha256": "3e06e46b7af4283340c04487e1d3ddec1e093f8d7eda8f36f0425aa69e7ee14a"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\continuity-20261130\\N20\\CHECKPOINT.json",
+      "json_valid": true,
+      "sha256": "3c66561b90db540e1e769017caebb45a7b09e5b025243d535c6f0ce27df9ffa1"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\continuity-20261130\\N20\\summary.json",
+      "json_valid": true,
+      "sha256": "475fff9ebcc7c3ab5a1f89296610aba38e68fc7825b9def99f2ee3b970bbcd0b"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\continuity-20261130\\N20\\config.json",
+      "json_valid": true,
+      "sha256": "b7cf8f193f97044f97ce1bec4d2b3652a9d0d3e2c97960e1a680005acd7fb654"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\continuity-20261130\\N20\\sources.json",
+      "json_valid": true,
+      "sha256": "6a8fb022ff8b617118ff5d30d5cc5521c44a241a6fa54816748f8df84c22f6f3"
+    },
+    {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\continuity-20261130\\N20\\input_identity.json",
+      "json_valid": true,
+      "sha256": "3e06e46b7af4283340c04487e1d3ddec1e093f8d7eda8f36f0425aa69e7ee14a"
+    }
+  ],
+  "no_python_workers_at_recovery": true,
+  "scientific_changes": false
+}

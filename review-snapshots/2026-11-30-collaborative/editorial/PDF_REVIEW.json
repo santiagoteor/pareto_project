@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-30",
+  "pdf_sha256": "e59acf54426307ff92582f251dd1d33e4e1b59b5cbc4636d5f426c4e4dcf1b44",
+  "pages": 24,
+  "compiler": "Tectonic0.17.0/XeTeX+bundled BibTeX",
+  "native_pdflatex_verified": false,
+  "inspection": "All24-page rendered contact sheet; detailed results/support table and reference page inspection; no clipping or replacement glyphs.",
+  "checks": {
+    "pages": 24,
+    "pdf_sha256": "e59acf54426307ff92582f251dd1d33e4e1b59b5cbc4636d5f426c4e4dcf1b44",
+    "out_of_page": [],
+    "replacement_character": false,
+    "bibliography_entries": 45,
+    "keywords_current": true,
+    "page_details": [
+      {
+        "page": 1,
+        "characters": 3384
+      },
+      {
+        "page": 2,
+        "characters": 3937
+      },
+      {
+        "page": 3,
+        "characters": 3954
+      },
+      {
+        "page": 4,
+        "characters": 2303
+      },
+      {
+        "page": 5,
+        "characters": 2695
+      },
+      {
+        "page": 6,
+        "characters": 3765
+      },
+      {
+        "page": 7,
+        "characters": 3831
+      },
+      {
+        "page": 8,
+        "characters": 4142
+      },
+      {
+        "page": 9,
+        "characters": 2476
+      },
+      {
+        "page": 10,
+        "characters": 2429
+      },
+      {
+        "page": 11,
+        "characters": 1076
+      },
+      {
+        "page": 12,
+        "characters": 3777
+      },
+      {
+        "page": 13,
+        "characters": 3567
+      },
+      {
+        "page": 14,
+        "characters": 309
+      },
+      {
+        "page": 15,
+        "characters": 2670
+      },
+      {
+        "page": 16,
+        "characters": 2250
+      },
+      {
+        "page": 17,
+        "characters": 4195
+      },
+      {
+        "page": 18,
+        "characters": 3021
+      },
+      {
+        "page": 19,
+        "characters": 3908
+      },
+      {
+        "page": 20,
+        "characters": 4065
+      },
+      {
+        "page": 21,
+        "characters": 4022
+      },
+      {
+        "page": 22,
+        "characters": 4453
+      },
+      {
+        "page": 23,
+        "characters": 5919
+      },
+      {
+        "page": 24,
+        "characters": 4140
+      }
+    ]
+  },
+  "publication_ready": false,
+  "pending": [
+    "N50 completion and source-aware final synthesis",
+    "Researcher affiliations, declarations and release rights",
+    "Native Overleaf/pdfLaTeX validation and submission approval"
+  ]
+}

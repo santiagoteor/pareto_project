@@ -1,0 +1,15 @@
+{
+  "corrected_cases": 10,
+  "all_nonempty": true,
+  "positive_premiums": 10,
+  "estimable_draws": 2000,
+  "minH_family_all_draws": 4,
+  "min_survival": 0.51,
+  "lower_coverage_all_pairs": 9,
+  "lower_coverage_any_pair": 9,
+  "more_unknown_all_pairs": 7,
+  "more_unknown_any_pair": 7,
+  "originals_preserved": true,
+  "source_manifest_sha256": "6a8fb022ff8b617118ff5d30d5cc5521c44a241a6fa54816748f8df84c22f6f3",
+  "config_sha256": "b7cf8f193f97044f97ce1bec4d2b3652a9d0d3e2c97960e1a680005acd7fb654"
+}

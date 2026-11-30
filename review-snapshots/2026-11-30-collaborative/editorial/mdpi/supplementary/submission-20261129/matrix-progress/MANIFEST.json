@@ -1,0 +1,613 @@
+{
+  "captured_utc": "2026-11-29T14:30:58.858326+00:00",
+  "all_executions_accounted_for": false,
+  "all_cases_have_feasible_portfolios": false,
+  "expected_cases": 252,
+  "sealed_search_and_robustness_cases": 190,
+  "missing_cases": [
+    [
+      50,
+      "B04",
+      "cycling",
+      "2023-2025-gamma_poisson-cycling"
+    ],
+    [
+      50,
+      "B04",
+      "cycling",
+      "2023-2025-kde-cycling"
+    ],
+    [
+      50,
+      "B04",
+      "cycling",
+      "2023-2025-negative_binomial-cycling"
+    ],
+    [
+      50,
+      "B04",
+      "cycling",
+      "2023-2025-observed-cycling"
+    ],
+    [
+      50,
+      "B04",
+      "cycling",
+      "2023-2025-poisson-cycling"
+    ],
+    [
+      50,
+      "B04",
+      "cycling",
+      "2024-2025-gamma_poisson-cycling"
+    ],
+    [
+      50,
+      "B04",
+      "cycling",
+      "2024-2025-kde-cycling"
+    ],
+    [
+      50,
+      "B04",
+      "cycling",
+      "2024-2025-negative_binomial-cycling"
+    ],
+    [
+      50,
+      "B04",
+      "cycling",
+      "2024-2025-observed-cycling"
+    ],
+    [
+      50,
+      "B04",
+      "cycling",
+      "2024-2025-poisson-cycling"
+    ],
+    [
+      50,
+      "B04",
+      "driving",
+      "2023-2025-gamma_poisson-driving"
+    ],
+    [
+      50,
+      "B04",
+      "driving",
+      "2023-2025-kde-driving"
+    ],
+    [
+      50,
+      "B04",
+      "driving",
+      "2023-2025-negative_binomial-driving"
+    ],
+    [
+      50,
+      "B04",
+      "driving",
+      "2023-2025-observed-driving"
+    ],
+    [
+      50,
+      "B04",
+      "driving",
+      "2023-2025-poisson-driving"
+    ],
+    [
+      50,
+      "B04",
+      "driving",
+      "2024-2025-gamma_poisson-driving"
+    ],
+    [
+      50,
+      "B04",
+      "driving",
+      "2024-2025-kde-driving"
+    ],
+    [
+      50,
+      "B04",
+      "driving",
+      "2024-2025-negative_binomial-driving"
+    ],
+    [
+      50,
+      "B04",
+      "driving",
+      "2024-2025-observed-driving"
+    ],
+    [
+      50,
+      "B04",
+      "driving",
+      "2024-2025-poisson-driving"
+    ],
+    [
+      50,
+      "B04",
+      "walking",
+      "2023-2025-gamma_poisson-walking"
+    ],
+    [
+      50,
+      "B04",
+      "walking",
+      "2023-2025-kde-walking"
+    ],
+    [
+      50,
+      "B04",
+      "walking",
+      "2023-2025-negative_binomial-walking"
+    ],
+    [
+      50,
+      "B04",
+      "walking",
+      "2023-2025-observed-walking"
+    ],
+    [
+      50,
+      "B04",
+      "walking",
+      "2023-2025-poisson-walking"
+    ],
+    [
+      50,
+      "B04",
+      "walking",
+      "2024-2025-kde-walking"
+    ],
+    [
+      50,
+      "B04",
+      "walking",
+      "2024-2025-observed-walking"
+    ],
+    [
+      50,
+      "B04",
+      "walking",
+      "2024-2025-poisson-walking"
+    ],
+    [
+      50,
+      "B08",
+      "cycling",
+      "2023-2025-gamma_poisson-cycling"
+    ],
+    [
+      50,
+      "B08",
+      "cycling",
+      "2023-2025-kde-cycling"
+    ],
+    [
+      50,
+      "B08",
+      "cycling",
+      "2023-2025-negative_binomial-cycling"
+    ],
+    [
+      50,
+      "B08",
+      "cycling",
+      "2023-2025-observed-cycling"
+    ],
+    [
+      50,
+      "B08",
+      "cycling",
+      "2023-2025-poisson-cycling"
+    ],
+    [
+      50,
+      "B08",
+      "cycling",
+      "2024-2025-gamma_poisson-cycling"
+    ],
+    [
+      50,
+      "B08",
+      "cycling",
+      "2024-2025-kde-cycling"
+    ],
+    [
+      50,
+      "B08",
+      "cycling",
+      "2024-2025-negative_binomial-cycling"
+    ],
+    [
+      50,
+      "B08",
+      "cycling",
+      "2024-2025-observed-cycling"
+    ],
+    [
+      50,
+      "B08",
+      "cycling",
+      "2024-2025-poisson-cycling"
+    ],
+    [
+      50,
+      "B08",
+      "driving",
+      "2023-2025-gamma_poisson-driving"
+    ],
+    [
+      50,
+      "B08",
+      "driving",
+      "2023-2025-kde-driving"
+    ],
+    [
+      50,
+      "B08",
+      "driving",
+      "2023-2025-negative_binomial-driving"
+    ],
+    [
+      50,
+      "B08",
+      "driving",
+      "2023-2025-observed-driving"
+    ],
+    [
+      50,
+      "B08",
+      "driving",
+      "2023-2025-poisson-driving"
+    ],
+    [
+      50,
+      "B08",
+      "driving",
+      "2024-2025-gamma_poisson-driving"
+    ],
+    [
+      50,
+      "B08",
+      "driving",
+      "2024-2025-kde-driving"
+    ],
+    [
+      50,
+      "B08",
+      "driving",
+      "2024-2025-negative_binomial-driving"
+    ],
+    [
+      50,
+      "B08",
+      "driving",
+      "2024-2025-observed-driving"
+    ],
+    [
+      50,
+      "B08",
+      "driving",
+      "2024-2025-poisson-driving"
+    ],
+    [
+      50,
+      "B08",
+      "walking",
+      "2023-2025-gamma_poisson-walking"
+    ],
+    [
+      50,
+      "B08",
+      "walking",
+      "2023-2025-kde-walking"
+    ],
+    [
+      50,
+      "B08",
+      "walking",
+      "2023-2025-negative_binomial-walking"
+    ],
+    [
+      50,
+      "B08",
+      "walking",
+      "2023-2025-observed-walking"
+    ],
+    [
+      50,
+      "B08",
+      "walking",
+      "2023-2025-poisson-walking"
+    ],
+    [
+      50,
+      "B08",
+      "walking",
+      "2024-2025-kde-walking"
+    ],
+    [
+      50,
+      "B08",
+      "walking",
+      "2024-2025-observed-walking"
+    ],
+    [
+      50,
+      "B08",
+      "walking",
+      "2024-2025-poisson-walking"
+    ],
+    [
+      50,
+      "B10",
+      "walking",
+      "2023-2025-gamma_poisson-walking"
+    ],
+    [
+      50,
+      "B10",
+      "walking",
+      "2023-2025-kde-walking"
+    ],
+    [
+      50,
+      "B10",
+      "walking",
+      "2023-2025-negative_binomial-walking"
+    ],
+    [
+      50,
+      "B10",
+      "walking",
+      "2023-2025-observed-walking"
+    ],
+    [
+      50,
+      "B10",
+      "walking",
+      "2023-2025-poisson-walking"
+    ],
+    [
+      50,
+      "B10",
+      "walking",
+      "2024-2025-kde-walking"
+    ]
+  ],
+  "empty_cases": [
+    {
+      "size": 20,
+      "neighborhood": "B08",
+      "mode": "driving",
+      "field": "2023-2025-gamma_poisson-driving",
+      "period": "2023-2025",
+      "model": "gamma_poisson",
+      "vectors": 0,
+      "physical_front": 0,
+      "retained": 1950,
+      "evaluated_calls": 3060,
+      "optimization_seconds": 5.195840100001078,
+      "native_seconds": 4.602999100003217,
+      "jobs": 25,
+      "jobs_improving_at_cap": 0,
+      "source_case": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2023-2025-gamma_poisson-driving",
+      "valid_portfolio": false,
+      "status": "Completed execution, no feasible retained solution; no objective/coverage inference",
+      "bootstrap_estimable": null,
+      "bootstrap_source": "Empty portfolio has no meaningful solution-selection robustness"
+    },
+    {
+      "size": 20,
+      "neighborhood": "B08",
+      "mode": "driving",
+      "field": "2023-2025-kde-driving",
+      "period": "2023-2025",
+      "model": "kde",
+      "vectors": 0,
+      "physical_front": 0,
+      "retained": 1630,
+      "evaluated_calls": 2737,
+      "optimization_seconds": 4.550083300004189,
+      "native_seconds": 3.9679268000036245,
+      "jobs": 25,
+      "jobs_improving_at_cap": 0,
+      "source_case": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2023-2025-kde-driving",
+      "valid_portfolio": false,
+      "status": "Completed execution, no feasible retained solution; no objective/coverage inference",
+      "bootstrap_estimable": null,
+      "bootstrap_source": "Empty portfolio has no meaningful solution-selection robustness"
+    },
+    {
+      "size": 20,
+      "neighborhood": "B08",
+      "mode": "driving",
+      "field": "2023-2025-negative_binomial-driving",
+      "period": "2023-2025",
+      "model": "negative_binomial",
+      "vectors": 0,
+      "physical_front": 0,
+      "retained": 1612,
+      "evaluated_calls": 2736,
+      "optimization_seconds": 5.041131799996947,
+      "native_seconds": 4.4124055999855045,
+      "jobs": 25,
+      "jobs_improving_at_cap": 0,
+      "source_case": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2023-2025-negative_binomial-driving",
+      "valid_portfolio": false,
+      "status": "Completed execution, no feasible retained solution; no objective/coverage inference",
+      "bootstrap_estimable": null,
+      "bootstrap_source": "Empty portfolio has no meaningful solution-selection robustness"
+    },
+    {
+      "size": 20,
+      "neighborhood": "B08",
+      "mode": "driving",
+      "field": "2023-2025-observed-driving",
+      "period": "2023-2025",
+      "model": "observed",
+      "vectors": 0,
+      "physical_front": 0,
+      "retained": 2044,
+      "evaluated_calls": 3158,
+      "optimization_seconds": 5.071276800001215,
+      "native_seconds": 4.491114899996319,
+      "jobs": 25,
+      "jobs_improving_at_cap": 0,
+      "source_case": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2023-2025-observed-driving",
+      "valid_portfolio": false,
+      "status": "Completed execution, no feasible retained solution; no objective/coverage inference",
+      "bootstrap_estimable": null,
+      "bootstrap_source": "Empty portfolio has no meaningful solution-selection robustness"
+    },
+    {
+      "size": 20,
+      "neighborhood": "B08",
+      "mode": "driving",
+      "field": "2023-2025-poisson-driving",
+      "period": "2023-2025",
+      "model": "poisson",
+      "vectors": 0,
+      "physical_front": 0,
+      "retained": 1656,
+      "evaluated_calls": 2758,
+      "optimization_seconds": 5.065545600002224,
+      "native_seconds": 4.400171600005706,
+      "jobs": 25,
+      "jobs_improving_at_cap": 0,
+      "source_case": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2023-2025-poisson-driving",
+      "valid_portfolio": false,
+      "status": "Completed execution, no feasible retained solution; no objective/coverage inference",
+      "bootstrap_estimable": null,
+      "bootstrap_source": "Empty portfolio has no meaningful solution-selection robustness"
+    },
+    {
+      "size": 20,
+      "neighborhood": "B08",
+      "mode": "driving",
+      "field": "2024-2025-gamma_poisson-driving",
+      "period": "2024-2025",
+      "model": "gamma_poisson",
+      "vectors": 0,
+      "physical_front": 0,
+      "retained": 1882,
+      "evaluated_calls": 3000,
+      "optimization_seconds": 4.858231400001387,
+      "native_seconds": 4.2659454999666195,
+      "jobs": 25,
+      "jobs_improving_at_cap": 0,
+      "source_case": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2024-2025-gamma_poisson-driving",
+      "valid_portfolio": false,
+      "status": "Completed execution, no feasible retained solution; no objective/coverage inference",
+      "bootstrap_estimable": null,
+      "bootstrap_source": "Empty portfolio has no meaningful solution-selection robustness"
+    },
+    {
+      "size": 20,
+      "neighborhood": "B08",
+      "mode": "driving",
+      "field": "2024-2025-kde-driving",
+      "period": "2024-2025",
+      "model": "kde",
+      "vectors": 0,
+      "physical_front": 0,
+      "retained": 1858,
+      "evaluated_calls": 2962,
+      "optimization_seconds": 5.986829399997077,
+      "native_seconds": 5.261030699984985,
+      "jobs": 25,
+      "jobs_improving_at_cap": 0,
+      "source_case": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2024-2025-kde-driving",
+      "valid_portfolio": false,
+      "status": "Completed execution, no feasible retained solution; no objective/coverage inference",
+      "bootstrap_estimable": null,
+      "bootstrap_source": "Empty portfolio has no meaningful solution-selection robustness"
+    },
+    {
+      "size": 20,
+      "neighborhood": "B08",
+      "mode": "driving",
+      "field": "2024-2025-negative_binomial-driving",
+      "period": "2024-2025",
+      "model": "negative_binomial",
+      "vectors": 0,
+      "physical_front": 0,
+      "retained": 1593,
+      "evaluated_calls": 2701,
+      "optimization_seconds": 4.682608700000856,
+      "native_seconds": 4.07906459998776,
+      "jobs": 25,
+      "jobs_improving_at_cap": 0,
+      "source_case": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2024-2025-negative_binomial-driving",
+      "valid_portfolio": false,
+      "status": "Completed execution, no feasible retained solution; no objective/coverage inference",
+      "bootstrap_estimable": null,
+      "bootstrap_source": "Empty portfolio has no meaningful solution-selection robustness"
+    },
+    {
+      "size": 20,
+      "neighborhood": "B08",
+      "mode": "driving",
+      "field": "2024-2025-observed-driving",
+      "period": "2024-2025",
+      "model": "observed",
+      "vectors": 0,
+      "physical_front": 0,
+      "retained": 2143,
+      "evaluated_calls": 3250,
+      "optimization_seconds": 6.00339669999812,
+      "native_seconds": 5.349312199999986,
+      "jobs": 25,
+      "jobs_improving_at_cap": 0,
+      "source_case": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2024-2025-observed-driving",
+      "valid_portfolio": false,
+      "status": "Completed execution, no feasible retained solution; no objective/coverage inference",
+      "bootstrap_estimable": null,
+      "bootstrap_source": "Empty portfolio has no meaningful solution-selection robustness"
+    },
+    {
+      "size": 20,
+      "neighborhood": "B08",
+      "mode": "driving",
+      "field": "2024-2025-poisson-driving",
+      "period": "2024-2025",
+      "model": "poisson",
+      "vectors": 0,
+      "physical_front": 0,
+      "retained": 1561,
+      "evaluated_calls": 2665,
+      "optimization_seconds": 5.644349599999259,
+      "native_seconds": 4.956121500021254,
+      "jobs": 25,
+      "jobs_improving_at_cap": 0,
+      "source_case": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2024-2025-poisson-driving",
+      "valid_portfolio": false,
+      "status": "Completed execution, no feasible retained solution; no objective/coverage inference",
+      "bootstrap_estimable": null,
+      "bootstrap_source": "Empty portfolio has no meaningful solution-selection robustness"
+    }
+  ],
+  "roots": [
+    {
+      "root": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z",
+      "status": "running",
+      "summary_sha256": "4c440f4f3e7fc64b31969a5e42827f939e8e0f00ca54a5e9980d6f7804e2ad94",
+      "sources_sha256": "069e4c149ee61353806e3a366bd8f0e561e1e0dd00fe877f2533876e17a33a1a",
+      "configuration_sha256": "1cbac3647253ff34361b8c4208fbed648d2e5f54a1ca6090d7bc1d87d4817593"
+    },
+    {
+      "root": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T190431Z",
+      "status": "failed; completed stages preserved",
+      "summary_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "sources_sha256": "5782ee41ca4e0108aea08302f3553ec2b5077cd8b1c626db6e464434b029dee3",
+      "configuration_sha256": "68b0c6f51f4333fa73bc5b511dfec722423a98be471371d30407364e1854a2bd"
+    }
+  ],
+  "script_sha256": "38952772eec5edfad3c9e498f2435969f9686209fff27661fba611ec88a333eb",
+  "original_configuration_unchanged": true,
+  "reported_fronts_are_heuristic": true,
+  "require_complete_requested": false
+}

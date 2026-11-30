@@ -1,0 +1,11 @@
+{
+  "cases": [
+    "N8/B04/cycling/2024-2025-observed-cycling",
+    "N8/B08/cycling/2024-2025-observed-cycling",
+    "N8/B10/cycling/2024-2025-observed-cycling"
+  ],
+  "draws": 200,
+  "selection": "All three N8 cycling areas, primary observed field; same previously retained common portfolios",
+  "no_refitting": true,
+  "no_reoptimization": true
+}

@@ -1,0 +1,15 @@
+{
+  "cases": [
+    [
+      "B10",
+      "driving"
+    ],
+    [
+      "B08",
+      "cycling"
+    ]
+  ],
+  "selection": "N8 observed2024-2025 minimum-cost common-portfolio fixed customer orders; declared before enumeration",
+  "scope": "Exact physical-path choice for these fixed one-tour orders ONLY; not joint customer-order or global road-network exactness",
+  "cap": 1000000
+}

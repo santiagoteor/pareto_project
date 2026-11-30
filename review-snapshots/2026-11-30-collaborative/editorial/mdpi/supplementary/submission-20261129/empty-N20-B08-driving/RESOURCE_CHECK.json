@@ -1,0 +1,13 @@
+{
+  "checked_distinct_failed_solutions": 15346,
+  "capacity_violations": 0,
+  "duration_violations": 0,
+  "delivery_integrity_violations": 0,
+  "max_tour_load": 150,
+  "max_tour_duration_min": 166.835,
+  "capacity": 300,
+  "duration_limit_min": 480,
+  "preparation_min": 15,
+  "service_min": 5,
+  "source": "Frozen original driving parameters; no new route or optimization"
+}

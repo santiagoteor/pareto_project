@@ -1,0 +1,21 @@
+accepted_continuations,customer,eligible_in_out_pairs,examples,incoming_paths,missing_certificates,node_sequence_disagreements,outgoing_paths,witness_at_least10m
+589,1,589,[],23,0,0,27,0
+815,2,815,[],32,0,0,27,0
+641,3,641,[],25,0,0,27,0
+548,4,548,[],24,0,0,24,0
+912,5,912,[],29,0,0,33,0
+934,6,934,[],34,0,0,29,0
+572,7,572,[],26,0,0,23,0
+0,8,913,"[{""incoming"": ""1613404d412a0ecf80140d0312055beed591f83d82e0a378b93a68a1a60771f3"", ""outgoing"": ""631df67b8ab2b74f28602009bbded1525635e85bf6d3ae8c45dddcd5f183a130"", ""valid"": false, ""expected_nodes"": [[8938026198, 11329097429], [11329097429, 8938026198]], ""witness_nodes"": [[11329097429, 8938026197], [11329097429, 8938026198]], ""witness_distance_m"": 2.4, ""witness_body_sha256"": ""d513f969a7424cb0d6b3591234c89a2c81c88326b8c5b6176ffcaee5de5c1295"", ""scope"": ""OSRM profile-continuation witness, not legal/cargo-bike certification""}, {""incoming"": ""1613404d412a0ecf80140d0312055beed591f83d82e0a378b93a68a1a60771f3"", ""outgoing"": ""0eca4a82334ebc1dae3e74e6240cb3620d3e14bceccf9188dae35cd440108566"", ""valid"": false, ""expected_nodes"": [[8938026198, 11329097429], [11329097429, 8938026198]], ""witness_nodes"": [[11329097429, 8938026197], [11329097429, 8938026198]], ""witness_distance_m"": 2.4, ""witness_body_sha256"": ""d513f969a7424cb0d6b3591234c89a2c81c88326b8c5b6176ffcaee5de5c1295"", ""scope"": ""OSRM profile-continuation witness, not legal/cargo-bike certification""}, {""incoming"": ""1613404d412a0ecf80140d0312055beed591f83d82e0a378b93a68a1a60771f3"", ""outgoing"": ""896f68fe657159abdf31dde44104aa9b284ee6f8ff95201e073e398783229fd9"", ""valid"": false, ""expected_nodes"": [[8938026198, 11329097429], [11329097429, 8938026198]], ""witness_nodes"": [[11329097429, 8938026197], [11329097429, 8938026198]], ""witness_distance_m"": 2.4, ""witness_body_sha256"": ""d513f969a7424cb0d6b3591234c89a2c81c88326b8c5b6176ffcaee5de5c1295"", ""scope"": ""OSRM profile-continuation witness, not legal/cargo-bike certification""}]",31,0,913,31,0
+567,9,567,[],23,0,0,26,0
+641,10,641,[],25,0,0,27,0
+956,11,956,[],36,0,0,28,0
+739,12,739,[],26,0,0,30,0
+548,13,548,[],24,0,0,24,0
+679,14,679,[],23,0,0,31,0
+1207,15,1207,[],41,0,0,31,0
+965,16,965,[],35,0,0,29,0
+740,17,740,[],34,0,0,23,0
+2055,18,2055,[],48,0,0,45,0
+1209,19,1209,[],31,0,0,41,0
+671,20,671,[],22,0,0,32,0

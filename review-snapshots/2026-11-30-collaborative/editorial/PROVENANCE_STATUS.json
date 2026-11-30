@@ -1,0 +1,22 @@
+{
+  "rows": 98,
+  "verified_source_rows": 80,
+  "unresolved_rows": 0,
+  "current_N20_included": true,
+  "run_commit_policy": "Unknown unless explicitly recorded in run-era evidence",
+  "archive": "E:\\UPV\\Proyectos\\Otros\\ClaudeGPT\\test\\Scientific-Papers-archive\\Paper_Vehicles-editorial-20261127",
+  "table_provenance": "Current submission review tables map to supplementary/submission-20261129/README.md; original finite-tour rows retained separately",
+  "historical_record_preserved": {
+    "rows": 52,
+    "verified_source_rows": 52,
+    "unresolved_rows": 0,
+    "current_N20_included": false,
+    "table_provenance": "Table 1: pinned economic/capacity/service inputs; Table 2: domain progress, front quality, exact and summary records; Table 3: frozen TRADEOFFS.csv"
+  },
+  "current_scope": "168 usable N8/N20 cases and168 pooled controls; older158-case controls preserved; N50 pending",
+  "reporting_implementation_commit": "a158716",
+  "reporting_implementation_commits": [
+    "a158716",
+    "2e9153b"
+  ]
+}

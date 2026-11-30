@@ -1,0 +1,55 @@
+\section{Biobjective formulation and historical fields}\label{sec:formulation}
+
+\subsection{Decisions and cost}\label{decisions-and-cost}
+
+For mode \(m\), the stop multigraph contains the depot and customers. Each directed pair has a finite acquired path set \(\mathcal P_{ijm}\). A solution \(P\) specifies tours and the path selected for each successive pair. Each customer receives its complete demand exactly once. Repeated physical traversal contributes repeatedly to distance, duration, and the spatial index. Stationary service retains its customer, demand, time, and cost but adds no traveled-length term; this does not assign zero accident probability to service activity.
+
+Let \(d_\ell\) denote kilometers and \(t_\ell\) travel minutes for selected leg \(\ell\). With kilometer coefficient \(\kappa_m\), hourly labor \(w_m\), service minutes \(s_m\), and \(N\) customers, the reused cost is
+
+\[C_m(P)=\kappa_m\sum_{\ell\in P}d_\ell+\frac{w_m}{60}\left(\sum_{\ell\in P}t_\ell+Ns_m\right).\]
+
+The inherited function excludes preparation from charged labor, although preparation remains in tour duration. No acquisition weight, final-meter charge, facility cost, or new penalty enters monetary cost. The boundary covers outbound delivery rather than upstream replenishment and fixed-fleet investment.
+
+For tour \(r\), parcel demand cannot exceed \(Q_m\), and
+
+\[p_m+s_m|r|+\sum_{\ell\in r}t_\ell\leq480\ \mathrm{min}.\]
+
+Multiple independently prepared tours are allowed without assuming a particular fleet size or one courier's aggregate workday. Reported solution duration is summed tour time, not necessarily elapsed time for a single worker.
+
+\input{tables/04_formulation_table_1.tex}
+
+These are inherited scenario assumptions. Parcel mass, dimensions, and loaded-cargo-bike maneuverability are not established by parcel capacity.
+
+\subsection{Corridor index and support}\label{corridor-index-and-support}
+
+For corridor \(s\), let \(L_s\) be reference kilometers, \(T\) observed years, and \(n_{smT}\) uniquely assigned modal-group events. The observed coefficient is \(\rho^{\rm obs}_{smT}=n_{smT}/(L_sT)\). With valid associated traversal kilometers \(\ell_{ps}\) and representation \(k\),
+
+\[H_{mkT}(P)=\sum_{p\in P}\sum_{s\in\mathcal S_{\rm valid}}\ell_{ps}\rho^{(k)}_{smT}.\]
+
+Count-based \(H\) has assigned-event-equivalent/year units. It is neither a distinct-crash count encountered by the route, an accident probability, nor crashes prevented. Repeated traversal contributes repeatedly. Historical motorized involvement is not van-specific; cycling involvement is not cargo-delivery-specific.
+
+Zero confirmed records on an eligible corridor differ from absent support. Ambiguous intervals, unsupported installations, invalid denominators, and intersections receive no inferred corridor coefficient. Their lengths remain explicit; the complete-route historical quantity is not known. Coverage is valid linear support divided by reported route length, not traffic exposure. Annotation lengths underpin the historical calculation; OSRM-reported distance underpins cost. Positive nominal distance absent from independently verified annotations remains unlocated support, not a corridor allocation.
+
+For reporting, unassociated or ambiguous distance \(U(P)\) is distinguished from total distance excluded from the linear index, \(E(P)=D(P)-L_{\rm valid}(P)\). The latter also contains identifiable intersection traversals and any invalid-denominator intervals. Consequently, \(E\) is not synonymous with unknown geometry, and improved percentage coverage need not reduce absolute unknown travel. Neither quantity is added as a penalty or imputed historical coefficient.
+
+\subsection{Alternative representations}\label{alternative-representations}
+
+Poisson and negative-binomial models share the mean structure
+
+\[\mu_s=TL_s\exp(\beta_0+\beta_1z_s),\qquad z_s=\frac{\log L_s-\overline{\log L}}{\operatorname{sd}(\log L)}.\]
+
+Negative-binomial variance is \(\mu_s+\mu_s^2/k\); Poisson variance is \(\mu_s\). The routing coefficient is \(\exp(\beta_0+\beta_1z_s)\). Length-time offsets are observation scales, not vehicle- or pedestrian-kilometer exposure. These parsimonious models do not isolate a causal street-design effect.
+
+Gamma-Poisson places a fitted Gamma\((a,b)\) prior, with rate parameter \(b\), on corridor intensity. Its known-corridor posterior mean is
+
+\[\rho_s^{\rm GP}=\frac{n_s+a}{TL_s+b}.\]
+
+This regularization uses assigned historical events and does not justify extrapolating to an unassociated installation. Numerical convergence, parameter-boundary, and observed-information checks determine admission; passing them does not establish individual-risk calibration.
+
+Planar Gaussian KDE uses projected coordinates in kilometers. The corridor coefficient is mean annual planar intensity along its reference axis, with events/km\(^2\)/year units. Multiplication by traversal kilometers gives events/km/year, unlike the count-index units. Raw index values, slopes, and hypervolumes are therefore not pooled across KDE and count representations. No network KDE is substituted without a validated topology and kernel-mass certificate.
+
+Four spatial folds use 0.5-km cells and geometric purging. The registered minimum purge is 0.1 km; KDE uses at least three times the largest candidate bandwidth, with candidate bandwidths 0.05, 0.1, and 0.2 km. Bandwidth selection uses held-out assigned-event locations, not routing outcomes. Forward tests use earlier years only, with KDE bandwidth selected again inside the training period. Count likelihood and conditional location-density scores have different targets and are not ranked on one numerical scale. For count models, admission requires eligible finite spatial/forward records and rejects a field if all recorded log-score gains against the homogeneous Poisson benchmark are negative beyond numerical tolerance. It does not require improvement in every fold. KDE admission uses its separate conditional location-density target and training-only bandwidth selection, without a Poisson count-score comparison. These gates are not evidence of universal predictive superiority. All representations use the uniquely corridor-assigned training population, not all uncertain or intersection events.
+
+\subsection{Separate intersection information}\label{separate-intersection-information}
+
+A nodal diagnostic aggregates annual modal-group counts over validated intersection visits. Entry, exit, and reentry episodes are reconstructed from ordered traversals; vertices and fragments are not visits. Co-located service operations do not imply repeated physical intersection entries. Nodal information is not added to \(H\) using an arbitrary coefficient.

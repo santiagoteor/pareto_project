@@ -1,0 +1,6 @@
+H_at_cheapest,H_min,field,mode,neighborhood,new_vectors,original_vectors,original_vectors_absent,period,pool,premium_eur,shared_vectors,size,units
+46.993116226246684,33.99346319675512,2024-2025-observed-driving,driving,B08,1,5,0,2024-2025,25037,0.33860833333333673,6,20,observed-assigned-event-equivalents/year
+17.951463704153387,17.158370045888805,2024-2025-poisson-driving,driving,B08,4,5,3,2024-2025,25037,0.4815333333333349,6,20,estimated-assigned-event-equivalents/year
+21.63905666686762,20.666774801427856,2024-2025-negative_binomial-driving,driving,B08,6,5,3,2024-2025,25037,0.4815333333333349,8,20,estimated-assigned-event-equivalents/year
+33.87856063719117,26.200720630502587,2024-2025-gamma_poisson-driving,driving,B08,1,5,0,2024-2025,25037,0.33860833333333673,6,20,estimated-assigned-event-equivalents/year
+527.6226571668924,502.91202093033814,2024-2025-kde-driving,driving,B08,7,6,4,2024-2025,25037,0.4815333333333349,9,20,estimated-assigned-events/km/year

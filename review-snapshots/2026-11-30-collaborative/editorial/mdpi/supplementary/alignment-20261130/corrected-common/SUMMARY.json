@@ -1,0 +1,13 @@
+{
+  "corrected_fields": 10,
+  "fronts_changed": 10,
+  "pool_minimum_lost": {
+    "A": 10,
+    "B": 10
+  },
+  "combined_N20_fronts_changed": 80,
+  "combined_N20_A": 79,
+  "combined_N20_B": 80,
+  "combined_usable_cases_N8_N20": 168,
+  "method_unchanged": true
+}

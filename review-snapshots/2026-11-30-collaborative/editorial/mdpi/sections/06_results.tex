@@ -1,0 +1,73 @@
+\section{Computational results and Pareto trade-offs}\label{sec:results}
+
+\subsection{Experimental scope and neighborhood--mode results}\label{experimental-scope-and-neighborhoodmode-results}
+
+The design contains 252 admitted field cases across three sizes, three areas, three modes and two windows. All 84 N8 cases are usable. The original N20 executions yield 74 usable cases; a separately archived continuity correction completes the remaining ten with unchanged instances, costs, historical coefficients and search budgets. The consolidated N20 block therefore contains 84 usable cases from 94 executions, including the ten preserved failed originals. The N50 block remains provisional and is not used for final numerical size comparisons.
+
+\input{tables/06_results_table_1.tex}
+
+The N8 endpoint table reports the observed 2024-2025 cases. Endpoint support fractions span 39.4\%-81.6\% at minimum cost. The table describes conditional portfolios, not a safety ranking: modal event groups, network permissions, delivery geography, and support differ. The complete nine-panel observed figure and full-precision case tables are supplementary.
+
+\input{tables/06_results_table_2.tex}
+
+\begin{figure}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\includegraphics[width=1\linewidth,height=\textheight,keepaspectratio]{figures/alignment-20261130/F_REPRESENTATIVE_PARETO.png}
+\caption{Observed2024-2025 N8 delivery trade-offs. Grey shows the original field-specific retained feasible portfolio; red shows distinct nondominated vectors on the common retained union. Panel scales differ; thin lines are discrete visual guides, not feasible interpolation.}\label{fig:cost-history}
+\end{adjustwidth}
+\end{figure}
+
+\subsection{Economic premiums across completed cases}\label{economic-premiums-across-completed-cases}
+
+Seventy of 84 cases have a positive modeled cost premium at the minimum-index endpoint. The maximum is EUR 4.297 in Antiga Esquerra cycling under observed 2024-2025 involvement: cost rises from EUR 17.181 to EUR 21.478 while the partial index falls from 2.2122 to 0.85762. Valid coverage decreases from 72.2\% to 70.5\%, and unassociated/ambiguous distance increases from 752 to 1,051 m. These endpoints do not establish a lower complete-route historical burden.
+
+\input{tables/06_results_table_3.tex}
+
+Across the 70 positive-premium cases, 59 have lower valid coverage, 54 have more unassociated or ambiguous distance, and 53 have both. In 64, absolute length excluded from the linear objective increases. The last count includes intersection distance, which may be geometrically identified and have separate nodal information; it must not be described as wholly unknown. Twenty-six of 84 cases have physical ties at an endpoint vector. Taking all those ties into account does not change the signs behind the 59 and 54 counts.
+
+Percentage coverage and absolute unknown travel can disagree. In Sant Antoni cycling, cost increases from EUR 19.114 to EUR 22.273 while the observed partial index decreases from 2.12372 to 0.56056. Coverage rises from 66.7\% to 68.3\%, yet unknown distance rises from 1,304 to 1,593 m. Conversely, Antiga Esquerra driving has slightly higher endpoint coverage and slightly less unknown length, while total length excluded from the linear objective increases by about 80 m, predominantly through additional intersection traversal. The separate quantities answer different questions.
+
+These results identify an interpretation limit rather than a causal explanation of every front improvement. A lower partial objective can coincide with more travel whose contribution is not evaluated. The observed difference cannot determine the direction of an unmeasured contribution, and the optimization does not establish a complete-route safety preference. Geometric coverage and event-location uncertainty are also separate: an eligible corridor with zero assigned records can have nearby events whose locations remain uncertain.
+
+Across the consolidated 84 usable N20 cases, 79 have a positive endpoint premium; 74 of these have lower valid coverage and 72 more unknown distance at the minimum-index endpoint. The maximum premium remains EUR 14.989. These directional counts retain physical endpoint ties and include the ten explicitly source-amended driving cases. They describe the retained case portfolios, not population-level safety effects.
+
+The corrected N20 Antiga Esquerra observed2024-2025 driving common portfolio illustrates a smaller premium: cost rises from EUR 28.689 to EUR 29.027 (EUR 0.339, 1.18\%) while the partial descriptor falls from 46.993 to 33.993 (27.66\%). Valid support changes from 80.4\% to 80.0\%, whereas unknown travel decreases from 0.502 to 0.487 km. Distance decreases from 11.655 to 11.232 km but total duration rises from 143.875 to 146.097 min; the higher modeled cost therefore does not require a longer physical journey. Pooling adds a cheaper, higher-descriptor alternative to the independently discovered front. This is a case-specific comparison, not a causal size effect.
+
+\subsection{Representative strategies and operational changes}\label{representative-strategies-and-operational-changes}
+
+All three N8 cycling/walking neighborhoods and Sant Antoni driving were exported for illustration under observed2024-2025 coefficients on common retained portfolios. Minimum-cost and minimum-index endpoints are supplemented by the available nondominated solution closest to their cost midpoint, with a stable identity tie-break. This is a presentation rule, not a preferred operating policy.
+
+Antiga Esquerra cycling's cost anchor is EUR 17.181. An intermediate strategy adds EUR 2.549 (14.84\%) and lowers the partial descriptor by 50.96\%; the minimum-index endpoint adds EUR 4.297 (25.01\%) and lowers it by 61.23\%. The intermediate choice has greater valid support and less unknown travel than the cost anchor, whereas the minimum-index endpoint has lower support and more unknown travel. The strongest descriptor reduction and the clearest support comparison therefore identify different alternatives.
+
+\input{tables/06_results_table_4.tex}
+
+Sant Antoni cycling has an intermediate compromise at EUR 20.658, compared with EUR 19.114 at minimum cost. Its minimum-index choice costs EUR 22.273. Although valid support rises from 66.7\% to 68.3\% between the cost and minimum-index endpoints, unknown travel rises from 1.304 to 1.593 km. Absolute unknown length and relative coverage are both necessary alongside the premium.
+
+All eight customers remain in one tour in these selected cycling and driving examples: allocation between tours does not change. Sequence and path decisions nevertheless matter. Antiga Esquerra changes from 8--4--6--5--1--3--7--2 to 7--2--3--5--6--8--1--4. Sixteen directed service arcs are added or removed; one common stop pair changes its physical path. Sant Antoni cycling changes two physical paths on common stop pairs; Sant Antoni driving changes its visit order and service arcs without changing the path on any common pair. These are complementary decision mechanisms. Customer allocation remains an active decision in capacity-constrained scenarios but is unchanged in these one-tour illustrations.
+
+Walking also changes customer allocation between tours. In Antiga Esquerra, the four-tour cost anchor costs EUR 22.161 and groups customers as \{2,7\}, \{3\}, \{5,6\} and \{1,4,8\}. The minimum-index choice retains four tours but uses \{2,7\}, \{1,3\}, \{4\} and \{5,6,8\}. It costs EUR 23.983, a premium of EUR 1.822 (8.22\%), with a 21.52\% lower observed descriptor. Valid support falls from 76.5\% to 74.1\% and unknown travel rises from 1.088 to 1.145 km. This case demonstrates an allocation response as well as the sequence/path responses of the single-tour examples, under the inherited 20-parcel walking capacity. The full visit orders and physical identities are supplementary.
+
+\begin{figure}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\includegraphics[width=1\linewidth,height=\textheight,keepaspectratio]{figures/alignment-20261130/F_PHYSICAL_ALTERNATIVES.png}
+\caption{Saved physical paths of the Antiga Esquerra cycling cost and historical-index endpoints, on the same metric scale. The premium, descriptor and coverage refer to the same complete delivery alternatives.}\label{fig:physical-alternatives}
+\end{adjustwidth}
+\end{figure}
+
+Ribera cycling supplies a meaningful singleton: the common-portfolio observed descriptor is zero at its cost anchor, with 39.4\% valid linear support. No percentage reduction from zero is defined, and this is not evidence of a crash-free route. Maximizing the number of plotted points is not the scientific objective.
+
+\subsection{Historical representations and comparable portfolios}\label{historical-representations-and-comparable-portfolios}
+
+The controls cover 36 nonempty N8/N20 group-windows and all 168 usable field cases, including the two explicitly source-amended driving groups. Each comparison uses its corresponding independently discovered case front as baseline; failed originals are retained separately. Across these cases, the common finite union changes the objective-vector set relative to the original separate search in 15/84 N8 and 80/84 N20 cases. Thus common physical paths alone did not remove exploration effects. These diagnostic fronts are reported separately; original search results and costs remain unchanged.
+
+The earlier Ribera cycling control remains a worked example. On its identical 9,370-solution portfolio, all five original vector sets are reproduced. This case therefore demonstrates representation-dependent ordering without a changed portfolio, whereas the wider comparison identifies both representation and search-discovery sensitivity.
+
+\input{tables/06_results_table_5.tex}
+
+The five-panel representation comparison is supplementary; its units are not a shared safety scale.
+
+The observed minimum-cost Ribera cycling route has partial index zero and 39.4\% valid linear support. Zero refers to the observed contribution on evaluated corridors. It neither establishes absence of crashes elsewhere nor a safe complete route. Fitted fields produce nontrivial trade-offs on the same physical alternatives. The result supports representation sensitivity, not a claim that one field best predicts future safety.
+
+The observed window comparison is also descriptive: Sant Antoni driving has 11 vectors and a EUR 2.517 endpoint premium in 2024-2025, versus 10 vectors and EUR 1.079 in 2023-2025. Sant Antoni cycling changes from 15 vectors/EUR 3.159 to 18/EUR 2.633. Annualization does not remove differences in observation years, and heuristic sampling remains a possible contributor; these are not causal period effects.

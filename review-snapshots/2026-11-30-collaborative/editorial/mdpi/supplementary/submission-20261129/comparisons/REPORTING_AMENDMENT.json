@@ -1,0 +1,5 @@
+{
+  "scope": "Document empty feasible pools without converting missing solutions into zero objectives",
+  "previous_source": "SOURCE-before-empty-groups.py",
+  "no_completed_groups_recomputed": true
+}

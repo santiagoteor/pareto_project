@@ -1,0 +1,320 @@
+{
+  "customers": [
+    {
+      "customer": 1,
+      "incoming_paths": 23,
+      "outgoing_paths": 27,
+      "eligible_in_out_pairs": 589,
+      "accepted_continuations": 589,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 2,
+      "incoming_paths": 32,
+      "outgoing_paths": 27,
+      "eligible_in_out_pairs": 815,
+      "accepted_continuations": 815,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 3,
+      "incoming_paths": 25,
+      "outgoing_paths": 27,
+      "eligible_in_out_pairs": 641,
+      "accepted_continuations": 641,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 4,
+      "incoming_paths": 24,
+      "outgoing_paths": 24,
+      "eligible_in_out_pairs": 548,
+      "accepted_continuations": 548,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 5,
+      "incoming_paths": 29,
+      "outgoing_paths": 33,
+      "eligible_in_out_pairs": 912,
+      "accepted_continuations": 912,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 6,
+      "incoming_paths": 34,
+      "outgoing_paths": 29,
+      "eligible_in_out_pairs": 934,
+      "accepted_continuations": 934,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 7,
+      "incoming_paths": 26,
+      "outgoing_paths": 23,
+      "eligible_in_out_pairs": 572,
+      "accepted_continuations": 572,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 8,
+      "incoming_paths": 31,
+      "outgoing_paths": 31,
+      "eligible_in_out_pairs": 913,
+      "accepted_continuations": 0,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 913,
+      "witness_at_least10m": 0,
+      "examples": [
+        {
+          "incoming": "1613404d412a0ecf80140d0312055beed591f83d82e0a378b93a68a1a60771f3",
+          "outgoing": "631df67b8ab2b74f28602009bbded1525635e85bf6d3ae8c45dddcd5f183a130",
+          "valid": false,
+          "expected_nodes": [
+            [
+              8938026198,
+              11329097429
+            ],
+            [
+              11329097429,
+              8938026198
+            ]
+          ],
+          "witness_nodes": [
+            [
+              11329097429,
+              8938026197
+            ],
+            [
+              11329097429,
+              8938026198
+            ]
+          ],
+          "witness_distance_m": 2.4,
+          "witness_body_sha256": "d513f969a7424cb0d6b3591234c89a2c81c88326b8c5b6176ffcaee5de5c1295",
+          "scope": "OSRM profile-continuation witness, not legal/cargo-bike certification"
+        },
+        {
+          "incoming": "1613404d412a0ecf80140d0312055beed591f83d82e0a378b93a68a1a60771f3",
+          "outgoing": "0eca4a82334ebc1dae3e74e6240cb3620d3e14bceccf9188dae35cd440108566",
+          "valid": false,
+          "expected_nodes": [
+            [
+              8938026198,
+              11329097429
+            ],
+            [
+              11329097429,
+              8938026198
+            ]
+          ],
+          "witness_nodes": [
+            [
+              11329097429,
+              8938026197
+            ],
+            [
+              11329097429,
+              8938026198
+            ]
+          ],
+          "witness_distance_m": 2.4,
+          "witness_body_sha256": "d513f969a7424cb0d6b3591234c89a2c81c88326b8c5b6176ffcaee5de5c1295",
+          "scope": "OSRM profile-continuation witness, not legal/cargo-bike certification"
+        },
+        {
+          "incoming": "1613404d412a0ecf80140d0312055beed591f83d82e0a378b93a68a1a60771f3",
+          "outgoing": "896f68fe657159abdf31dde44104aa9b284ee6f8ff95201e073e398783229fd9",
+          "valid": false,
+          "expected_nodes": [
+            [
+              8938026198,
+              11329097429
+            ],
+            [
+              11329097429,
+              8938026198
+            ]
+          ],
+          "witness_nodes": [
+            [
+              11329097429,
+              8938026197
+            ],
+            [
+              11329097429,
+              8938026198
+            ]
+          ],
+          "witness_distance_m": 2.4,
+          "witness_body_sha256": "d513f969a7424cb0d6b3591234c89a2c81c88326b8c5b6176ffcaee5de5c1295",
+          "scope": "OSRM profile-continuation witness, not legal/cargo-bike certification"
+        }
+      ]
+    },
+    {
+      "customer": 9,
+      "incoming_paths": 23,
+      "outgoing_paths": 26,
+      "eligible_in_out_pairs": 567,
+      "accepted_continuations": 567,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 10,
+      "incoming_paths": 25,
+      "outgoing_paths": 27,
+      "eligible_in_out_pairs": 641,
+      "accepted_continuations": 641,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 11,
+      "incoming_paths": 36,
+      "outgoing_paths": 28,
+      "eligible_in_out_pairs": 956,
+      "accepted_continuations": 956,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 12,
+      "incoming_paths": 26,
+      "outgoing_paths": 30,
+      "eligible_in_out_pairs": 739,
+      "accepted_continuations": 739,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 13,
+      "incoming_paths": 24,
+      "outgoing_paths": 24,
+      "eligible_in_out_pairs": 548,
+      "accepted_continuations": 548,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 14,
+      "incoming_paths": 23,
+      "outgoing_paths": 31,
+      "eligible_in_out_pairs": 679,
+      "accepted_continuations": 679,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 15,
+      "incoming_paths": 41,
+      "outgoing_paths": 31,
+      "eligible_in_out_pairs": 1207,
+      "accepted_continuations": 1207,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 16,
+      "incoming_paths": 35,
+      "outgoing_paths": 29,
+      "eligible_in_out_pairs": 965,
+      "accepted_continuations": 965,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 17,
+      "incoming_paths": 34,
+      "outgoing_paths": 23,
+      "eligible_in_out_pairs": 740,
+      "accepted_continuations": 740,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 18,
+      "incoming_paths": 48,
+      "outgoing_paths": 45,
+      "eligible_in_out_pairs": 2055,
+      "accepted_continuations": 2055,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 19,
+      "incoming_paths": 31,
+      "outgoing_paths": 41,
+      "eligible_in_out_pairs": 1209,
+      "accepted_continuations": 1209,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    },
+    {
+      "customer": 20,
+      "incoming_paths": 22,
+      "outgoing_paths": 32,
+      "eligible_in_out_pairs": 671,
+      "accepted_continuations": 671,
+      "missing_certificates": 0,
+      "node_sequence_disagreements": 0,
+      "witness_at_least10m": 0,
+      "examples": []
+    }
+  ],
+  "unique_retained_failed_solutions": 15346,
+  "failed_continuation_appearances_by_customer": {
+    "8": 15346
+  },
+  "zero_admissible_local_continuations": [
+    8
+  ],
+  "interpretation": "A zero is a necessary-local-condition infeasibility certificate only for the saved acquired-path/continuation-rule domain; not Barcelona graph disconnection or legal-access proof",
+  "new_queries": 0,
+  "scientific_rules_changed": false,
+  "catalogue_sha256": "b6c7fc8fb34d17c0304ab9cd2ccbb32428fc9a6a46086ca44ffa19657fd46abc"
+}

@@ -1,0 +1,17 @@
+group,cost_budget_eur,minimum_observed_partial_index,index_reduction_from_cheapest,scope
+BCN-H60-B04-N8-20261118|cycling,15.871215999999999,0.0,0.0,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B04-N8-20261118|driving,12.68915,3.5000321370330614,0.0,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B04-N8-20261118|driving,13.226958333333332,2.500676930692229,0.9993552063408324,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B04-N8-20261118|walking,20.718333333333334,1.7394354357207913,0.0,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B04-N8-20261118|walking,20.983,1.3045765767905932,0.43485885893019804,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B08-N8-20261118|cycling,17.180348,2.2121625316308013,0.0,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B08-N8-20261118|cycling,17.208668666666668,2.197628722391763,0.014533809239038131,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B08-N8-20261118|driving,12.628083333333333,28.995836519169234,0.0,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B08-N8-20261118|driving,12.722066666666668,28.49666913033273,0.49916738883650424,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B08-N8-20261118|walking,22.161333333333335,4.1403837411880255,0.0,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B08-N8-20261118|walking,22.278000000000002,3.687582212258866,0.4528015289291596,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B08-N8-20261118|walking,23.983333333333334,3.2494905544096695,0.890893186778356,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B10-N8-20261118|cycling,19.120906,2.1237203328267946,0.0,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B10-N8-20261118|driving,14.897475,23.417831087950468,0.0,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B10-N8-20261118|driving,15.638033333333333,22.418071337796725,0.9997597501537427,Exact finite-domain step-function breakpoint; no interpolation
+BCN-H60-B10-N8-20261118|walking,37.61966666666667,5.663489045448387,0.0,Exact finite-domain step-function breakpoint; no interpolation

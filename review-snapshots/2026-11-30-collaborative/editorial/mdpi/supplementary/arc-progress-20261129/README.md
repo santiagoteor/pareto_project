@@ -1,0 +1,5 @@
+# Frozen partial arc evidence, 29 November2026
+
+ENDPOINTS/SOURCES in figures/arc-progress-20261129 identify the59-case analysis. MODEL_VALIDATION records28 existing sealed field checks; count and location-density scores differ. REFERENCE_POPULATION states eligible assigned-event context, not citywide totals. BOOTSTRAP_EXAMPLES are two fixed-portfolio conditional examples, not risk probabilities. COMPARISON/FRONTS/SOURCE document9370 common retained Ribera cycling solutions; no new routes or fits. CONVERGENCE_SENTINEL preserves a separate40-to80-cap diagnostic with no official result changes. RESOLVED_DESIGN records the unchanged campaign settings. The live matrix is elsewhere in the computational repository; completion is not asserted here.
+
+Current manuscript snapshot: 59 completed searches and 58 robustness cases. Common-portfolio fronts are exact only on the retained finite union. Previous finite-tour supplements are historical and do not certify arc-domain global optima. Computational source of truth: pareto_project/outputs/arc/article-progress-20261129 and continuation-sentinel-20261129.

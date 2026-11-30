@@ -1,0 +1,1202 @@
+[
+  {
+    "draw": 0,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 4
+  },
+  {
+    "draw": 1,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 2,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 3,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 15
+  },
+  {
+    "draw": 4,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 5,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 13
+  },
+  {
+    "draw": 6,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 7,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 11
+  },
+  {
+    "draw": 8,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 9,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 11
+  },
+  {
+    "draw": 10,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 5
+  },
+  {
+    "draw": 11,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 16
+  },
+  {
+    "draw": 12,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 13,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 14,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 2
+  },
+  {
+    "draw": 15,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 16,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 17,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 18,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 5
+  },
+  {
+    "draw": 19,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 19
+  },
+  {
+    "draw": 20,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 21,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 2
+  },
+  {
+    "draw": 22,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 23,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 24,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 3
+  },
+  {
+    "draw": 25,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 11
+  },
+  {
+    "draw": 26,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 16
+  },
+  {
+    "draw": 27,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 21
+  },
+  {
+    "draw": 28,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 6
+  },
+  {
+    "draw": 29,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 30,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 31,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 32,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 8
+  },
+  {
+    "draw": 33,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 34,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 35,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 20
+  },
+  {
+    "draw": 36,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 37,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 22
+  },
+  {
+    "draw": 38,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 39,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 40,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 5
+  },
+  {
+    "draw": 41,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 42,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 43,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 13
+  },
+  {
+    "draw": 44,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 15
+  },
+  {
+    "draw": 45,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 20
+  },
+  {
+    "draw": 46,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 8
+  },
+  {
+    "draw": 47,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 5
+  },
+  {
+    "draw": 48,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 16
+  },
+  {
+    "draw": 49,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 50,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 3
+  },
+  {
+    "draw": 51,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 52,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 13
+  },
+  {
+    "draw": 53,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 5
+  },
+  {
+    "draw": 54,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 6
+  },
+  {
+    "draw": 55,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 56,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 57,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 20
+  },
+  {
+    "draw": 58,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 59,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 8
+  },
+  {
+    "draw": 60,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 61,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 62,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 8
+  },
+  {
+    "draw": 63,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 64,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 5
+  },
+  {
+    "draw": 65,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 66,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 11
+  },
+  {
+    "draw": 67,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 68,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 8
+  },
+  {
+    "draw": 69,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 20
+  },
+  {
+    "draw": 70,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 4
+  },
+  {
+    "draw": 71,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 72,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 16
+  },
+  {
+    "draw": 73,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 74,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 75,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 6
+  },
+  {
+    "draw": 76,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 4
+  },
+  {
+    "draw": 77,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 78,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 11
+  },
+  {
+    "draw": 79,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 80,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 81,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 82,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 6
+  },
+  {
+    "draw": 83,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 16
+  },
+  {
+    "draw": 84,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 85,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 86,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 11
+  },
+  {
+    "draw": 87,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 13
+  },
+  {
+    "draw": 88,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 18
+  },
+  {
+    "draw": 89,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 13
+  },
+  {
+    "draw": 90,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 91,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 4
+  },
+  {
+    "draw": 92,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 93,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 3
+  },
+  {
+    "draw": 94,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 95,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 17
+  },
+  {
+    "draw": 96,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 18
+  },
+  {
+    "draw": 97,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 98,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 8
+  },
+  {
+    "draw": 99,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 13
+  },
+  {
+    "draw": 100,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 8
+  },
+  {
+    "draw": 101,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 102,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 15
+  },
+  {
+    "draw": 103,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 104,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 17
+  },
+  {
+    "draw": 105,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 106,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 107,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 108,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 8
+  },
+  {
+    "draw": 109,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 110,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 111,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 112,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 13
+  },
+  {
+    "draw": 113,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 6
+  },
+  {
+    "draw": 114,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 115,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 11
+  },
+  {
+    "draw": 116,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 17
+  },
+  {
+    "draw": 117,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 118,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 17
+  },
+  {
+    "draw": 119,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 120,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 2
+  },
+  {
+    "draw": 121,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 11
+  },
+  {
+    "draw": 122,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 15
+  },
+  {
+    "draw": 123,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 124,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 5
+  },
+  {
+    "draw": 125,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 15
+  },
+  {
+    "draw": 126,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 1
+  },
+  {
+    "draw": 127,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 128,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 16
+  },
+  {
+    "draw": 129,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 15
+  },
+  {
+    "draw": 130,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 131,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 16
+  },
+  {
+    "draw": 132,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 16
+  },
+  {
+    "draw": 133,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 1
+  },
+  {
+    "draw": 134,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 5
+  },
+  {
+    "draw": 135,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 136,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 137,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 138,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 4
+  },
+  {
+    "draw": 139,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 140,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 18
+  },
+  {
+    "draw": 141,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 142,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 8
+  },
+  {
+    "draw": 143,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 144,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 6
+  },
+  {
+    "draw": 145,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 11
+  },
+  {
+    "draw": 146,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 147,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 148,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 16
+  },
+  {
+    "draw": 149,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 6
+  },
+  {
+    "draw": 150,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 2
+  },
+  {
+    "draw": 151,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 152,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 11
+  },
+  {
+    "draw": 153,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 13
+  },
+  {
+    "draw": 154,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 155,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 4
+  },
+  {
+    "draw": 156,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 13
+  },
+  {
+    "draw": 157,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 8
+  },
+  {
+    "draw": 158,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 159,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 8
+  },
+  {
+    "draw": 160,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 11
+  },
+  {
+    "draw": 161,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 162,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 163,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 164,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 165,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 5
+  },
+  {
+    "draw": 166,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 8
+  },
+  {
+    "draw": 167,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 168,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 169,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 16
+  },
+  {
+    "draw": 170,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 1
+  },
+  {
+    "draw": 171,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 172,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 173,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 174,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 175,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 176,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 11
+  },
+  {
+    "draw": 177,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 178,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 179,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 1
+  },
+  {
+    "draw": 180,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 181,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 16
+  },
+  {
+    "draw": 182,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 183,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 184,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 13
+  },
+  {
+    "draw": 185,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 5
+  },
+  {
+    "draw": 186,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 11
+  },
+  {
+    "draw": 187,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 18
+  },
+  {
+    "draw": 188,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 189,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 9
+  },
+  {
+    "draw": 190,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 191,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 12
+  },
+  {
+    "draw": 192,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 15
+  },
+  {
+    "draw": 193,
+    "estimable": true,
+    "minimum_index_family_efficient": true,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 194,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  },
+  {
+    "draw": 195,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 2
+  },
+  {
+    "draw": 196,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 10
+  },
+  {
+    "draw": 197,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 14
+  },
+  {
+    "draw": 198,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 1
+  },
+  {
+    "draw": 199,
+    "estimable": true,
+    "minimum_index_family_efficient": false,
+    "efficient_physical_solutions": 7
+  }
+]

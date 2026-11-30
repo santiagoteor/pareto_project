@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-11-29T10:33:23.860071+00:00",
+  "scope": "Complete sealed N8 block only; N20/N50 not definitive",
+  "source_root": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z",
+  "script_sha256": "a3d96afb4b00b91fef2003026bab69ced306f29e676209954940476333fb8dc8",
+  "source_configuration_sha256": "1cbac3647253ff34361b8c4208fbed648d2e5f54a1ca6090d7bc1d87d4817593",
+  "source_manifest_sha256": "069e4c149ee61353806e3a366bd8f0e561e1e0dd00fe877f2533876e17a33a1a",
+  "prior_snapshot": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\article-progress-20261129",
+  "prior_snapshot_unchanged": true,
+  "endpoint_rule": "Lexicographic objectives then physical ID; all endpoint-vector ties retained with ranges",
+  "no_routing_fitting_optimization": true,
+  "files": {
+    "ENDPOINTS.csv": "be7b1fbd5d2424b525ab6f69c7a42b762a9e670aa4034fe3bfc341693cafe51d",
+    "ENDPOINTS.json": "fb227975e80dd98acea7ab3c7d70f721ff23ad2e396bf3d1d2d65da0f8781030",
+    "ENDPOINT_TIES.csv": "db85833765a8d6c5261139271f0aeca25dcaebc9178971c2870947cbcada51ad",
+    "FRONT_SUPPORT.csv": "dd20deabf510ec2b2cdea43dab0091781da25615ba1084d50da7f640e372eb64",
+    "GROUP_SUMMARY.csv": "d65df60bcffdd19e79e92c92aed845a4166f5a69892ff8e3c62a0a2cd014b972",
+    "PRIOR_SNAPSHOT_HASHES.json": "d8e957e5ed643292834049733fc35c5e45db042167d0a868ba4625296707ebc3",
+    "ROBUSTNESS.csv": "a550be9e082babb8bb1140fbe8bc897c63eaf1c1a7ef100ec794dd5601af4283",
+    "SOURCES.json": "67a82bdf1d94350f968e74195c7cd3c2ed036d2e9ff9fdef68ee9eb3da91ceac",
+    "SUMMARY.json": "d8554f157d84e56cbd8e917ef4f765867328c2da1447de6bc02d4bf741cebc32"
+  }
+}

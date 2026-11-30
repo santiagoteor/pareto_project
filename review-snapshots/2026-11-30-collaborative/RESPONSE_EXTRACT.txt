@@ -1,0 +1,609 @@
+PAGE 1
+Vehicles: conclusiones por tema
+​Nov 30, 2026  · ​@Mario
+Una sección por tema de la lista, con la conclusión a la que llegamos y lo que queda por
+hacer.
+1. Modelo de conteo
+Conclusión: SPF con binomial negativa, offset fijo log(L·Y) y tres covariables de OSM: tipo
+de vía, sentido único e infraestructura ciclista. Un modelo por grupo (motorizado, ciclista,
+peatón).
+\log \mu_u = \log(L_u Y) + \beta_0 + \beta_{\text{vía}(u)} + 
+\beta_1\,\text{sentidoúnico}_u + \beta_2\,\text{ciclista}_u
+Se descartan velocidad máxima y carriles (80 % sin dato; imputados desde el tipo de
+vía, repiten información), iluminación y superficie.
+Solo OSM; el inventario oficial de carriles bici queda para una versión posterior si lo
+pide un revisor.
+Comprobación: ajustar también con β libre en log L (como el modelo actual de
+Santiago); si sale cerca de 1, confirma el offset.
+Criterio para darlo por bueno: en la validación espacial por bloques, el SPF predice
+mejor que el modelo solo con longitud.
+Limitación a declarar: las etiquetas son de OSM actual, no del periodo de los
+accidentes.
+Diferencia con el código actual: Santiago usa log-longitud como único predictor, así que
+dos calles de la misma longitud tienen la misma predicción y la imputación no distinguiría
+unas de otras.
+Quién: Mario, semana 1.
+Variable
+Fuente
+Detalle
+Tipo de vía
+highway  (100 % de cobertura)
+Agrupado en 4–5 niveles
+Sentido único
+oneway
+Sin etiqueta = doble
+sentido
+Infraestructura
+ciclista
+highway=cycleway  o etiquetas
+cycleway*
+Indicador 0/1
+Vehicles: conclusiones por tema
+Page 1 of 16
+
+PAGE 2
+2. Bayes empírico
+Conclusión: EB con la predicción del SPF de cada calle (nuestra versión), no con una
+media común a todas las calles.
+\hat N_u^{\mathrm{EB}} = w_u\,\hat\mu_u + (1 - w_u)\,N_u, \qquad w_u = 
+\frac{1}{1 + k\,\hat\mu_u}
+μ̂_u sale del SPF del punto 1 (tipo de vía, sentido único, infraestructura ciclista y
+longitud).
+k constante por grupo, la del ajuste de la binomial negativa.
+Varianza de cada calle, (1 − w_u)·N̂_EB, para el análisis de incertidumbre.
+Tasa para el índice: N̂_EB / (L·Y).
+Diferencia con el código actual: la Gamma-Poisson de Santiago, (N + α)/(L·Y + β), es la
+misma mezcla, pero hacia una media única α/β. Con media única, dos calles sin accidentes
+valen lo mismo aunque una sea una avenida y otra una calle residencial. Nuestra versión es
+la suya con la media a priori de cada calle igual a la predicción del SPF.
+Quién: Mario, semana 1 (dos líneas de código una vez ajustado el SPF).
+3. Tramos sin datos
+Conclusión: cada metro de ruta tiene una tasa. Los tramos sin datos fiables toman la
+predicción del SPF, en vez de no sumar nada a H.
+Para cada solución del frente se reporta qué parte de H viene de datos (EB) y qué
+parte de predicción (SPF).
+En el suplementario, el H sin imputar (el actual), como comprobación de robustez.
+Justificación para el artículo: el SPF es el método estándar del Highway Safety Manual
+para calles sin historial fiable, y suponer riesgo cero es menos creíble que la tasa de
+calles parecidas.
+Tipo de trozo
+Tasa
+Corredor válido
+EB (punto 2)
+Corredor no válido
+Predicción del SPF
+Trozo no asociado a ningún corredor
+Predicción del SPF con las etiquetas OSM del
+tramo
+Trozo sin etiquetas OSM
+Media del grupo
+Vehicles: conclusiones por tema
+Page 2 of 16
+
+PAGE 3
+Diferencia con el código actual: Santiago no imputa; esos metros se apuntan como
+"longitud desconocida" y no suman a H. En la práctica valen 0, y el optimizador lo
+aprovecha: en N8, la solución de índice mínimo tiene menos cobertura válida en 59 de 70
+casos.
+Quién: Mario (tasas), semana 1; Santiago (que el cálculo de H use la tasa imputada en lugar
+de excluir esos metros).
+4. Cuántos índices
+Conclusión: se optimiza con un solo índice principal (SPF + EB con imputación). Las
+soluciones de su frente se recalculan, sin volver a optimizar, con tres índices de
+comparación.
+Pregunta que responde: ¿la ruta más segura sigue siéndolo con otro índice?
+Se descartan Poisson, BN y Gamma-Poisson solo con longitud: son versiones
+simplificadas del SPF + EB. La NKDE ya estaba excluida.
+Coste casi nulo: el código ya usa un conjunto de caminos común para todos los
+índices.
+Diferencia con el código actual: Santiago optimiza con seis índices por separado. La
+campaña pasa a ser unas seis veces más pequeña.
+Quién: Santiago (configuración y reevaluación).
+5. Periodo de datos
+Conclusión: periodo principal 2024–2025. El periodo 2023–2025 queda como sensibilidad,
+sin campaña aparte.
+Índice
+Papel
+Por qué
+SPF + EB con imputación
+Principal: se optimiza
+con él
+Puntos 1–3
+Observado (accidentes
+contados)
+Reevaluación
+Muestra qué cambia al suavizar
+KDE
+Reevaluación
+Familia distinta: si coincide, el
+resultado no depende del método
+SPF + EB sin imputar
+Reevaluación
+Comprobación del punto 3
+Vehicles: conclusiones por tema
+Page 3 of 16
+
+PAGE 4
+Principal, 2024–2025: la red coincide con la de OSM actual y se evita el año de
+transición de la Superilla del Eixample. Los ejes verdes de Rocafort y Comte Borrell
+pasan por Sant Antoni y la Antiga Esquerra; las obras empezaron en agosto de 2022, el
+tráfico pasó a ser discontinuo en noviembre de 2022 y el final estaba previsto para el
+primer trimestre de 2023 (Ajuntament de Barcelona, betevé).
+Sensibilidad, 2023–2025: se ajusta el SPF con tres años y se recalcula el H de las
+soluciones del frente principal, sin volver a optimizar.
+Validación temporal: ajustar con 2024 y predecir 2025.
+Diferencia con el código actual: Santiago trata los dos periodos como casos separados de
+la campaña, lo que duplica el número de casos.
+Quién: Mario (ajustes y validación); Santiago (reevaluación).
+6. Cruces en el índice
+Conclusión: los cruces entran en H con una tasa SPF + EB propia, sumada una vez por
+cada paso. Se reutiliza la detección de pasos de Santiago y se cambia cómo se valoran y
+suman.
+H = \sum_u \ell_u\,\hat r_u \;+\; \sum_J v_J\,\hat r_J, \qquad \log \mu_J = 
+\log Y + \beta_0 + \sum_j \beta_j\,x_{Jj}
+Modelo de cruces
+Variables: número de calles que llegan, tipo de vía principal entre ellas y, si está en los
+datos de OSM, semáforo ( highway=traffic_signals ).
+Bayes empírico igual que en corredores (punto 2).
+Los 134 "cruces" de 2 ramas no son cruces: pasan a formar parte del corredor, con sus
+accidentes.
+Cómo se suman
+Tema
+Decisión
+De quién
+Detectar los pasos
+Función visits  actual, con verificación de
+entrada y salida
+Santiago
+Valor de cada cruce
+Tasa SPF + EB por año
+Nuestro
+Cruce pasado dos
+veces
+Cuenta dos veces
+Nuestro
+Parada dentro del
+cruce
+No se cuenta la visita marcada origin_inside ;
+solo la del trayecto que llega
+Combinación
+Vehicles: conclusiones por tema
+Page 4 of 16
+
+PAGE 5
+Diferencia con el código actual: Santiago ya detecta las visitas, pero calcula un
+componente nodal aparte con accidentes contados en bruto, cuenta cada cruce una sola
+vez, excluye las visitas pendientes, lo calcula solo al certificar y no lo suma a H. Ahora
+quedan fuera del objetivo 924 accidentes en cruces.
+Quién: Mario (modelo de cruces); Santiago (visitas por camino y suma en H).
+7. Radio del cruce
+Conclusión: se mantiene el círculo de 10 m de radio (y la franja de 18 m de los corredores),
+como en el código actual.
+Pendiente para más adelante: sensibilidad con 15 y 20 m, rehaciendo la asignación
+completa de accidentes y reevaluando el frente sin volver a optimizar.
+Riesgo a tener en cuenta: en Sant Antoni y la Antiga Esquerra (Eixample, con
+chaflanes) un cruce ocupa más de 10 m de radio, así que algunos accidentes de cruce
+pueden acabar en el corredor. Comprobación rápida si un revisor lo pregunta: cuántos
+accidentes caen entre 10 y 20 m del centro de un cruce.
+Quién: nadie por ahora.
+8. Accidentes dudosos
+Conclusión: la cascada es la asignación principal; las cotas de Santiago (inferior y
+superior) se usan como comprobación.
+Tema
+Decisión
+De quién
+Visitas pendientes
+Cuentan; se reportan aparte, como la parte
+imputada
+Nuestro
+Durante la búsqueda
+Visitas precalculadas por camino al obtenerlo de
+OSRM
+Nuestro
+Vehicles: conclusiones por tema
+Page 5 of 16
+
+PAGE 6
+La asignación se guarda como pesos por unidad (suman 1) y la regla es un parámetro
+de configuración.
+Con cuentas no enteras, la binomial negativa se ajusta por cuasi-verosimilitud.
+Comprobación: H del frente con la cota inferior (solo accidentes seguros) y con la
+superior (cada dudoso al candidato de tasa más alta). Si las conclusiones aguantan en
+los dos extremos, la asignación no es un problema.
+Los 436 no asignables y los 106 fuera del área quedan fuera; falta mirar el motivo de los
+436.
+Diferencia con el código actual: Santiago no asigna los dudosos. En su evaluación original
+los usa para una cota superior del índice; en el modelo por pares solo cuentan los
+accidentes seguros.
+Quién: Mario.
+9. Cruce en la parada
+Conclusión: durante la búsqueda, visitas precalculadas por camino sin contar la marcada
+origin_inside ; al certificar, el cálculo de Santiago sobre el tour completo como
+referencia. Los dos deben coincidir.
+Por qué los dos: la búsqueda solo puede sumar valores ya calculados por camino;
+recorrer la geometría de cada tour en cada movimiento sería demasiado lento. Al
+certificar, el cálculo sobre el tour completo es correcto por construcción.
+Su función visits  ya junta en una sola visita el final del trayecto que llega y el
+principio del que sale, así que sobre el tour completo cuenta la parada una vez.
+Comprobación automática: en cada tour del frente, número de visitas sumando por
+caminos = número de visitas de visits  sobre el tour completo.
+Caso del hub dentro de un cruce: cuenta solo al volver (el último camino). Lo cubre la
+misma comprobación.
+Caso
+Regla
+Accidentes
+Un solo candidato, sin conflicto de
+nivel
+Se asigna a ese candidato
+401
+Hay un cruce entre los candidatos
+Al cruce
+Parte de 1.133
+Varios candidatos del mismo tipo
+Reparto fraccionario, 1/k a cada
+uno
+Resto de
+1.133
+Conflicto de nivel
+Fuera
+372
+Vehicles: conclusiones por tema
+Page 6 of 16
+
+PAGE 7
+Quién: Santiago.
+10. Cómo se cambia el peso en OSRM
+Conclusión: se queda la solución de Santiago sin cambios: perfil Lua ( process_segment )
+que cambia solo el peso de cada tramo.
+El fichero de velocidades de osrm-customize  (nuestra propuesta) no sirve en OSRM
+5.26: recalcula también la duración.
+Su versión mantiene acceso, sentidos y giros de los perfiles estándar, y comprueba
+automáticamente que la duración de cada tramo no cambia y que un mismo camino da
+la misma distancia y duración con todas las preferencias.
+Inconveniente asumible: cada preferencia necesita construir el mapa de nuevo
+(minutos para Barcelona).
+Quién: nada que hacer.
+11. Fórmula del peso
+Conclusión: se mantiene la fórmula de Santiago; solo cambian los datos que recibe.
+\omega_s = (1-\alpha)\Big(w_s^{\text{est}} + \ell_s\,\frac{c_{km}}
+{w_L/3600}\Big) + \alpha\,\frac{\ell_s}{1000}\Big(60\,\frac{\rho_s}
+{\tilde\rho} + 600\,u_s\Big)
+Parte económica: peso estándar de OSRM más la distancia convertida a segundos de
+salario, es decir, el coste de GLIMS en segundos. Mejor que nuestro t (solo tiempo).
+Parte histórica: tasa del tramo dividida por la mediana de las tasas (ρ̃), por 60 s/km. La
+normalización permite usar el mismo α en todos los modos e índices.
+Equivale a nuestra ω = t + λ·ρ·ℓ con λ = α/(1 − α) · 60/mediana.
+Cambios en los datos
+1. ρ_s = tasa SPF + EB (puntos 1–3), en vez de la observada.
+2. La penalización de 600 s/km queda inactiva donde hay tasa imputada (u_s = 0).
+3. Cruces: la tasa del cruce, normalizada igual, se suma a los tramos que entran en su
+círculo; una vez por paso, como en H.
+Quién: Santiago (pasar las tasas nuevas y los cruces al fichero de pesos).
+Vehicles: conclusiones por tema
+Page 7 of 16
+
+PAGE 8
+12. Tramos sin datos al buscar caminos
+Conclusión: el SPF se aplica a todas las calles de Barcelona de los tipos de vía que
+aparecen en los datos; la penalización de 600 s/km queda solo para los tipos que no
+aparecen (rondas, accesos a autopista).
+Problema que resuelve: el fichero de pesos solo tenía tasas para el mapa de
+corredores (la zona de estudio). Fuera, las calles recibían la penalización, unas 10
+veces una calle de riesgo mediano, y los caminos "seguros" evitaban salir de la zona
+por falta de datos. Además, era incoherente con H, donde esas calles llevan la tasa del
+SPF (punto 3).
+Coste: bajo. El SPF es una fórmula por km aplicada a cada tramo de OSM con sus
+etiquetas; el mapa de OSM de toda la ciudad ya lo usa OSRM.
+Cruces fuera de la zona: no se modelan; los caminos apenas salen de ella.
+Comprobación: porcentaje de metros de los caminos fuera de la zona de estudio.
+Quién: Mario (predicción para toda la ciudad); Santiago (fichero de pesos).
+13. Cruces en el peso
+Conclusión: resuelto en el punto 11. La tasa de cada cruce, normalizada por la mediana, se
+suma a los tramos que entran en su círculo, de modo que cuenta una vez por paso, igual
+que en H. No se usa la función de giros, porque un cruce con varios nodos de OSM
+contaría varias veces.
+Quién: Santiago.
+14. Pocos caminos por par
+Conclusión: se mantiene la obtención de caminos de Santiago (varias preferencias y un
+conjunto común de caminos), con dos cambios y dos medidas nuevas.
+Medidas nuevas
+1. Porcentaje de pares con más de un camino, por modo.
+Preferencia
+Decisión
+α = 0; 0,5; 0,75; 0,9
+Se mantienen
+Penalización 300 s/km
+Se quita: con la imputación casi no actúa
+Selector Gamma-Poisson
+Se quita o se cambia por el SPF ajustado con 2023–
+2025
+Vehicles: conclusiones por tema
+Page 8 of 16
+
+PAGE 9
+2. Comparación en N20 del frente con un solo camino por par (α = 0) frente a todos los
+caminos: mide lo que aporta el multigrafo.
+Situación actual: en furgoneta, unos 1,2 caminos por par de media (89 para 72 pares en
+N8; 500 para 420 en N20); en bici, unos 2,3.
+Solo si con las tasas nuevas la furgoneta sigue con casi un camino por par: añadir α =
+0,97 o los caminos alternativos de OSRM ( alternatives=true ).
+Quién: Santiago.
+15. Elegir caminos con el orden fijo
+Conclusión: programación dinámica dentro de la búsqueda (opción 2), en lugar de la
+sustitución de un trayecto cada vez.
+Para cada tour propuesto, la programación dinámica recorre los trayectos guardando
+las combinaciones no dominadas en coste, índice y tiempo, y devuelve la mejor
+combinación exacta para ese orden y el frente F(S), que entra entero al archivo.
+Por qué la 2 y no solo al final: así la búsqueda valora cada orden con su mejor
+combinación de caminos y no descarta órdenes que solo son buenos con una
+combinación concreta.
+Se sustituye solo la función que elige los caminos; la BR-CWS, la ILS, OSRM y la
+certificación no cambian.
+Hay que respetar el aislamiento del código nativo de GLIMS, las cachés y la
+comprobación de continuidad en las paradas.
+Comprobación: en los pilotos de N8, el frente con programación dinámica debe
+dominar o igualar al actual con el mismo presupuesto.
+Diferencia con el código actual: Santiago cambia un trayecto cada vez y se queda el
+cambio si mejora; no encuentra mejoras que requieren cambiar dos trayectos a la vez.
+Quién: Santiago, 2–3 h de Codex más pruebas.
+16. Epsilon
+Conclusión: evaluación exacta con la programación dinámica (punto 15) y guiado con un
+peso que depende de la posición de cada ε.
+Evaluación: para cada orden, la combinación más barata que cumple ε o, si ninguna
+cumple, la que menos se pasa (reglas de Deb). Resuelta por el punto 15.
+Guía: el peso de la guía se elige según dónde está ε entre el índice mínimo y el del más
+barato. Cerca del índice mínimo, mucho peso en seguridad (por ejemplo 0,9); cerca del
+más barato, poco (0,1); interpolado en medio.
+Vehicles: conclusiones por tema
+Page 9 of 16
+
+PAGE 10
+Objetivos ε: repartidos entre los extremos de las ejecuciones con pesos, como ahora
+(sin usar el exacto).
+Comprobación: volver a contar los objetivos ε no alcanzados (ahora 18 de 86). Si
+siguen siendo muchos, pasar al precio adaptativo λ_ε.
+Diferencia con el código actual: Santiago usa dos guías fijas (0,25 y 0,75) para todos los ε
+y evalúa con la sustitución de un trayecto cada vez.
+Quién: Santiago (una línea para la guía; la evaluación va con el punto 15).
+17. Archivo del frente
+Conclusión: cada orden evaluado aporta todo su F(S) al archivo, filtrando dominadas
+como ahora.
+Se reutilizan la función de dominancia de Santiago y su forma de ahorrar memoria
+(descartar los detalles de las soluciones dominadas, pero contarlas).
+Una evaluación = un orden de clientes evaluado, aunque devuelva varios puntos.
+Importa para igualar el presupuesto entre algoritmos (punto 23).
+NSGA-II usa la misma evaluación con programación dinámica y también mete su F(S)
+en su archivo, para que la comparación sea justa.
+Diferencia con el código actual: ahora entra una solución por evaluación; con la
+programación dinámica entran varias sin coste extra.
+Quién: Santiago (va con el punto 15).
+18. Iteraciones de la ILS
+Conclusión: máximo de 100 iteraciones y paciencia 20, como en GLIMS.
+Como la paciencia es la misma (20), la mayoría de ejecuciones paran antes de 40; subir
+el máximo solo alarga las que siguen mejorando, que es donde hace falta (sobre todo
+N50).
+Usar los valores del algoritmo publicado del grupo evita tener que justificar un
+cambio.
+Reportar cuántas ejecuciones llegan al máximo, con el historial de iteraciones que ya
+se guarda. Si son pocas, el límite no condiciona los resultados.
+Diferencia con el código actual: Santiago usa 40 y 20, justificado con un piloto en N8 y
+N20, sin comprobar en N50 ni con la programación dinámica.
+Quién: Santiago (configuración).
+Vehicles: conclusiones por tema
+Page 10 of 16
+
+PAGE 11
+19. Celda vacía de N20, Antiga Esquerra, furgoneta
+Conclusión: se reporta como celda fallida, con su explicación.
+Causa: el cliente 8 (Diagonal 431B) no tiene ninguna combinación de camino de
+llegada y de salida que pase la comprobación de continuidad en la parada (0 de 913).
+Interpretación para el artículo: es un fallo del enganche del punto a la red
+(probablemente calzada central y laterales de la Diagonal), no una prueba de que la
+dirección sea inaccesible.
+Comprobar al relanzar que no pasa lo mismo en N50 (Diagonal, Gran Via, Aragó…).
+Quién: Santiago (texto y comprobación en N50).
+20. Tamaños de instancia
+Conclusión: 8, 20 y 50 clientes, como Santiago.
+Las instancias ya están sorteadas, guardadas con su huella y con sus caminos de
+OSRM; cambiar a 10 y 25 obligaría a rehacerlo todo.
+Con 8 clientes el exacto es más rápido y seguro de terminar en los tres modos.
+N20 sirve como tamaño intermedio para la comparación con NSGA-II y la sensibilidad
+K.
+Quién: nada que hacer.
+21. Semillas
+Conclusión: 5 semillas juntas en la campaña principal; 10 semillas independientes por
+algoritmo en la comparación con NSGA-II.
+Motivo (corregido en el punto 23): las semillas de los dos algoritmos no están
+emparejadas, así que el test por instancia es el de Mann-Whitney. Con 5 semillas por
+algoritmo, su p mínimo es 0,0079, por encima del umbral de Holm para 9 instancias (≈
+0,0056); con 10 es 0,00001.
+30 semillas solo si sobra tiempo de cálculo.
+Uso
+Semillas
+Frentes
+Campaña principal (solo BR-ILS)
+5 (42, 101, 202, 307,
+509)
+Se juntan en un frente
+común
+Comparación BR-ILS frente a NSGA-II
+(N20)
+10 por algoritmo
+Uno por semilla; no se
+juntan
+Vehicles: conclusiones por tema
+Page 11 of 16
+
+PAGE 12
+Quién: Santiago.
+22. NSGA-II sobre el modelo por pares
+Conclusión: aplazado. Se decidirá cómo adaptarlo en otra sesión.
+Propuesta de partida para cuando se retome:
+Individuo: permutación de los clientes (tour gigante).
+Partición en tours: ir llenando hasta que no cabe el siguiente cliente (capacidad o
+T_max).
+Caminos: la misma programación dinámica que la BR-ILS, con un gen de preferencia
+(0–1) que elige qué punto de F(S) representa al individuo; todo F(S) entra al archivo.
+Memético: 2-opt ligero a los hijos, contado en el presupuesto.
+Parámetros: población 50, cruce OX y mutación por intercambio (los actuales), mismo
+presupuesto de evaluaciones que la BR-ILS.
+Esfuerzo estimado: 4–6 h de Codex.
+Lo que conviene dejar preparado ahora para que sea fácil después: la evaluación con
+programación dinámica como función independiente de la BR-ILS y un contador de
+evaluaciones.
+Quién: pendiente.
+23. Tests y presupuesto
+Conclusión: mismo presupuesto de evaluaciones para los dos algoritmos; hipervolumen e
+IGD+ por semilla; Mann-Whitney con Holm por instancia, A12 como tamaño del efecto y
+Wilcoxon por pares entre instancias. Se aplica cuando entre el NSGA-II.
+Presupuesto
+Una evaluación = un orden de clientes evaluado con la programación dinámica. Cuenta
+en construcción, búsqueda local, mutaciones y 2-opt.
+Mismo número de evaluaciones por instancia para los dos algoritmos (por ejemplo, lo
+que gasta la BR-ILS con 100/20 en N20).
+El tiempo se reporta, pero no se usa como presupuesto.
+Medidas por semilla
+Hipervolumen normalizado con la misma referencia para los dos algoritmos en cada
+instancia (peor coste y peor índice de todos los frentes, con un pequeño margen).
+IGD+ respecto al frente de referencia: unión no dominada de todas las ejecuciones de
+los dos algoritmos, y el exacto en N8.
+Vehicles: conclusiones por tema
+Page 12 of 16
+
+PAGE 13
+Número de puntos del frente, solo como información.
+Tests
+Quién: Santiago, cuando entre el NSGA-II. Ahora: el contador de evaluaciones (punto 22).
+24. Exacto
+Conclusión: frente exacto en N8 para los 3 barrios y los 3 modos (9 casos), con el índice
+principal, para validar la BR-ILS.
+Held-Karp biobjetivo: se construyen los trozos de ruta cliente a cliente; para cada
+grupo de clientes visitados y último cliente (2.048 grupos con 8 clientes) se guardan
+solo las combinaciones de orden y caminos no dominadas en coste, índice y tiempo. Es
+la programación dinámica del punto 15 ampliada al orden.
+Se reporta si la BR-ILS recupera el frente exacto y, si no, la diferencia en hipervolumen
+e IGD+.
+Para el artículo: es exacto sobre los caminos obtenidos de OSRM, no sobre toda la red.
+Comprobación del propio exacto: fuerza bruta en un caso de 5–6 clientes.
+Situación actual: en los 3 casos a pie de Santiago, la BR-ILS recupera todos los puntos
+del exacto.
+Nivel
+Test
+Detalle
+Por instancia
+Mann-Whitney sobre los 10
+hipervolúmenes de cada algoritmo
+Semillas no emparejadas;
+corrección de Holm para las 9
+instancias
+Tamaño del
+efecto
+A12 de Vargha-Delaney
+Probabilidad de que una ejecución
+de un algoritmo gane a una del otro
+Global
+Wilcoxon por pares sobre las 9
+instancias
+Medianas de cada algoritmo por
+instancia; p mínimo 0,0039
+Modo
+Método
+A pie
+El de Santiago: frente de cada tour posible (1–3
+clientes) y combinación de tours. Hecho en 3
+casos; ampliar.
+Furgoneta y bici
+Held-Karp biobjetivo (nuevo)
+Vehicles: conclusiones por tema
+Page 13 of 16
+
+PAGE 14
+Quién: Santiago, 2–4 h de Codex. No se puede aplazar: sin NSGA-II, es la única referencia
+del algoritmo.
+25. N50
+Conclusión: N50 se hace en la campaña nueva, con todo lo decidido aquí (índice principal,
+programación dinámica, 100/20, 5 semillas). La campaña actual con el índice antiguo no se
+usa en el artículo.
+La campaña nueva tiene unas 12 veces menos casos que la actual (1 índice en vez de 6,
+1 periodo en vez de 2).
+De lo que ya haya terminado en la campaña actual solo se aprovecha el tiempo por
+caso (para planificar) y si aparecen clientes sin ninguna combinación de caminos que
+empalme, como el del punto 19.
+Santiago decide si la deja terminar o la para; su código guarda puntos de control.
+Quién: Santiago.
+26. Fuentes de los costes
+Conclusión: se usan los costes de GLIMS tal cual; la fuente se añadirá en el artículo.
+Al redactar, explicar por qué la bici cuesta más por km que la furgoneta y comprobar
+que los dos incluyen los mismos conceptos (energía, mantenimiento, amortización).
+Quién: Mario (fuente y texto en el artículo).
+27. Aparcamiento
+Conclusión: se deja como está. El aparcamiento y el acceso a la puerta van incluidos en los
+5 min de servicio por parada; el último metro de GLIMS sigue desactivado.
+Frase para el artículo: "el tiempo de servicio incluye aparcar y acceder a la puerta".
+Apenas afecta a las conclusiones: añadiría un tiempo parecido a cada parada y no
+cambia qué rutas son mejores.
+Modo
+€/km
+€/h
+Furgoneta
+0,25
+12
+Bici de carga
+0,42
+12
+A pie
+0
+12
+Vehicles: conclusiones por tema
+Page 14 of 16
+
+PAGE 15
+Quién: Mario (frase en el artículo).
+28. Preparación y duración máxima
+Conclusión: se deja como está, con la convención de GLIMS.
+Preparación (15 min furgoneta, 5 min bici y a pie): cuenta para la duración del tour,
+pero no se paga, porque el coste empieza cuando el vehículo sale del hub.
+Duración máxima: 480 min. En N8 nunca se activaba; en N50 puede activarse (solo el
+servicio de 50 clientes son 250 min).
+Opcional al redactar: indicar cuántos tours quedan cerca del límite en cada tamaño y
+modo.
+Quién: nada que hacer.
+29. Demanda
+Conclusión: de 1 a 3 paquetes por cliente (media de 2), en lugar de 7,5 de media.
+Propuesta de generación: entero uniforme entre 1 y 3 para cada cliente, con semilla
+fija, independiente de las direcciones.
+Las direcciones y los caminos de OSRM no cambian; solo el vector de paquetes de
+cada instancia.
+Consecuencias: a pie, unos 10 clientes por tour en vez de 2–3, así que el orden importa;
+en N50, furgoneta y bici llevan unos 100 paquetes y probablemente hacen un solo
+tour.
+El exacto a pie deja de ser trivial: usar también Held-Karp donde un tour lleve muchos
+clientes (punto 24).
+Al redactar: justificar que es más típico del reparto a domicilio y explicar la diferencia
+con el volumen del hub de GLIMS.
+Diferencia con el código actual: Santiago fija 7,5 paquetes por cliente en total (60 en N8,
+150 en N20, 375 en N50), con 1 por cliente y el resto repartido al azar.
+Quién: Santiago (configuración de las instancias).
+30. Validación temporal
+Conclusión: aplazado.
+Propuesta de partida para cuando se retome:
+Ajustar con 2024 y predecir los accidentes de 2025 en cada corredor y cruce.
+Vehicles: conclusiones por tema
+Page 15 of 16
+
+PAGE 16
+Comparar: accidentes contados en 2024, BN solo con longitud (actual), SPF sin EB y
+SPF + EB.
+Medidas: verosimilitud predictiva (función de Santiago), correlación de rangos de
+Spearman (la más relevante para las rutas) y parte de los accidentes de 2025 en el 10
+% de calles marcadas como más peligrosas.
+Aplicar también al SPF la validación espacial por bloques que ya existe (4 pliegues,
+separación de 100 m).
+Quién: pendiente.
+31. Repetir la robustez con el índice nuevo
+Conclusión: aplazado. Cuando se retome: repetir bootstrap (200 réplicas), borrado de
+accidentes y diagnóstico de cobertura con el índice nuevo, y añadir la incertidumbre de
+cada tramo a partir de la varianza del EB.
+Quién: pendiente.
+Vehicles: conclusiones por tema
+Page 16 of 16

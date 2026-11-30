@@ -1,0 +1,111 @@
+Indicadores de infraestructura: SPF + Bayes empírico
+La forma estándar de combinar los accidentes observados con las características de la vía es un modelo de accidentes por tramo (SPF) más Bayes empírico. Es el método del Highway Safety Manual y del tutorial de Hauer et al. (2002), y hay versiones urbanas para ciclistas y peatones.
+Los indicadores de infraestructura puntúan la calle por su diseño (límite de velocidad, carril bici segregado, número de carriles, tipo de cruce) en lugar de esperar a que haya accidentes. Ejemplos: iRAP (estrellas por tramo) y el nivel de estrés ciclista (LTS 1–4).
+Paso 1: modelo de accidentes por tramo (SPF) con binomial negativa
+N_u \sim \mathrm{NB}(\mu_u, k), \qquad \mathrm{Var}(N_u) = \mu_u + k\mu_u^2
+
+\log \mu_u = \log(L_u Y) + \beta_0 + \sum_{j} \beta_j x_{uj}
+μ_u: accidentes esperados en el tramo u por su diseño. x_uj: características del tramo (de OSM y Open Data BCN).
+Logaritmo: garantiza predicciones positivas y hace los efectos multiplicativos (exp(β) = razón de tasas; por ejemplo, 0,70 = un 30 % menos).
+Offset log(L_u · Y): variable con coeficiente fijo en 1. Convierte el conteo en tasa por km y año, para que un tramo largo no salga peligroso solo por ser largo. L_u es la longitud (km) e Y los años de datos (2).
+Binomial negativa: admite que la varianza sea mayor que la media (sobredispersión), que es lo habitual en accidentes. La Poisson daría errores estándar demasiado pequeños.
+k: parámetro de sobredispersión; cuanto mayor, más difieren los tramos de lo que predice el modelo.
+Un modelo por grupo de accidentes (motorizado, ciclista, peatón) y otro para intersecciones.
+Paso 2: combinar esperado y observado (Bayes empírico)
+\hat N_u^{\mathrm{EB}} = w_u \hat\mu_u + (1 - w_u) N_u, \qquad w_u = \frac{1}{1 + k \hat\mu_u}
+Pocos accidentes esperados → w cercano a 1 → manda el modelo. Muchos → w cercano a 0 → manda lo observado.
+Varianza de la estimación: (1 − w_u) · N_EB, útil para intervalos del índice.
+Corrige la regresión a la media y da valor a las calles con 0 accidentes.
+Calle (k = 0,5)
+Modelo
+Observado
+w
+Resultado EB
+Tranquila, 2 accidentes
+0,4
+2
+0,83
+0,67 (era mala suerte)
+Tranquila, 0 accidentes
+0,4
+0
+0,83
+0,33 (ya no vale 0)
+Avenida, 10 accidentes
+6
+10
+0,25
+9 (lo observado es fiable)
+Paso 3: meterlo en el índice
+h_t^{(m)} = \sum_{u \in \mathcal{C}_t} \ell_{t,u} \frac{\hat N_{u,g(m)}^{\mathrm{EB}}}{L_u Y}
+Se sustituye el conteo bruto por el valor EB. La optimización (BR-ILS, epsilon, exacto) no cambia.
+Precauciones:
+Con unos 600 accidentes por grupo caben unas 10–15 variables. Conviene ajustar con toda Barcelona y más años.
+Los atributos están mezclados con la exposición: el coeficiente del carril bici podría salir positivo. Hay que revisarlo con sentido común.
+La variable respuesta hereda el sesgo de la asociación incompleta (de 4.013 accidentes, 641 confirmados en corredores).
+Etiquetas OSM incompletas: hay que imputar (por ejemplo, residencial = 30 km/h).
+Dudas sobre la formulación (sección 3 del artículo)
+La formulación es correcta, pero tiene un fallo lógico en el índice y varias decisiones sin justificar.
+Tour = ruta de ida y vuelta. Sale del hub, visita a varios clientes y vuelve. Una solución es el conjunto de tours que sirve a todos los clientes (1 en furgoneta y bici; 4 a pie, por la capacidad de 20 paquetes). Un tour registrado es un tour con orden y calles ya calculados con OSRM.
+¿Qué tan aproximado es «motorizado»? «Motorizado» incluye coches, motos, autobuses y furgonetas, no solo furgonetas de reparto; igual que «ciclista» no es «bici de carga». Hay que preguntar cómo se definió exactamente y justificarlo.
+Regla para los tramos inciertos. Ahora lo no observado cuenta como cero, así que el optimizador gana si elige calles mal cartografiadas. 
+La duración máxima nunca se activa. Los tours duran 70–210 min y el límite es 480. ¿Está bien así? Con más clientes quizá sí se active; si no, decirlo explícitamente.
+Reducir fórmulas. Se ven exageradas. Por ejemplo, la de coste, c_t = k_m·D_t + (w_m/60)·max{0, τ_t − p_m}, equivale a c_t = k_m·D_t + (w_m/60)·(v_t + s_m·n_t). Además, conviene usar la terminología estándar (set partitioning sobre un pool de rutas) 
+Puntos de los apuntes
+Comprobar el algoritmo frente al de GLIMS y el criterio de aceptación de la ILS. El texto sugiere «solo mejoras» más un reinicio cada 25 iteraciones, pero no lo dice. Opciones habituales: solo mejoras, mejoras e iguales, umbral (acepta lo peor hasta un x %) o tipo recocido simulado. Hay que declararlo; yo probaría umbral o recocido.
+NSGA-II (o III) con búsqueda local para enriquecerlo. Con dos objetivos, lo estándar es NSGA-II; NSGA-III está pensado para tres o más. NSGA-II puro suele ser flojo en VRP, así que mejor una versión memética (con 2-opt y reubicación). Codificación: permutación de clientes + split por capacidad + un gen de camino por tramo.
+Ver los criterios y tiempos de parada de GLIMS, y otros elementos. Para alinear presupuesto y parámetros con lo que ya usa el grupo.
+## Diseño experimental (mínimo viable)
+
+### 1. Experimento principal
+
+| Elemento | Variantes |
+|---|---|
+| Barrios | 3 (Sant Antoni, Ribera, Antiga Esquerra) |
+| Modos | 3 (furgoneta, bici, a pie) |
+| Tamaños (clientes) | 3 (10, 25, 50) |
+| Sorteos de clientes | 1 |
+| **Instancias** | 3 × 3 × 3 × 1 = **27** |
+| Caminos por par (K) | 3 (rápido, seguro, intermedio) |
+| Algoritmos | 2 (BR-ILS-ε, NSGA-II) |
+| Semillas por algoritmo | 10 |
+| **Ejecuciones** | 27 × 2 × 10 = **540** |
+
+### 2. Validación con el exacto (solo n = 10)
+
+| Elemento | Variantes |
+|---|---|
+| Instancias de 10 clientes | 3 barrios × 3 modos = 9 |
+| Ejecuciones (1 por instancia, es determinista) | **9** |
+
+### 3. Sensibilidad: caminos por par (solo n = 25)
+
+| Elemento | Variantes |
+|---|---|
+| Instancias de 25 clientes | 3 barrios × 3 modos = 9 |
+| Variante nueva | K = 1 (la de K = 3 se reutiliza del experimento principal) |
+| Algoritmos | 1 (el mejor del experimento principal) |
+| Semillas | 10 |
+| **Ejecuciones** | 9 × 1 × 10 = **90** |
+
+### 4. Preparación: consultas a OSRM
+
+| Tamaño | Pares, (n+1) × n | × 3 caminos |
+|---|---|---|
+| 10 | 110 | 330 |
+| 25 | 650 | 1.950 |
+| 50 | 2.550 | 7.650 |
+| **Por barrio y modo** | | **9.930** |
+| **Total** (× 9 combinaciones) | | **89.370 consultas** |
+
+## Cálculo final
+
+**Supuesto:** ~1 min por ejecución de metaheurística (50.000 evaluaciones).
+
+| Concepto | Cálculo | Resultado |
+|---|---|---|
+| Ejecuciones de metaheurística | 540 + 90 | **630** |
+| Ejecuciones del exacto | 9 | segundos |
+| Tiempo de CPU | 630 × 1 min | **≈ 10,5 h** |
+| **Tiempo real con 8 núcleos** | 10,5 h / 8 | **≈ 1,5 h** |
+| Consultas OSRM | 89.370 | minutos |

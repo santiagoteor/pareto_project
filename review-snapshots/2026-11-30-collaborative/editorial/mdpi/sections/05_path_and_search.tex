@@ -1,0 +1,57 @@
+\section{Solution methodology and experimental design}\label{sec:solution-method}
+
+\subsection{Shared physical alternatives}\label{shared-physical-alternatives}
+
+The existing driving, cycling, and walking profiles provide mode-specific routing. Driving retains relation-based turn restrictions; inherited cycling and walking profiles do not parse these relations. This is a profile limitation, not evidence that the source lacks restrictions. OSRM supports efficient street routing \cite{R27}, but an itinerary does not certify door access, legal loaded-cargo-bike circulation, or every unexposed internal graph state. Service points are archived network-adjusted locations; postal displacement is retained. Existing cycling pushing-bike segments are recorded without an unvalidated penalty.
+
+Independent weighting profiles acquire economic-priority, balanced, and historical-priority paths. Artificial historical weights influence routing preference, not actual durations or monetary cost. An explicit unsupported-support impedance discourages avoiding known support during acquisition without estimating missing crash intensity. A predeclared sensitivity contributes an intermediate weight, lower guard, and alternate admissible selector to the frozen union. Duplicate paths are retained once; three distinct alternatives are not forced. These controls are not validated social preferences.
+
+One pool is shared across all fields and periods within each combination of size, neighborhood, and mode case. It is not all admissible road paths. Selector-dependent acquisition can still constrain attainable trade-offs. Physical lineage, direction, installations, and available levels remain traceable; OSRM internal edges are not equated with physical corridors.
+
+\subsection{Native sequence search and path substitutions}\label{native-sequence-search-and-path-substitutions}
+
+Native GLIMS biased-randomized savings and ILS sequence/partition neighborhoods are reused through isolated interfaces. This reuses code, not unpublished clustering as a contribution. Coefficients are prepared in memory; spatial processing and routing queries do not occur inside neighborhood moves.
+
+Weighted targets use normalized cost and historical guides. Epsilon-targeted search prioritizes operational feasibility and historical-bound compliance. Among violating candidates, reducing violation takes priority over cost. A missed bound is not called infeasible or an exact constrained optimum.
+
+The fixed-order neighborhood substitutes an existing path for one leg, updating cost and historical involvement incrementally. It checks capacity, complete tour duration, and saved directional continuation witnesses. Customer orders, quantities, and service operations remain unchanged. Feasible nondominated discoveries are retained even if the current scalar guide rejects them. Dominated trial payloads may be omitted from the retained portfolio, with work still recorded in counters.
+
+Single-leg descent can miss jointly beneficial changes. Native additive guide screens can also omit feasible assignments. Reported final solutions preserve selected paths and receive independent monetary and historical-aggregation checks. Their acceptance does not establish complete legal-access or loaded-cargo-bike certification.
+
+\subsection{Budget and archive interpretation}\label{budget-and-archive-interpretation}
+
+Dominance is evaluated separately by size, neighborhood, mode, window, and field, using tolerance \(10^{-9}\) in each objective. Distinct vectors differ from physically or operationally distinct plans with identical objectives. Archives are \textbf{exploratory fronts conditioned on the observed spatial support}, not global Pareto certificates.
+
+The initial definitive budget uses seeds 42, 101, 202, 307, and 509; weighted targets 0, 0.25, 0.5, 0.75, and 1; and three equally spaced epsilon targets between weighted-archive historical extrema, with guides 0.25 and 0.75. A 40-iteration cap and 20-iteration stagnation stopping are applied. Native construction and perturbation defaults remain in the supplementary resolved configuration. A representative N20 continuation had unchanged best values between caps 5 and 40, while some short N8 jobs improved at cap 10. This justifies a bounded practical setting, not universal convergence. Per-job histories and cap diagnostics remain available. Hypervolume has a fixed prospective reference within a compatible field; absolute values are not compared across unlike units or cases.
+
+Endpoint comparisons retain all physical solutions sharing an objective vector within the established tolerance. The minimum-cost endpoint breaks monetary ties by the lower historical objective; the minimum-index endpoint breaks historical ties by the lower cost. A stable physical identifier selects a representative only for display. Coverage and distance ranges over the entire endpoint family are retained, and a directional finding is called tie-invariant only if it holds for every cross-endpoint pairing. This is reporting of saved solutions, not a new search or acceptance rule.
+
+\subsection{Controlled portfolio and support comparisons}\label{controlled-portfolio-and-support-comparisons}
+
+For each completed size--area--mode--window group, retained feasible solutions from all admitted representations are pooled by their existing physical/plan identity. Original monetary values and selected paths are preserved. Existing coefficients are evaluated on this same finite union for every representation. This supplies a controlled comparison and can reveal discoveries missed by a separate search; it does not replace the original archives or enumerate all feasible delivery plans.
+
+Coverage conditions are diagnostic subsets of that union. Let \(a\) denote a physical member of the independently discovered case minimum-cost endpoint vector (not necessarily the pooled cheapest choice), \(q\) valid linear coverage, \(U\) unassociated/ambiguous length, and \(E\) total linear omission. Condition A retains \(P\) if \(q(P)\ge q(a)\) and \(U(P)\le U(a)\). Condition B additionally requires \(E(P)\le E(a)\). All distinct support signatures among endpoint ties are evaluated. These reference-based conditions avoid a newly chosen percentage cutoff, but do not match exposure, common street sets, or unknown crash contributions. They are not proposed operational constraints or replacements for either objective.
+
+\subsection{Reference and feasibility checks}\label{reference-and-feasibility-checks}
+
+A separate subset-label calculation provides a numerical exact reference for the primary observed N8 walking cases. Frozen demands are 6, 11, 8, 8, 6, 10, 7, and 4 parcels; the four smallest sum to 23, exceeding walking capacity 20. Every feasible one-, two-, or three-customer ordered tour and its acquired physical-path combinations can therefore be considered. Per-tour duration and saved continuation certificates are enforced. A nondominated-label recurrence over customer subsets explores all tour partitions; independent tours have no shared fleet/shift constraint in this model. Decimal aggregation is checked against the original cost function and coefficient sums. Exactness is restricted to these acquired-path domains and recorded feasibility rules, with objective comparison tolerance \(10^{-9}\), not the unrestricted street network.
+
+Saved service-point witnesses, demand conservation, capacities, complete tour durations, direction, and monetary aggregation are independently checked on the common pools. A failed continuation is not repaired by proximity or by a different statistical field. Archive flags and completed execution stages are distinguished from the existence of a feasible final portfolio.
+
+\subsection{Software, assistance, and evidence boundary}\label{software-assistance-and-evidence-boundary}
+
+OSRM routing, stored geometry, OSM lineage, instance hashes, source snapshots, configurations, seeds, and coefficients are retained. The supplementary resource manifest identifies the computational versions and separates frozen original archives from analytical controls. Codex (OpenAI) assisted implementation, numerical checks, source verification, drafting, and figure code. Numerical plots are rendered deterministically from recorded values. Researcher confirmation of tool/version disclosure, authorship, data-release rights, and final approval remains required. No preregistration beyond the recorded internal protocols is asserted.
+
+\begin{figure}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\includegraphics[width=1\linewidth,height=\textheight,keepaspectratio]{figures/alignment-20261130/F_METHOD.png}
+\caption{From municipal records and shared directed paths to nondominated delivery alternatives. Statistical and support checks qualify the planning interpretation.}\label{fig:method}
+\end{adjustwidth}
+\end{figure}
+
+\subsection{Focused acquisition and neighborhood checks}\label{focused-acquisition-and-neighborhood-checks}
+
+The predeclared acquisition perturbations contributed 19, 18, and zero paths outside the original cycling pool. After overlaps, the union expanded from 166 to 191. Repeated physical identities passed distance/duration checks. With matched native iteration and seed budgets, observed and Gamma-Poisson vector counts changed from 11 to 15 and from 49 to 53. Shared-reference hypervolume gains were approximately 0.030\% and 0.011\%. Their magnitudes depend on the prospective reference, not practical safety benefit. More points alone do not establish useful improvement or algorithm superiority.
+
+The documented unsupported weighted-path fixture is recovered by substitutions. In the paired Gamma-Poisson cycling pilot, epsilon-feasible returns improved from 6/12 to 12/12. This addresses the identified limitation in those tests without proving that all earlier missed bounds were feasible. Extra path evaluations and CPU time are measured; matched native budgets do not mean equal total computation.

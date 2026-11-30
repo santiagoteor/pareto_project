@@ -1,0 +1,11 @@
+# Versioned collaborative review snapshot —30 November2026
+
+This is a frozen export, **not a second manuscript or bibliography to maintain**. Authoritative editable manuscript and bibliography remain Scientific-Papers/Paper_Vehicles/03_methodology/chatgpt/paper/{ARTICLE_COMPLETE.md,references.bib}. Return review comments against this snapshot's commit and filenames; apply approved edits only to those authoritative sources, then create a new dated export. Generated MDPI bibliography duplicates are typesetting artifacts.
+
+Start with METHODOLOGICAL_ASSESSMENT.md, editorial/ARTICLE_COMPLETE.md and EXPERIMENT_STATUS.json. The sole authoritative charter remains the computational repository root RESEARCH_CHARTER.md. LITERATURE_GAP.md is a dated evidence export. Computational implementation is the repository src/ and experiments/ at the source commit recorded in MANIFEST.json.
+
+editorial/mdpi/ is the extracted self-contained official-template Overleaf package, including figures, tables and supplements. Local proof editorial/vehicles_mdpi.pdf has24pages and45references. Native Overleaf/pdfLaTeX and human publication declarations remain outstanding. Supplementary dated scopes and model admission/reading limitations must be retained.
+
+The researcher supplied D:/Descargas/Vehicles conclusiones por tema.pdf (16 pages,30November) as the scientific response. The accompanying Vehicles dudas y propuestas (25 nov 2026).docx is retained as the earlier proposal; exact sources are under collaborator-inputs/. Their use of the word conclusion does NOT establish researcher approval or amend the authoritative charter. Extracted texts are convenience aids, not replacements for the originals. Document-specific review is in METHODOLOGICAL_ASSESSMENT.md. No unrelated Downloads files are shared.
+
+No raw crash/address microdata, caches, full optimization outputs, GLIMS implementation, credentials or account permissions are included. Full scientific replay requires separately documented resources. Publication here does not establish Claude's private-repository access; a collaborator must open an immutable GitHub link using their authorized connection. No invitation, message or visibility change is performed.

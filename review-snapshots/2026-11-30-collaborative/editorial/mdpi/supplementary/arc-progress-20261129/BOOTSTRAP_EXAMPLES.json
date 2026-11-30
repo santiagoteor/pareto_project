@@ -1,0 +1,18 @@
+[
+  {
+    "field": "2024-2025-observed-cycling",
+    "draws": 200,
+    "estimable": 200,
+    "cheapest_on_draw_front": 200,
+    "minimum_index_on_draw_front": 200,
+    "scope": "Fixed retained portfolio; empirical within-year event resampling only, not full safety uncertainty"
+  },
+  {
+    "field": "2024-2025-gamma_poisson-cycling",
+    "draws": 200,
+    "estimable": 200,
+    "cheapest_on_draw_front": 200,
+    "minimum_index_on_draw_front": 200,
+    "scope": "Fixed retained portfolio; empirical within-year event resampling only, not full safety uncertainty"
+  }
+]

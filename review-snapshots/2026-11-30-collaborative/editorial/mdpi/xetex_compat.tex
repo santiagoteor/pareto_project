@@ -1,0 +1,16 @@
+% PDF vectors derived from the original EPS; provenance in build_assets/PROVENANCE.json.
+% The pdfLaTeX branch uses the official template unchanged.
+\let\mdpiOriginalIncludegraphics\includegraphics
+\renewcommand{\includegraphics}[2][]{%
+  \begingroup
+  \edef\mdpiRequestedImage{#2}%
+  \def\mdpiEpsLogo{Definitions/logo-mdpi.eps}%
+  \def\mdpiUpdateLogo{Definitions/logo-updates}%
+  \ifx\mdpiRequestedImage\mdpiEpsLogo
+    \mdpiOriginalIncludegraphics[#1]{build_assets/logo-mdpi.pdf}%
+  \else\ifx\mdpiRequestedImage\mdpiUpdateLogo
+    \mdpiOriginalIncludegraphics[#1]{build_assets/logo-updates.pdf}%
+  \else
+    \mdpiOriginalIncludegraphics[#1]{#2}%
+  \fi\fi
+  \endgroup}

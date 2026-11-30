@@ -1,0 +1,23 @@
+{
+  "bibliography_source": "paper/references.bib",
+  "citation_keys": 48,
+  "cited_keys": 45,
+  "undefined_keys": [],
+  "relative_tex_inputs_verified": 22,
+  "bibliography_mode": "BibTeX, official Definitions/mdpi.bst",
+  "zip": "paper\\vehicles_overleaf.zip",
+  "zip_sha256": "8d223cd382df315dc6e7840f432a941efaa68bd0c697a81c2a46e00ef79a93e1",
+  "files": 203,
+  "compiled": true,
+  "pdflatex": null,
+  "bibtex": null,
+  "scientific_content_rewritten": false,
+  "compiler": "Tectonic 0.17.0 (XeTeX/BibTeX); pdfLaTeX not installed",
+  "returncode": 0,
+  "pdf": "vehicles_mdpi.pdf",
+  "pdf_sha256": "e59acf54426307ff92582f251dd1d33e4e1b59b5cbc4636d5f426c4e4dcf1b44",
+  "status": "Compiled and visually reviewed; scientific/human publication gates remain",
+  "publication_ready": false,
+  "manuscript_restructured": true,
+  "scientific_content_rewritten_scope": "This flag describes the packaging step only; manuscript alignment is recorded separately."
+}

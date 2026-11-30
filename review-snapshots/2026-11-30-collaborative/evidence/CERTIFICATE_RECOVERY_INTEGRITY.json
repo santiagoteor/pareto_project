@@ -1,0 +1,8 @@
+{
+  "original_catalogue_hash_matches_preparation": true,
+  "all_original_path_pair_snap_and_transition_records_identical": true,
+  "explicit_certified_pairs": 343,
+  "unique_witness_bodies_hash_verified": 343,
+  "new_catalogue_sha256": "f6d6aefc83af755723d545bf9ddf516cf1c51864dc39ad4cb0978044dcf7fea4",
+  "scope": "Focused post-disconnection integrity, not repeated routing or optimization"
+}

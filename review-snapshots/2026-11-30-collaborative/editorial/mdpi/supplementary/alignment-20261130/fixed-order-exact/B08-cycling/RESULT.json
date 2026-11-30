@@ -1,0 +1,48 @@
+{
+  "neighborhood": "B08",
+  "mode": "cycling",
+  "order": [
+    8,
+    4,
+    6,
+    5,
+    1,
+    3,
+    7,
+    2
+  ],
+  "capacity": 60.0,
+  "deliveries": 8,
+  "total_demand": 60,
+  "path_combinations": 2592,
+  "feasible_combinations": 2592,
+  "rejected": 0,
+  "exact_fixed_order_vectors": 5,
+  "reference_vectors_equal_or_dominated_by_common_front": 5,
+  "front": [
+    [
+      17.181014666666666,
+      2.2121625316308013
+    ],
+    [
+      17.189320666666667,
+      2.150446506648114
+    ],
+    [
+      17.238848666666666,
+      2.1454936966081952
+    ],
+    [
+      17.247154666666667,
+      2.0837776716255076
+    ],
+    [
+      17.336112,
+      2.0829060637514925
+    ]
+  ],
+  "seconds": 1.0990449999999328,
+  "maximum_cost_replay_error": 0,
+  "scope": "Exact physical-path choice for these fixed one-tour orders ONLY; not joint customer-order or global road-network exactness",
+  "catalogue_sha256": "71ac4b5a576a37480b19ce7cd46fade9c87c15ed976b279bfa9dedeb8ffc7589"
+}

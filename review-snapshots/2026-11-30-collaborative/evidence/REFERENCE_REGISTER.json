@@ -1,0 +1,1601 @@
+{
+  "date": "2026-11-30",
+  "scope": "Focused narrative review;48 stable records,42 scientific and6 official resources; reading limits retained",
+  "scientific_references": 42,
+  "official_resources": 6,
+  "full_article_readings_accredited_in_prior_expansion": 0,
+  "source_register": "../../docs/integrated-article/bibliografia/REGISTRO_BIBLIOGRAFICO.json",
+  "references": [
+    {
+      "id": "R1",
+      "authors": [
+        "Sheth, M.",
+        "Butrina, P.",
+        "Goodchild, A.",
+        "McCormack, E."
+      ],
+      "year": 2019,
+      "title": "Measuring delivery route cost trade-offs between electric-assist cargo bicycles and delivery trucks in dense urban areas",
+      "venue": "European Transport Research Review",
+      "volume_issue": "11",
+      "pages_or_article": "11",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1186/s12544-019-0349-5",
+      "sources": [
+        "https://link.springer.com/article/10.1186/s12544-019-0349-5"
+      ],
+      "version_note": "",
+      "reading_status": "Full text consulted partially",
+      "consulted_content": "Structured abstract, introduction, and previously retained methodological fragments.",
+      "relevance_and_limit": "Route-cost comparison conditional on configuration; Seattle costs do not validate Barcelona parameters.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [
+        "N01"
+      ],
+      "author_encoding_repair": false,
+      "source_record": "R1",
+      "manuscript_sections": [
+        "2.1. Delivery modes, operating costs, and microhubs",
+        "7.1. Integrated methodology and practical interpretation"
+      ],
+      "current_manuscript_sections": [
+        "1. Introduction {#sec:introduction}",
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R2",
+      "authors": [
+        "Allen, J.",
+        "Piecyk, M.",
+        "Piotrowska, M.",
+        "Cherrett, T.",
+        "McLeod, F.",
+        "Oakey, A.",
+        "Bates, O.",
+        "Friday, A.",
+        "Cheliotis, K.",
+        "Wise, S.",
+        "Bektas, T."
+      ],
+      "year": 2021,
+      "title": "Combining on-foot porters with vans for last-mile parcel deliveries: Results of a study in central London",
+      "venue": "World Review of Intermodal Transportation Research",
+      "volume_issue": "10(1)",
+      "pages_or_article": "65–85",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1504/WRITR.2021.113491",
+      "sources": [
+        "https://research.lancaster-university.uk/en/publications/combining-on-foot-porters-with-vans-for-last-mile-parcel-deliveri/"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract",
+      "consulted_content": "Institutional abstract and bibliographic record.",
+      "relevance_and_limit": "Van-fed on-foot porters in London differ from independent microhub tours.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [
+        "N02"
+      ],
+      "author_encoding_repair": false,
+      "source_record": "R2",
+      "manuscript_sections": [
+        "2.1. Delivery modes, operating costs, and microhubs",
+        "7.1. Integrated methodology and practical interpretation"
+      ],
+      "current_manuscript_sections": [
+        "1. Introduction {#sec:introduction}",
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R3",
+      "authors": [
+        "Fröhlich, G. E. A.",
+        "Gansterer, M.",
+        "Doerner, K. F."
+      ],
+      "year": 2023,
+      "title": "Safe and secure vehicle routing: a survey on minimization of risk exposure",
+      "venue": "International Transactions in Operational Research",
+      "volume_issue": "30(6)",
+      "pages_or_article": "3087–3121",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1111/itor.13130",
+      "sources": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/itor.13130",
+        "https://ucrisportal.univie.ac.at/en/publications/safe-and-secure-vehicle-routing-a-survey-on-minimization-of-risk-/"
+      ],
+      "version_note": "",
+      "reading_status": "Full text consulted partially",
+      "consulted_content": "Publisher abstract and selected full-text sections; institutional metadata.",
+      "relevance_and_limit": "Survey spans traffic, hazardous-material and security contexts; not an individual crash-probability calibration.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [
+        "N05"
+      ],
+      "author_encoding_repair": true,
+      "source_record": "R3",
+      "manuscript_sections": [
+        "2.3. Crash involvement, exposure, and geographic support"
+      ],
+      "current_manuscript_sections": [
+        "1. Introduction {#sec:introduction}",
+        "2. Related work {#sec:related-work}"
+      ],
+      "verification_updates": [
+        {
+          "date": "2026-11-29",
+          "semantic_scholar_metadata_crosscheck": true,
+          "source_scope": "Publisher abstract/metadata verified; no entire-paper reading newly claimed",
+          "date_resolution": "Publisher issue year2023 retained; Semantic Scholar2022 is early online publication (1 March2022)"
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "authors": [
+        "Soltani, A.",
+        "Harrison, J. E.",
+        "Ryder, C.",
+        "Flavel, J.",
+        "Watson, A."
+      ],
+      "year": 2024,
+      "title": "Police and hospital data linkage for traffic injury surveillance: A systematic review",
+      "venue": "Accident Analysis & Prevention",
+      "volume_issue": "197",
+      "pages_or_article": "107426",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1016/j.aap.2023.107426",
+      "sources": [
+        "https://researchnow.flinders.edu.au/en/publications/police-and-hospital-data-linkage-for-traffic-injury-surveillance-/",
+        "https://researchnow.flinders.edu.au/files/104021890/Soltani_Police_P2024.pdf"
+      ],
+      "version_note": "",
+      "reading_status": "Full-text sections consulted; whole article not read",
+      "consulted_content": "Institutional abstract and PDF front matter.",
+      "relevance_and_limit": "Police/hospital coverage differences do not supply a correction factor for Barcelona.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [
+        "N06"
+      ],
+      "author_encoding_repair": false,
+      "source_record": "R4",
+      "manuscript_sections": [
+        "2.3. Crash involvement, exposure, and geographic support",
+        "7.3. Domain, calibration, and generalization"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ],
+      "prior_reading_status_before_20261129": "Abstract and excerpts",
+      "verification_updates": [
+        {
+          "date": "2026-11-29",
+          "semantic_scholar_metadata_crosscheck": true,
+          "source_scope": "Author-hosted open full text: abstract/introduction and discussion sections4.11,5.1-5.2 consulted, not whole article",
+          "url": "https://researchnow-admin.flinders.edu.au/ws/portalfiles/portal/104021890/Soltani_Police_P2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "authors": [
+        "Mavrotas, G."
+      ],
+      "year": 2009,
+      "title": "Effective implementation of the ε-constraint method in Multi-Objective Mathematical Programming problems",
+      "venue": "Applied Mathematics and Computation",
+      "volume_issue": "213(2)",
+      "pages_or_article": "455–465",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1016/j.amc.2009.03.037",
+      "sources": [
+        "https://dspace.lib.ntua.gr/xmlui/handle/123456789/19533?show=full"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract",
+      "consulted_content": "Institutional metadata and abstract.",
+      "relevance_and_limit": "Epsilon-constraint implementation reference; the study does not claim AUGMECON implementation.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [
+        "N14"
+      ],
+      "author_encoding_repair": false,
+      "source_record": "R5",
+      "manuscript_sections": [
+        "2.2. Routing alternatives and discrete multicriteria selection"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R6",
+      "authors": [
+        "Savelsbergh, M.",
+        "Van Woensel, T."
+      ],
+      "year": 2016,
+      "title": "50th Anniversary Invited Article—City Logistics: Challenges and Opportunities",
+      "venue": "Transportation Science",
+      "volume_issue": "50(2)",
+      "pages_or_article": "579–590",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1287/trsc.2016.0675",
+      "sources": [
+        "https://pubsonline.informs.org/doi/10.1287/trsc.2016.0675"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract",
+      "consulted_content": "Publisher abstract and bibliographic metadata.",
+      "relevance_and_limit": "City-logistics challenges establish context, not local parameter validation.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R6",
+      "manuscript_sections": [
+        "1. Introduction"
+      ],
+      "current_manuscript_sections": [
+        "1. Introduction {#sec:introduction}"
+      ]
+    },
+    {
+      "id": "R7",
+      "authors": [
+        "Boysen, N.",
+        "Fedtke, S.",
+        "Schwerdfeger, S."
+      ],
+      "year": 2021,
+      "title": "Last-mile delivery concepts: a survey from an operational research perspective",
+      "venue": "OR Spectrum",
+      "volume_issue": "43",
+      "pages_or_article": "1–58",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1007/s00291-020-00607-8",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s00291-020-00607-8"
+      ],
+      "version_note": "",
+      "reading_status": "Full text consulted partially",
+      "consulted_content": "Abstract and selected accessible full-text sections.",
+      "relevance_and_limit": "Last-mile concept survey; not an exhaustive review performed by this study.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R7",
+      "manuscript_sections": [
+        "1. Introduction"
+      ],
+      "current_manuscript_sections": [
+        "1. Introduction {#sec:introduction}"
+      ]
+    },
+    {
+      "id": "R8",
+      "authors": [
+        "Narayanan, S.",
+        "Antoniou, C."
+      ],
+      "year": 2022,
+      "title": "Electric cargo cycles - A comprehensive review",
+      "venue": "Transport Policy",
+      "volume_issue": "116",
+      "pages_or_article": "278–303",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1016/j.tranpol.2021.12.011",
+      "sources": [
+        "https://portal.fis.tum.de/en/publications/electric-cargo-cycles-a-comprehensive-review/",
+        "https://mediatum.ub.tum.de/doc/1765274/document.pdf"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract and excerpts",
+      "consulted_content": "Institutional abstract and indexed PDF front matter.",
+      "relevance_and_limit": "Cargo-cycle operational review; no direct transfer of economic coefficients.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R8",
+      "manuscript_sections": [
+        "2.1. Delivery modes, operating costs, and microhubs"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R9",
+      "authors": [
+        "Gruber, J.",
+        "Kihm, A.",
+        "Lenz, B."
+      ],
+      "year": 2014,
+      "title": "A new vehicle for urban freight? An ex-ante evaluation of electric cargo bikes in courier services",
+      "venue": "Research in Transportation Business & Management",
+      "volume_issue": "11",
+      "pages_or_article": "53–62",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1016/j.rtbm.2014.03.004",
+      "sources": [
+        "https://elib.dlr.de/88873/",
+        "https://trid.trb.org/View/1320338"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract",
+      "consulted_content": "Author-repository abstract and bibliographic metadata.",
+      "relevance_and_limit": "Ex-ante courier adoption context; not a loaded-cargo feasibility certification.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R9",
+      "manuscript_sections": [
+        "2.1. Delivery modes, operating costs, and microhubs"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R10",
+      "authors": [
+        "Browne, M.",
+        "Allen, J.",
+        "Leonardi, J."
+      ],
+      "year": 2011,
+      "title": "Evaluating the use of an urban consolidation centre and electric vehicles in central London",
+      "venue": "IATSS Research",
+      "volume_issue": "35(1)",
+      "pages_or_article": "1–6",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1016/j.iatssr.2011.06.002",
+      "sources": [
+        "https://westminsterresearch.westminster.ac.uk/item/8zv22/evaluating-the-use-of-an-urban-consolidation-centre-and-electric-vehicles-in-central-london"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract",
+      "consulted_content": "Institutional abstract and bibliographic metadata.",
+      "relevance_and_limit": "London consolidation-system boundary differs from outgoing-tour cost.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R10",
+      "manuscript_sections": [
+        "2.1. Delivery modes, operating costs, and microhubs"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R11",
+      "authors": [
+        "Enthoven, D. L. J. U.",
+        "Jargalsaikhan, B.",
+        "Roodbergen, K. J.",
+        "uit het Broek, M. A. J.",
+        "Schrotenboer, A. H."
+      ],
+      "year": 2020,
+      "title": "The two-echelon vehicle routing problem with covering options: City logistics with cargo bikes and parcel lockers",
+      "venue": "Computers & Operations Research",
+      "volume_issue": "118",
+      "pages_or_article": "104919",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1016/j.cor.2020.104919",
+      "sources": [
+        "https://research.rug.nl/en/publications/the-two-echelon-vehicle-routing-problem-with-covering-options-cit/",
+        "https://www.sciencedirect.com/science/article/pii/S0305054820300368"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract",
+      "consulted_content": "Institutional and publisher abstracts.",
+      "relevance_and_limit": "Two-echelon covering formulation differs from the fixed-origin service here.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R11",
+      "manuscript_sections": [
+        "2.1. Delivery modes, operating costs, and microhubs"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R12",
+      "authors": [
+        "Navarro, C.",
+        "Roca-Riu, M.",
+        "Furió, S.",
+        "Estrada, M."
+      ],
+      "year": 2016,
+      "title": "Designing new models for energy efficiency in urban freight transport for smart cities and its application to the Spanish case",
+      "venue": "Transportation Research Procedia",
+      "volume_issue": "12",
+      "pages_or_article": "314–324",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1016/j.trpro.2016.02.068",
+      "sources": [
+        "https://upcommons.upc.edu/entities/publication/c0d45512-5ca4-4488-b87d-47d1434545f8"
+      ],
+      "version_note": "",
+      "reading_status": "Indexed institutional abstract",
+      "consulted_content": "Indexed institutional abstract and metadata.",
+      "relevance_and_limit": "Barcelona/Valencia freight applications; not evidence of current hub availability.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": true,
+      "source_record": "R12",
+      "manuscript_sections": [
+        "2.1. Delivery modes, operating costs, and microhubs"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R13",
+      "authors": [
+        "Castillo, C.",
+        "Panadero, J.",
+        "Alvarez-Palau, E. J.",
+        "Juan, A. A."
+      ],
+      "year": 2024,
+      "title": "Towards greener city logistics: an application of agile routing algorithms to optimize the distribution of micro-hubs in Barcelona",
+      "venue": "European Transport Research Review",
+      "volume_issue": "16",
+      "pages_or_article": "44",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1186/s12544-024-00669-7",
+      "sources": [
+        "https://link.springer.com/article/10.1186/s12544-024-00669-7"
+      ],
+      "version_note": "",
+      "reading_status": "Full text consulted partially",
+      "consulted_content": "Publisher abstract and selected results/discussion sections.",
+      "relevance_and_limit": "Published Barcelona microhub precedent; not the source of these synthetic instances.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R13",
+      "manuscript_sections": [
+        "2.1. Delivery modes, operating costs, and microhubs"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R14",
+      "authors": [
+        "Dantzig, G. B.",
+        "Ramser, J. H."
+      ],
+      "year": 1959,
+      "title": "The Truck Dispatching Problem",
+      "venue": "Management Science",
+      "volume_issue": "6(1)",
+      "pages_or_article": "80–91",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1287/mnsc.6.1.80",
+      "sources": [
+        "https://pubsonline.informs.org/doi/10.1287/mnsc.6.1.80"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract",
+      "consulted_content": "Publisher abstract and metadata.",
+      "relevance_and_limit": "Foundational capacitated dispatching formulation, not a claim of identical implementation.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R14",
+      "manuscript_sections": [
+        "2.2. Routing alternatives and discrete multicriteria selection"
+      ],
+      "current_manuscript_sections": []
+    },
+    {
+      "id": "R15",
+      "authors": [
+        "Clarke, G.",
+        "Wright, J. W."
+      ],
+      "year": 1964,
+      "title": "Scheduling of Vehicles from a Central Depot to a Number of Delivery Points",
+      "venue": "Operations Research",
+      "volume_issue": "12(4)",
+      "pages_or_article": "568–581",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1287/opre.12.4.568",
+      "sources": [
+        "https://pubsonline.informs.org/doi/abs/10.1287/opre.12.4.568"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract",
+      "consulted_content": "Publisher abstract and metadata.",
+      "relevance_and_limit": "Primary savings-method citation; not an implementation-equivalence test.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R15",
+      "manuscript_sections": [
+        "2.2. Routing alternatives and discrete multicriteria selection",
+        "4.1. Objective-aware construction and iterative search"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R16",
+      "authors": [
+        "Lourenço, H. R.",
+        "Martin, O. C.",
+        "Stützle, T."
+      ],
+      "year": 2003,
+      "title": "Iterated Local Search",
+      "venue": "Handbook of Metaheuristics",
+      "volume_issue": "57",
+      "pages_or_article": "320–353",
+      "editors": "Glover, F.; Kochenberger, G. A.",
+      "publisher": "Kluwer Academic Publishers / Springer",
+      "doi": "10.1007/0-306-48056-5_11",
+      "sources": [
+        "https://link.springer.com/chapter/10.1007/0-306-48056-5_11",
+        "https://arxiv.org/abs/math/0102188"
+      ],
+      "version_note": "",
+      "reading_status": "Chapter metadata and author-preprint abstract",
+      "consulted_content": "Publisher chapter metadata and abstract of an earlier author preprint.",
+      "relevance_and_limit": "Chapter and preprint are not equated page by page; no complete chapter reading.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": true,
+      "source_record": "R16",
+      "manuscript_sections": [
+        "2.2. Routing alternatives and discrete multicriteria selection",
+        "4.1. Objective-aware construction and iterative search"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R17",
+      "authors": [
+        "Juan, A. A.",
+        "Faulin, J.",
+        "Jorba, J.",
+        "Riera, D.",
+        "Masip, D.",
+        "Barrios, B."
+      ],
+      "year": 2011,
+      "title": "On the use of Monte Carlo simulation, cache and splitting techniques to improve the Clarke and Wright savings heuristics",
+      "venue": "Journal of the Operational Research Society",
+      "volume_issue": "62(6)",
+      "pages_or_article": "1085–1097",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1057/jors.2010.29",
+      "sources": [
+        "https://link.springer.com/article/10.1057/jors.2010.29",
+        "https://recerca.uoc.edu/documentos/5f8e8e2f2999527b469fe85d?lang=en"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract",
+      "consulted_content": "Publisher abstract and institutional metadata.",
+      "relevance_and_limit": "Randomized savings, caching and splitting precedent; no claim to reproduce all SR-GCWS-CS components.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R17",
+      "manuscript_sections": [
+        "2.2. Routing alternatives and discrete multicriteria selection",
+        "4.1. Objective-aware construction and iterative search"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R18",
+      "authors": [
+        "Marler, R. T.",
+        "Arora, J. S."
+      ],
+      "year": 2004,
+      "title": "Survey of multi-objective optimization methods for engineering",
+      "venue": "Structural and Multidisciplinary Optimization",
+      "volume_issue": "26",
+      "pages_or_article": "369–395",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1007/s00158-003-0368-6",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s00158-003-0368-6"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract and excerpts",
+      "consulted_content": "Publisher abstract and introduction excerpt from an institutional reprint.",
+      "relevance_and_limit": "Multiobjective-method context, not validated preferences for this application.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R18",
+      "manuscript_sections": [
+        "2.2. Routing alternatives and discrete multicriteria selection"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R19",
+      "authors": [
+        "Marler, R. T.",
+        "Arora, J. S."
+      ],
+      "year": 2010,
+      "title": "The weighted sum method for multi-objective optimization: new insights",
+      "venue": "Structural and Multidisciplinary Optimization",
+      "volume_issue": "41",
+      "pages_or_article": "853–862",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1007/s00158-009-0460-7",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s00158-009-0460-7"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract",
+      "consulted_content": "Publisher abstract and metadata.",
+      "relevance_and_limit": "Weight interpretation and limitations; no calibrated policy weights.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R19",
+      "manuscript_sections": [
+        "2.2. Routing alternatives and discrete multicriteria selection"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R20",
+      "authors": [
+        "Mahmoud, N.",
+        "Abdel-Aty, M.",
+        "Cai, Q.",
+        "Zheng, O."
+      ],
+      "year": 2021,
+      "title": "Vulnerable road users’ crash hotspot identification on multi-lane arterial roads using estimated exposure and considering context classification",
+      "venue": "Accident Analysis & Prevention",
+      "volume_issue": "159",
+      "pages_or_article": "106294",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1016/j.aap.2021.106294",
+      "sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0001457521003250"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract and excerpts",
+      "consulted_content": "Publisher abstract and exposed section excerpts.",
+      "relevance_and_limit": "Exposure-based arterial-road screening differs from a count/length descriptor.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [
+        "A38"
+      ],
+      "author_encoding_repair": false,
+      "source_record": "R20",
+      "manuscript_sections": [
+        "2.3. Crash involvement, exposure, and geographic support",
+        "7.2. Historical information and comparative scope"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ],
+      "verification_updates": [
+        {
+          "date": "2026-11-29",
+          "semantic_scholar_metadata_crosscheck": true,
+          "source_scope": "Publisher abstract/metadata verified; no entire-paper reading newly claimed"
+        }
+      ]
+    },
+    {
+      "id": "R21",
+      "authors": [
+        "Silva, P. B.",
+        "Andrade, M.",
+        "Ferreira, S."
+      ],
+      "year": 2021,
+      "title": "Influence of segment length on the fitness of multivariate crash prediction models applied to a Brazilian multilane highway",
+      "venue": "IATSS Research",
+      "volume_issue": "45(4)",
+      "pages_or_article": "493–502",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1016/j.iatssr.2021.05.001",
+      "sources": [
+        "https://trid.trb.org/View/1857107",
+        "https://www.sciencedirect.com/science/article/pii/S0386111221000236"
+      ],
+      "version_note": "",
+      "reading_status": "Reproduced abstract",
+      "consulted_content": "Licensed abstract and metadata reproduced by TRID.",
+      "relevance_and_limit": "Segment-length effects in a Brazilian highway study do not calibrate U2; publisher text not read.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [
+        "A34"
+      ],
+      "author_encoding_repair": false,
+      "source_record": "R21",
+      "manuscript_sections": [
+        "2.3. Crash involvement, exposure, and geographic support",
+        "7.3. Domain, calibration, and generalization"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R22",
+      "authors": [
+        "McDonald, N.",
+        "Yuan, Q.",
+        "Naumann, R. B."
+      ],
+      "year": 2019,
+      "title": "Urban freight and road safety in the era of e-commerce",
+      "venue": "Traffic Injury Prevention",
+      "volume_issue": "20(7)",
+      "pages_or_article": "764–770",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1080/15389588.2019.1651930",
+      "sources": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/15389588.2019.1651930"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract and front matter",
+      "consulted_content": "Retained corpus abstract and indexed publisher PDF front matter.",
+      "relevance_and_limit": "US freight context does not estimate individual courier involvement in Barcelona.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [
+        "A80"
+      ],
+      "author_encoding_repair": false,
+      "source_record": "R22",
+      "manuscript_sections": [
+        "2.3. Crash involvement, exposure, and geographic support"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R23",
+      "authors": [
+        "Christie, N.",
+        "Ward, H."
+      ],
+      "year": 2023,
+      "title": "Delivering hot food on motorcycles: A mixed method study of the impact of business model on rider behaviour and safety",
+      "venue": "Safety Science",
+      "volume_issue": "158",
+      "pages_or_article": "105991",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1016/j.ssci.2022.105991",
+      "sources": [
+        "https://discovery.ucl.ac.uk/id/eprint/10158476/",
+        "https://discovery.ucl.ac.uk/id/eprint/10158476/1/Safety%20Science%20-%20Christie-%20hot%20food%20delivery%20by%20motorcycle.pdf"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract and excerpts",
+      "consulted_content": "Institutional abstract and PDF introduction.",
+      "relevance_and_limit": "Motorcycle food-delivery study; no direct causal transfer across occupations or modes.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [
+        "A69"
+      ],
+      "author_encoding_repair": false,
+      "source_record": "R23",
+      "manuscript_sections": [
+        "2.3. Crash involvement, exposure, and geographic support"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R24",
+      "authors": [
+        "Xie, Z.",
+        "Yan, J."
+      ],
+      "year": 2008,
+      "title": "Kernel Density Estimation of traffic accidents in a network space",
+      "venue": "Computers, Environment and Urban Systems",
+      "volume_issue": "32(5)",
+      "pages_or_article": "396–406",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1016/j.compenvurbsys.2008.05.001",
+      "sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0198971508000318"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract and excerpts",
+      "consulted_content": "Publisher abstract and section excerpts.",
+      "relevance_and_limit": "Network density precedent; the present workflow does not implement its KDE.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R24",
+      "manuscript_sections": [
+        "2.3. Crash involvement, exposure, and geographic support",
+        "7.3. Domain, calibration, and generalization"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R25",
+      "authors": [
+        "Haklay, M."
+      ],
+      "year": 2010,
+      "title": "How Good is Volunteered Geographical Information? A Comparative Study of OpenStreetMap and Ordnance Survey Datasets",
+      "venue": "Environment and Planning B: Planning and Design",
+      "volume_issue": "37(4)",
+      "pages_or_article": "682–703",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1068/b35097",
+      "sources": [
+        "https://journals.sagepub.com/doi/10.1068/b35097"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract",
+      "consulted_content": "Publisher abstract and metadata.",
+      "relevance_and_limit": "Historical British OSM comparison does not supply Barcelona accuracy estimates.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R25",
+      "manuscript_sections": [
+        "2.3. Crash involvement, exposure, and geographic support"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R26",
+      "authors": [
+        "Boeing, G."
+      ],
+      "year": 2017,
+      "title": "OSMnx: New methods for acquiring, constructing, analyzing, and visualizing complex street networks",
+      "venue": "Computers, Environment and Urban Systems",
+      "volume_issue": "65",
+      "pages_or_article": "126–139",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1016/j.compenvurbsys.2017.05.004",
+      "sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0198971516303970",
+        "https://escholarship.org/content/qt4720r36p/qt4720r36p.pdf"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract and excerpts",
+      "consulted_content": "Indexed publisher abstract/sections and author-paper front matter.",
+      "relevance_and_limit": "Network reproducibility context; the study does not claim to use OSMnx.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R26",
+      "manuscript_sections": [
+        "2.3. Crash involvement, exposure, and geographic support"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R27",
+      "authors": [
+        "Luxen, D.",
+        "Vetter, C."
+      ],
+      "year": 2011,
+      "title": "Real-time routing with OpenStreetMap data",
+      "venue": "Proceedings of the 19th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems",
+      "volume_issue": null,
+      "pages_or_article": null,
+      "editors": null,
+      "publisher": "ACM",
+      "doi": "10.1145/2093973.2094062",
+      "sources": [
+        "https://ae.iti.kit.edu/english/1927.php",
+        "https://dl.acm.org/doi/10.1145/2093973.2094062"
+      ],
+      "version_note": "",
+      "reading_status": "Metadata only",
+      "consulted_content": "Institutional author publication record.",
+      "relevance_and_limit": "Software-identification citation only; ACM pages and exact current profiles remain unverified.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R27",
+      "manuscript_sections": [
+        "5.2. Routing and historical evaluation"
+      ],
+      "current_manuscript_sections": [
+        "5. Solution methodology and experimental design {#sec:solution-method}"
+      ]
+    },
+    {
+      "id": "R28",
+      "authors": [
+        "Fröhlich, G. E. A.",
+        "Doerner, K. F.",
+        "Gansterer, M."
+      ],
+      "year": 2020,
+      "title": "Secure and efficient routing on nodes, edges, and arcs of simple-graphs and of multi-graphs",
+      "venue": "Networks",
+      "volume_issue": "76(4)",
+      "pages_or_article": "431–450",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1002/net.21993",
+      "sources": [
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/net.21993"
+      ],
+      "version_note": "",
+      "reading_status": "Full text consulted partially",
+      "consulted_content": "Publisher abstract and selected literature sections.",
+      "relevance_and_limit": "Security routing over graph representations differs from traffic crash involvement.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [
+        "N04"
+      ],
+      "author_encoding_repair": true,
+      "source_record": "R28",
+      "manuscript_sections": [
+        "2.2. Routing alternatives and discrete multicriteria selection"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R29",
+      "authors": [
+        "Habib, M. F.",
+        "Bridgelall, R.",
+        "Motuba, D.",
+        "Rahman, B."
+      ],
+      "year": 2023,
+      "title": "Exploring the Robustness of Alternative Cluster Detection and the Threshold Distance Method for Crash Hot Spot Analysis: A Study on Vulnerable Road Users",
+      "venue": "Safety",
+      "volume_issue": "9(3)",
+      "pages_or_article": "57",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.3390/safety9030057",
+      "sources": [
+        "https://www.mdpi.com/2313-576X/9/3/57"
+      ],
+      "version_note": "",
+      "reading_status": "Full text consulted partially",
+      "consulted_content": "Abstract, introduction, and selected results/limitations.",
+      "relevance_and_limit": "Hotspot-threshold sensitivity does not validate the present geometric tolerances.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [
+        "A118"
+      ],
+      "author_encoding_repair": false,
+      "source_record": "R29",
+      "manuscript_sections": [
+        "2.3. Crash involvement, exposure, and geographic support",
+        "7.3. Domain, calibration, and generalization"
+      ],
+      "current_manuscript_sections": []
+    },
+    {
+      "id": "R30",
+      "authors": [
+        "Verter, V.",
+        "Kara, B. Y."
+      ],
+      "year": 2001,
+      "title": "A GIS-Based Framework for Hazardous Materials Transport Risk Assessment",
+      "venue": "Risk Analysis",
+      "volume_issue": "21(6)",
+      "pages_or_article": "1109–1120",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1111/0272-4332.216179",
+      "sources": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/0272-4332.216179"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract",
+      "consulted_content": "Publisher abstract and metadata.",
+      "relevance_and_limit": "Hazardous-material risk dimensions are not equivalent to courier crash risk.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [
+        "N12"
+      ],
+      "author_encoding_repair": false,
+      "source_record": "R30",
+      "manuscript_sections": [
+        "2.3. Crash involvement, exposure, and geographic support",
+        "7.2. Historical information and comparative scope"
+      ],
+      "current_manuscript_sections": []
+    },
+    {
+      "id": "R31",
+      "authors": [
+        "Bonera, M.",
+        "Barabino, B.",
+        "Yannis, G.",
+        "Maternini, G."
+      ],
+      "year": 2024,
+      "title": "Network-wide road crash risk screening: A new framework",
+      "venue": "Accident Analysis & Prevention",
+      "volume_issue": "199",
+      "pages_or_article": "107502",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1016/j.aap.2024.107502",
+      "sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0001457524000472",
+        "https://www.nrso.ntua.gr/network-wide-road-crash-risk-screening-a-new-framework-march-2024/"
+      ],
+      "version_note": "",
+      "reading_status": "Abstract and excerpts",
+      "consulted_content": "Publisher abstract and exposed sections; institutional author record.",
+      "relevance_and_limit": "Probability/vulnerability/exposure screening differs from the present partial historical integral.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [
+        "A1"
+      ],
+      "author_encoding_repair": false,
+      "source_record": "R31",
+      "manuscript_sections": [
+        "2.3. Crash involvement, exposure, and geographic support",
+        "7.2. Historical information and comparative scope"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ],
+      "verification_updates": [
+        {
+          "date": "2026-11-29",
+          "semantic_scholar_metadata_crosscheck": true,
+          "source_scope": "Publisher abstract/metadata verified; no entire-paper reading newly claimed"
+        }
+      ]
+    },
+    {
+      "id": "R32",
+      "authors": [
+        "Ajuntament de Barcelona"
+      ],
+      "year": null,
+      "title": "Vehículos implicados en accidentes gestionados por la Guardia Urbana en la ciudad de Barcelona",
+      "venue": "Open Data BCN",
+      "volume_issue": null,
+      "pages_or_article": null,
+      "editors": null,
+      "publisher": null,
+      "doi": null,
+      "sources": [
+        "https://opendata-ajuntament.barcelona.cat/data/dataset/accidents-vehicles-gu-bcn",
+        "https://datos.gob.es/es/catalogo/l01080193-vehiculos-implicados-en-accidentes-gestionados-por-la-guardia-urbana-en-la-ciudad-de-barcelona"
+      ],
+      "version_note": "2024-2025 series used; publication year not asserted",
+      "reading_status": "Official catalogue record",
+      "consulted_content": "Official public catalogue and previously preserved file/hash records.",
+      "relevance_and_limit": "Vehicle rows are not unique crash counts or exposure denominators.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R32",
+      "manuscript_sections": [
+        "3.3. Observed historical objective and spatial support",
+        "Data Availability Statement"
+      ],
+      "current_manuscript_sections": [
+        "3. Problem setting, instances, and data {#sec:study-data}"
+      ]
+    },
+    {
+      "id": "R33",
+      "authors": [
+        "Ajuntament de Barcelona"
+      ],
+      "year": null,
+      "title": "Personas involucradas en accidentes gestionados por la Guardia Urbana en la ciudad de Barcelona",
+      "venue": "Open Data BCN",
+      "volume_issue": null,
+      "pages_or_article": null,
+      "editors": null,
+      "publisher": null,
+      "doi": null,
+      "sources": [
+        "https://opendata-ajuntament.barcelona.cat/data/dataset/accidents-persones-gu-bcn",
+        "https://datos.gob.es/es/catalogo/l01080193-personas-involucradas-en-accidentes-gestionados-por-la-guardia-urbana-en-la-ciudad-de-barcelona"
+      ],
+      "version_note": "2024-2025 series used; publication year not asserted",
+      "reading_status": "Official catalogue record",
+      "consulted_content": "Official public catalogue and previously preserved file/hash records.",
+      "relevance_and_limit": "Person catalogue description does not establish complete injuries or roles.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R33",
+      "manuscript_sections": [
+        "3.3. Observed historical objective and spatial support",
+        "Data Availability Statement"
+      ],
+      "current_manuscript_sections": [
+        "3. Problem setting, instances, and data {#sec:study-data}"
+      ]
+    },
+    {
+      "id": "R34",
+      "authors": [
+        "Ajuntament de Barcelona"
+      ],
+      "year": null,
+      "title": "Todas las direcciones elementales de la ciudad de Barcelona",
+      "venue": "Open Data BCN, taula-direle",
+      "volume_issue": null,
+      "pages_or_article": null,
+      "editors": null,
+      "publisher": null,
+      "doi": null,
+      "sources": [
+        "https://opendata-ajuntament.barcelona.cat/data/es/dataset/taula-direle"
+      ],
+      "version_note": "Snapshot acquired 18 November 2026; publication year not asserted",
+      "reading_status": "Preserved official metadata",
+      "consulted_content": "Preserved official municipal metadata; current web access was restricted in the prior review.",
+      "relevance_and_limit": "Postal sampling frame, not observed orders or customers.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R34",
+      "manuscript_sections": [
+        "5.1. Independently reconstructible instances",
+        "Data Availability Statement"
+      ],
+      "current_manuscript_sections": [
+        "3. Problem setting, instances, and data {#sec:study-data}"
+      ]
+    },
+    {
+      "id": "R35",
+      "authors": [
+        "Ajuntament de Barcelona"
+      ],
+      "year": null,
+      "title": "Límites administrativos de distritos y barrios de Barcelona",
+      "venue": "Open Data BCN, 20170706-districtes-barris",
+      "volume_issue": null,
+      "pages_or_article": null,
+      "editors": null,
+      "publisher": null,
+      "doi": null,
+      "sources": [
+        "https://opendata-ajuntament.barcelona.cat/data/es/dataset/20170706-districtes-barris"
+      ],
+      "version_note": "Snapshot acquired 18 November 2026; publication year not asserted",
+      "reading_status": "Preserved official metadata",
+      "consulted_content": "Preserved official municipal metadata; current web access was restricted in the prior review.",
+      "relevance_and_limit": "Administrative membership does not restrict complete-route historical support.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R35",
+      "manuscript_sections": [
+        "5.1. Independently reconstructible instances",
+        "Data Availability Statement"
+      ],
+      "current_manuscript_sections": [
+        "3. Problem setting, instances, and data {#sec:study-data}"
+      ]
+    },
+    {
+      "id": "R36",
+      "authors": [
+        "Ajuntament de Barcelona"
+      ],
+      "year": null,
+      "title": "Nomenclátor de las vías públicas de Barcelona",
+      "venue": "Open Data BCN, nomenclator-bcn",
+      "volume_issue": null,
+      "pages_or_article": null,
+      "editors": null,
+      "publisher": null,
+      "doi": null,
+      "sources": [
+        "https://opendata-ajuntament.barcelona.cat/data/es/dataset/nomenclator-bcn"
+      ],
+      "version_note": "Snapshot acquired 18 November 2026; publication year not asserted",
+      "reading_status": "Preserved official metadata",
+      "consulted_content": "Preserved official municipal metadata; current web access was restricted in the prior review.",
+      "relevance_and_limit": "Street-code/name correspondence does not certify doorstep access.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R36",
+      "manuscript_sections": [
+        "5.1. Independently reconstructible instances",
+        "Data Availability Statement"
+      ],
+      "current_manuscript_sections": [
+        "3. Problem setting, instances, and data {#sec:study-data}"
+      ]
+    },
+    {
+      "id": "R37",
+      "authors": [
+        "OpenStreetMap contributors"
+      ],
+      "year": null,
+      "title": "OpenStreetMap: Copyright and License",
+      "venue": "OpenStreetMap Foundation",
+      "volume_issue": null,
+      "pages_or_article": null,
+      "editors": null,
+      "publisher": null,
+      "doi": null,
+      "sources": [
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "version_note": "Local extract version identified by hash; undated copyright source",
+      "reading_status": "Official document consulted",
+      "consulted_content": "Official copyright and licence documentation.",
+      "relevance_and_limit": "Attribution does not establish geometric accuracy, legal access, or exact OSRM profiles.",
+      "verification_basis": "Existing verified source register; no new source search or reading-status upgrade in this editorial revision",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "R37",
+      "manuscript_sections": [
+        "3.3. Observed historical objective and spatial support",
+        "Data Availability Statement"
+      ],
+      "current_manuscript_sections": [
+        "Publication declarations {#sec:declarations}"
+      ]
+    },
+    {
+      "id": "R38",
+      "authors": [
+        "Jozefowiez, N.",
+        "Semet, F.",
+        "Talbi, E.-G."
+      ],
+      "year": 2008,
+      "title": "Multi-objective vehicle routing problems",
+      "venue": "European Journal of Operational Research",
+      "volume_issue": "189(2)",
+      "pages_or_article": "293?309",
+      "editors": null,
+      "publisher": null,
+      "doi": "10.1016/j.ejor.2007.05.055",
+      "sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0377221707005498",
+        "https://pro.univ-lille.fr/el-ghazali-talbi/publications"
+      ],
+      "version_note": "",
+      "reading_status": "Verified metadata only; full text not accessed",
+      "consulted_content": "Publisher-indexed search metadata and author institutional publication list. Publisher full-text request returned HTTP403.",
+      "relevance_and_limit": "Establishes bibliographic positioning in multiobjective vehicle routing; no detailed findings or algorithmic performance attributed.",
+      "verification_basis": "Focused primary-source metadata check, 2026-11-24; full-text access unavailable.",
+      "previous_corpus_ids": [],
+      "author_encoding_repair": false,
+      "source_record": "New focused addition R38",
+      "manuscript_sections": [
+        "1. Introduction",
+        "2.3. Crash involvement, exposure, and geographic support"
+      ],
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R39",
+      "authors": [
+        "Lord, Dominique",
+        "Mannering, Fred"
+      ],
+      "title": "The statistical analysis of crash-frequency data: A review and assessment of methodological alternatives",
+      "year": "2010",
+      "journal": "Transportation Research Part A: Policy and Practice",
+      "doi": "10.1016/j.tra.2010.02.001",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0965856410000376",
+      "reading_state": "publisher indexed abstract and metadata; full publisher access denied",
+      "claim_limit": "Model context only; no transferred estimates",
+      "sections": [
+        "Literature review",
+        "Methods",
+        "Discussion"
+      ],
+      "verified_on": "2026-11-29",
+      "verification": "Publisher primary page or publisher-indexed record; Crossref API requests timed out",
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R40",
+      "authors": [
+        "Hauer, Ezra",
+        "Harwood, Douglas W.",
+        "Council, Forrest M.",
+        "Griffith, Michael S."
+      ],
+      "title": "Estimating Safety by the Empirical Bayes Method: A Tutorial",
+      "year": "2002",
+      "journal": "Transportation Research Record",
+      "doi": "10.3141/1784-16",
+      "source": "https://journals.sagepub.com/doi/10.3141/1784-16",
+      "reading_state": "publisher abstract and metadata; full paper not read",
+      "claim_limit": "Short-history uncertainty; no claim that our prior is an exposure-calibrated SPF",
+      "sections": [
+        "Literature review",
+        "Methods",
+        "Discussion"
+      ],
+      "verified_on": "2026-11-29",
+      "verification": "Publisher primary page or publisher-indexed record; Crossref API requests timed out",
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R41",
+      "authors": [
+        "Salzman, Oren",
+        "Felner, Ariel",
+        "Hern{\\'a}ndez, Carlos",
+        "Zhang, Han",
+        "Chan, Shao-Hung",
+        "Koenig, Sven"
+      ],
+      "title": "Heuristic-Search Approaches for the Multi-Objective Shortest-Path Problem: Progress and Research Opportunities",
+      "year": "2023",
+      "journal": "Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence",
+      "doi": "10.24963/ijcai.2023/757",
+      "source": "https://ijcai.org/proceedings/2023/757",
+      "reading_state": "publisher full-text extraction, sections1-4.2 inspected; entire paper not certified read",
+      "claim_limit": "Supported/unsupported solutions and finite path-set scope",
+      "sections": [
+        "Literature review",
+        "Methods",
+        "Discussion"
+      ],
+      "verified_on": "2026-11-29",
+      "verification": "Publisher primary page or publisher-indexed record; Crossref API requests timed out",
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R43",
+      "authors": [
+        "Zajac, Sandra",
+        "Huber, Sandra"
+      ],
+      "title": "Objectives and methods in multi-objective routing problems: a survey and classification scheme",
+      "year": "2021",
+      "journal": "European Journal of Operational Research",
+      "doi": "10.1016/j.ejor.2020.07.005",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0377221720306160",
+      "reading_state": "publisher indexed abstract/highlights and metadata; full text not read",
+      "claim_limit": "Positioning, not algorithm novelty",
+      "sections": [
+        "Literature review",
+        "Methods",
+        "Discussion"
+      ],
+      "verified_on": "2026-11-29",
+      "verification": "Publisher primary page or publisher-indexed record; Crossref API requests timed out",
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R44",
+      "title": "Empirical analysis for the VRPTW with a multigraph representation for the road network",
+      "authors": [
+        "Hamza Ben Ticha",
+        "Nabil Absi",
+        "Dominique Feillet",
+        "Alain Quilliot"
+      ],
+      "year": 2017,
+      "venue": "Computers & Operations Research",
+      "volume_issue": "88",
+      "pages_or_article": "103-116",
+      "doi": "10.1016/j.cor.2017.06.024",
+      "sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0305054817301636"
+      ],
+      "reading_status": "Publisher abstract/metadata and indexed introduction excerpts; full article not read",
+      "consulted_content": "Publisher-indexed abstract/intro; Semantic Scholar metadata; author institutional bibliographic confirmation",
+      "relevance_and_limit": "Established multigraph and alternative-path routing precedents; no novelty or performance transfer claim",
+      "verification_basis": "Publisher source plus Semantic Scholar DOI lookup; R44 author names cross-checked against LIMOS institutional record",
+      "current_manuscript_sections": [
+        "1. Introduction {#sec:introduction}",
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R45",
+      "title": "Vehicle routing problems with alternative paths: An application to on-demand transportation",
+      "authors": [
+        "Thierry Garaix",
+        "Christian Artigues",
+        "Dominique Feillet",
+        "Didier Josselin"
+      ],
+      "year": 2010,
+      "venue": "European Journal of Operational Research",
+      "volume_issue": "204(1)",
+      "pages_or_article": "62-75",
+      "doi": "10.1016/j.ejor.2009.10.002",
+      "sources": [
+        "https://www.sciencedirect.com/science/article/pii/S0377221709007048"
+      ],
+      "reading_status": "Publisher abstract/metadata and indexed introduction excerpts; full article not read",
+      "consulted_content": "Publisher-indexed abstract/intro; Semantic Scholar metadata; author institutional bibliographic confirmation",
+      "relevance_and_limit": "Established multigraph and alternative-path routing precedents; no novelty or performance transfer claim",
+      "verification_basis": "Publisher source plus Semantic Scholar DOI lookup; R44 author names cross-checked against LIMOS institutional record",
+      "current_manuscript_sections": [
+        "1. Introduction {#sec:introduction}",
+        "2. Related work {#sec:related-work}"
+      ]
+    },
+    {
+      "id": "R46",
+      "authors": [
+        "Saeidi, Soheila",
+        "Kaisar, Evangelos",
+        "Babapour, Mahnaz"
+      ],
+      "title": "A Multi-Objective Inventory Routing Framework for Rural Freight Logistics",
+      "year": 2026,
+      "venue": "Sustainability",
+      "volume_issue": "18(4)",
+      "pages_or_article": "1717",
+      "doi": "10.3390/su18041717",
+      "sources": [
+        "https://www.mdpi.com/2071-1050/18/4/1717"
+      ],
+      "reading_status": "Publisher abstract and selected full-text sections3 and6; not whole-article reading",
+      "metadata_check": "Publisher; Crossref and OpenAlex for DOI records; Semantic Scholar rural exact match",
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ],
+      "verification_date": "2026-11-30"
+    },
+    {
+      "id": "R47",
+      "authors": [
+        "Masri, Hatem",
+        "{Ben Abdelaziz}, Fouad",
+        "Alaya, Houda"
+      ],
+      "title": "A Recourse Stochastic Goal Programming Approach for the Multi-objective Stochastic Vehicle Routing Problem",
+      "year": 2016,
+      "venue": "Journal of Multi-Criteria Decision Analysis",
+      "volume_issue": "23(1-2)",
+      "pages_or_article": "3--14",
+      "doi": "10.1002/mcda.1563",
+      "sources": [
+        "https://onlinelibrary.wiley.com/doi/10.1002/mcda.1563"
+      ],
+      "reading_status": "Publisher abstract/metadata only",
+      "metadata_check": "Publisher; Crossref and OpenAlex for DOI records; Semantic Scholar rural exact match",
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ],
+      "verification_date": "2026-11-30"
+    },
+    {
+      "id": "R48",
+      "authors": [
+        "Hamad, K.",
+        "Shanableh, A.",
+        "Sahnoon, I."
+      ],
+      "title": "Multi-objective, risk-based approach for safe and sustainable vehicle routing",
+      "year": 2018,
+      "venue": "Advances in Transportation Studies",
+      "volume_issue": "45()",
+      "pages_or_article": "5--20",
+      "doi": null,
+      "sources": [
+        "https://www.atsinternationaljournal.com/2018-issues/multi-objective-risk-based-approach-for-safe-and-sustainable-vehicle-routing/"
+      ],
+      "reading_status": "Publisher abstract/metadata only; DOI not independently established",
+      "metadata_check": "Publisher; Crossref and OpenAlex for DOI records; Semantic Scholar rural exact match",
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ],
+      "verification_date": "2026-11-30"
+    },
+    {
+      "id": "R49",
+      "authors": [
+        "Ejjanfi, Mohamed-Ali",
+        "Nadime, Kadim Lahcen",
+        "Benhra, Jamal"
+      ],
+      "title": "A Digital-Twin-Oriented Framework for Candidate-Locker Demand and Road-Risk Prediction",
+      "year": 2026,
+      "venue": "Future Transportation",
+      "volume_issue": "6(5)",
+      "pages_or_article": "200",
+      "doi": "10.3390/futuretransp6050200",
+      "sources": [
+        "https://www.mdpi.com/2673-7590/6/5/200"
+      ],
+      "reading_status": "Publisher abstract and selected full-text sections3.2,3.7 and5.5; not whole-article reading",
+      "metadata_check": "Publisher; Crossref and OpenAlex for DOI records; Semantic Scholar rural exact match",
+      "current_manuscript_sections": [
+        "2. Related work {#sec:related-work}"
+      ],
+      "verification_date": "2026-11-30"
+    }
+  ],
+  "latest_update": "2026-11-29",
+  "reading_policy": "Existing reading states unchanged; full-text sections inspected is distinct from complete-paper reading.",
+  "pending_reference": {
+    "reserved_id": "R42",
+    "title": "Counting crashes is not enough: developing an exposure-based high risk network for e-scooter safety",
+    "candidate_doi": "10.1016/j.ssci.2026.107558",
+    "state": "Not added or cited: verify publisher authors/online date versus assigned2027 issue before inclusion",
+    "primary_indexed_source": "https://www.sciencedirect.com/science/article/pii/S0925753526004492"
+  },
+  "metadata_crosscheck": "SEMANTIC_SCHOLAR_CROSSCHECK_20261129.json"
+}

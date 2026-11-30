@@ -1,0 +1,10 @@
+group,registered_orders,orders_with_parallel_paths,heuristic_front_physical,heuristic_front_order_plans,heuristic_front_customer_partitions,minimum_tours_on_front,maximum_tours_on_front,note
+BCN-H60-B04-N8-20261118|cycling,164,2,1,1,1,1,1,Only recovered nondominated physical solutions; existence of decision variables does not guarantee all change along a front
+BCN-H60-B04-N8-20261118|driving,187,1,2,2,1,1,1,Only recovered nondominated physical solutions; existence of decision variables does not guarantee all change along a front
+BCN-H60-B04-N8-20261118|walking,72,1,9,9,2,4,4,Only recovered nondominated physical solutions; existence of decision variables does not guarantee all change along a front
+BCN-H60-B08-N8-20261118|cycling,170,2,2,2,1,1,1,Only recovered nondominated physical solutions; existence of decision variables does not guarantee all change along a front
+BCN-H60-B08-N8-20261118|driving,169,2,2,2,1,1,1,Only recovered nondominated physical solutions; existence of decision variables does not guarantee all change along a front
+BCN-H60-B08-N8-20261118|walking,67,2,22,18,2,4,4,Only recovered nondominated physical solutions; existence of decision variables does not guarantee all change along a front
+BCN-H60-B10-N8-20261118|cycling,176,2,1,1,1,1,1,Only recovered nondominated physical solutions; existence of decision variables does not guarantee all change along a front
+BCN-H60-B10-N8-20261118|driving,167,2,2,2,1,1,1,Only recovered nondominated physical solutions; existence of decision variables does not guarantee all change along a front
+BCN-H60-B10-N8-20261118|walking,66,2,3,3,1,4,4,Only recovered nondominated physical solutions; existence of decision variables does not guarantee all change along a front

@@ -1,0 +1,4 @@
+empty_cases,expected,lower_coverage,max_premium,meaningful_bootstrap_draws,missing,more_unknown,nonempty_feasible_cases,positive_premium,size,stages_complete
+0,84,59,4.296508666666668,16800,0,54,84,70,8,84
+10,84,65,14.989405333333323,14800,0,65,74,69,20,84
+0,84,22,34.777467333333334,4400,62,22,22,22,50,22

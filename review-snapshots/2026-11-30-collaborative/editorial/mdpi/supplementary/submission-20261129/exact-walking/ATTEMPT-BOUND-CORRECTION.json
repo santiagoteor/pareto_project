@@ -1,0 +1,18 @@
+{
+  "initial_attempt": "Stopped before tour enumeration: incorrect preliminary max-two assumption",
+  "actual_demands": [
+    6,
+    11,
+    8,
+    8,
+    6,
+    10,
+    7,
+    4
+  ],
+  "capacity": 20,
+  "minimum_three": 16,
+  "minimum_four": 23,
+  "complete_maximum_cardinality": 3,
+  "completed_results_overwritten": false
+}

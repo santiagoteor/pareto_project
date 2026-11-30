@@ -1,0 +1,41 @@
+{
+  "B04-cycling": {
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\submission-evidence-20261129\\comparisons\\N8-B04-cycling-2024-2025\\FRONTS.json",
+    "sha256": "78ecccaa8b45bb115d9a8f59a5b59e5482d50342c61f21b098df8870d03bd97c",
+    "selection": "All three neighborhoods cycling/walking plus Sant Antoni driving; observed2024-2025, common retained portfolio; endpoints and cost-midpoint nearest available compromise, stable ID ties; no new search"
+  },
+  "B08-cycling": {
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\submission-evidence-20261129\\comparisons\\N8-B08-cycling-2024-2025\\FRONTS.json",
+    "sha256": "b7973e74e8919ca195ef2897cb3c97435cf3b95c7fe5e758657de0ba6d1fe356",
+    "selection": "All three neighborhoods cycling/walking plus Sant Antoni driving; observed2024-2025, common retained portfolio; endpoints and cost-midpoint nearest available compromise, stable ID ties; no new search"
+  },
+  "B10-cycling": {
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\submission-evidence-20261129\\comparisons\\N8-B10-cycling-2024-2025\\FRONTS.json",
+    "sha256": "7d2e62295e0c4414438a92509151617ceda0a39b4ffbbc8cce7d843e403d375f",
+    "selection": "All three neighborhoods cycling/walking plus Sant Antoni driving; observed2024-2025, common retained portfolio; endpoints and cost-midpoint nearest available compromise, stable ID ties; no new search"
+  },
+  "B10-driving": {
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\submission-evidence-20261129\\comparisons\\N8-B10-driving-2024-2025\\FRONTS.json",
+    "sha256": "a9155154b5c06824e5d61940d30b76dfaeabff35f0fb9d9afe540cb684d506b5",
+    "selection": "All three neighborhoods cycling/walking plus Sant Antoni driving; observed2024-2025, common retained portfolio; endpoints and cost-midpoint nearest available compromise, stable ID ties; no new search"
+  },
+  "B04-walking": {
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\submission-evidence-20261129\\comparisons\\N8-B04-walking-2024-2025\\FRONTS.json",
+    "sha256": "0b4dadb4cff65e0cc548bb2bee2c68549d7d43a2004e82f0f57b76d0c645364a",
+    "selection": "All three neighborhoods cycling/walking plus Sant Antoni driving; observed2024-2025, common retained portfolio; endpoints and cost-midpoint nearest available compromise, stable ID ties; no new search"
+  },
+  "B08-walking": {
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\submission-evidence-20261129\\comparisons\\N8-B08-walking-2024-2025\\FRONTS.json",
+    "sha256": "ee7119cc50f09938fa9a5bb27c7f350d3292ab0143dcc1d3a5165bced19668d6",
+    "selection": "All three neighborhoods cycling/walking plus Sant Antoni driving; observed2024-2025, common retained portfolio; endpoints and cost-midpoint nearest available compromise, stable ID ties; no new search"
+  },
+  "B10-walking": {
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\submission-evidence-20261129\\comparisons\\N8-B10-walking-2024-2025\\FRONTS.json",
+    "sha256": "b53033df10766f279c8f239ef12389d0417e4cf2a14036d4e50b8e2d0d75bd19",
+    "selection": "All three neighborhoods cycling/walking plus Sant Antoni driving; observed2024-2025, common retained portfolio; endpoints and cost-midpoint nearest available compromise, stable ID ties; no new search"
+  },
+  "official_boundary_source": {
+    "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\research\\harmonized-instances\\sources\\boundaries.csv",
+    "sha256": "4b133235825a9ca147e2e9763881f085cf6eddab9265e404fe125585646bfa27"
+  }
+}

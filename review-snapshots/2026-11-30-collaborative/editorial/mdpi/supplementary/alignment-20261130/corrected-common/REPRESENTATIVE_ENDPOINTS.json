@@ -1,0 +1,76 @@
+[
+  {
+    "selection": "minimum_cost",
+    "id": "7dd329a8264d7be07fd899fd9df7cce9d97d7c5c71c99ab850f166030e269fc6",
+    "objectives": [
+      28.688625,
+      46.993116226246684
+    ],
+    "coverage": 0.8035997509340751,
+    "unknown_m": 502.09458286131263,
+    "distance_m": 11654.5,
+    "duration_min": 143.875,
+    "plan": [
+      [
+        17,
+        7,
+        9,
+        6,
+        11,
+        4,
+        13,
+        16,
+        12,
+        14,
+        8,
+        19,
+        18,
+        15,
+        20,
+        2,
+        1,
+        10,
+        3,
+        5
+      ]
+    ],
+    "source": "Full-pair corrected N20 common retained union, observed2024-2025"
+  },
+  {
+    "selection": "minimum_index",
+    "id": "0530b1f703dd4146445660f050c89acdcd7fdccf65b617f5983287dfdb64c1f4",
+    "objectives": [
+      29.027233333333335,
+      33.99346319675512
+    ],
+    "coverage": 0.8002911966192852,
+    "unknown_m": 487.1626819426769,
+    "distance_m": 11231.6,
+    "duration_min": 146.09666666666666,
+    "plan": [
+      [
+        2,
+        17,
+        7,
+        20,
+        9,
+        6,
+        11,
+        4,
+        13,
+        16,
+        12,
+        14,
+        1,
+        5,
+        3,
+        10,
+        8,
+        19,
+        18,
+        15
+      ]
+    ],
+    "source": "Full-pair corrected N20 common retained union, observed2024-2025"
+  }
+]

@@ -1,0 +1,2282 @@
+[
+  {
+    "case": [
+      8,
+      "B04",
+      "cycling",
+      "2023-2025-gamma_poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2023-2025-gamma_poisson-cycling",
+    "front": "efae7cccf410cf08ad538680d4f0cd7e49e88c7f04deabdcbb34982b3f05ae63",
+    "search": "921f42af9f8ddf248fd845bb956b4a82ac7d4b018cd1cd98a477a8e69811e0b6",
+    "robustness": "c07a62f673fcc4b4471428336867d56c1846330c80af47fa56531e58a6f35ddf"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "cycling",
+      "2023-2025-kde-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2023-2025-kde-cycling",
+    "front": "8255c574c796c241847c991dd4db046efbc5e7e50b1951ea895ddf3c38867937",
+    "search": "c28774f55aae06919bcab0a7199f4cab604f45b2183befd7b4d3650b6a4f6c52",
+    "robustness": "d58e44a7e09b2f288269a22404248533f236a435ef42cbf8124a315e5c165711"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "cycling",
+      "2023-2025-negative_binomial-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2023-2025-negative_binomial-cycling",
+    "front": "ef49224aa0a0a374c5297d091bffc6f84d9d16b8ad00941b8d9120c77e9935b1",
+    "search": "cb948904ad3b2c4adfd828a1f3bf46fbe34e71d928be5aa7009f6447e5615c29",
+    "robustness": "eda247a1d9a412f5f28b49607c638d981f3f0bd3a8cc2b4efc8dfcfd0a394102"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "cycling",
+      "2023-2025-observed-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2023-2025-observed-cycling",
+    "front": "e6506ad3c56d5c9454d892fe25f9020b90d570b05a381018d981368a5404e15c",
+    "search": "dff31466442317e246e49714f0e99c8824015a8cbbb5235856a7966cef02101a",
+    "robustness": "b8d593a1eb45d23ab6a82c5e5a2f57c1ddbd2b87c742f7b9d42960a3e126dca0"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "cycling",
+      "2023-2025-poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2023-2025-poisson-cycling",
+    "front": "2abc308215a34a9bdfa055a455d64194ebb138d979538c70ca14630d845fe1cc",
+    "search": "83ed4a42175f8ae95166cf91a59ca9f4cde5a8011fe3db0bf3372c75cdd7f79d",
+    "robustness": "2b2d5fd527675b2db0997a7249a98f6de869c7ff0be51931a1eafb8b6b79742c"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "cycling",
+      "2024-2025-gamma_poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2024-2025-gamma_poisson-cycling",
+    "front": "c828c41d06e3beeb06876806254d4bbaf61f5f3f4c4424cda44d0a2274413a93",
+    "search": "c2fb8fa58ce7f08d122183bfe2b5ac2eacf790411fa8581647a831c074896567",
+    "robustness": "57223db8e438b3f828eaf3f382741475971b669ed7bb4e1e1faee60c115f3867"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "cycling",
+      "2024-2025-kde-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2024-2025-kde-cycling",
+    "front": "490abfd1565b95c64ecca0a6e20e132d4902245514953170800de164cb8789d9",
+    "search": "c3979f9e98d681abb28bfe18ad6885b19b9dcca986beb53889cf6d89b181db33",
+    "robustness": "3ceb1e7c3a9efd9a900c43ed2af545c4a85be33626cdc423e9387883a707b542"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "cycling",
+      "2024-2025-negative_binomial-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2024-2025-negative_binomial-cycling",
+    "front": "d81aec717ad3bab75d7cf08ab0232764cc5fec5f0c0ae486f2ad9c0d91c8f823",
+    "search": "cda217d9f6816f9ea63c8975f1db017f705b563b0ea14dece16941bf2917469d",
+    "robustness": "6b68e283e71eff3bfb7b2fbf0bf9dc6f6de33943f385029ff8677ff9c80dfda7"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "cycling",
+      "2024-2025-observed-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2024-2025-observed-cycling",
+    "front": "4be884523c5e4cbbea30a5f35ce4365cbec7831d8fe529cadee33b15d83c9463",
+    "search": "a7815468eb7ab1cf6f3e385b694c3e67cc1422816fb67a1c282f67eba0c4f496",
+    "robustness": "de5117ed4385d366af8602ac2631d0ba63cdee4fb1eaccb0fd89937c1722ea65"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "cycling",
+      "2024-2025-poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\cycling\\2024-2025-poisson-cycling",
+    "front": "caaedbdcaff3add018020cc66201c6d655d822e7996450df4c12c829d2beb590",
+    "search": "8e0b5e7c1151c1e025b9921fa8445650a8d61bc5af735dd98448e0a3a6478f06",
+    "robustness": "72679a4bc240b973d3fb79eddb502df8dc65f6ee2c76e8b8de392538b5a941d8"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "driving",
+      "2023-2025-gamma_poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\driving\\2023-2025-gamma_poisson-driving",
+    "front": "e1ef0354b5db44070fc2ef32df9da5bce9d44b489b8b26596d60adb3237bd63d",
+    "search": "58677b57464963e3642191d8e8446da07b4c872778d30f05e8da90c1fda3b53f",
+    "robustness": "0a7fc111dbae3c6348c8cfd69e61eb6afc98a549f8a362ed353621aaefb796ce"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "driving",
+      "2023-2025-kde-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\driving\\2023-2025-kde-driving",
+    "front": "0f261317394d95386564332c97568b1eb3e6c9db9622bdbd2499696cf2c15845",
+    "search": "2ba4055185deefa55cce38cd8f9e37cd09656b2e3207d6da10bcf208eefcf67a",
+    "robustness": "34394345c1f5deef96f2d3c34fde9f2dfb22af6584325d7983287837937b7611"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "driving",
+      "2023-2025-negative_binomial-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\driving\\2023-2025-negative_binomial-driving",
+    "front": "b19ea572625a757e0ebe32e9a40ce4874b603ccc585fedec3cce06d5e3b3383d",
+    "search": "9ac518461cce26ed91ff1e1f58d06bb096035966c67abc918e50b3ae927a44b6",
+    "robustness": "dbe9ef302098082abb831e2a4234a17b791c084722c130ea49ff10ee8f9e3562"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "driving",
+      "2023-2025-observed-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\driving\\2023-2025-observed-driving",
+    "front": "38dc7cad1fd8173873381c98d851c7f2a94daa3528d3d9c241a80dae4d9e4c80",
+    "search": "a3ef9874f67bd55359e52176facd2c0c7c2cabb3bdd780720716fb46b0768ada",
+    "robustness": "2edebbad132121c74cfc1da37e6afd902a32867ea63b46f5921d9d6e975c4f2f"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "driving",
+      "2023-2025-poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\driving\\2023-2025-poisson-driving",
+    "front": "556ae5616113aa0cd3c979bba204174b69820afc14af03df71837cf9dc3d193a",
+    "search": "ebbfe6101826cd374ded4f088d9350f2d1a96c4e2f3aa3ef8e1e861b2179fece",
+    "robustness": "9eb0e70d8190bb04d2ecae7e65ff08578a9ac30a209a23460dfd7c85e115972a"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "driving",
+      "2024-2025-gamma_poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\driving\\2024-2025-gamma_poisson-driving",
+    "front": "582148c5cb71a3588d6e8af952d95710a73a1ec0b79faeb76051930141f8775f",
+    "search": "514d5bf3177e6ae8fd1faecb94411bca27746661003d9a36e4bd118ce712731f",
+    "robustness": "6836ac3d6a278d6e5b4518c8946c1d1889517076526e624c1f60b39cba43e708"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "driving",
+      "2024-2025-kde-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\driving\\2024-2025-kde-driving",
+    "front": "5ed0d45c94e6aa512080192a7d745dbe4891db2cd9249fa99ca4e6e6661fa7a0",
+    "search": "6fdde5bc5ef6855de7c61fa1eec0eea91be0a11f7877364bbd1c7c009a7b2197",
+    "robustness": "565c78dc84f8b88d12d8d68e4a0a76ad55fec0da708ff3897e45404ced5da711"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "driving",
+      "2024-2025-negative_binomial-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\driving\\2024-2025-negative_binomial-driving",
+    "front": "891f23630b1ae034dbd4e0d1855a55eb7bc3d28b84b9df3479e1c395155e8cfc",
+    "search": "230856f5ab826a137cf6adea62018a571b65e77921fcbe0db39af1ce0144681a",
+    "robustness": "a7edc1e92635de71cae3753c5292a73a8e0ead94c4dc884fc48f8aae2ffa0473"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "driving",
+      "2024-2025-observed-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\driving\\2024-2025-observed-driving",
+    "front": "b219fc60856a9d7e5d84a633bc770fdab329069e48fa8eee0409e0ee089e75cc",
+    "search": "8c590e555ed81a5e52f119deb9b5622f5f2bf3102d8ce753a717dfed6ca5aa04",
+    "robustness": "062f5326126af5cbfac7e38fdc9f824ee055fc3d0a1349b0c9410e92a434a6e3"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "driving",
+      "2024-2025-poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\driving\\2024-2025-poisson-driving",
+    "front": "af64343797560c271a6fa857b09ca4e1711519bfd6479ae324a8a9890e8aa23c",
+    "search": "6abd7ae469dc80eb9a64b1ce88026e4ae2bb351e26bad4ec1e0452f271a759a7",
+    "robustness": "c6aec453ffc70312a6342763f295df6bd642b64ade0a124cbfb26d4a1ac007f1"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "walking",
+      "2023-2025-gamma_poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\walking\\2023-2025-gamma_poisson-walking",
+    "front": "1383ad4872733cd0cf007591d5c592b9d565f9cc8e2b4d2734f40956573441a2",
+    "search": "bab696ba5beeb104975d3551473e3dc72f96917ad92b93cf1d03c5b9ec34f06d",
+    "robustness": "82082484d584483890a05adaed75911bd4e6b3b0d565f15576faf6d6efe5a8eb"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "walking",
+      "2023-2025-kde-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\walking\\2023-2025-kde-walking",
+    "front": "aff6e7f513dcdae19a42db8cefc227d4c74dbb32ba248c48d8e51cd0981ece7c",
+    "search": "38a5d697e485a4aac3ee57582da30557193b198a07dbf7453421bfd2e0ee66af",
+    "robustness": "a6ee8671bd8fb314c319dfea820bf8ff1bd0446fdccc69339b568cd159cf4245"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "walking",
+      "2023-2025-negative_binomial-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\walking\\2023-2025-negative_binomial-walking",
+    "front": "ee71cf47748abc897d08208ba2b80bb6c6f434ad617e4e5a1870f176dfe44d64",
+    "search": "4ed69e33e5890eea16f2f328c832c27078093c21be6d66e026a606f003813f6e",
+    "robustness": "75e0972db19b43c47b8372f18e6fc5d55f5289c3d34798045b7e32177f4f3f38"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "walking",
+      "2023-2025-observed-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\walking\\2023-2025-observed-walking",
+    "front": "6bf322ff026ac955af7263737856ee9c85561ee4c21923bd5ac21556ba7356ec",
+    "search": "abff065ed77ce48cd0277f559eca280f8262f02326a888dc4dbec150345a7bad",
+    "robustness": "2fba02abe2e76a8749547ac01011ffeba495ab590bce608cd6f61730cc58f185"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "walking",
+      "2023-2025-poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\walking\\2023-2025-poisson-walking",
+    "front": "fefce979001b963f56aab1501b851137123ff5f5c137e82974c01b3874d31d1c",
+    "search": "d9e5424ee1a2685b70e214c0d9d53f6fbb74057b9a3cb5c71e7fefb35eebff69",
+    "robustness": "d8bef218071c534668e7d21f705f7d97eba68f2494ac98880a255e68e205303d"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "walking",
+      "2024-2025-kde-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\walking\\2024-2025-kde-walking",
+    "front": "1ddb89cd1d6528768b170dfa2c8f79cdd1dccd71ec2916df67b75530b3d124d7",
+    "search": "e279427187364ef3fd4601b66b7b0be1c53bf2ae3228d9656af2b5ad2574fdfb",
+    "robustness": "57e07cb0a93599dafc128c93f6dc558a2b55ef21cf5af5aa36b1961c05958d3d"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "walking",
+      "2024-2025-observed-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\walking\\2024-2025-observed-walking",
+    "front": "78c250240981da0d280d9bb249bb0cf8abee640e21c0c067cc0fe287e0c44adb",
+    "search": "092a3c0d87f30e5ef99b1616780b48bbed34191875d7e999947b7c2aff1ee86e",
+    "robustness": "3af5ecaa2f0f7f558bb9cdb306fdfaa18c5c6857ad6f6e3d744cef397f361a95"
+  },
+  {
+    "case": [
+      8,
+      "B04",
+      "walking",
+      "2024-2025-poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B04\\walking\\2024-2025-poisson-walking",
+    "front": "dbe95dbc3398a918c6c167bf42ad70d9ac1b8b3effc73cb71f5db0ad874a5f8d",
+    "search": "6b2191d43a3f40920bcc54dfabceb10e895d8226fdfe6219829143d2991cd835",
+    "robustness": "7d6fd27c72b9e9ecc755bc2376ff7c7d7a03900e892c4d1454010deeb499ca72"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "cycling",
+      "2023-2025-gamma_poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\cycling\\2023-2025-gamma_poisson-cycling",
+    "front": "fe9c0a384cbfd4727ed42c5bbcfbfa4114b85317748129153f6dd1baedc2f142",
+    "search": "54dcd0e2056ebe66077952c98401665a462579494d305d2a80d3490b9f72cfd0",
+    "robustness": "3b6b0822739ea6aed3dbc1654a8af25c78771038a4e174ad981aef7d3fbaccf3"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "cycling",
+      "2023-2025-kde-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\cycling\\2023-2025-kde-cycling",
+    "front": "4d2832d08b11109fbd1e70bd494d8d755aa3aa98914868c797534810f096ce49",
+    "search": "83dff31351568d4e4f0491234c14ba02ac012889842481b6b63db52efdef97bb",
+    "robustness": "af0ceeedf700e11df9c3fcd8da339ae737f3a86c41451844648172e4df54ecf7"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "cycling",
+      "2023-2025-negative_binomial-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\cycling\\2023-2025-negative_binomial-cycling",
+    "front": "037044c19c61d8a21a8957330ba310eb267823e80b60940f11ccd75e75ba70c9",
+    "search": "4bf88303acba36f96b317442811d5fb92deb533e1fcd23df3c26eea94a62243f",
+    "robustness": "34580f45b2bc9f0c699baf58256d1836713b60cb7b4eedb63bb5ea707fe7d05b"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "cycling",
+      "2023-2025-observed-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\cycling\\2023-2025-observed-cycling",
+    "front": "25f3454b0330251b00394bf4833d58881e8ba505ab616905121ea71355f2aaa8",
+    "search": "e8a006deadcdae80d0dc8a7f8996bc636c5e7a617e95283601420fc4b6c87c18",
+    "robustness": "50563cdfe71da06929985f7c3ff6747a7c6f83a347d7ac4cd3505929cecde657"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "cycling",
+      "2023-2025-poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\cycling\\2023-2025-poisson-cycling",
+    "front": "7ca2ed508fb15cdff0375280b299ecb7b91e3f1e6151424806fa53814002f595",
+    "search": "afdd0c1a6a11e326fd869fe3ac6e3c760dbe71d3977756d9cd3b2692e62c76a1",
+    "robustness": "e553a307c75874ab4ece41342bbc29e17bd5aec7947ab824a39993d5960a5339"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "cycling",
+      "2024-2025-gamma_poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\cycling\\2024-2025-gamma_poisson-cycling",
+    "front": "40f96be3db9630c5d7bd25ea15badc2ccd2affe0998ce65d88e30cd0de43a726",
+    "search": "1ebe7b03f9a05630806d6acd8649a7eea0334a8a163073b5593d49552b1c04fe",
+    "robustness": "69d005a762c03084b2d4a71472c6c6d64470b9d7dbd4c046851b0a00e72dc21b"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "cycling",
+      "2024-2025-kde-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\cycling\\2024-2025-kde-cycling",
+    "front": "fbe626d645768b690972d72b357a8fa0d60633dbf0831fa0e6633f664c5df786",
+    "search": "83f2e0dc7df5f4b4b727cdd08246dd0612a4b2327bd03569099e8548a9e4da0d",
+    "robustness": "b07b0db232b847c98818c50feca02b4bdf0cac6584f89d7b409a33e88b23b133"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "cycling",
+      "2024-2025-negative_binomial-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\cycling\\2024-2025-negative_binomial-cycling",
+    "front": "35181b192a3d1f3bdb6d7705d44671b7c48aa26427e26426a68b247840a7ac67",
+    "search": "5fcffb21138876664b2b4e39a3afc25cfaa5e93a3440ff91265cf179e481adf4",
+    "robustness": "4beda02db9a1e22d3204eaf582acfa65e7f73547490cd629742ef89cf1793f15"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "cycling",
+      "2024-2025-observed-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\cycling\\2024-2025-observed-cycling",
+    "front": "fbf1d6a0c84fb5d133313bbaa1c121494e0e122d605704232aada104e90a0d3a",
+    "search": "93085eaa5f7531c6db439bd85d09d39825a261673de13707dbfb91941249d0eb",
+    "robustness": "3a2216797c481b34976377f992b6289ecd5f49827f3dd9998c12fa68e6b4ea79"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "cycling",
+      "2024-2025-poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\cycling\\2024-2025-poisson-cycling",
+    "front": "68a1f0c7eecb377d94764f17e8c327f36b451218dcd65a1d638d62e7863ad3fa",
+    "search": "cbb42c3f972a5db3fda12c2a1e9e2f8a73a98345e0641533f6c72015dddced83",
+    "robustness": "bf1b557b32fc7cf054926a33896f40f40a8235a9132b8a96899a83e3ff021137"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "driving",
+      "2023-2025-gamma_poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\driving\\2023-2025-gamma_poisson-driving",
+    "front": "012a57123539deb330413339e5bae74545ee8ea0c814975d7273640378b09530",
+    "search": "01eab4f2f8be1fc804a38c217cafb2616ef273009d21c67097f0a61e6bc40693",
+    "robustness": "4d64350ddf1852d7128361a4feb9473a9ee78caf5bf8188805de014a512bee37"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "driving",
+      "2023-2025-kde-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\driving\\2023-2025-kde-driving",
+    "front": "a466e1e94fc89a19d2cac9ba7a27de627042b59332e6b0a880542e8edd6098e6",
+    "search": "0733f0afcc91a7adb853a2d77188b48a561638ac1486f2e40a2b503ae7dfeec9",
+    "robustness": "028fbeefb67c9a857096a1b076f9f1c1fad71372d953e3668b93eaf4eb130afb"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "driving",
+      "2023-2025-negative_binomial-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\driving\\2023-2025-negative_binomial-driving",
+    "front": "3646064a8dee5db8f085afe8b395947f70fd794aa32ed028274726a85da368d0",
+    "search": "9a87d0266996ae109b1400c58e945021dc177d97346dfb9f47d7927c4109cfe7",
+    "robustness": "842d1fbb2b4a24d52123cdfd6eabd2193acfd8d655492cf4e3f944b059f64ed2"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "driving",
+      "2023-2025-observed-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\driving\\2023-2025-observed-driving",
+    "front": "9c41f5a38dacd3cd0fda46340c26c2ba10741a969e7ffe577d8d3eea020a5e86",
+    "search": "fa57dc4698e0bbc764096c1a6db1e0fd5185a26957ba774aea004304b8d4e761",
+    "robustness": "3c7904751c56939802629dcab1ce8163b569776daa2d36355499c06dc789bc3a"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "driving",
+      "2023-2025-poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\driving\\2023-2025-poisson-driving",
+    "front": "3f90f65f09811b097fd33f5c1a54c4e0f1bc9a1482a32a6433ff359a01ddd3a1",
+    "search": "f33e4c4ebc4ea9c92c69dff7b5c4623e3afca26a2ba54f3885521723b545974e",
+    "robustness": "3ab8eb0a048fbbfdc56db7305d00670993670d87a3b7ea81ca271642d4f64d7e"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "driving",
+      "2024-2025-gamma_poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\driving\\2024-2025-gamma_poisson-driving",
+    "front": "0acaf3846c48a49302930fad0b59883ce642d2b6ad158bfda530ced6798a4a1a",
+    "search": "3a2c4607f56e7e5946bf9549b3614a037851fa94a93dcf4958036561af628ebb",
+    "robustness": "0df82f0b00b2093cca9faa7e8c7d920eb2e36d6002766ecc5d683a4ad9d4921d"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "driving",
+      "2024-2025-kde-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\driving\\2024-2025-kde-driving",
+    "front": "da2629f0ee62af8702ae7e8ee2fecd0081c353aac929a5652726a58ed7150a75",
+    "search": "0ab3ba23781e9c0f98eaa9cf989038786ba4c64e83c83e8d4d08af6472e71301",
+    "robustness": "35398fc1040cddea68bc806ce8ada5d6d0ef5be3bb41324617c63ebde7945214"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "driving",
+      "2024-2025-negative_binomial-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\driving\\2024-2025-negative_binomial-driving",
+    "front": "41ff74d24800c1b1445f5ac15b05bfa450c9f9029f2e1c043f5f72d4e6c2a735",
+    "search": "4932bce85ced2b4a99a46790fc8bfaed3050f93d73ffd077e0864642af5ef74a",
+    "robustness": "6ea9f99c2a5ab65a8244beeffac7f188a569953fbb14d9d1e8f1ae8cae98ef78"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "driving",
+      "2024-2025-observed-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\driving\\2024-2025-observed-driving",
+    "front": "151d82220282de9b72f524fc1ca69826c2bc88f3504d35ea10850961380b1b65",
+    "search": "2b09a2389d47566208c562aa1f9263e8ca45f93ee1bb010ad2c270f7404fd80a",
+    "robustness": "3196a6c95af194152941d255a619af90ad776659a5ae8941c114398af16b679b"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "driving",
+      "2024-2025-poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\driving\\2024-2025-poisson-driving",
+    "front": "2d6f16e48e2c3e12fed5e90d34afb303144c7a9c4fdcd127a19dedea2c4b6b1c",
+    "search": "38afd7dac485061489f67e1a1b390399bc762cb46b4f063bd2478c4373ac887a",
+    "robustness": "20985e97ceedbc20aebe9f057ed12e57ca18bc4b1e69b7a826b92984ef258724"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "walking",
+      "2023-2025-gamma_poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\walking\\2023-2025-gamma_poisson-walking",
+    "front": "876f27ff4db9e38501ea3a796a31449abbfc59ee9dbacf9baf1c358b1a36d17b",
+    "search": "8ed23c77976c455cfdcee6067f6d2469bc3fe37d5bce64972e474498a1b3366a",
+    "robustness": "b8dc4b891991fb010bb38ad65bbb6db6779744b2c024230a3093aa05fbabd39f"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "walking",
+      "2023-2025-kde-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\walking\\2023-2025-kde-walking",
+    "front": "d9ea927af6cf452498cd812bcea156e97578e9deabe9e31e6c3b0f8b59cc1d98",
+    "search": "8ec238c46fd03da2d7cbba70638c1cfc6402f9d8814401879d05efb82e688ad3",
+    "robustness": "e3b3f2aaaf4d95f1cb2f9be010b814d795338bc9aaae348b601b0c7bc5b7abde"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "walking",
+      "2023-2025-negative_binomial-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\walking\\2023-2025-negative_binomial-walking",
+    "front": "13a53bd3f30fdec2ced086475e6e42bc9387c1e16e5ba9bfb9011065fd42322f",
+    "search": "7614f3cb6a993db13ec6aae6efac4953b0673ba18efae10ec4d284f6a7d0021e",
+    "robustness": "ee865dbdcff53da31692bb9abbc55bf055e9132483e504babbf971631afe711f"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "walking",
+      "2023-2025-observed-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\walking\\2023-2025-observed-walking",
+    "front": "ea43e90f8938a8742ea3d29347299fe21b1dde1df405b48b79c2477ec248eb4a",
+    "search": "675024bf2ddc547fe8559af2b457f616edaa644678cba79c7998e9d09707fd34",
+    "robustness": "b25e9bf490dbc6e92d3826989eb622797a2b6ea7608d6b97baf099b89234cc72"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "walking",
+      "2023-2025-poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\walking\\2023-2025-poisson-walking",
+    "front": "ef12c059bcd6d136ef5e92fdf989e11facfe16eb81331a18300c5bc085d00e8b",
+    "search": "61adba4a087ff3d52d5314073f280fe9dff1022c562b7deccd89c6ac98d29e47",
+    "robustness": "d97804f9d2d99ea67a02c46a878ac029da76733c01243d716061807d8071219c"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "walking",
+      "2024-2025-kde-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\walking\\2024-2025-kde-walking",
+    "front": "6dd732de027227ccee724f085fba844c899ba12cd446ab5a4b1b7743c2948092",
+    "search": "fd92b0b453def6e7d6d690e976b83b7aa6588275ca1a8677653775dbca9fe73e",
+    "robustness": "0c23acc0586a56fd7e8d0cf194f559b8fd911b1acf2bc065e59a345efdbc55a0"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "walking",
+      "2024-2025-observed-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\walking\\2024-2025-observed-walking",
+    "front": "23ef7bba0c440ac516d337bb95579b72812bc2c0ab7222728a4a4406c3ceeb02",
+    "search": "43de3db4bd915588378df6cb24419be3f7aae6da734fbceef967a5e5434256b5",
+    "robustness": "c066ccaa3995dacbc7c43d1b343bdefa283dd11c0ae68099ce7e4357cfdd6d13"
+  },
+  {
+    "case": [
+      8,
+      "B08",
+      "walking",
+      "2024-2025-poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B08\\walking\\2024-2025-poisson-walking",
+    "front": "c1dbfd74ed28c6250f4042d4be71b79324f7b31f4bd3b23559fe5b324461ccc2",
+    "search": "1ef350bdbd463c595fb3cee0d1928079636d7111e8634dbc97a5afb9c5d8529f",
+    "robustness": "124b97a9e0ad2e892ee83a9d0d6d463150fdf9a127a1d91f9328fed654da4d21"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "cycling",
+      "2023-2025-gamma_poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\cycling\\2023-2025-gamma_poisson-cycling",
+    "front": "888b364dd267237ce8421439f9baaceaecdde7f10ff257a83e268262316f7d7c",
+    "search": "0156cfcffda28c911ee982a10d39d60a497ddf96f61431c39376e528bb6b91ae",
+    "robustness": "e763ce072af468a434c88c8292a6736fffcf2d47d6c0690b3359fee3e4ff83cd"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "cycling",
+      "2023-2025-kde-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\cycling\\2023-2025-kde-cycling",
+    "front": "890d4ca8e4b01d0f237a6caa2fd8665868f78bda0a18ca4f564b8fc43354874b",
+    "search": "f56831eabf01d8728bf3a0313b769116143170067947f6068f8fe7728cee66f1",
+    "robustness": "9a3442be48c500a6a7a855a32ca875c1b9abddb67463666e2d7c5744e2de5be4"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "cycling",
+      "2023-2025-negative_binomial-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\cycling\\2023-2025-negative_binomial-cycling",
+    "front": "6d894b4eab471c08b7924f7ae3d49a36520aad0d23d7d3e325a6798c243f26bf",
+    "search": "2da774d585d451003d42a093843f317f2c4ca7180b60d3b6d00972cf3fa118a3",
+    "robustness": "402b2cd8b887a2694da5eae2cc22ab78f849fe161dba27d8ed6aad7ab3b61388"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "cycling",
+      "2023-2025-observed-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\cycling\\2023-2025-observed-cycling",
+    "front": "a8f64d51d739ff54ed65f8f7df4f0c4a4f4c70e7ea7d9cf0947a90029926db1b",
+    "search": "0e631071762b6474570fe1ce7f42ada5eba4ec8f027b4342b7e80c11210cddf4",
+    "robustness": "b57457bb60240929c56b98deb8715c7d3bf32fdb06e5dadb0567e45c617f9f5b"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "cycling",
+      "2023-2025-poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\cycling\\2023-2025-poisson-cycling",
+    "front": "43c0a6cda3476bbb27786390970cda230c47544f7fbd3219aa4d8bee390d3f25",
+    "search": "2f1368bfe149d310505ea96dcf63eb15fcddb528a40baae19d57b0d71acf781a",
+    "robustness": "3f37dfff13f022aaffd0f0fdbb9bd39887433db1872d19000cdae569a246bef9"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "cycling",
+      "2024-2025-gamma_poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\cycling\\2024-2025-gamma_poisson-cycling",
+    "front": "cf83d3bfbc3b28daf9f54aaa1462d5610d53855d5f904f0dadbb63cb5707670f",
+    "search": "02faabf508947360fe7b38a1a738b1ec9bfbd366318b7f63df7eff2d2dca0da5",
+    "robustness": "49e6e22ff9b6a9a7afb86f924cce80da6149d348299de1bc16e174b87d0d82a5"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "cycling",
+      "2024-2025-kde-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\cycling\\2024-2025-kde-cycling",
+    "front": "2245dc47ee649ea70891da6a033b7e484319f01fdad2f17cc602a008a51bc59f",
+    "search": "362438ba128895831d565fe8e3ad5fb0eb6203ea23e09f614170ef75c60024f4",
+    "robustness": "5cf37045a9379293e0f8caa80caba16b2fa03c3c0836d0149923e162039d7a25"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "cycling",
+      "2024-2025-negative_binomial-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\cycling\\2024-2025-negative_binomial-cycling",
+    "front": "c45f900752a70816017f046488e9caf16de6d97d9746216604170fc778b3b330",
+    "search": "3873a7e6188331248f7f917812f7a7d417c328ad71688b65b47edefb11284842",
+    "robustness": "6ea7362a1b354454f83b6d261a389b089c50756893cd7c69e6733c4377db7d38"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "cycling",
+      "2024-2025-observed-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\cycling\\2024-2025-observed-cycling",
+    "front": "b306f8b381f398850c9d035e857e30358640d3e84e429b1f07a1a6654491ae86",
+    "search": "905e0f21155cbb150f83c2733aebbf1b71e6fa0bb378a7651896a642030452a0",
+    "robustness": "0862ba7305d4c6da7921276947ea5be0603b551b16a24f3f5d5fae267aecaf73"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "cycling",
+      "2024-2025-poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\cycling\\2024-2025-poisson-cycling",
+    "front": "c5d14de70135d36d49c5e140e4f072e2d614f6ce932e26c1ea3cecd435012287",
+    "search": "3c73ac445ac13ccca7976ed8dc82673136a4a8abf58a9339694952e72e881f98",
+    "robustness": "8b7f52eb5d0746054e9679c730234fd8c4a059127762f912f7b81ee86c49cfda"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "driving",
+      "2023-2025-gamma_poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\driving\\2023-2025-gamma_poisson-driving",
+    "front": "8fe86e2c34504bc2387c0c9e8f8421fb5856403153dd962daa386a2627a9d6bc",
+    "search": "1bd6beea6ff5f5cfe0c8cedcd6286dcd56f09b808ba92b26de4a6e97ae0ea8b5",
+    "robustness": "d37aeff74799223b90a9c6e97ecbe393633e198d17d9d726a889bfade8fdcac3"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "driving",
+      "2023-2025-kde-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\driving\\2023-2025-kde-driving",
+    "front": "a0fffdce707086b6b93c5bb7df94b24467af9a3e127c16d375a3dd00218479a0",
+    "search": "d926bd430c96b07a68e274dd3fdfdcfac782674c70088635693f55f5cd5a1c55",
+    "robustness": "71a6c3328072953184625122c30fb6eee8abf8584c775ca4b940ae9ccad0f520"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "driving",
+      "2023-2025-negative_binomial-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\driving\\2023-2025-negative_binomial-driving",
+    "front": "78e6a20a5274eea7a0cb4d5402df66abdec1721a1d09d59c0ebbde97eacdee12",
+    "search": "ba7cf495cfb6fc5acb8eb6627dcb5d933957ea45b8ff35e54f663e9862829a0f",
+    "robustness": "16deba1346edc60c0207744c0bd70bc93d37a3f32e0e6c5d277711b310dc7c70"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "driving",
+      "2023-2025-observed-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\driving\\2023-2025-observed-driving",
+    "front": "9051eb5bb9e5f0012bcbd3f9ff939f8ca2e242ba39017d37155c3c69c904d5b0",
+    "search": "3152e172066039db91e08e581bdb3606781f93e01efd70179877c36b65614b5a",
+    "robustness": "9664179d4f95065d1e3a9dca1ddacb283eecf169661040abb7e262f4227e5b44"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "driving",
+      "2023-2025-poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\driving\\2023-2025-poisson-driving",
+    "front": "d84a7e944a5a7dd3507ae05a7b459b0df566c63c3719073095515cc0f174435d",
+    "search": "7f9810d2a6c3d3f933b47e27f81a4166a74fffeab71b32d75a820cc67f3f78f1",
+    "robustness": "03ada92a3445a5d85ba240b8ae08f7c747a1ffe8c5c82b0102f192f985ef7630"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "driving",
+      "2024-2025-gamma_poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\driving\\2024-2025-gamma_poisson-driving",
+    "front": "75be4ddf20e57ef9b7d9dc46abd15b4e64b866045921d3da75e544b4b1726f0d",
+    "search": "0356b763e624547348f8a67bb2f2cace7d268a1dd2a48a1c15d2fdce55b7795b",
+    "robustness": "427afc708b76b81e00c478febcab032f3950e5db01c71e70d1c02496057eca1e"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "driving",
+      "2024-2025-kde-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\driving\\2024-2025-kde-driving",
+    "front": "ea31854b84e2770df988dea6203aec287ed56d34dd76abc451a95c0a30a0bc2f",
+    "search": "682c3641a8a049eea5e78932ced7007d3242abb355e26f169b07b2721ae2a7b5",
+    "robustness": "2dbda7cbab00e26f9a08a195e821e3315d1ffa9595730f3e1ee9bdfbecb54fb7"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "driving",
+      "2024-2025-negative_binomial-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\driving\\2024-2025-negative_binomial-driving",
+    "front": "4dd85497331e0b8037056aecf8ec7b18a6161dd48f3d8ec86e16ff45f3af3ef3",
+    "search": "ae287af1a06adc2713edb57040849da6da65e929c8b28a0beeffe3e82b3e4755",
+    "robustness": "16f6854b04346cce2eec94a07b51ab5884266711d54686e50e2e5c84fcdb0eb1"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "driving",
+      "2024-2025-observed-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\driving\\2024-2025-observed-driving",
+    "front": "2a5206c5493c48b0ad1a6680a7144b8b5e711bc9b8ffeda5f41cd8d50d26e200",
+    "search": "111853ee8bff59c35c906c6ffad37d6d4fe2c365253c575607f7f10c38f1bcbf",
+    "robustness": "b0d9cac1463a0b037e66f244571cc216894793c79a0e001781470f531cea39bf"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "driving",
+      "2024-2025-poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\driving\\2024-2025-poisson-driving",
+    "front": "1a7268c84f7016291a79406c46ccd5862792aa18e6cafc491ad7ccde0982b855",
+    "search": "0b8b13b93e8b42d026849d132941cf9a6599fe7bb9f362ebe1fdba19df9f2f18",
+    "robustness": "8a5d8affee6b819b3078b0094d8177cebaa62fa8a30163b1c62070208b1cef8a"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "walking",
+      "2023-2025-gamma_poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\walking\\2023-2025-gamma_poisson-walking",
+    "front": "8ddbaa08c7d0aa83b08106c5fc9872e776e57b7a8fed7c7316787efae41642ee",
+    "search": "982df8e6b6454cf5781f5fc1b3c8ff7851ab6698326b638d7c004de6500b787c",
+    "robustness": "5e6b9f20d12175e3696a85b2666998a24077ccc99985d401c353843bf7de58c1"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "walking",
+      "2023-2025-kde-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\walking\\2023-2025-kde-walking",
+    "front": "7b7f4d972caa797614285e6ae9da765743adc7e53617d65a7f71113cec02a763",
+    "search": "584cf876c436627f3c625b2374153256aeb008a594eeba048d11ef458d2f6886",
+    "robustness": "8df7ded2e46861814a2f44c2e0fd558f94988817b71c128f6f8c0292ed13345f"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "walking",
+      "2023-2025-negative_binomial-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\walking\\2023-2025-negative_binomial-walking",
+    "front": "49f0280885d509527580c0418f56f87378650e34964f7fdf78156f7941d8489e",
+    "search": "a349dd5478f991b8c3e790bbddf13c597a66fc56b47d42ae6868b4fade87546c",
+    "robustness": "0add7c29ea7e847858270f0b091419a45c780c3252fb2673f683ea94eb55332a"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "walking",
+      "2023-2025-observed-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\walking\\2023-2025-observed-walking",
+    "front": "776f270c76d4f449dc01bf3853f09473add6ccdaf73076f3c31f777bf421c0c7",
+    "search": "1dd071eb0aa8b9cee1b60d00df701c2dca519844105d650a2c3eba4748b719c2",
+    "robustness": "a9d1cfec68e0bcbb2de4b83a99d813ec1498ebd1bfe80ef56975fdbc6f1c0e64"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "walking",
+      "2023-2025-poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\walking\\2023-2025-poisson-walking",
+    "front": "0d9cf8f5c714ab08a94ea90815c9e0e63157ef135c92cabf6fc2e796dc9451cf",
+    "search": "c4037d95437e82f35a77f5684a54493ee0e219628efe0db152c235887a138a89",
+    "robustness": "d3a14c75cb64485fb37224a47bf78456034d98ff7378beb6b6aaa47008818438"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "walking",
+      "2024-2025-kde-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\walking\\2024-2025-kde-walking",
+    "front": "e8bcac1ba8e4bdf42b745af3cfd79d9f92d1c45295c84fa2c5ea650eec0d7c48",
+    "search": "a33fead95b6c5baee675c7d3e22d9fa3bb329f319bb0fca2b598310dd5411e21",
+    "robustness": "870ce034283c0aa089916f2d8fcd6e538d08cf1e99e95ca39fa4ed1d3fff1201"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "walking",
+      "2024-2025-observed-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\walking\\2024-2025-observed-walking",
+    "front": "33fdb337cbb3422fdf12a40ae9de30f661ac1418373cc89753039df0750724a9",
+    "search": "13d145e606d10c06d692e19022f31b1cd6d0bc069604b701251d6df112521637",
+    "robustness": "5f54f5a49e2be66408eeb24810fa3b182490fd42ae4a9d7c1997b03edcee4f04"
+  },
+  {
+    "case": [
+      8,
+      "B10",
+      "walking",
+      "2024-2025-poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\walking\\2024-2025-poisson-walking",
+    "front": "e6785b3b4167bb975513a7a6618a4634d47035f7ad90362fd903fd953c0c7aed",
+    "search": "986ce8beb9e0f91f61e62966d86990c74bd06d1e2a7163bef866ba8213da78dd",
+    "robustness": "de78bdb2939b933716952a0b835b95ab5517633732f9a8825c51d9a07fbaab22"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "cycling",
+      "2023-2025-gamma_poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\cycling\\2023-2025-gamma_poisson-cycling",
+    "front": "6cc2033b6d51a68b8951ea9d32fbde15299c37ff9b7ecff19e83a886b244ec10",
+    "search": "f158f041b8ddddd4c4103f38ff65aa446fcba3dd3adc0090f2bb8aafdbee9301",
+    "robustness": "5b8f7c3c71b03553390ede9d918a9a8722c9ddd97eecd9f1993b5bec13c1cc9c"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "cycling",
+      "2023-2025-kde-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\cycling\\2023-2025-kde-cycling",
+    "front": "02e0f815eac6b29962bd9c70eed90216204363f1016e9f1bde4df3b3e840371c",
+    "search": "518fdb9360ac6b6b0d6ec336a93149ace381a05d98e59d49dd0aee4c532771b7",
+    "robustness": "8b520f9faf9e903c77ef3f62f68807866d660c26708690a19f5a8b7424a0b8bc"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "cycling",
+      "2023-2025-negative_binomial-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\cycling\\2023-2025-negative_binomial-cycling",
+    "front": "32fc348c2d035a6ad4a92ad4574cb38dedca3a72eb54e661c0aea3720fe8a6d7",
+    "search": "74194ce434afd6d2b0a03e8f4d502ec20094204ad30dfc7ac27aaa40bec975bb",
+    "robustness": "21ec0400ceae0598247888ce29c54900de2b6cd1c864b6b36c4537e15cfc1499"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "cycling",
+      "2023-2025-observed-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\cycling\\2023-2025-observed-cycling",
+    "front": "2d639c0fc93d9ca875c410206294691a21a7dc524abd85745c77fa68ab74a065",
+    "search": "24bc5655dc43f61e4ab5402f84ea1201d28566263a65642fb4d30aca268a5823",
+    "robustness": "a16c1068a221c02e03f1a8c945f4cc076d32cc9d91624219622f4884026c3556"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "cycling",
+      "2023-2025-poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\cycling\\2023-2025-poisson-cycling",
+    "front": "04e54017dab6503e68d193f2b4866575a11c6cade237be1e853c2a40fb3c92c1",
+    "search": "2c8e7b42b7752d8cdd2765953f2ae5774ce0811d4bc877019ee437ff86b396f1",
+    "robustness": "b82d20447f603dfacf188bf112bc5e2fda6078cf1570c926acd85aa762d60d62"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "cycling",
+      "2024-2025-gamma_poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\cycling\\2024-2025-gamma_poisson-cycling",
+    "front": "6c79b263bf93901efe6ee322914253b09d80d1ed9c7a260617b060c5631c8e9b",
+    "search": "caf32e735436e41888cf40252fe910396c273e5fa73eb1360df8ddcfe29fd0b4",
+    "robustness": "e02b43940757cda2178260059b4fe7e768d6ece90b72ae4342784f3cc027ab4f"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "cycling",
+      "2024-2025-kde-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\cycling\\2024-2025-kde-cycling",
+    "front": "a57001c4ed32fe8f14ddde33d68819fa67b009f60fda575f76e1026b6a68b8d6",
+    "search": "794ed423b50482ced609cdb5d4c0bff64c87a85adee72e454f03f5e24dd32b80",
+    "robustness": "7c52282d38d0116ca87afe7b3c04242fdee8396f7652a51f61cc383f8c473833"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "cycling",
+      "2024-2025-negative_binomial-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\cycling\\2024-2025-negative_binomial-cycling",
+    "front": "718c44dbf3012794a01219ec86b586c066a7d85b0dba2b6ba97ae3267137f3bc",
+    "search": "3ac18d6492827da948c98f2d92c8beb5a0d7724a9b744e2d4c74b18574d26cdd",
+    "robustness": "e2cd54612283bfa521a4954f28641929ebfa057655e4475c97e128a4701eb4bc"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "cycling",
+      "2024-2025-observed-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\cycling\\2024-2025-observed-cycling",
+    "front": "284ec8ba9e49da98c836ea8fea23f9575943d359d65b8c7cc8b07d256e92c077",
+    "search": "8a53bcd4bbd36850643c80d08ddbc44c1e9131faa57e543e39f6e3a82b4ee36c",
+    "robustness": "c4358eca04c994f6678274b16996c6343bd8ffa09ef05233efcd46f763ce8ff5"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "cycling",
+      "2024-2025-poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\cycling\\2024-2025-poisson-cycling",
+    "front": "443a46000506670a39c5ff34fadd7088b305059c2d65edb743e30242c8fa691b",
+    "search": "291dcaffa4717faf558f3a6e961a53efc56e2286d3605e213344336a468e945b",
+    "robustness": "e2f0cc3fbc3cdd449f8c99b061042650a4544668ebfe95caced06ec9f6636cf8"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "driving",
+      "2023-2025-gamma_poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\driving\\2023-2025-gamma_poisson-driving",
+    "front": "64e4f0b19b35e9a9f6404a92784d936a8d41a5e23ff0c4c732825636f652c2cb",
+    "search": "2a875675340a1e46b5514a2b113d9eb5a8c1d29983fde272dfd4e4469988ddb9",
+    "robustness": "901b73e590e777147e4baf803b5d8b9a06e4bd520068d734f0dcb389041dc9c3"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "driving",
+      "2023-2025-kde-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\driving\\2023-2025-kde-driving",
+    "front": "1ae420e88a658ef30ab19b7545ccf8e9e907396dddaadabba90b2f352a47dfa5",
+    "search": "3e4c005609ccb6bd8daec62cf00ed233989e08bbe1dea7f549cc78dacc3a1bdd",
+    "robustness": "001429e3c6da6ffcb06a9ff2925e458f807e95b16f73ab7221112626f0370df0"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "driving",
+      "2023-2025-negative_binomial-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\driving\\2023-2025-negative_binomial-driving",
+    "front": "c96313feef26cff5dfb74cdbc8a801e3b42e01df13ca8cdc61a9a26e49b8b83f",
+    "search": "ba62096e9767b999a09fcdaf6e5348e219560ddf112b6315d13e9373ee67b7d2",
+    "robustness": "dfb06998483a1f4b3b73c7bbc9e8b35732e06498542f9f76c190e16c164c95ce"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "driving",
+      "2023-2025-observed-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\driving\\2023-2025-observed-driving",
+    "front": "016cb78e96e480c6d1eb6947c605629062c2a9faf786d506ebaec3708e232402",
+    "search": "998a32c3c796d4b9a1bc5e2ff314b5f445f2783fc5721d75949cd85c093b0110",
+    "robustness": "9f0c3368aae5ae2dc50de8c9f81e78c9c81286fb88ebbebcf3eb9d810c328d71"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "driving",
+      "2023-2025-poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\driving\\2023-2025-poisson-driving",
+    "front": "e8984e8cc3e618dd50820f285af747517e25c48e1d170ed840c9c39b8aec096e",
+    "search": "ae316cce295875d0040789424a27721f2fac8cb39dbacfbb17176775b0da6d44",
+    "robustness": "3c5ec3e02480fdd780cf9950d068e424fa82391dbfdd6a7b0466b1060430e8af"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "driving",
+      "2024-2025-gamma_poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\driving\\2024-2025-gamma_poisson-driving",
+    "front": "2a7cc6e93660587b8a065af156b029b9fb4498d16d73a7191a657d52ddf5fe07",
+    "search": "1afdab048ff7d158ab1ec091c0e994c83984d29981f48d03bf4635ed20449d0b",
+    "robustness": "d81a447838eb9e1ad9b88e67769419832d8382cffb031d219f6a2456a63d15ff"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "driving",
+      "2024-2025-kde-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\driving\\2024-2025-kde-driving",
+    "front": "cbac01659fcaa2486d6b2cba31fde8b0094154f8bbf57496425e61b28701956f",
+    "search": "29390de9212cfb9acc70c6f07226dbf5c840f2ba6ce004ab2cb0dfda96df554c",
+    "robustness": "afef104c7ce190a091d0f7cdb6180aebcdd4440a73ac01e75687ef9b94bdd10b"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "driving",
+      "2024-2025-negative_binomial-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\driving\\2024-2025-negative_binomial-driving",
+    "front": "cdc992d5ba75f8717e730e90c1a7ffae45953d9ca363c270c9da4421549a3d0c",
+    "search": "3107f5f822ff1314ac6c1cdbc2770ede29765d7f703943cb74e48af77ee02522",
+    "robustness": "6b3ab3c5be40492331b40f94c7e1adf8617ede6750ca536ad550bfcf02abba4f"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "driving",
+      "2024-2025-observed-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\driving\\2024-2025-observed-driving",
+    "front": "d42f717a403024700a93bb0ed0964e2336942f2ea9e437cf726a8171ea4e2b44",
+    "search": "a5f013a8d429a86ded576703a1d2df7cbb9a17a61c04887c8db410eeeff2e9ff",
+    "robustness": "3b58fdbd5ec596619c9241632797f917d3b5cbb26e54b2f0fb240472768f4972"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "driving",
+      "2024-2025-poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\driving\\2024-2025-poisson-driving",
+    "front": "e13db2c1842abace988447446893ea05f003b8d3b92fb4a0032ca14aca233e0e",
+    "search": "1f6a06cd07630f78996fd2c3c37b689744813dd8e9a8f1957792265e8e53d3b7",
+    "robustness": "852ec64d29b1d29c0ca611fa1083a4150e4814e84c7e4b358c15f97e19e53413"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "walking",
+      "2023-2025-gamma_poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\walking\\2023-2025-gamma_poisson-walking",
+    "front": "f9e3fb47e78e35bddf7936261324344f4c816cfbc89c3955333db6c6bc1f635e",
+    "search": "af600ea0958f737302f9f3918c945cf131ccace618b35fb2f03980bee11754a9",
+    "robustness": "557b4cf8d38bf99652c3aa6057d075590b227e9061ee1b4e31411d762b7a3112"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "walking",
+      "2023-2025-kde-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\walking\\2023-2025-kde-walking",
+    "front": "71f81b771d2b79a934a5a6332b5a86970937c981e03ef2ecc1dc14d2c59d6c98",
+    "search": "c12d3dc834125d4bf90f7a2a94f85a1ec2795bc0691b40a42b0e9ad0dc0df4fc",
+    "robustness": "fcb2a1e64129bd6c93bddd9656399bad1316d184d01fe07eb71184927e4cf9d6"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "walking",
+      "2023-2025-negative_binomial-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\walking\\2023-2025-negative_binomial-walking",
+    "front": "f924d0fea4019731ea4507076bd720942b0f211698a568189e307c3f390558d5",
+    "search": "cfa8a7f8a98d8d77e0b9f47d1a63ad04e32b7581bc02f0fc3482da26bc06e9ed",
+    "robustness": "6ded16b6dbf7f6c0fd768c8029445c4d1a921ccfe5be2ff5f0528ba6be7b375f"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "walking",
+      "2023-2025-observed-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\walking\\2023-2025-observed-walking",
+    "front": "9bb155ac0753c40bc855a8327140b77a831da5d64762a5b67ed5972234c26ab1",
+    "search": "4e414131764059ae4d1f92936c2dff95c7576bcd4aed923d85b5f656f8ee06aa",
+    "robustness": "bef84dec9ce2e6fb3966a0e2daf3b4817b0bbabecf57be3d32d88a5540a6f189"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "walking",
+      "2023-2025-poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\walking\\2023-2025-poisson-walking",
+    "front": "843c2ffcbfe3c3671cb30b9bce05e0517343e840f20541278f8a5ac3c23e4d4d",
+    "search": "f83e5500a08688eb94e0a4f76cecabe900f5b8b2a546d4f6e12fd1f863a7f26c",
+    "robustness": "31a8b25634f39a0cada00c9dadf7caa3c199d477066454c233a98213c4830f16"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "walking",
+      "2024-2025-kde-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\walking\\2024-2025-kde-walking",
+    "front": "bd24babd369be5f9c5346603828566902282404873013d76c75ced7b637529be",
+    "search": "3bcb21fc6f996e0e3fc924c1ecbcf165932f495f64901d1e2fc36c8d0fbe81be",
+    "robustness": "d3341404c12a687d496d1cfdb259e8b77949ae0c105b75feb14c4dda44207bdf"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "walking",
+      "2024-2025-observed-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\walking\\2024-2025-observed-walking",
+    "front": "bec1bbc419bd4444f37590b361cd54e5064784d9a837c6236e1a60e863471385",
+    "search": "a768ec88a258bf7cc13442c68c65af9f9f9fb12889b2fddf7735337be885c88c",
+    "robustness": "91fae060483aef0048920cdfdbfc6d5e6b328905c0db3816914f6841a716646e"
+  },
+  {
+    "case": [
+      20,
+      "B04",
+      "walking",
+      "2024-2025-poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\walking\\2024-2025-poisson-walking",
+    "front": "ec6dd5f4041b1eddf70b35f9669a842c254ca13c08410ecd32032135df3bc395",
+    "search": "84c0ff554e80c16ac0aa026317f7b236c2d70556bba86360e7084cdc343e7d94",
+    "robustness": "1fc4e658ad0732bdc40f7bf6b0a36e77699ade0a934b28e31d5c483c14189120"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "cycling",
+      "2023-2025-gamma_poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\cycling\\2023-2025-gamma_poisson-cycling",
+    "front": "b5b015b4266ebd8e8817975bae252bb1a117e3e087d9d638098c91482ceebeb9",
+    "search": "268241b194f0f7057d9b01107ecc996c5c9cdeee1c2be40121e237f68e0eb7b7",
+    "robustness": "93569684ee2d26e3ef6b4d37bbe0b9331044566f4e21d17fde4183f699204731"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "cycling",
+      "2023-2025-kde-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\cycling\\2023-2025-kde-cycling",
+    "front": "68ee8c7f0cef90b262d6eea050d0939d28aa2a785bcc60cf7842c35a95182689",
+    "search": "83273ace22b9f9187428614e68a1031126002c8351aca1d485eb7d9db29f1cb5",
+    "robustness": "715148d5a49f8db298f5c669a13753187e2c4c20e130e45f60867b22308671d8"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "cycling",
+      "2023-2025-negative_binomial-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\cycling\\2023-2025-negative_binomial-cycling",
+    "front": "a2a7dea51ecdd55ea1a950f95704be5c95cb4672d6375ed75dc0061e12840818",
+    "search": "7f7f993c9b187a0385327a0ba4bd45a27d4c23a202bc4f8665734e73f6101d4f",
+    "robustness": "7708a2c034fae4be9dcd7cd43197edd4d14775553eb5133d8fe835c08c54bc61"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "cycling",
+      "2023-2025-observed-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\cycling\\2023-2025-observed-cycling",
+    "front": "49709c9c3f03c60ccc67f6f7deeab00afb57424ff23174ae946d1a7b82d9f564",
+    "search": "7f107728ea675dd9b865373de82b100da0f13101ba5e6602a83f7502210b3671",
+    "robustness": "7436d00f868392279b6cbc2a5d572232c9af37dc3639ffb78facc5a573f086f9"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "cycling",
+      "2023-2025-poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\cycling\\2023-2025-poisson-cycling",
+    "front": "f26f7be7a7eb9ea7b331bd40dc3d41d82664d827b8869e015a60be801b2f8353",
+    "search": "90a0945d3abbf437c4aa8e415c9ac55b1ac5c0b24de044febee98b22b5b99f65",
+    "robustness": "98a76561ef6dcee065c50fc5faaa2a34c94d31b473ae54d80b31d5945acad55c"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "cycling",
+      "2024-2025-gamma_poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\cycling\\2024-2025-gamma_poisson-cycling",
+    "front": "500a38a113d1f695bc7d44aac5a092929e6ddf3b1427a6b782c0065d43d0f2c0",
+    "search": "0de66d4a5f2f665fe61444b8c0c134460f1b34c633bb7d7f4ea50185376b20db",
+    "robustness": "6e7faf783dc3ec2fd134ce39057aeb6ad937e3f2fd3f7d12d98e69a3452ebaf3"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "cycling",
+      "2024-2025-kde-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\cycling\\2024-2025-kde-cycling",
+    "front": "69f59645fa61edd04ff01e7259779f3d5f40a11131e72b261db5f6baca87ff79",
+    "search": "dcb978036ce6fce4fdd6eed8915eff934d8aba2653fab2d0110ed0ea2a7a2d4a",
+    "robustness": "d10662b7bd14f7b0852ce84914dbb853a3aafaa3da50c28a789a10229ffb6fa5"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "cycling",
+      "2024-2025-negative_binomial-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\cycling\\2024-2025-negative_binomial-cycling",
+    "front": "b90fd32e15027a28769e23548229462dbb3682b80567a34ee8f00c956989ee76",
+    "search": "68e559e3699055aca429889a575e9d4b65e444f3c88d44050bbae6491646bc87",
+    "robustness": "82f34dca56907c1f4956d208679d6783c9069e99c0cb3eb68a0b3ea382bd58b0"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "cycling",
+      "2024-2025-observed-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\cycling\\2024-2025-observed-cycling",
+    "front": "fd37b9211819bac565ebcbeadf4bbd2b7253ced62a9e162c75e8384edaab7e0b",
+    "search": "552ef4bd4d00bf6a141b3394a47d86dd61896631853d49e32779e487b68c52b0",
+    "robustness": "bfe8a91f228fa92e66786fc3abd55b58a7397aa4175532d19bfe6379ca00bd90"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "cycling",
+      "2024-2025-poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\cycling\\2024-2025-poisson-cycling",
+    "front": "93696d1438ce27bb4bca87c84f801216fa68cdf2b4d263d343ad8ed88891f56a",
+    "search": "4764e48b59435929dc4f4a790cbac0633a1639ce0973f07c04b9bb11b53d02bf",
+    "robustness": "7b27829add427ebfa6a140d8c7ff253dc77a6d1800e20bea266f9289a69beaeb"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "driving",
+      "2023-2025-gamma_poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2023-2025-gamma_poisson-driving",
+    "front": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "search": "b3eab55d61b55e2d08c107bb0d12af5c78fdedcdc95bd2785136d371a8acf500",
+    "robustness": "9e089065bd49e5143dc1cddce1c075d0b6b0e29bf5a75e25e7325f55b1c10ef8"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "driving",
+      "2023-2025-kde-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2023-2025-kde-driving",
+    "front": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "search": "1442da6c81b987b3985b1f14c7910c2b73a6a9e3bce27ccfad155c318ccfff4c",
+    "robustness": "7335bc842982b114498a9c31a74acc28aa6deccf303b4454581cf4afd842b276"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "driving",
+      "2023-2025-negative_binomial-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2023-2025-negative_binomial-driving",
+    "front": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "search": "5289fe5779e6cb9e6543eaf815677bf4cb8e12b1cf542c9ac0eccaccec1571d5",
+    "robustness": "267ffbbb82fa9b4f91ab761e590543d980a3e2f510fe29386eeb81783b9c19e0"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "driving",
+      "2023-2025-observed-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2023-2025-observed-driving",
+    "front": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "search": "e6e1235671a29bdd09a6fa0498a6060ba9e1d531bea27f4ee5c10ba32509a2d3",
+    "robustness": "7bdcba266baf26aeabbd2ac265b377917984bc0985e0562d9fa19f155416f0e9"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "driving",
+      "2023-2025-poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2023-2025-poisson-driving",
+    "front": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "search": "dfc0c35b523ca554489dc496196c5e0f035866d913e7af7418d10349bbf85764",
+    "robustness": "b926e0bf6556715272dbdcd667d0ac2f956b23a0bc85f9023020c7fba943aa29"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "driving",
+      "2024-2025-gamma_poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2024-2025-gamma_poisson-driving",
+    "front": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "search": "92863161b299888edf80f71634259e7b18cd4f08ae0da4c838c5ae68a947383f",
+    "robustness": "a13ab9a890434bff067d15e615a6d14f605b8db15e79eb30f0dfb752ab5fc462"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "driving",
+      "2024-2025-kde-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2024-2025-kde-driving",
+    "front": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "search": "03db515d31c62c5743f7ac5e01bf29f9ac1165510360792580382f2ee4cb44b1",
+    "robustness": "529236621b887bc7c550bc8a85879ec2b592b5377f661807bd07d151886a3695"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "driving",
+      "2024-2025-negative_binomial-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2024-2025-negative_binomial-driving",
+    "front": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "search": "7ba59ca708d9f0b48cc99f31bf8ad31c3c28820d5579d331ec3ce3d8e99646d1",
+    "robustness": "b00993ac7287410911569f6e5cbc216c67f10546f5ac1ff3cb85489172ef3e4a"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "driving",
+      "2024-2025-observed-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2024-2025-observed-driving",
+    "front": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "search": "a40c9e340cefaf9d26c0df52aa1e3cb17ed956ceb47be47313ed577f6e2fc0b9",
+    "robustness": "10dd9471c37e85fa9d506cb695cf907d80a96e235c634cb236935466b4961f80"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "driving",
+      "2024-2025-poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\driving\\2024-2025-poisson-driving",
+    "front": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "search": "58f1ae4c13a099ef1863e6b606753d18e9077c6f5b3b02aa7bd452c51273e78e",
+    "robustness": "0e55521463287e8e07de314cf005b6307578c204e2296d240db93a1d848882e1"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "walking",
+      "2023-2025-gamma_poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\walking\\2023-2025-gamma_poisson-walking",
+    "front": "0931e98948d753e7ff9051f94b988b28f584b203477ab01f72fcbf6651f0e691",
+    "search": "1201212d43f198b544a5ef55779e2b828335970a381740d7c168e2dfa1b7ee33",
+    "robustness": "4a79e5c5ca825836ba08e018f035be8c13c0edc4ccb3a7b19655c53b3832bbf0"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "walking",
+      "2023-2025-kde-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\walking\\2023-2025-kde-walking",
+    "front": "c7ab28b29fb5380c7382eafd9203aa81150a73663708d0d16c9c0b25f84f3d5c",
+    "search": "3cc4669b402a6c48aa9029144674a088e139e69d3d02b21f2088f3cd74eb703b",
+    "robustness": "edc83eea378af6cc3ce28db50d4b67d7e78fd0c539c6c02f13dae283ae4a73f7"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "walking",
+      "2023-2025-negative_binomial-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\walking\\2023-2025-negative_binomial-walking",
+    "front": "c33308fae7a3e1bf74b263ebefa5e9898f23c6540de71076f2cc6ef3c4a1b425",
+    "search": "6fbba5bf5d347938a3d35e33241570e779fb78fe1a7ec300f4c86c28465d536f",
+    "robustness": "4eff0ac00a1d892aed2845d8a05248fa57f2ba3a25f72f5b7e73d69741aa2e31"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "walking",
+      "2023-2025-observed-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\walking\\2023-2025-observed-walking",
+    "front": "3c9902d4bceabab8f3e3ef5f989a69bed8eff4223723f115e6ab9cf6cb30ec73",
+    "search": "5c33e6e18621ef98d5e1e2271643e619f347f22049cccb89812d42201d2e28cb",
+    "robustness": "275fbddfcc8b39b3b05df1f511b470710f56a2449f539790c18979c7d4c62335"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "walking",
+      "2023-2025-poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\walking\\2023-2025-poisson-walking",
+    "front": "bf5c1f5401d1504c3cf6136eaa75fa7baaa465c43781a6147fa360f3af258a72",
+    "search": "7ec6d33ab7722f1c52ace79dd9b1ada2143bb6cc5cec1cbb02200da9b7cac8c0",
+    "robustness": "2a27308c8b31a7ec676918027b84a9adb22887d7f8cb5678cf6675bb193b1688"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "walking",
+      "2024-2025-kde-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\walking\\2024-2025-kde-walking",
+    "front": "c9cee924de14586c51584c00a08e6adc9e08de36da0ebb1ae0156a17de84498d",
+    "search": "226bc0d2207b3bf0fd2c2a2c7b74d297b1151b3d9e44e5543304c89ae6531e56",
+    "robustness": "ab93e6f41550d3c29230f862a82f0c3fb99cc18be015883ef012f4374d26dba1"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "walking",
+      "2024-2025-observed-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\walking\\2024-2025-observed-walking",
+    "front": "40c3ab5779ce4094b889a4e3777b6e796c983da827d267f7eb4c89c5a89e863e",
+    "search": "fac2bbad6caad6aaeaf9b26b351a3b5c94af175a5858e8f808da030e2d94610f",
+    "robustness": "d8f9031cb0dfe2ff408cf9ec843068a7405b46c2c15867f9431c272636cdcb61"
+  },
+  {
+    "case": [
+      20,
+      "B08",
+      "walking",
+      "2024-2025-poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\walking\\2024-2025-poisson-walking",
+    "front": "814cff4f270afb4afc642bdec8674bf86b394cd135227ba134697f33bfb01b22",
+    "search": "eb8cda38896f088786b19ddeafa7da85ef0c3c2aa34058b31b6833a1cd07dcdd",
+    "robustness": "dd1286e2127f84b89dabcd4a5799bd92a2d5c1f847709365abfdcc0f721abae3"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "cycling",
+      "2023-2025-gamma_poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\cycling\\2023-2025-gamma_poisson-cycling",
+    "front": "1fb4453ef36d1947fe0b3dca8b2545f86f3a9a7a7017c3802897241694193dce",
+    "search": "30c9393f41d61d488e86bbb8f009ef373cb5e8d3c2008c3a37b636e5e55e8b91",
+    "robustness": "75bde78153933aebca19f2125458dd74eda4c32adbb360925ec24f8786f743f6"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "cycling",
+      "2023-2025-kde-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\cycling\\2023-2025-kde-cycling",
+    "front": "76eba76585d17a6bc7324dd1a666822dcd712405f1d21b1a1b1cc4d88be1aa23",
+    "search": "2a05a4cb8b439db53b3c05e7fc4ec3f16b24d8207050f68ccebbea7d55c807ce",
+    "robustness": "00a36041443b6718f59ad72c43c3891c976b8b3a32062a5c31c313b340fa314d"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "cycling",
+      "2023-2025-negative_binomial-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\cycling\\2023-2025-negative_binomial-cycling",
+    "front": "805c69627b81aac9e937eea39b87d69de0c3da4d699b7c52a073dd1c9749bf00",
+    "search": "d47635bb2464988a0f6e4f1762b2b87b81da38b14c961a88a4ff2fbb63a9b9ed",
+    "robustness": "01ec2fe7638324786133ceb2d7d7e336d29f7216aed1724c9906df4c8cabe439"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "cycling",
+      "2023-2025-observed-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\cycling\\2023-2025-observed-cycling",
+    "front": "799f368946e46c218cf2203f23cfa1a2c934b8927ab20225b7fac55291210db5",
+    "search": "1e74e63d6e92752bd5ed3bfc2f12cf2c3f5c525192697421a5a2daafb85115f0",
+    "robustness": "69ca8af90bbc84af4cfc268e6819aefca5ad3f4642eec9670936064157b98444"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "cycling",
+      "2023-2025-poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\cycling\\2023-2025-poisson-cycling",
+    "front": "6acd6a9fc8c570e4fc5ed7615724ec93ea668bf2df52fbab93b73371770c6d5c",
+    "search": "ffb38178550e95a7439b39c136d0abdecaa5228342bec2aba0a3d03b99e540e5",
+    "robustness": "aaf6ac24d4fe7c0a289ab024a4c0840a09fd12d71ee8a0bf0da881113afd2987"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "cycling",
+      "2024-2025-gamma_poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\cycling\\2024-2025-gamma_poisson-cycling",
+    "front": "6d61a189a769eacd785916ebf56bcae2a41e32ac262c2a86fc636fa027735e13",
+    "search": "25e0f7761c51367f6400cb9caf980d190512526dfdc47017931e3edb1111adcf",
+    "robustness": "8d99c0ef1298440d7440c92d0a891b3ebecd2169b27e362c762b865e88d1db07"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "cycling",
+      "2024-2025-kde-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\cycling\\2024-2025-kde-cycling",
+    "front": "d59aa6f516b1e6950647525c431d26e3d4b9a47f086b9230b4af9ea12859e6f1",
+    "search": "29fb038953a91f4d3e785984955ad0d85a9ae64ed18688973b3b86f5015178d3",
+    "robustness": "1348ef3c7417f3c4b8dd66f696badc22b86dc5b84ca1dc10693ec15397de57c1"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "cycling",
+      "2024-2025-negative_binomial-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\cycling\\2024-2025-negative_binomial-cycling",
+    "front": "dee3ee5f6bfee38258bd385249d00d975d155a99befe29c54eb9f7ccb3450ad1",
+    "search": "ed27dca3b9905974cb3715e6cf390e13e0c6f2365e6c92922bd66157ecfa61a9",
+    "robustness": "d00e5f0ffd682a64b144b1fcc1f66c6e0070faf4d5ccf91d4a310caf93e5aecd"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "cycling",
+      "2024-2025-observed-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\cycling\\2024-2025-observed-cycling",
+    "front": "0d377dcf7ae5707bfa80f9677ec6e19087998d65500c92ae11ee20dda4de585e",
+    "search": "6ba5351ca48c68c3b7ebd8eab944b73c0f47404d67f5d09bf506ba93673a35d3",
+    "robustness": "c09520213acd399b6250d3f4c8a393d4eb5bdd7f7edfc0f7bc148d274fd9bb1a"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "cycling",
+      "2024-2025-poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\cycling\\2024-2025-poisson-cycling",
+    "front": "02b34e3fcc618d99cb81e99a169e6213961710b9a48d8184ebf02d34104240c2",
+    "search": "0942df3a184af1d23d7503c099f66cce04cd6f58ceac4c24c126232305c6f0aa",
+    "robustness": "56e90e04934795e52e46741d74b7dbc49be95cb41b63b45ab7c82f0b7a560304"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "driving",
+      "2023-2025-gamma_poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\driving\\2023-2025-gamma_poisson-driving",
+    "front": "17f7eb77cd94c00c2fda47fcab05d927b3cf87a8d0b760a5092c25c451d134fa",
+    "search": "578563608c7360cc668a22aba11333182a6f39538ec16f927b1e49990730f802",
+    "robustness": "cea8b0149f535502310de5c1581705bcf5463614e02f80c0c9101045ac3d0340"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "driving",
+      "2023-2025-kde-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\driving\\2023-2025-kde-driving",
+    "front": "2b168a70a6b0146406649ae0689aa3805eb15d0691edb2d8a5651d01cbbf8fd2",
+    "search": "3b3fe964a04ea35f7976b246799c774d9f1283d73e09b1dba90c480f704df46b",
+    "robustness": "de8b909855bbbc2456a9c61b664ada9f785ccf0d9fcdf8d8b927ca6cef168003"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "driving",
+      "2023-2025-negative_binomial-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\driving\\2023-2025-negative_binomial-driving",
+    "front": "e08ef1c53e753c33f02eab40f0cc3d341f4e4b834a210a5532e03f835acc67ff",
+    "search": "103a2e6325b8bca8191cc302f3418907af05609131493667a81e994dd3f7a64b",
+    "robustness": "f3830ef71d3df5279095cba06bbda3ceab168fe25add4aea25f7cdb78ca2bcfc"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "driving",
+      "2023-2025-observed-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\driving\\2023-2025-observed-driving",
+    "front": "df219ce08e8e17b97ff66c4e18cca1950f179347e198089a735d2360c95b4663",
+    "search": "10a4167ab0298a93e6358166c527fd4d6219e4a6b5b7fff1985a15bb071c2359",
+    "robustness": "9b2c4b82bd06cfdb3bad93944e423276688298fc54538ad6ec206f2b064ca35b"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "driving",
+      "2023-2025-poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\driving\\2023-2025-poisson-driving",
+    "front": "e50456b10acc1ff4ff3deb2ca4f17ad1fd2404dcf454214ffcf7ab712d08901f",
+    "search": "978a97ee4b686f340accf9a206bd7b10cf5da7e4f35a76053dbc715edeb47353",
+    "robustness": "b5d9b6c53a49adc11ca13bad90c7d48675ab7c8aaa0bff9ff912e481f4cf973d"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "driving",
+      "2024-2025-gamma_poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\driving\\2024-2025-gamma_poisson-driving",
+    "front": "718d5341288d36fbe27be89e9467c647d651738c9f62155db2994f29a8dfaf19",
+    "search": "fc0efebc75341a9cbbcb744a88b8f9410a063268ea8676e9d8ed0c7e4762ae0d",
+    "robustness": "9a4b8edc99bae10a5d072a287969be6baff02b139c7c4a851f59bff7774ae2c2"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "driving",
+      "2024-2025-kde-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\driving\\2024-2025-kde-driving",
+    "front": "1546bfc7b1316f2e2a1ebe33338e907ce8a2718cd1af3ecff5941f81937f90d7",
+    "search": "6df451847aa6febd83d0f60432d8ea76f2367bd4c9ed981704ea8a9f50f39b2b",
+    "robustness": "2b4f0bd890b5b7d4200d5e7a8e6050a4544c2d884cf24445205669d6be159e19"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "driving",
+      "2024-2025-negative_binomial-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\driving\\2024-2025-negative_binomial-driving",
+    "front": "755adb73d9d99d2c37218b8d5ca4ac8579e9de5dd35910df0bd103e1712a18c3",
+    "search": "93b93052ec5f418c7af905755321aa633675b1ea8d98130e415e1bc618be7e9d",
+    "robustness": "43e8d88ddda387ef441b861173bfcdfeb7cfd4c4bf26f48a5b70669d7242eb71"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "driving",
+      "2024-2025-observed-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\driving\\2024-2025-observed-driving",
+    "front": "1e7ed57fb510f4089e82359bf60f3a18d1d1346b2002c0aec47c0ee639cd6fd0",
+    "search": "72656b4652368138b8842545211078a3cc056584e8465e45ca9943b2c35069a2",
+    "robustness": "23ac8773fb6956afa0e75bd9941bc332c9aaf919fbbfde85b938a7321f8a4286"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "driving",
+      "2024-2025-poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\driving\\2024-2025-poisson-driving",
+    "front": "3d916c0f3383e0f8be0d1e3a4edb76fb0736d42d5695a6f51d8338af8f3ade0d",
+    "search": "853775ad0b5d42d8d60278b50365097e1ca1bfece6bc03659de476e382162478",
+    "robustness": "42ae1d04566b3469d27a070430694c3214925fb1d1e658259f3dc4781be6568a"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "walking",
+      "2023-2025-gamma_poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\walking\\2023-2025-gamma_poisson-walking",
+    "front": "7bf16d09cb425344a6178b210be954bbcb2b7a3e00706d2a1b560001cff5dc63",
+    "search": "c4c3f42ee1596c55cd8ef5f52263f7780aa19319945767f0a30de406548ae22a",
+    "robustness": "fdc5d8f8b204a101f513f74f4f2e45a77a760ee304240c2a01ce67d6e357ced9"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "walking",
+      "2023-2025-kde-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\walking\\2023-2025-kde-walking",
+    "front": "e1b0e74ed421e254f597de9ea56db5e006fbea5f640d2bf33c315bfb3d86342c",
+    "search": "a4830045b35ce6c84f2c7db08504f5d8dd460dab4139585132ac5925a9e4af31",
+    "robustness": "d67da96f6a974495ae9fae3125ca5a7f9acb1e040dfd176eb6b77573d8e18613"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "walking",
+      "2023-2025-negative_binomial-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\walking\\2023-2025-negative_binomial-walking",
+    "front": "8f91e7964386014c53a63b39696b46400f7f212ef5688f5db1f7d0020bf1b336",
+    "search": "ea0553de1ef6af6ca3629f81826a37fd8415c273c2fe4199b781339620271cbf",
+    "robustness": "a830b7a9c44e5f4f166b182f454c7c145b591935ab17b870ced12dc27b3e7662"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "walking",
+      "2023-2025-observed-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\walking\\2023-2025-observed-walking",
+    "front": "d0cccc15b896ba89e0005fe5329c164330ea1e557ff5cd0c1a709989e9fc315d",
+    "search": "7167088ffd4837b996672658d883368612cee717bbc1190dee0f983871f1039e",
+    "robustness": "00656d4927a5912ac0918b53599f06d24328bff8776311ea75a8411a59dfaac9"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "walking",
+      "2023-2025-poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\walking\\2023-2025-poisson-walking",
+    "front": "801591f46f61f95348ff3c9c5952c349e42495673b306788681e0dfddec0dd57",
+    "search": "a4038c1943354c93513ba9a31376ad83f73e14ce1c08f025246a27788e73dbdb",
+    "robustness": "ae9f7b3b64732f8cc082c7348d4a3e63367aa3870a43804b29f794b5f58c02c5"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "walking",
+      "2024-2025-kde-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\walking\\2024-2025-kde-walking",
+    "front": "029d3d528950d07114623bff0ebaf6996f3945eafe6ae47e801e8e768fefd422",
+    "search": "b03cadc60b7ef00f3b40fa3ce888149e2e4e9628cea08a14ed4cc871f4eb4f2c",
+    "robustness": "23879713bc757f493b060b4460b5581c78f4670671508da4a509066df20d1e54"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "walking",
+      "2024-2025-observed-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\walking\\2024-2025-observed-walking",
+    "front": "2ed872a86528161844d45481c9fbc3f4dfe0a0eb87834cf26a6abc2d1cb915a3",
+    "search": "4fb225e7361cd81482260b24e92e1951cf67cbe26fe50edf7cbb7d6491abf6ba",
+    "robustness": "9dfbc9c67d04280bd422f138cbb2b23ae2ce81577ed934a4b5f2f3ac7bebead3"
+  },
+  {
+    "case": [
+      20,
+      "B10",
+      "walking",
+      "2024-2025-poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\walking\\2024-2025-poisson-walking",
+    "front": "824860717b65dc91836da910c382b2c2e08193ab26dfddf2b6e5736272908dee",
+    "search": "3b767ea76b1b5da735386613eec49c49e8f7958089de291da053c354e5467f66",
+    "robustness": "71d393941d422d6e3aebedba5ca0fb49fd48fc891ba4a3aa4680e4debf116d1d"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "cycling",
+      "2023-2025-gamma_poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\cycling\\2023-2025-gamma_poisson-cycling",
+    "front": "2492396b5266497b1eca3ceb6ac60a365a375b3e8b5b434436ec274cffbf06e5",
+    "search": "e0588d40b922bdba0e151ce131e6eb3afc23b52c5cce6d45d01ac8c7dbb7c2b2",
+    "robustness": "ce7de6d849859e7c0fcd96ac57b57ffff4546df239f8fdc47197d4eb6f843f2c"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "cycling",
+      "2023-2025-kde-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\cycling\\2023-2025-kde-cycling",
+    "front": "479f64376f430b58d9bd4b340371d889a994f55edc4cbc996cf834a4e0b0a0e3",
+    "search": "8b1916b23e73cdd9b2afd9a6fc2756542f25fd77ea104dd09393dedaa8b6840f",
+    "robustness": "ef648af1b3bcc0169ab51c39f97ca3d23e154c5288cf1427b462c45749dc5745"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "cycling",
+      "2023-2025-negative_binomial-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\cycling\\2023-2025-negative_binomial-cycling",
+    "front": "e92614630e3960804099bbffe9491679510bd54dd4aa77939bf1b62bdebeaf58",
+    "search": "94eb4fceb9bd202a1c066446fbfc895fa4689a072628855b53e3271add8ab853",
+    "robustness": "d139697ccfc3319ccc4a9d976710cab92be15ba5b4c7d13c50c4a96b478883ab"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "cycling",
+      "2023-2025-observed-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\cycling\\2023-2025-observed-cycling",
+    "front": "8d88a8eb364d5e9d26fd3c2b04fbfbe027bca565aac0a222c6c735925deccaa0",
+    "search": "786aae0a85fc969b81fb51df0114f536f117512c7c912088e1646173dba57d63",
+    "robustness": "9bc72b0c54d18338de4a199e63b70e2150ad8f4f8220ccf75901339f491c26b3"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "cycling",
+      "2023-2025-poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\cycling\\2023-2025-poisson-cycling",
+    "front": "fcbfe6802aae784a6438e91757ac4ebc8e66c1e40b1138be92dcc7f4e4797f64",
+    "search": "33332ae8e024aef251653a41fac47e308444ea8a4defa90c3d27833cfd2f0f95",
+    "robustness": "6a53396228fa4643ea2780d712a75d552e0ddadef9d33a906a55859a0fd79d80"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "cycling",
+      "2024-2025-gamma_poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\cycling\\2024-2025-gamma_poisson-cycling",
+    "front": "ca33704d4d194754204d417103c7f14495731c301e34407b5c0fa7c392ed3568",
+    "search": "ecdb47568100393455d0be28e49cfde3433f80d51f12c4241fba26456d02d167",
+    "robustness": "04a7a1f82663768790138447bee94e73ef7f6b8f8e75699699f6c3730bd8245d"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "cycling",
+      "2024-2025-kde-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\cycling\\2024-2025-kde-cycling",
+    "front": "7b3cbd8a9187d79d9502bcf4834ef9a267ae96c2d8a81c83dd836070053e3288",
+    "search": "af8ce79a44e6b628d83d6db917269474b7e666146541fe9b7e3d0708d9b877f6",
+    "robustness": "cd70ddb99ca837c1f4705440f67cf84a40ee29e40efcc5f70c33b1d9db0962ff"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "cycling",
+      "2024-2025-negative_binomial-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\cycling\\2024-2025-negative_binomial-cycling",
+    "front": "2be7cce01203eae854d767d31a23ed635654df36e9b29e1979e83cf99b174369",
+    "search": "bdccfd73f0e5f9dfa28b1975ffa306bce09806b7820ba54651a9112e5f7d9e9c",
+    "robustness": "d2a878aae578757ecb0fdd187bb7db353fe22eab68bc4e806e9f79b07d7cdba6"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "cycling",
+      "2024-2025-observed-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\cycling\\2024-2025-observed-cycling",
+    "front": "ec15297781a251e13e156e5da8e995f368c38b3571e486ff83859b56869f209f",
+    "search": "a0a139bf98397194f4b2017c34319e4ae74dd01b02c6b6bbc8328176a3766613",
+    "robustness": "351d97f023fff0ed25a190ca7e87274ff3f0118dbac025db823c1726e229ce55"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "cycling",
+      "2024-2025-poisson-cycling"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\cycling\\2024-2025-poisson-cycling",
+    "front": "4536958aad27da84f898b0c4510b9aa47d7c2cb71a7f3c6ce169dc7d88a51483",
+    "search": "4b1b078b2199926463c4199b194a568b5d816377450b323e5a7a0a882c026e50",
+    "robustness": "1204fde2925759cb8726044856b66b0449c9a252563219778cda849f8e07cdd7"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "driving",
+      "2023-2025-gamma_poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\driving\\2023-2025-gamma_poisson-driving",
+    "front": "a36431d719bb8326ba5e1eebe8059602cffb4037b4f9be0ddaca542d2d7c404a",
+    "search": "1acfeebdaac3c53efc3dd60d8e7bb190055cefd3aa1e81de7b658dfdb64675e2",
+    "robustness": "1f716e9ecaac7e7292723e95224c5b731435d1baa12c2084223a6baaa9b07a59"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "driving",
+      "2023-2025-kde-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\driving\\2023-2025-kde-driving",
+    "front": "6312875ceef56bfe1cd891f62983bf15a1bc8bf6786afcb9c2c8254974e4ec43",
+    "search": "73f086bb12a4f644f1740e9993958e506655567348ce4de2feba3e68012a00d3",
+    "robustness": "5f1653acdfcd9bd4266b1e9eda94d6f7df494370308d0310ac980486926c6cdb"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "driving",
+      "2023-2025-negative_binomial-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\driving\\2023-2025-negative_binomial-driving",
+    "front": "2497d32c3c00748598b4c7e12389cce8d56b62e2b18459a38d1faaa3b24a36b8",
+    "search": "ade0495708bf25c6bdcaa9fd4cedd01ab6c474b4062a568749a65e1fa5034c3b",
+    "robustness": "0fc6fc417cd2df3452d2544f4876317da3da402ade5a22c7978a5f180d68ca93"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "driving",
+      "2023-2025-observed-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\driving\\2023-2025-observed-driving",
+    "front": "b127ee6e11e4af00eeecfe0633669a8f77ec5ae218ab03b427fa42d461aca4ec",
+    "search": "bb2ed816f15c8066985accab5d8bb881c6da2057c98e3b61edcab991b4753f0c",
+    "robustness": "e018e16fc506703f90e80643363b945d1333324c444da61f3cc8e40e202f5d58"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "driving",
+      "2023-2025-poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\driving\\2023-2025-poisson-driving",
+    "front": "0f7aabea5fb3b024851d221a2f253bf2ddf3b7393ca5a101f020b1acb1d90492",
+    "search": "9bc13c3a10d7f8a8a48eaca4d832bbbed400dd9ca5e6934e870c99ae1b109606",
+    "robustness": "118620fd00c5bb71c2c72182fb3e7251717ba7f4d259865be231c09580392855"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "driving",
+      "2024-2025-gamma_poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\driving\\2024-2025-gamma_poisson-driving",
+    "front": "2e13298ea7c8a2cfe8f1126146334aba6d7dfe51463cb8a1d50e45ca42548a6c",
+    "search": "1446511b9413490cbc1576d140577c124aa51019c4ad3d7d98f76c9236d4f212",
+    "robustness": "8eb9f28ffc66c2a03920a915ff68762a4e4720244dfc58907068233b40c20db0"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "driving",
+      "2024-2025-kde-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\driving\\2024-2025-kde-driving",
+    "front": "f93955552e0464bbb32a64572efe2b96434d0c23abbc6d5bc499a87affbbc203",
+    "search": "251c6b58168e41f4a16a96da5fa12d6ef8b0633f2256cd2814c0a45546d995b0",
+    "robustness": "d8a3a10bffe4a1781bbf5e1b51ffc0368625097fd397e7bffd056c673b5af4ff"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "driving",
+      "2024-2025-negative_binomial-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\driving\\2024-2025-negative_binomial-driving",
+    "front": "cc883fcfe04c77366ba0a07ed6324984fd8826c714e3de235ba7ff1fbfd302b8",
+    "search": "451580d74d28aa8b68d8fb490360edf9036a4b05a2ee0c6d4f0278d73d9633b1",
+    "robustness": "52737c348fcf7e3e69b64976afb3315314313386e73ebbf45150653fb8b52fe4"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "driving",
+      "2024-2025-observed-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\driving\\2024-2025-observed-driving",
+    "front": "f3d1da602a65192c4d62c138a43e54600e712a9311258ab7625a391c192e15a0",
+    "search": "8a3f16534a6d7fa53d580b52f43787d40592c6efc45913d404b575edf9449f7f",
+    "robustness": "90d0804134bc3ee8ca562c09f914c7ef8494e466bc1597ffb9b4b7592ad5cc01"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "driving",
+      "2024-2025-poisson-driving"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\driving\\2024-2025-poisson-driving",
+    "front": "f662a8e1ee21c4129800b311c7b9d0246138117df89a493e34cdee819bef63df",
+    "search": "6764b5247759dafd4153c675563e066f7bd02538618793d8a33cff526c3a0423",
+    "robustness": "bceffe2e5e1cc1332c9af771635ae8fe8e1efe5adec96ffefea86a3607c2d286"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "walking",
+      "2024-2025-observed-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\walking\\2024-2025-observed-walking",
+    "front": "b525406b179c56db20629204eaf6cbeef2fc3e69d683b354bd8888aa1e5faadc",
+    "search": "64d61553c20d13f8bdc159289b0501c31ff4ecdb8634b09906fe9978dfa705a8",
+    "robustness": "7cc286c2024ca9e41d7ceb8c964b46dad4e2ea38765e45695cfacd92f3a5d6fc"
+  },
+  {
+    "case": [
+      50,
+      "B10",
+      "walking",
+      "2024-2025-poisson-walking"
+    ],
+    "source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N50\\B10\\walking\\2024-2025-poisson-walking",
+    "front": "2988a4e92cdd35c78f390140acf8a3923afd089e7600b28c686891ab64cf51c8",
+    "search": "03bfa03a70a205c5f80e5b8025fc9d500e2eb0d55766012ae8ea8180df1c934d",
+    "robustness": "22bddbfeb63c36f9cf72de5372db168f4cc061a9e69faa686f9ba406263f3c99"
+  }
+]

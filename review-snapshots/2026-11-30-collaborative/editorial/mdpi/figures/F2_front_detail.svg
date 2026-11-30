@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="150.0000mm" viewBox="0 0 1800 1500">
+<metadata>{&quot;sources&quot;: {&quot;biobjective\\runs\\contribution-004\\closure\\exact.json&quot;: &quot;4f8b5fc7322c6d1dc53a09f51ee3856040fb04f0da0db6d74100f761789dfa00&quot;, &quot;biobjective\\runs\\contribution-004\\closure\\runs.json&quot;: &quot;9a761793fb1681281cc076bb66448b659ae66d63586d3894c902f39bc2125e90&quot;, &quot;biobjective\\runs\\contribution-004\\closure\\tour_domain.json&quot;: &quot;99d19181d2a8bc6f059ab6abe5e8ee6e85a5095a5f57329b687e6b2c95a80803&quot;, &quot;biobjective\\runs\\pareto-focus-005\\refinement\\runs.json&quot;: &quot;1142591828a0e1023674357609dd63a5c4164de8696a9b6df7d51dc6830c91eb&quot;, &quot;biobjective\\runs\\pareto-focus-005\\SUMMARY.json&quot;: &quot;e2a0f410c67cdd8acf496ebadbe27f9b8d13c298cc1ba8cf1715fdc538aaef79&quot;}, &quot;final_domain&quot;: true, &quot;coordinates_unchanged&quot;: true, &quot;all_plans_enumerated_for_plot&quot;: false}</metadata>
+<rect width="100%" height="100%" fill="white"/>
+<text x="900.00000" y="42.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="34" fill="#25313b">Cost–historical-index fronts — efficient-region detail</text>
+<text x="900.00000" y="80.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Rows: neighborhoods; columns: modes. Panel-specific scales. ×n: exact physical multiplicity &gt;1.</text>
+<text x="300.00000" y="132.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="29" fill="#25313b">Sant Antoni / driving</text>
+<line x1="130.00000" y1="405.00000" x2="515.00000" y2="405.00000" stroke="#555555" stroke-width="1"/>
+<line x1="130.00000" y1="405.00000" x2="130.00000" y2="190.00000" stroke="#555555" stroke-width="1"/>
+<text x="130.00000" y="439.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">14.779</text>
+<text x="117.00000" y="411.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">22.258</text>
+<text x="322.50000" y="439.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">15.301</text>
+<text x="117.00000" y="303.50000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">22.963</text>
+<text x="515.00000" y="439.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">15.823</text>
+<text x="117.00000" y="196.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">23.668</text>
+<line x1="173.68794" y1="228.12057" x2="446.73759" y2="380.60284" stroke="#c62828" stroke-width="1.5"/>
+<circle cx="173.68794" cy="228.12057" r="6" fill="#c62828"/>
+<circle cx="446.73759" cy="380.60284" r="6" fill="#c62828"/>
+<text x="322.50000" y="481.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Operating cost (EUR)</text>
+<text x="24.00000" y="297.50000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b" transform="rotate(-90 24 297.5)">Observed partial historical index</text>
+<text x="900.00000" y="132.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="29" fill="#25313b">Sant Antoni / cycling</text>
+<line x1="730.00000" y1="405.00000" x2="1115.00000" y2="405.00000" stroke="#555555" stroke-width="1"/>
+<line x1="730.00000" y1="405.00000" x2="730.00000" y2="190.00000" stroke="#555555" stroke-width="1"/>
+<text x="730.00000" y="439.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">19.029</text>
+<text x="717.00000" y="411.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">2.108</text>
+<text x="922.50000" y="439.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">19.147</text>
+<text x="717.00000" y="303.50000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">2.128</text>
+<text x="1115.00000" y="439.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">19.264</text>
+<text x="717.00000" y="196.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">2.149</text>
+<circle cx="880.24390" cy="321.09756" r="6" fill="#c62828"/>
+<text x="922.50000" y="481.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Operating cost (EUR)</text>
+<text x="624.00000" y="297.50000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b" transform="rotate(-90 624 297.5)">Observed partial historical index</text>
+<text x="1500.00000" y="132.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="29" fill="#25313b">Sant Antoni / walking</text>
+<line x1="1330.00000" y1="405.00000" x2="1715.00000" y2="405.00000" stroke="#555555" stroke-width="1"/>
+<line x1="1330.00000" y1="405.00000" x2="1330.00000" y2="190.00000" stroke="#555555" stroke-width="1"/>
+<text x="1330.00000" y="439.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">37.439</text>
+<text x="1317.00000" y="411.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">5.636</text>
+<text x="1522.50000" y="439.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">37.670</text>
+<text x="1317.00000" y="303.50000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">5.671</text>
+<text x="1715.00000" y="439.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">37.902</text>
+<text x="1317.00000" y="196.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">5.706</text>
+<circle cx="1480.24390" cy="321.09756" r="6" fill="#c62828"/>
+<text x="1494.24390" y="308.09756" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b">×4</text>
+<text x="1522.50000" y="481.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Operating cost (EUR)</text>
+<text x="1224.00000" y="297.50000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b" transform="rotate(-90 1224 297.5)">Observed partial historical index</text>
+<text x="300.00000" y="567.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="29" fill="#25313b">Ribera / driving</text>
+<line x1="130.00000" y1="840.00000" x2="515.00000" y2="840.00000" stroke="#555555" stroke-width="1"/>
+<line x1="130.00000" y1="840.00000" x2="130.00000" y2="625.00000" stroke="#555555" stroke-width="1"/>
+<text x="130.00000" y="874.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">12.603</text>
+<text x="117.00000" y="846.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">2.341</text>
+<text x="322.50000" y="874.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">12.982</text>
+<text x="117.00000" y="738.50000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">3.045</text>
+<text x="515.00000" y="874.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">13.361</text>
+<text x="117.00000" y="631.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">3.750</text>
+<circle cx="512.60848" cy="815.60284" r="3" fill="#999999" fill-opacity="0.4"/>
+<line x1="173.68794" y1="663.12057" x2="446.73759" y2="815.60284" stroke="#c62828" stroke-width="1.5"/>
+<circle cx="173.68794" cy="663.12057" r="6" fill="#c62828"/>
+<circle cx="446.73759" cy="815.60284" r="6" fill="#c62828"/>
+<text x="322.50000" y="916.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Operating cost (EUR)</text>
+<text x="24.00000" y="732.50000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b" transform="rotate(-90 24 732.5)">Observed partial historical index</text>
+<text x="900.00000" y="567.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="29" fill="#25313b">Ribera / cycling</text>
+<line x1="730.00000" y1="840.00000" x2="1115.00000" y2="840.00000" stroke="#555555" stroke-width="1"/>
+<line x1="730.00000" y1="840.00000" x2="730.00000" y2="625.00000" stroke="#555555" stroke-width="1"/>
+<text x="730.00000" y="874.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">15.795</text>
+<text x="717.00000" y="846.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">0.000</text>
+<text x="922.50000" y="874.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">15.893</text>
+<text x="717.00000" y="738.50000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">0.013</text>
+<text x="1115.00000" y="874.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">15.990</text>
+<text x="717.00000" y="631.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">0.025</text>
+<circle cx="1075.56678" cy="840.00000" r="3" fill="#999999" fill-opacity="0.4"/>
+<circle cx="880.24390" cy="840.00000" r="6" fill="#c62828"/>
+<text x="922.50000" y="916.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Operating cost (EUR)</text>
+<text x="624.00000" y="732.50000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b" transform="rotate(-90 624 732.5)">Observed partial historical index</text>
+<text x="1500.00000" y="567.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="29" fill="#25313b">Ribera / walking</text>
+<line x1="1330.00000" y1="840.00000" x2="1715.00000" y2="840.00000" stroke="#555555" stroke-width="1"/>
+<line x1="1330.00000" y1="840.00000" x2="1330.00000" y2="625.00000" stroke="#555555" stroke-width="1"/>
+<text x="1330.00000" y="874.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">20.676</text>
+<text x="1317.00000" y="846.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">1.235</text>
+<text x="1522.50000" y="874.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">20.863</text>
+<text x="1317.00000" y="738.50000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">1.542</text>
+<text x="1715.00000" y="874.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">21.049</text>
+<text x="1317.00000" y="631.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">1.848</text>
+<circle cx="1444.87343" cy="663.12057" r="3" fill="#999999" fill-opacity="0.4"/>
+<line x1="1373.68794" y1="663.12057" x2="1646.73759" y2="815.60284" stroke="#c62828" stroke-width="1.5"/>
+<circle cx="1373.68794" cy="663.12057" r="6" fill="#c62828"/>
+<text x="1387.68794" y="650.12057" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b">×8</text>
+<circle cx="1646.73759" cy="815.60284" r="6" fill="#c62828"/>
+<text x="1660.73759" y="802.60284" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b">×4</text>
+<text x="1522.50000" y="916.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Operating cost (EUR)</text>
+<text x="1224.00000" y="732.50000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b" transform="rotate(-90 1224 732.5)">Observed partial historical index</text>
+<text x="300.00000" y="1002.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="29" fill="#25313b">Antiga Esquerra / driving</text>
+<line x1="130.00000" y1="1275.00000" x2="515.00000" y2="1275.00000" stroke="#555555" stroke-width="1"/>
+<line x1="130.00000" y1="1275.00000" x2="130.00000" y2="1060.00000" stroke="#555555" stroke-width="1"/>
+<text x="130.00000" y="1309.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">12.613</text>
+<text x="117.00000" y="1281.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">28.417</text>
+<text x="322.50000" y="1309.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">12.679</text>
+<text x="117.00000" y="1173.50000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">28.769</text>
+<text x="515.00000" y="1309.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">12.746</text>
+<text x="117.00000" y="1066.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">29.121</text>
+<circle cx="173.76058" cy="1098.12057" r="3" fill="#999999" fill-opacity="0.4"/>
+<line x1="173.68794" y1="1098.12057" x2="446.73759" y2="1250.60284" stroke="#c62828" stroke-width="1.5"/>
+<circle cx="173.68794" cy="1098.12057" r="6" fill="#c62828"/>
+<circle cx="446.73759" cy="1250.60284" r="6" fill="#c62828"/>
+<text x="322.50000" y="1351.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Operating cost (EUR)</text>
+<text x="24.00000" y="1167.50000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b" transform="rotate(-90 24 1167.5)">Observed partial historical index</text>
+<text x="900.00000" y="1002.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="29" fill="#25313b">Antiga Esquerra / cycling</text>
+<line x1="730.00000" y1="1275.00000" x2="1115.00000" y2="1275.00000" stroke="#555555" stroke-width="1"/>
+<line x1="730.00000" y1="1275.00000" x2="730.00000" y2="1060.00000" stroke="#555555" stroke-width="1"/>
+<text x="730.00000" y="1309.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">17.176</text>
+<text x="717.00000" y="1281.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">2.195</text>
+<text x="922.50000" y="1309.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">17.196</text>
+<text x="717.00000" y="1173.50000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">2.206</text>
+<text x="1115.00000" y="1309.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">17.216</text>
+<text x="717.00000" y="1066.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">2.216</text>
+<line x1="773.68794" y1="1098.12057" x2="1046.73759" y2="1250.60284" stroke="#c62828" stroke-width="1.5"/>
+<circle cx="773.68794" cy="1098.12057" r="6" fill="#c62828"/>
+<circle cx="1046.73759" cy="1250.60284" r="6" fill="#c62828"/>
+<text x="922.50000" y="1351.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Operating cost (EUR)</text>
+<text x="624.00000" y="1167.50000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b" transform="rotate(-90 624 1167.5)">Observed partial historical index</text>
+<text x="1500.00000" y="1002.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="29" fill="#25313b">Antiga Esquerra / walking</text>
+<line x1="1330.00000" y1="1275.00000" x2="1715.00000" y2="1275.00000" stroke="#555555" stroke-width="1"/>
+<line x1="1330.00000" y1="1275.00000" x2="1330.00000" y2="1060.00000" stroke="#555555" stroke-width="1"/>
+<text x="1330.00000" y="1309.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">21.870</text>
+<text x="1317.00000" y="1281.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">3.107</text>
+<text x="1522.50000" y="1309.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">23.154</text>
+<text x="1317.00000" y="1173.50000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">3.735</text>
+<text x="1715.00000" y="1309.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">24.439</text>
+<text x="1317.00000" y="1066.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">4.363</text>
+<circle cx="1397.06651" cy="1175.62055" r="3" fill="#999999" fill-opacity="0.4"/>
+<circle cx="1463.05600" cy="1175.62055" r="3" fill="#999999" fill-opacity="0.4"/>
+<circle cx="1689.34852" cy="1250.60284" r="3" fill="#999999" fill-opacity="0.4"/>
+<circle cx="1654.03090" cy="1102.50024" r="3" fill="#999999" fill-opacity="0.4"/>
+<line x1="1373.68794" y1="1098.12057" x2="1391.17191" y2="1175.62055" stroke="#c62828" stroke-width="1.5"/>
+<line x1="1391.17191" y1="1175.62055" x2="1646.73759" y2="1250.60284" stroke="#c62828" stroke-width="1.5"/>
+<circle cx="1373.68794" cy="1098.12057" r="6" fill="#c62828"/>
+<text x="1387.68794" y="1085.12057" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b">×8</text>
+<circle cx="1391.17191" cy="1175.62055" r="6" fill="#c62828"/>
+<text x="1405.17191" y="1162.62055" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b">×12</text>
+<circle cx="1646.73759" cy="1250.60284" r="6" fill="#c62828"/>
+<text x="1660.73759" y="1237.60284" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b">×2</text>
+<text x="1522.50000" y="1351.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Operating cost (EUR)</text>
+<text x="1224.00000" y="1167.50000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b" transform="rotate(-90 1224 1167.5)">Observed partial historical index</text>
+<circle cx="480.00000" cy="1450.00000" r="4" fill="#d4d4d4"/>
+<text x="500.00000" y="1458.00000" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Available dominated vectors</text>
+<circle cx="1060.00000" cy="1450.00000" r="6" fill="#c62828"/>
+<text x="1080.00000" y="1458.00000" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="25" fill="#25313b">Nondominated vectors</text>
+<text x="900.00000" y="1490.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b">Straight segments are visual guides only, not intermediate feasible solutions.</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="650" viewBox="0 0 1800 650"><rect width="100%" height="100%" fill="white"/>
+<text x="35" y="40" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" fill="#202b33">Observed2024-2025: valid linear support at the two objective endpoints</text>
+<polygon points="90.000,212.004 135.000,212.004 135.000,490.000 90.000,490.000" fill="#607d8b" stroke="#607d8b"/>
+<text x="90" y="202.0041286872867" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#202b33">77.2</text>
+<polygon points="145.000,222.403 190.000,222.403 190.000,490.000 145.000,490.000" fill="#c62828" stroke="#c62828"/>
+<text x="145" y="212.4025824135515" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#202b33">74.3</text>
+<text x="90" y="525" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#202b33">B10</text>
+<text x="90" y="550" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#202b33">driving</text>
+<polygon points="250.000,250.030 295.000,250.030 295.000,490.000 250.000,490.000" fill="#607d8b" stroke="#607d8b"/>
+<text x="250" y="240.03002368617496" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#202b33">66.7</text>
+<polygon points="305.000,244.122 350.000,244.122 350.000,490.000 305.000,490.000" fill="#c62828" stroke="#c62828"/>
+<text x="305" y="234.1220939631991" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#202b33">68.3</text>
+<text x="250" y="525" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#202b33">B10</text>
+<text x="250" y="550" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#202b33">cycling</text>
+<polygon points="410.000,265.080 455.000,265.080 455.000,490.000 410.000,490.000" fill="#607d8b" stroke="#607d8b"/>
+<text x="410" y="255.0796136054772" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#202b33">62.5</text>
+<polygon points="465.000,265.080 510.000,265.080 510.000,490.000 465.000,490.000" fill="#c62828" stroke="#c62828"/>
+<text x="465" y="255.0796136054772" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#202b33">62.5</text>
+<text x="410" y="525" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#202b33">B10</text>
+<text x="410" y="550" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#202b33">walking</text>
+<polygon points="570.000,316.227 615.000,316.227 615.000,490.000 570.000,490.000" fill="#607d8b" stroke="#607d8b"/>
+<text x="570" y="306.22667151032215" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#202b33">48.3</text>
+<polygon points="625.000,317.275 670.000,317.275 670.000,490.000 625.000,490.000" fill="#c62828" stroke="#c62828"/>
+<text x="625" y="307.27530747586934" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#202b33">48.0</text>
+<text x="570" y="525" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#202b33">B04</text>
+<text x="570" y="550" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#202b33">driving</text>
+<polygon points="730.000,348.234 775.000,348.234 775.000,490.000 730.000,490.000" fill="#607d8b" stroke="#607d8b"/>
+<text x="730" y="338.23394662825785" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#202b33">39.4</text>
+<polygon points="785.000,348.234 830.000,348.234 830.000,490.000 785.000,490.000" fill="#c62828" stroke="#c62828"/>
+<text x="785" y="338.23394662825785" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#202b33">39.4</text>
+<text x="730" y="525" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#202b33">B04</text>
+<text x="730" y="550" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#202b33">cycling</text>
+<polygon points="890.000,321.231 935.000,321.231 935.000,490.000 890.000,490.000" fill="#607d8b" stroke="#607d8b"/>
+<text x="890" y="311.23086647016737" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#202b33">46.9</text>
+<polygon points="945.000,321.231 990.000,321.231 990.000,490.000 945.000,490.000" fill="#c62828" stroke="#c62828"/>
+<text x="945" y="311.23086647016737" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#202b33">46.9</text>
+<text x="890" y="525" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#202b33">B04</text>
+<text x="890" y="550" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#202b33">walking</text>
+<polygon points="1050.000,196.403 1095.000,196.403 1095.000,490.000 1050.000,490.000" fill="#607d8b" stroke="#607d8b"/>
+<text x="1050" y="186.40273895627513" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#202b33">81.6</text>
+<polygon points="1105.000,195.657 1150.000,195.657 1150.000,490.000 1105.000,490.000" fill="#c62828" stroke="#c62828"/>
+<text x="1105" y="185.65679559650266" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" fill="#202b33">81.8</text>
+<text x="1050" y="525" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#202b33">B08</text>
+<text x="1050" y="550" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#202b33">driving</text>
+<text x="65" y="600" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" fill="#202b33">Blue-grey: minimum cost. Red: minimum partial index. Labels: percentage of reported route length with valid linear support.</text>
+</svg>

@@ -1,0 +1,504 @@
+bandwidth_km,endpoint_family_dominated_by_cheapest,estimable,field,kind,mode,neighborhood,original_low_family_efficient,scope,selected_for_primary,size,usable_portfolio,year
+,,True,2024-2025-observed-driving,retrospective annual,driving,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-observed-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-negative_binomial-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-negative_binomial-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-gamma_poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-gamma_poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-kde-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-kde-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,False,,2024-2025-kde-driving,saved KDE bandwidth,driving,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,False,,2024-2025-kde-driving,saved KDE bandwidth,driving,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,False,,2024-2025-kde-driving,saved KDE bandwidth,driving,B10,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2023-2025-observed-driving,retrospective annual,driving,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-observed-driving,retrospective annual,driving,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-observed-driving,retrospective annual,driving,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-kde-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-kde-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-kde-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,False,,2023-2025-kde-driving,saved KDE bandwidth,driving,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,False,,2023-2025-kde-driving,saved KDE bandwidth,driving,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,False,,2023-2025-kde-driving,saved KDE bandwidth,driving,B10,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2024-2025-observed-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-observed-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-poisson-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-poisson-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-negative_binomial-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-negative_binomial-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-gamma_poisson-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-gamma_poisson-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-kde-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-kde-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B10,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B10,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2024-2025-observed-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-observed-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-poisson-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-poisson-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-kde-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-kde-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B10,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2023-2025-observed-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-observed-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-observed-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-negative_binomial-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,False,2023-2025-negative_binomial-walking,retrospective annual,walking,B10,,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-negative_binomial-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-gamma_poisson-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,False,2023-2025-gamma_poisson-walking,retrospective annual,walking,B10,,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-gamma_poisson-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-kde-walking,retrospective annual,walking,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-kde-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-kde-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B10,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2024-2025-observed-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-observed-driving,retrospective annual,driving,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-negative_binomial-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-negative_binomial-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-gamma_poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-gamma_poisson-driving,retrospective annual,driving,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-kde-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-kde-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,,,2024-2025-kde-driving,saved KDE bandwidth,driving,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,,,2024-2025-kde-driving,saved KDE bandwidth,driving,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,,,2024-2025-kde-driving,saved KDE bandwidth,driving,B04,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2023-2025-observed-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-observed-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-observed-driving,retrospective annual,driving,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-kde-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-kde-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-kde-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,,,2023-2025-kde-driving,saved KDE bandwidth,driving,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,,,2023-2025-kde-driving,saved KDE bandwidth,driving,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,,,2023-2025-kde-driving,saved KDE bandwidth,driving,B04,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2024-2025-observed-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-observed-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-negative_binomial-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-negative_binomial-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-gamma_poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-gamma_poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-kde-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-kde-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B04,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B04,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2024-2025-observed-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-observed-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-poisson-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-poisson-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-kde-walking,retrospective annual,walking,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-kde-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B04,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2023-2025-observed-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-observed-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-observed-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-negative_binomial-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,False,2023-2025-negative_binomial-walking,retrospective annual,walking,B04,,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-negative_binomial-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-gamma_poisson-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,False,2023-2025-gamma_poisson-walking,retrospective annual,walking,B04,,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-gamma_poisson-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-kde-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-kde-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-kde-walking,retrospective annual,walking,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,True,,2023-2025-kde-walking,saved KDE bandwidth,walking,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B04,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2024-2025-observed-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-observed-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-poisson-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-poisson-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-negative_binomial-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-negative_binomial-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-gamma_poisson-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-gamma_poisson-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-kde-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-kde-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,,,2024-2025-kde-driving,saved KDE bandwidth,driving,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,,,2024-2025-kde-driving,saved KDE bandwidth,driving,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,,,2024-2025-kde-driving,saved KDE bandwidth,driving,B08,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2023-2025-observed-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-observed-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-observed-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-kde-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-kde-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-kde-driving,retrospective annual,driving,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,,,2023-2025-kde-driving,saved KDE bandwidth,driving,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,,,2023-2025-kde-driving,saved KDE bandwidth,driving,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,,,2023-2025-kde-driving,saved KDE bandwidth,driving,B08,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2024-2025-observed-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-observed-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-poisson-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-poisson-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-negative_binomial-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-negative_binomial-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-gamma_poisson-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-gamma_poisson-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-kde-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-kde-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,True,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B08,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B08,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2024-2025-observed-walking,retrospective annual,walking,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-observed-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-poisson-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-poisson-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2024-2025-kde-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2024-2025-kde-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B08,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2023-2025-observed-walking,retrospective annual,walking,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-observed-walking,retrospective annual,walking,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-observed-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-negative_binomial-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,False,2023-2025-negative_binomial-walking,retrospective annual,walking,B08,,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-negative_binomial-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-gamma_poisson-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,False,2023-2025-gamma_poisson-walking,retrospective annual,walking,B08,,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-gamma_poisson-walking,retrospective annual,walking,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+,,True,2023-2025-kde-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2023
+,,True,2023-2025-kde-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2024
+,,True,2023-2025-kde-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,8,True,2025
+0.05,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.1,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,8,True,
+0.2,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B08,,Pairwise endpoint certificate only; not full Pareto stability,True,8,True,
+,,True,2024-2025-observed-driving,retrospective annual,driving,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-observed-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-negative_binomial-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-negative_binomial-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-gamma_poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-gamma_poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-kde-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-kde-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,False,,2024-2025-kde-driving,saved KDE bandwidth,driving,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2024-2025-kde-driving,saved KDE bandwidth,driving,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2024-2025-kde-driving,saved KDE bandwidth,driving,B10,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2023-2025-observed-driving,retrospective annual,driving,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-observed-driving,retrospective annual,driving,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-observed-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-kde-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-kde-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-kde-driving,retrospective annual,driving,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,False,,2023-2025-kde-driving,saved KDE bandwidth,driving,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2023-2025-kde-driving,saved KDE bandwidth,driving,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2023-2025-kde-driving,saved KDE bandwidth,driving,B10,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2024-2025-observed-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-observed-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-poisson-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-poisson-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-negative_binomial-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-negative_binomial-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-gamma_poisson-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-gamma_poisson-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-kde-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-kde-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,True,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B10,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,True,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B10,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2024-2025-observed-walking,retrospective annual,walking,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-observed-walking,retrospective annual,walking,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-poisson-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-poisson-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-kde-walking,retrospective annual,walking,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-kde-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,True,,2024-2025-kde-walking,saved KDE bandwidth,walking,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B10,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2023-2025-observed-walking,retrospective annual,walking,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-observed-walking,retrospective annual,walking,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-observed-walking,retrospective annual,walking,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-negative_binomial-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,False,2023-2025-negative_binomial-walking,retrospective annual,walking,B10,,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-negative_binomial-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-gamma_poisson-walking,retrospective annual,walking,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,False,2023-2025-gamma_poisson-walking,retrospective annual,walking,B10,,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-gamma_poisson-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-kde-walking,retrospective annual,walking,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-kde-walking,retrospective annual,walking,B10,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-kde-walking,retrospective annual,walking,B10,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B10,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B10,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2024-2025-observed-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-observed-driving,retrospective annual,driving,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-negative_binomial-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-negative_binomial-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-gamma_poisson-driving,retrospective annual,driving,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-gamma_poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-kde-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-kde-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,False,,2024-2025-kde-driving,saved KDE bandwidth,driving,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2024-2025-kde-driving,saved KDE bandwidth,driving,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2024-2025-kde-driving,saved KDE bandwidth,driving,B04,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2023-2025-observed-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-observed-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-observed-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-negative_binomial-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-gamma_poisson-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-kde-driving,retrospective annual,driving,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-kde-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-kde-driving,retrospective annual,driving,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,False,,2023-2025-kde-driving,saved KDE bandwidth,driving,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2023-2025-kde-driving,saved KDE bandwidth,driving,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2023-2025-kde-driving,saved KDE bandwidth,driving,B04,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2024-2025-observed-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-observed-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-negative_binomial-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-negative_binomial-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-gamma_poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-gamma_poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-kde-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-kde-cycling,retrospective annual,cycling,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B04,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B04,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2024-2025-observed-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-observed-walking,retrospective annual,walking,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-poisson-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-poisson-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-kde-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-kde-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B04,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2023-2025-observed-walking,retrospective annual,walking,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-observed-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-observed-walking,retrospective annual,walking,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-negative_binomial-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,False,2023-2025-negative_binomial-walking,retrospective annual,walking,B04,,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-negative_binomial-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-gamma_poisson-walking,retrospective annual,walking,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,False,2023-2025-gamma_poisson-walking,retrospective annual,walking,B04,,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-gamma_poisson-walking,retrospective annual,walking,B04,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-kde-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-kde-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-kde-walking,retrospective annual,walking,B04,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B04,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B04,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2024-2025-observed-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-observed-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-poisson-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-poisson-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-negative_binomial-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-negative_binomial-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-gamma_poisson-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-gamma_poisson-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-kde-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-kde-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2024-2025-kde-cycling,saved KDE bandwidth,cycling,B08,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-observed-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-poisson-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-negative_binomial-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-gamma_poisson-cycling,retrospective annual,cycling,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-kde-cycling,retrospective annual,cycling,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2023-2025-kde-cycling,saved KDE bandwidth,cycling,B08,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2024-2025-observed-walking,retrospective annual,walking,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-observed-walking,retrospective annual,walking,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-poisson-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-poisson-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2024-2025-kde-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2024-2025-kde-walking,retrospective annual,walking,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2024-2025-kde-walking,saved KDE bandwidth,walking,B08,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,
+,,True,2023-2025-observed-walking,retrospective annual,walking,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-observed-walking,retrospective annual,walking,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-observed-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-poisson-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-negative_binomial-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,False,2023-2025-negative_binomial-walking,retrospective annual,walking,B08,,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-negative_binomial-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-gamma_poisson-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,False,2023-2025-gamma_poisson-walking,retrospective annual,walking,B08,,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-gamma_poisson-walking,retrospective annual,walking,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+,,True,2023-2025-kde-walking,retrospective annual,walking,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2023
+,,True,2023-2025-kde-walking,retrospective annual,walking,B08,False,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2024
+,,True,2023-2025-kde-walking,retrospective annual,walking,B08,True,Fixed-solution retrospective annual field; KDE bandwidth held fixed. Forward validation is separate.,,20,True,2025
+0.05,True,,2023-2025-kde-walking,saved KDE bandwidth,walking,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.1,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B08,,Pairwise endpoint certificate only; not full Pareto stability,False,20,True,
+0.2,False,,2023-2025-kde-walking,saved KDE bandwidth,walking,B08,,Pairwise endpoint certificate only; not full Pareto stability,True,20,True,

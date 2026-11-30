@@ -1,0 +1,11 @@
+{
+  "matched_first40_best_scores": true,
+  "old_best_score": 0.2948989921430431,
+  "new_best_score": 0.2948989921430431,
+  "iterations_completed": 60,
+  "last_accepted_iteration": 40,
+  "original_front_solutions_dominated_in_diagnostic": 0,
+  "seconds": 0.7404211000030045,
+  "official_results_modified": false,
+  "new_objective_vectors": 0
+}

@@ -1,0 +1,61 @@
+{
+  "observed_at_utc": "2026-11-30T11:52:55.606990+00:00",
+  "sealed_article_cases": {
+    "N8": 84,
+    "N20": 84,
+    "source_amended_N20": 10
+  },
+  "roots": {
+    "original": {
+      "root": "outputs/arc/definitive/20261128T125420Z",
+      "status": "running",
+      "last": "N50/B08/cycling/2024-2025-observed-cycling/robustness",
+      "completed_stages": {
+        "N8/acquisition": 9,
+        "N8/search": 84,
+        "N8/robustness": 84,
+        "N20/acquisition": 9,
+        "N20/search": 84,
+        "N20/robustness": 84,
+        "N50/acquisition": 7,
+        "N50/search": 57,
+        "N50/robustness": 57
+      },
+      "checkpoint_sha256": "cf598cc308f2131489be3157c1750d965c13883053506d7661a21e7de7bdf296",
+      "interpretation": "Stage counts are not usable portfolios; old error fields are not current failure diagnoses."
+    },
+    "stationary_OD": {
+      "root": "outputs/arc/definitive/20261128T190431Z",
+      "status": "failed; completed stages preserved",
+      "last": null,
+      "completed_stages": {},
+      "checkpoint_sha256": "d86435ae365562c468cd401508242aae29174747e3c8b688a591190190448eba",
+      "interpretation": "Stage counts are not usable portfolios; old error fields are not current failure diagnoses."
+    },
+    "continuity_N20": {
+      "root": "outputs/arc/continuity-20261130/N20",
+      "status": "complete",
+      "last": "N20/B08/driving/2023-2025-kde-driving/robustness",
+      "completed_stages": {
+        "N20/acquisition": 1,
+        "N20/search": 10,
+        "N20/robustness": 10
+      },
+      "checkpoint_sha256": "f76ac493f81e4712663f3d2ef73e383dffc5184dcb5fedc06d76119f2f41cfc8",
+      "interpretation": "Stage counts are not usable portfolios; old error fields are not current failure diagnoses."
+    },
+    "continuity_N50": {
+      "root": "outputs/arc/continuity-20261130/N50",
+      "status": "complete",
+      "last": "N50/B08/driving/2023-2025-kde-driving/robustness",
+      "completed_stages": {
+        "N50/acquisition": 1,
+        "N50/search": 10,
+        "N50/robustness": 10
+      },
+      "checkpoint_sha256": "f8c705ebdd7bd41cdc0f24725d3cebb555eee52a73be7e13bb49ce1a6a31e266",
+      "interpretation": "Stage counts are not usable portfolios; old error fields are not current failure diagnoses."
+    }
+  },
+  "manuscript_scope": "N50 remains provisional; latest live completion is not silently inserted into manuscript."
+}

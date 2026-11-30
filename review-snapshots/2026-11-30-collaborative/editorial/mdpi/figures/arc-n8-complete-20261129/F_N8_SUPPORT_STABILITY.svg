@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2500" height="1320" viewBox="0 0 2500 1320"><rect width="100%" height="100%" fill="white"/>
+<text x="35" y="40" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" fill="#202b33"></text>
+<text x="80" y="80" font-family="DejaVu Sans,Arial,sans-serif" font-size="54" fill="#202b33">N8: spatial support and conditional endpoint stability</text>
+<text x="220" y="185" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#202b33">(a) Minimum index minus minimum cost</text>
+<text x="220" y="230" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#202b33">Change in unassociated/ambiguous length (km)</text>
+<polyline points="220.000,260.000 220.000,960.000 1100.000,960.000" fill="none" stroke="#333333" stroke-width="3"/>
+<polyline points="980.460,960.000 980.460,260.000" fill="none" stroke="#bbbbbb" stroke-width="2"/>
+<polyline points="220.000,899.319 1100.000,899.319" fill="none" stroke="#bbbbbb" stroke-width="2"/>
+<text x="188.0" y="1015" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">-15.5</text>
+<text x="95" y="970.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">-0.11</text>
+<text x="408.0" y="1015" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">-11.0</text>
+<text x="95" y="795.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">0.20</text>
+<text x="628.0" y="1015" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">-6.5</text>
+<text x="95" y="620.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">0.51</text>
+<text x="848.0" y="1015" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">-2.1</text>
+<text x="95" y="445.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">0.82</text>
+<text x="1068.0" y="1015" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">2.4</text>
+<text x="95" y="270.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">1.13</text>
+<circle cx="793.932" cy="823.398" r="8" fill="#15846a"/>
+<circle cx="834.393" cy="870.656" r="8" fill="#15846a"/>
+<circle cx="785.211" cy="833.686" r="8" fill="#15846a"/>
+<circle cx="834.393" cy="870.656" r="8" fill="#15846a"/>
+<circle cx="793.932" cy="823.398" r="8" fill="#15846a"/>
+<circle cx="939.743" cy="856.963" r="8" fill="#15846a"/>
+<circle cx="785.211" cy="833.686" r="8" fill="#15846a"/>
+<circle cx="834.393" cy="870.656" r="8" fill="#15846a"/>
+<circle cx="966.196" cy="737.236" r="8" fill="#1766a6"/>
+<circle cx="966.196" cy="737.236" r="8" fill="#1766a6"/>
+<circle cx="966.196" cy="737.236" r="8" fill="#1766a6"/>
+<circle cx="966.196" cy="737.236" r="8" fill="#1766a6"/>
+<circle cx="942.238" cy="914.736" r="8" fill="#8c4b9d"/>
+<circle cx="822.017" cy="798.319" r="8" fill="#8c4b9d"/>
+<circle cx="771.138" cy="782.749" r="8" fill="#8c4b9d"/>
+<circle cx="771.138" cy="782.749" r="8" fill="#8c4b9d"/>
+<circle cx="894.245" cy="881.964" r="8" fill="#8c4b9d"/>
+<circle cx="771.138" cy="782.749" r="8" fill="#8c4b9d"/>
+<circle cx="818.561" cy="642.305" r="8" fill="#15846a"/>
+<circle cx="769.731" cy="769.550" r="8" fill="#15846a"/>
+<circle cx="638.400" cy="678.737" r="8" fill="#15846a"/>
+<circle cx="952.306" cy="747.603" r="8" fill="#15846a"/>
+<circle cx="638.400" cy="678.737" r="8" fill="#15846a"/>
+<circle cx="780.070" cy="718.355" r="8" fill="#15846a"/>
+<circle cx="769.731" cy="769.550" r="8" fill="#15846a"/>
+<circle cx="638.400" cy="678.737" r="8" fill="#15846a"/>
+<circle cx="899.293" cy="730.093" r="8" fill="#15846a"/>
+<circle cx="638.400" cy="678.737" r="8" fill="#15846a"/>
+<circle cx="990.607" cy="899.788" r="8" fill="#1766a6"/>
+<circle cx="878.409" cy="883.076" r="8" fill="#1766a6"/>
+<circle cx="990.607" cy="899.788" r="8" fill="#1766a6"/>
+<circle cx="878.409" cy="883.076" r="8" fill="#1766a6"/>
+<circle cx="990.607" cy="899.788" r="8" fill="#1766a6"/>
+<circle cx="878.409" cy="883.076" r="8" fill="#1766a6"/>
+<circle cx="990.607" cy="899.788" r="8" fill="#1766a6"/>
+<circle cx="878.409" cy="883.076" r="8" fill="#1766a6"/>
+<circle cx="939.915" cy="866.620" r="8" fill="#8c4b9d"/>
+<circle cx="973.813" cy="900.891" r="8" fill="#8c4b9d"/>
+<circle cx="973.813" cy="900.891" r="8" fill="#8c4b9d"/>
+<circle cx="860.695" cy="867.235" r="8" fill="#8c4b9d"/>
+<circle cx="973.813" cy="900.891" r="8" fill="#8c4b9d"/>
+<circle cx="973.813" cy="900.891" r="8" fill="#8c4b9d"/>
+<circle cx="860.695" cy="867.235" r="8" fill="#8c4b9d"/>
+<circle cx="973.813" cy="900.891" r="8" fill="#8c4b9d"/>
+<circle cx="814.416" cy="674.726" r="8" fill="#15846a"/>
+<circle cx="259.176" cy="408.995" r="8" fill="#15846a"/>
+<circle cx="259.176" cy="408.995" r="8" fill="#15846a"/>
+<circle cx="877.754" cy="700.081" r="8" fill="#15846a"/>
+<circle cx="259.176" cy="408.995" r="8" fill="#15846a"/>
+<circle cx="814.416" cy="674.726" r="8" fill="#15846a"/>
+<circle cx="259.176" cy="408.995" r="8" fill="#15846a"/>
+<circle cx="259.176" cy="408.995" r="8" fill="#15846a"/>
+<circle cx="1060.824" cy="736.006" r="8" fill="#15846a"/>
+<circle cx="259.176" cy="408.995" r="8" fill="#15846a"/>
+<circle cx="717.810" cy="555.502" r="8" fill="#1766a6"/>
+<circle cx="479.148" cy="305.264" r="8" fill="#1766a6"/>
+<circle cx="697.500" cy="555.709" r="8" fill="#1766a6"/>
+<circle cx="876.178" cy="698.162" r="8" fill="#1766a6"/>
+<circle cx="696.666" cy="555.885" r="8" fill="#1766a6"/>
+<circle cx="717.810" cy="555.502" r="8" fill="#1766a6"/>
+<circle cx="479.148" cy="305.264" r="8" fill="#1766a6"/>
+<circle cx="697.500" cy="555.709" r="8" fill="#1766a6"/>
+<circle cx="839.013" cy="692.495" r="8" fill="#1766a6"/>
+<circle cx="696.666" cy="555.885" r="8" fill="#1766a6"/>
+<circle cx="981.342" cy="902.333" r="8" fill="#8c4b9d"/>
+<circle cx="981.342" cy="902.333" r="8" fill="#8c4b9d"/>
+<circle cx="981.342" cy="902.333" r="8" fill="#8c4b9d"/>
+<circle cx="981.342" cy="902.333" r="8" fill="#8c4b9d"/>
+<circle cx="981.342" cy="902.333" r="8" fill="#8c4b9d"/>
+<circle cx="981.342" cy="902.333" r="8" fill="#8c4b9d"/>
+<text x="245" y="1050" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">Change in valid linear coverage (percentage points)</text>
+<text x="220" y="1100" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" fill="#202b33">70 positive-premium cases; endpoint ties retain the same signs</text>
+<text x="1410" y="185" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" fill="#202b33">(b) Minimum-index endpoint family</text>
+<text x="1410" y="230" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#202b33">Nondominated in saved bootstrap draws (%)</text>
+<polyline points="1410.000,260.000 1410.000,960.000 2330.000,960.000" fill="none" stroke="#333333" stroke-width="3"/>
+<text x="1320" y="938.1818181818181" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">0</text>
+<text x="1320" y="779.0909090909091" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">25</text>
+<text x="1320" y="620.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">50</text>
+<text x="1320" y="460.90909090909093" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">75</text>
+<text x="1320" y="301.81818181818187" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" fill="#202b33">100</text>
+<circle cx="1455.250" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="1460.750" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="1466.250" cy="333.182" r="7" fill="#1766a6"/>
+<circle cx="1471.750" cy="540.000" r="7" fill="#1766a6"/>
+<circle cx="1477.250" cy="291.818" r="7" fill="#8c4b9d"/>
+<circle cx="1482.750" cy="291.818" r="7" fill="#8c4b9d"/>
+<circle cx="1488.250" cy="826.364" r="7" fill="#15846a"/>
+<circle cx="1493.750" cy="918.636" r="7" fill="#15846a"/>
+<circle cx="1499.250" cy="317.273" r="7" fill="#1766a6"/>
+<circle cx="1504.750" cy="349.091" r="7" fill="#1766a6"/>
+<circle cx="1510.250" cy="552.727" r="7" fill="#8c4b9d"/>
+<circle cx="1515.750" cy="555.909" r="7" fill="#8c4b9d"/>
+<circle cx="1521.250" cy="797.727" r="7" fill="#15846a"/>
+<circle cx="1526.750" cy="835.909" r="7" fill="#15846a"/>
+<circle cx="1532.250" cy="848.636" r="7" fill="#1766a6"/>
+<circle cx="1537.750" cy="810.455" r="7" fill="#1766a6"/>
+<circle cx="1543.250" cy="291.818" r="7" fill="#8c4b9d"/>
+<circle cx="1548.750" cy="291.818" r="7" fill="#8c4b9d"/>
+<text x="1457.0" y="1015" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#202b33">Obs.</text>
+<circle cx="1639.250" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="1644.750" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="1650.250" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="1655.750" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="1661.250" cy="291.818" r="7" fill="#8c4b9d"/>
+<circle cx="1666.750" cy="291.818" r="7" fill="#8c4b9d"/>
+<circle cx="1672.250" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="1677.750" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="1683.250" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="1688.750" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="1694.250" cy="291.818" r="7" fill="#8c4b9d"/>
+<circle cx="1699.750" cy="291.818" r="7" fill="#8c4b9d"/>
+<circle cx="1705.250" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="1710.750" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="1716.250" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="1721.750" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="1727.250" cy="291.818" r="7" fill="#8c4b9d"/>
+<circle cx="1732.750" cy="291.818" r="7" fill="#8c4b9d"/>
+<text x="1641.0" y="1015" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#202b33">Poisson</text>
+<circle cx="1831.500" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="1837.000" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="1842.500" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="1848.000" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="1853.500" cy="438.182" r="7" fill="#8c4b9d"/>
+<circle cx="1859.000" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="1864.500" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="1870.000" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="1875.500" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="1881.000" cy="291.818" r="7" fill="#8c4b9d"/>
+<circle cx="1886.500" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="1892.000" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="1897.500" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="1903.000" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="1908.500" cy="291.818" r="7" fill="#8c4b9d"/>
+<text x="1825.0" y="1015" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#202b33">NB</text>
+<circle cx="2015.500" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="2021.000" cy="291.818" r="7" fill="#15846a"/>
+<circle cx="2026.500" cy="333.182" r="7" fill="#1766a6"/>
+<circle cx="2032.000" cy="540.000" r="7" fill="#1766a6"/>
+<circle cx="2037.500" cy="291.818" r="7" fill="#8c4b9d"/>
+<circle cx="2043.000" cy="791.364" r="7" fill="#15846a"/>
+<circle cx="2048.500" cy="807.273" r="7" fill="#15846a"/>
+<circle cx="2054.000" cy="336.364" r="7" fill="#1766a6"/>
+<circle cx="2059.500" cy="380.909" r="7" fill="#1766a6"/>
+<circle cx="2065.000" cy="489.091" r="7" fill="#8c4b9d"/>
+<circle cx="2070.500" cy="772.273" r="7" fill="#15846a"/>
+<circle cx="2076.000" cy="740.455" r="7" fill="#15846a"/>
+<circle cx="2081.500" cy="699.091" r="7" fill="#1766a6"/>
+<circle cx="2087.000" cy="565.455" r="7" fill="#1766a6"/>
+<circle cx="2092.500" cy="291.818" r="7" fill="#8c4b9d"/>
+<text x="2009.0" y="1015" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#202b33">GP</text>
+<circle cx="2191.250" cy="625.909" r="7" fill="#15846a"/>
+<circle cx="2196.750" cy="511.364" r="7" fill="#15846a"/>
+<circle cx="2202.250" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="2207.750" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="2213.250" cy="613.182" r="7" fill="#8c4b9d"/>
+<circle cx="2218.750" cy="664.091" r="7" fill="#8c4b9d"/>
+<circle cx="2224.250" cy="342.727" r="7" fill="#15846a"/>
+<circle cx="2229.750" cy="511.364" r="7" fill="#15846a"/>
+<circle cx="2235.250" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="2240.750" cy="291.818" r="7" fill="#1766a6"/>
+<circle cx="2246.250" cy="291.818" r="7" fill="#8c4b9d"/>
+<circle cx="2251.750" cy="291.818" r="7" fill="#8c4b9d"/>
+<circle cx="2257.250" cy="345.909" r="7" fill="#15846a"/>
+<circle cx="2262.750" cy="345.909" r="7" fill="#15846a"/>
+<circle cx="2268.250" cy="400.000" r="7" fill="#1766a6"/>
+<circle cx="2273.750" cy="380.909" r="7" fill="#1766a6"/>
+<circle cx="2279.250" cy="326.818" r="7" fill="#8c4b9d"/>
+<circle cx="2284.750" cy="304.545" r="7" fill="#8c4b9d"/>
+<text x="2193.0" y="1015" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#202b33">KDE</text>
+<text x="1410" y="1050" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" fill="#202b33">84 cases; 200 estimable draws each; no reoptimization</text>
+<text x="1410" y="1100" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" fill="#202b33">Horizontal offsets separate points within each model category</text>
+<circle cx="150.000" cy="1185.000" r="9" fill="#1766a6"/>
+<text x="180" y="1195" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" fill="#202b33">Driving</text>
+<circle cx="570.000" cy="1185.000" r="9" fill="#15846a"/>
+<text x="600" y="1195" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" fill="#202b33">Cycling</text>
+<circle cx="990.000" cy="1185.000" r="9" fill="#8c4b9d"/>
+<text x="1020" y="1195" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" fill="#202b33">Walking</text>
+<text x="75" y="1265" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" fill="#202b33">Partial-support and fixed-portfolio diagnostics; neither panel estimates accident probability or independent treatment effects.</text>
+</svg>

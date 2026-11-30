@@ -1,0 +1,38 @@
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2143}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2857}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2857}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2143}}@{}}
+\caption{Exact finite-set comparisons over the shared retained portfolio, not exact optimization of the full routing domain.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Representation, 2024-2025
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Vectors on common retained portfolio
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Premium at minimum index, EUR
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Route-index units
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Representation, 2024-2025
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Vectors on common retained portfolio
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Premium at minimum index, EUR
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Route-index units
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Observed & 1 & 0.000 & event-equivalents/year \\
+Poisson & 8 & 0.622 & event-equivalents/year \\
+Negative binomial & 18 & 1.327 & event-equivalents/year \\
+Gamma-Poisson & 6 & 0.242 & event-equivalents/year \\
+Planar KDE & 18 & 1.422 & events/km/year \\
+\end{longtable}

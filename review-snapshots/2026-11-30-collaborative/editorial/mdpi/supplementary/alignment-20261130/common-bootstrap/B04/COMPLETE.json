@@ -1,0 +1,6 @@
+{
+  "recovered_report_only_seal": true,
+  "prior_source_sha256": "e45dbb927af0ee37236e1d0d2aa11cfb09d02e87a98283adfbeb775cd292454d",
+  "reason": "200 draw summaries and source-linkage checks completed; missing Path import prevented only final seal",
+  "missing_pool_identity_hash": "Not recorded in interrupted sealing; no identity invented"
+}

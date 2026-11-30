@@ -1,0 +1,5143 @@
+{
+  "crossref:10.3390/su18041717": {
+    "status": 200,
+    "url": "https://api.crossref.org/works/10.3390/su18041717",
+    "data": {
+      "status": "ok",
+      "message-type": "work",
+      "message-version": "1.0.0",
+      "message": {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              10
+            ]
+          ],
+          "date-time": "2026-02-10T01:58:57Z",
+          "timestamp": 1770688737385,
+          "version": "3.49.0"
+        },
+        "reference-count": 34,
+        "publisher": "MDPI AG",
+        "issue": "4",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  2,
+                  7
+                ]
+              ],
+              "date-time": "2026-02-07T00:00:00Z",
+              "timestamp": 1770422400000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "funder": [
+          {
+            "name": "U.S. Department of Transportation, Office of the Assistant Secretary for Research and Technology (OST-R), University Transportation Centers Program",
+            "award": [
+              "69A3552348304"
+            ],
+            "award-info": [
+              {
+                "award-number": [
+                  "69A3552348304"
+                ]
+              }
+            ]
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "short-container-title": [
+          "Sustainability"
+        ],
+        "abstract": "<jats:p>Rural freight mobility and logistics face persistent challenges, including inadequate road infrastructure, high transportation costs, safety risks, tolls at link access points, and dispersed demand. Traditional inventory routing models often fail to address these complexities, especially in rural contexts where alternative routing options and integrated in-haul/back-haul operations are essential for improving efficiency and reducing empty miles. This study proposes a bi-objective mathematical model for the inventory routing problem in rural logistics, incorporating multiple routing attributes (transportation costs, risks, link-access tolls, and distances) and inventory dynamics (integrated in-haul and back-haul visits). The model aims to minimize total logistics costs and accident risk while balancing operational expenses and safety considerations. Risk estimation is derived from crash data along rural road links connecting distribution nodes. A real-world case study involving Walmart distribution centers in Macclenny, Baker County, Florida, and several rural Supercenters is conducted to validate the model. A modified Non-Dominated Sorting Genetic Algorithm II (NSGA-II) is developed and compared with CPLEX for solution efficiency across small and large-scale problem instances. Results indicate that the proposed approach outperforms classical methods, improves routing decisions in rural logistics systems, and achieves cost savings of up to 17% for the evaluated objectives, emphasizing the importance of using multi-attribute, multi-route network structures in rural logistics optimization.</jats:p>",
+        "DOI": "10.3390/su18041717",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              9
+            ]
+          ],
+          "date-time": "2026-02-09T08:15:54Z",
+          "timestamp": 1770624954000
+        },
+        "page": "1717",
+        "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "A Multi-Objective Inventory Routing Framework for Rural Freight Logistics"
+        ],
+        "prefix": "10.3390",
+        "volume": "18",
+        "author": [
+          {
+            "given": "Soheila",
+            "family": "Saeidi",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Department of Civil, Environmental and Geomatics Engineering, Florida Atlantic University, Boca Raton, FL 33431, USA"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Evangelos",
+            "family": "Kaisar",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Civil, Environmental and Geomatics Engineering, Florida Atlantic University, Boca Raton, FL 33431, USA"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-1196-3841",
+            "authenticated-orcid": false,
+            "given": "Mahnaz",
+            "family": "Babapour",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Civil, Building and Environmental Engineering, Sapienza University of Rome, 00184 Rome, Italy"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "member": "1968",
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              7
+            ]
+          ]
+        },
+        "reference": [
+          {
+            "key": "ref_1",
+            "unstructured": "National Academies of Sciences, Engineering, and Medicine (2022). Rural Transportation Issues: Research Roadmap, The National Academies Press."
+          },
+          {
+            "key": "ref_2",
+            "unstructured": "Federal Highway Administration (FHWA) (2025, December 14). Highway Statistics 2022, Available online: https://www.fhwa.dot.gov/policyinformation/statistics/2022/."
+          },
+          {
+            "key": "ref_3",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Casavant, K., Denicoff, M., Jessup, E., Taylor, A., Nibarger, D., Sears, D., Khachatryan, H., McCracken, V., Prater, M., and McGregor, B. (2010). Study of Rural Transportation Issues.",
+            "DOI": "10.9752/TS041.04-2010"
+          },
+          {
+            "key": "ref_4",
+            "first-page": "2",
+            "article-title": "Vehicle routing problem for the minimization of perishable food damage considering road conditions",
+            "volume": "11",
+            "author": "Nisperuza",
+            "year": "2018",
+            "journal-title": "Logist. Res."
+          },
+          {
+            "key": "ref_5",
+            "first-page": "457",
+            "article-title": "Developing methods for truck route selection and cost modeling in steeper topographies",
+            "volume": "66",
+            "author": "Fjeld",
+            "year": "2019",
+            "journal-title": "For. Sci."
+          },
+          {
+            "key": "ref_6",
+            "unstructured": "(2025, December 14). The Rising Cost of Inventory in 2024. Available online: https://www.terrainag.com/insights/the-rising-cost-of-inventory-in-2024/."
+          },
+          {
+            "key": "ref_7",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Madarshahian, M., Balaram, A., Ahmed, F., Huynh, N., Siddiqui, C.K.A., and Ferguson, M. (2023). Analysis of injury severity of work zone truck-involved crashes in South Carolina for interstates and non-interstates. Sustainability, 15.",
+            "DOI": "10.3390/su15097188"
+          },
+          {
+            "key": "ref_8",
+            "unstructured": "Yang, D., Taherpour, A., Jeihani, M., Chavis, C., and MeimandiNejad, N. (2024). A Novel Driver Warning System with Hedging to Promote Defensive Driving, Sustainable Mobility and Accessibility Regional Transportation Equity Research Center, Morgan State University."
+          },
+          {
+            "key": "ref_9",
+            "doi-asserted-by": "crossref",
+            "first-page": "361",
+            "DOI": "10.1016/j.ijtst.2024.07.003",
+            "article-title": "Investigation of factors affecting crash severity of rear-end crashes with high collision speeds in work zones: A South Carolina case study",
+            "volume": "17",
+            "author": "Madarshahian",
+            "year": "2025",
+            "journal-title": "Int. J. Transp. Sci. Technol."
+          },
+          {
+            "key": "ref_10",
+            "unstructured": "Federal Highway Administration (FHWA) (2025, December 14). Toll Facilities in the United States: Toll Mileage and Revenues, Available online: https://www.fhwa.dot.gov/policyinformation/tollpage/page07.cfm."
+          },
+          {
+            "key": "ref_11",
+            "doi-asserted-by": "crossref",
+            "first-page": "101226",
+            "DOI": "10.1016/j.cstp.2024.101226",
+            "article-title": "An overview of dynamic pricing toll roads in the United States: Pricing algorithms, operation strategies, equity concerns, and funding mechanism",
+            "volume": "17",
+            "author": "Farias",
+            "year": "2024",
+            "journal-title": "Case Stud. Transp. Policy"
+          },
+          {
+            "key": "ref_12",
+            "unstructured": "(2025, December 14). The Economic Impacts of Road Tolls: How Tolls Can Be a Mechanism to Reduce Emissions from Transport While Raising Revenue for the Public Budget. Available online: https://www.transportenvironment.org/uploads/files/2017_04_road_tolls_report_briefing.pdf."
+          },
+          {
+            "key": "ref_13",
+            "unstructured": "Rakhmawati, N., Widodo, A., Hidayat, N., and Alghofari, A.R. (2023). Optimal Path on a Multigraph Network Involving Edge Weights of Multiple Parameters, Department of Mathematics, Brawijaya University."
+          },
+          {
+            "key": "ref_14",
+            "unstructured": "(2025, December 14). Back(haul) to the Future. Available online: https://www.inboundlogistics.com/articles/backhaul-to-the-future/."
+          },
+          {
+            "key": "ref_15",
+            "doi-asserted-by": "crossref",
+            "first-page": "182",
+            "DOI": "10.1109/4235.996017",
+            "article-title": "A fast and elitist multiobjective genetic algorithm: NSGA-II",
+            "volume": "6",
+            "author": "Deb",
+            "year": "2002",
+            "journal-title": "IEEE Trans. Evol. Comput."
+          },
+          {
+            "key": "ref_16",
+            "doi-asserted-by": "crossref",
+            "first-page": "79",
+            "DOI": "10.1016/j.cor.2017.11.003",
+            "article-title": "Vehicle routing with backhauls: Review and research perspectives",
+            "volume": "91",
+            "author": "Laporte",
+            "year": "2018",
+            "journal-title": "Comput. Oper. Res."
+          },
+          {
+            "key": "ref_17",
+            "doi-asserted-by": "crossref",
+            "first-page": "314",
+            "DOI": "10.1016/j.ejor.2018.01.010",
+            "article-title": "Inventory routing with pickups and deliveries",
+            "volume": "268",
+            "author": "Archetti",
+            "year": "2018",
+            "journal-title": "Eur. J. Oper. Res."
+          },
+          {
+            "key": "ref_18",
+            "doi-asserted-by": "crossref",
+            "first-page": "113",
+            "DOI": "10.1080/19427867.2018.1533624",
+            "article-title": "Bi objective inventory routing problem with backhauls under transportation risks: Two meta heuristics",
+            "volume": "12",
+            "author": "Arab",
+            "year": "2020",
+            "journal-title": "Transp. Lett."
+          },
+          {
+            "key": "ref_19",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Liatsos, V., Iwannou, I., Golias, M., and Kaiser, E.I. (2024, January 26\u201328). Fuel emission reduction by the capacitated hybrid truck platooning. Proceedings of the Forum for Innovative Sustainable Transportation Systems (FISTS), Riverside, CA, USA.",
+            "DOI": "10.1109/FISTS60717.2024.10485599"
+          },
+          {
+            "key": "ref_20",
+            "doi-asserted-by": "crossref",
+            "first-page": "334",
+            "DOI": "10.1016/j.ijpe.2010.06.012",
+            "article-title": "An efficient hybrid genetic algorithm for the multi product multi period inventory routing problem",
+            "volume": "133",
+            "author": "Moin",
+            "year": "2011",
+            "journal-title": "Int. J. Prod. Econ."
+          },
+          {
+            "key": "ref_21",
+            "doi-asserted-by": "crossref",
+            "first-page": "176",
+            "DOI": "10.1007/s42979-021-00512-z",
+            "article-title": "A comparison of genetic representations and initialization methods for the multi objective shortest path problem on multigraphs",
+            "volume": "2",
+            "author": "Beke",
+            "year": "2021",
+            "journal-title": "SN Comput. Sci."
+          },
+          {
+            "key": "ref_22",
+            "doi-asserted-by": "crossref",
+            "first-page": "1",
+            "DOI": "10.1016/j.trb.2018.07.002",
+            "article-title": "The time dependent pickup and delivery problem with time windows",
+            "volume": "116",
+            "author": "Sun",
+            "year": "2018",
+            "journal-title": "Transp. Res. Part B Methodol."
+          },
+          {
+            "key": "ref_23",
+            "doi-asserted-by": "crossref",
+            "first-page": "8871952",
+            "DOI": "10.1155/2021/8871952",
+            "article-title": "Multigraph modeling for urban distribution of emergency commodities with semisoft time windows under uncertainty",
+            "volume": "2021",
+            "author": "Tikani",
+            "year": "2021",
+            "journal-title": "J. Adv. Transp."
+          },
+          {
+            "key": "ref_24",
+            "doi-asserted-by": "crossref",
+            "first-page": "106177",
+            "DOI": "10.1016/j.cor.2023.106177",
+            "article-title": "Bi objective overlapped links vehicle routing problem for risk minimizing valuables transportation",
+            "volume": "153",
+            "author": "Mazdarani",
+            "year": "2023",
+            "journal-title": "Comput. Oper. Res."
+          },
+          {
+            "key": "ref_25",
+            "doi-asserted-by": "crossref",
+            "first-page": "703",
+            "DOI": "10.1016/j.ejor.2020.12.020",
+            "article-title": "A risk constrained time dependent cash in transit routing problem in multigraph under uncertainty",
+            "volume": "293",
+            "author": "Tikani",
+            "year": "2021",
+            "journal-title": "Eur. J. Oper. Res."
+          },
+          {
+            "key": "ref_26",
+            "first-page": "8",
+            "article-title": "Simulated annealing algorithm for multi depot two echelon capacitated vehicle routing problem",
+            "volume": "78",
+            "author": "Kancharla",
+            "year": "2020",
+            "journal-title": "Eur. Transp."
+          },
+          {
+            "key": "ref_27",
+            "doi-asserted-by": "crossref",
+            "first-page": "413",
+            "DOI": "10.1177/03611981231207096",
+            "article-title": "Adaptive multi objective algorithm for the sustainable electric vehicle routing problem in medical waste management",
+            "volume": "2678",
+            "author": "Lin",
+            "year": "2024",
+            "journal-title": "Transp. Res. Rec."
+          },
+          {
+            "key": "ref_28",
+            "doi-asserted-by": "crossref",
+            "first-page": "76",
+            "DOI": "10.1016/j.ejor.2020.04.047",
+            "article-title": "On the exact solution of vehicle routing problems with backhauls",
+            "volume": "287",
+            "author": "Queiroga",
+            "year": "2020",
+            "journal-title": "Eur. J. Oper. Res."
+          },
+          {
+            "key": "ref_29",
+            "doi-asserted-by": "crossref",
+            "first-page": "13",
+            "DOI": "10.1007/s40092-016-0172-8",
+            "article-title": "Solving a bi-objective location routing problem by a NSGA-II combined with clustering approach: Application in waste collection problem",
+            "volume": "13",
+            "author": "Rabbani",
+            "year": "2017",
+            "journal-title": "J. Ind. Eng. Int."
+          },
+          {
+            "key": "ref_30",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Zhao, M., and Lu, Y. (2019). A heuristic approach for a real-world electric vehicle routing problem. Algorithms, 12.",
+            "DOI": "10.3390/a12020045"
+          },
+          {
+            "key": "ref_31",
+            "first-page": "509",
+            "article-title": "Multigraph modeling for urban distribution of emergency commodities under uncertainty",
+            "volume": "47",
+            "author": "Tikani",
+            "year": "2020",
+            "journal-title": "Transp. Res. Procedia"
+          },
+          {
+            "key": "ref_32",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Altaf, A., Amraoui, A.E., Delmotte, F., and Lecoutre, C. (2023, January 19\u201322). Clustering and routing in cross-docking: A bi-step methodology for capacitated vehicle routing problem with time windows. Proceedings of the IEEE International Conference on Advanced Systems and Emergent Technologies (IC_ASET), Hammamet, Tunisia.",
+            "DOI": "10.1109/IC_ASET58101.2023.10151331"
+          },
+          {
+            "key": "ref_33",
+            "doi-asserted-by": "crossref",
+            "first-page": "231",
+            "DOI": "10.3390/vehicles6010009",
+            "article-title": "Vehicle Routing with Simultaneous Pick-Up and Delivery under Fuzziness and Fuel Use",
+            "volume": "6",
+            "author": "Zacharia",
+            "year": "2024",
+            "journal-title": "Vehicles"
+          },
+          {
+            "key": "ref_34",
+            "first-page": "63",
+            "article-title": "Risk-Mitigation Strategies for Autonomous Delivery Vehicles in the Last Mile: A Comprehensive Overview of the Current State and Future Potential of Autonomous Delivery Technologies in the Supply Chain",
+            "volume": "2",
+            "author": "Zemanek",
+            "year": "2025",
+            "journal-title": "J. Compr. Bus. Adm. Res."
+          }
+        ],
+        "container-title": [
+          "Sustainability"
+        ],
+        "original-title": [],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://www.mdpi.com/2071-1050/18/4/1717/pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              9
+            ]
+          ],
+          "date-time": "2026-02-09T08:30:46Z",
+          "timestamp": 1770625846000
+        },
+        "score": 1,
+        "resource": {
+          "primary": {
+            "URL": "https://www.mdpi.com/2071-1050/18/4/1717"
+          }
+        },
+        "subtitle": [],
+        "short-title": [],
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              7
+            ]
+          ]
+        },
+        "references-count": 34,
+        "journal-issue": {
+          "issue": "4",
+          "published-online": {
+            "date-parts": [
+              [
+                2026,
+                2
+              ]
+            ]
+          }
+        },
+        "alternative-id": [
+          "su18041717"
+        ],
+        "URL": "https://doi.org/10.3390/su18041717",
+        "relation": {},
+        "ISSN": [
+          "2071-1050"
+        ],
+        "issn-type": [
+          {
+            "value": "2071-1050",
+            "type": "electronic"
+          }
+        ],
+        "subject": [],
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              7
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "openalex:10.3390/su18041717": {
+    "status": 200,
+    "url": "https://api.openalex.org/works/https://doi.org/10.3390/su18041717",
+    "data": {
+      "id": "https://openalex.org/W7128195441",
+      "doi": "https://doi.org/10.3390/su18041717",
+      "title": "A Multi-Objective Inventory Routing Framework for Rural Freight Logistics",
+      "display_name": "A Multi-Objective Inventory Routing Framework for Rural Freight Logistics",
+      "alternate_titles": [],
+      "publication_year": 2026,
+      "publication_date": "2026-02-07",
+      "ids": {
+        "openalex": "https://openalex.org/W7128195441",
+        "doi": "https://doi.org/10.3390/su18041717"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.3390/su18041717",
+        "doi": "https://doi.org/10.3390/su18041717",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/su18041717",
+        "pdf_url": "https://www.mdpi.com/2071-1050/18/4/1717/pdf?version=1770456895",
+        "source": {
+          "id": "https://openalex.org/S10134376",
+          "display_name": "Sustainability",
+          "issn_l": "2071-1050",
+          "issn": [
+            "2071-1050"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Sustainability",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W7128195441"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "gold",
+        "oa_url": "https://www.mdpi.com/2071-1050/18/4/1717/pdf?version=1770456895",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5039367647",
+            "display_name": "Soheila Saeidi",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0002-3332-1233",
+            "observed_orcids": [
+              "https://orcid.org/0009-0002-3332-1233"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63772739",
+              "display_name": "Florida Atlantic University",
+              "ror": "https://ror.org/05p8w6387",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63772739"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/methodology",
+              "display_name": "Methodology"
+            }
+          ],
+          "raw_author_name": "Soheila Saeidi",
+          "raw_affiliation_strings": [
+            "Department of Civil, Environmental and Geomatics Engineering, Florida Atlantic University, Boca Raton, FL 33431, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Civil, Environmental and Geomatics Engineering, Florida Atlantic University, Boca Raton, FL 33431, USA",
+              "institution_ids": [
+                "https://openalex.org/I63772739"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5080461843",
+            "display_name": "Evangelos I. Kaisar",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5809-1695",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5809-1695"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63772739",
+              "display_name": "Florida Atlantic University",
+              "ror": "https://ror.org/05p8w6387",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63772739"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            }
+          ],
+          "raw_author_name": "Evangelos Kaisar",
+          "raw_affiliation_strings": [
+            "Department of Civil, Environmental and Geomatics Engineering, Florida Atlantic University, Boca Raton, FL 33431, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Civil, Environmental and Geomatics Engineering, Florida Atlantic University, Boca Raton, FL 33431, USA",
+              "institution_ids": [
+                "https://openalex.org/I63772739"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5117813961",
+            "display_name": "Mahnaz Babapour",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1196-3841",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1196-3841"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I861853513",
+              "display_name": "Sapienza University of Rome",
+              "ror": "https://ror.org/02be6w209",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I861853513"
+              ]
+            }
+          ],
+          "countries": [
+            "IT"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Mahnaz Babapour",
+          "raw_affiliation_strings": [
+            "Department of Civil, Building and Environmental Engineering, Sapienza University of Rome, 00184 Rome, Italy"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-1196-3841",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Civil, Building and Environmental Engineering, Sapienza University of Rome, 00184 Rome, Italy",
+              "institution_ids": [
+                "https://openalex.org/I861853513"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 2,
+      "institutions_distinct_count": 2,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5117813961"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I861853513"
+      ],
+      "apc_list": {
+        "value": 2400,
+        "currency": "CHF",
+        "value_usd": 2896
+      },
+      "apc_paid": {
+        "value": 2400,
+        "currency": "CHF",
+        "value_usd": 2896
+      },
+      "fwci": 0.0,
+      "has_fulltext": true,
+      "cited_by_count": 0,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.0,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": null,
+      "biblio": {
+        "volume": "18",
+        "issue": "4",
+        "first_page": "1717",
+        "last_page": "1717"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10567",
+        "display_name": "Vehicle Routing Optimization Methods",
+        "score": 0.9301999807357788,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2209",
+          "display_name": "Industrial and Manufacturing Engineering"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10567",
+          "display_name": "Vehicle Routing Optimization Methods",
+          "score": 0.9301999807357788,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2209",
+            "display_name": "Industrial and Manufacturing Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12306",
+          "display_name": "Urban and Freight Transport Logistics",
+          "score": 0.03660000115633011,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3313",
+            "display_name": "Transportation"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T14121",
+          "display_name": "Business Logistics and Inventory Control",
+          "score": 0.01269999984651804,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1803",
+            "display_name": "Management Science and Operations Research"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/18",
+            "display_name": "Decision Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/inventory-routing-problem",
+          "display_name": "inventory routing problem",
+          "score": 0.9800000190734863
+        },
+        {
+          "id": "https://openalex.org/keywords/bi-objective-optimization",
+          "display_name": "bi-objective optimization",
+          "score": 0.8740000128746033
+        },
+        {
+          "id": "https://openalex.org/keywords/crash-risk",
+          "display_name": "crash risk",
+          "score": 0.48399999737739563
+        },
+        {
+          "id": "https://openalex.org/keywords/crash-data",
+          "display_name": "crash data",
+          "score": 0.7509999871253967
+        },
+        {
+          "id": "https://openalex.org/keywords/tolls",
+          "display_name": "tolls",
+          "score": 0.5070000290870667
+        },
+        {
+          "id": "https://openalex.org/keywords/empty-miles",
+          "display_name": "empty miles",
+          "score": 0.8069999814033508
+        },
+        {
+          "id": "https://openalex.org/keywords/transportation-costs",
+          "display_name": "transportation costs",
+          "score": 0.5170000195503235
+        },
+        {
+          "id": "https://openalex.org/keywords/nsga-ii",
+          "display_name": "NSGA-II",
+          "score": 0.6779999732971191
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C74172769",
+          "wikidata": "https://www.wikidata.org/wiki/Q1446839",
+          "display_name": "Routing (electronic design automation)",
+          "level": 2,
+          "score": 0.6324999928474426
+        },
+        {
+          "id": "https://openalex.org/C111696304",
+          "wikidata": "https://www.wikidata.org/wiki/Q2303697",
+          "display_name": "Sorting",
+          "level": 2,
+          "score": 0.5343000292778015
+        },
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.48730000853538513
+        },
+        {
+          "id": "https://openalex.org/C123784306",
+          "wikidata": "https://www.wikidata.org/wiki/Q944041",
+          "display_name": "Vehicle routing problem",
+          "level": 3,
+          "score": 0.4672999978065491
+        },
+        {
+          "id": "https://openalex.org/C42475967",
+          "wikidata": "https://www.wikidata.org/wiki/Q194292",
+          "display_name": "Operations research",
+          "level": 1,
+          "score": 0.4661000072956085
+        },
+        {
+          "id": "https://openalex.org/C22212356",
+          "wikidata": "https://www.wikidata.org/wiki/Q775325",
+          "display_name": "Transport engineering",
+          "level": 1,
+          "score": 0.4611999988555908
+        },
+        {
+          "id": "https://openalex.org/C110121322",
+          "wikidata": "https://www.wikidata.org/wiki/Q865811",
+          "display_name": "Distribution (mathematics)",
+          "level": 2,
+          "score": 0.3978999853134155
+        },
+        {
+          "id": "https://openalex.org/C129047720",
+          "wikidata": "https://www.wikidata.org/wiki/Q175185",
+          "display_name": "Rural area",
+          "level": 2,
+          "score": 0.38600000739097595
+        },
+        {
+          "id": "https://openalex.org/C8880873",
+          "wikidata": "https://www.wikidata.org/wiki/Q187787",
+          "display_name": "Genetic algorithm",
+          "level": 2,
+          "score": 0.3765000104904175
+        },
+        {
+          "id": "https://openalex.org/C96250715",
+          "wikidata": "https://www.wikidata.org/wiki/Q965330",
+          "display_name": "Estimation",
+          "level": 2,
+          "score": 0.3625999987125397
+        },
+        {
+          "id": "https://openalex.org/C144133560",
+          "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+          "display_name": "Business",
+          "level": 0,
+          "score": 0.3610000014305115
+        },
+        {
+          "id": "https://openalex.org/C134560507",
+          "wikidata": "https://www.wikidata.org/wiki/Q753291",
+          "display_name": "Environmental economics",
+          "level": 1,
+          "score": 0.3222000002861023
+        },
+        {
+          "id": "https://openalex.org/C205548138",
+          "wikidata": "https://www.wikidata.org/wiki/Q5939479",
+          "display_name": "Humanitarian Logistics",
+          "level": 2,
+          "score": 0.2881999909877777
+        },
+        {
+          "id": "https://openalex.org/C183469790",
+          "wikidata": "https://www.wikidata.org/wiki/Q333501",
+          "display_name": "Crash",
+          "level": 2,
+          "score": 0.2703000009059906
+        },
+        {
+          "id": "https://openalex.org/C2777382958",
+          "wikidata": "https://www.wikidata.org/wiki/Q1345498",
+          "display_name": "Reverse logistics",
+          "level": 3,
+          "score": 0.26660001277923584
+        },
+        {
+          "id": "https://openalex.org/C114809511",
+          "wikidata": "https://www.wikidata.org/wiki/Q1412924",
+          "display_name": "Flow network",
+          "level": 2,
+          "score": 0.26649999618530273
+        },
+        {
+          "id": "https://openalex.org/C21547014",
+          "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+          "display_name": "Operations management",
+          "level": 1,
+          "score": 0.2558000087738037
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.3390/su18041717",
+          "doi": "https://doi.org/10.3390/su18041717",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3390/su18041717",
+          "pdf_url": "https://www.mdpi.com/2071-1050/18/4/1717/pdf?version=1770456895",
+          "source": {
+            "id": "https://openalex.org/S10134376",
+            "display_name": "Sustainability",
+            "issn_l": "2071-1050",
+            "issn": [
+              "2071-1050"
+            ],
+            "is_oa": true,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "anvur-class-a",
+              "anvur-scientific",
+              "cwts-core",
+              "poland-100",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310310987",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310310987"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Sustainability",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.3390/su18041717",
+        "doi": "https://doi.org/10.3390/su18041717",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/su18041717",
+        "pdf_url": "https://www.mdpi.com/2071-1050/18/4/1717/pdf?version=1770456895",
+        "source": {
+          "id": "https://openalex.org/S10134376",
+          "display_name": "Sustainability",
+          "issn_l": "2071-1050",
+          "issn": [
+            "2071-1050"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Sustainability",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [
+        {
+          "display_name": "Industry, innovation and infrastructure",
+          "id": "https://metadata.un.org/sdg/9",
+          "score": 1.0
+        }
+      ],
+      "study_designs": [],
+      "awards": [
+        {
+          "id": "https://openalex.org/G4842749702",
+          "display_name": null,
+          "funder_award_id": "69A3552348304",
+          "funder_id": "https://openalex.org/F4320306108",
+          "funder_display_name": "U.S. Department of Transportation"
+        },
+        {
+          "id": "https://openalex.org/G6818089712",
+          "display_name": null,
+          "funder_award_id": "69A3552348304",
+          "funder_id": "https://openalex.org/F4320337757",
+          "funder_display_name": "Office of the Assistant Secretary for Research and Technology"
+        }
+      ],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320306108",
+          "display_name": "U.S. Department of Transportation",
+          "ror": "https://ror.org/02xfw2e90"
+        },
+        {
+          "id": "https://openalex.org/F4320337757",
+          "display_name": "Office of the Assistant Secretary for Research and Technology",
+          "ror": "https://ror.org/0150hkx05"
+        }
+      ],
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W7128195441.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W7128195441.grobid-xml"
+      },
+      "referenced_works_count": 25,
+      "referenced_works": [
+        "https://openalex.org/W2048000320",
+        "https://openalex.org/W2126105956",
+        "https://openalex.org/W2533575454",
+        "https://openalex.org/W2767831630",
+        "https://openalex.org/W2783647323",
+        "https://openalex.org/W2811287787",
+        "https://openalex.org/W2884167592",
+        "https://openalex.org/W2896664659",
+        "https://openalex.org/W2915357843",
+        "https://openalex.org/W2944731518",
+        "https://openalex.org/W2991536592",
+        "https://openalex.org/W2991653553",
+        "https://openalex.org/W3113241660",
+        "https://openalex.org/W3123656615",
+        "https://openalex.org/W3150458138",
+        "https://openalex.org/W3198947273",
+        "https://openalex.org/W4319926153",
+        "https://openalex.org/W4367188703",
+        "https://openalex.org/W4381332220",
+        "https://openalex.org/W4388539515",
+        "https://openalex.org/W4390943028",
+        "https://openalex.org/W4393973272",
+        "https://openalex.org/W4399209914",
+        "https://openalex.org/W4400697530",
+        "https://openalex.org/W4405411692"
+      ],
+      "related_works": [
+        "https://openalex.org/W4415564314",
+        "https://openalex.org/W7169758763",
+        "https://openalex.org/W7214298349",
+        "https://openalex.org/W4415180555",
+        "https://openalex.org/W4415180829",
+        "https://openalex.org/W4312724721",
+        "https://openalex.org/W4405632531",
+        "https://openalex.org/W7213645464",
+        "https://openalex.org/W7134198103",
+        "https://openalex.org/W2943263375"
+      ],
+      "abstract_inverted_index": {
+        "Rural": [
+          0
+        ],
+        "freight": [
+          1
+        ],
+        "mobility": [
+          2
+        ],
+        "and": [
+          3,
+          22,
+          43,
+          52,
+          80,
+          82,
+          87,
+          98,
+          105,
+          135,
+          155,
+          164,
+          184
+        ],
+        "logistics": [
+          4,
+          96,
+          182,
+          207
+        ],
+        "face": [
+          5
+        ],
+        "persistent": [
+          6
+        ],
+        "challenges,": [
+          7
+        ],
+        "including": [
+          8
+        ],
+        "inadequate": [
+          9
+        ],
+        "road": [
+          10,
+          117
+        ],
+        "infrastructure,": [
+          11
+        ],
+        "high": [
+          12
+        ],
+        "transportation": [
+          13
+        ],
+        "costs,": [
+          14,
+          76
+        ],
+        "safety": [
+          15,
+          106
+        ],
+        "risks,": [
+          16,
+          77
+        ],
+        "tolls": [
+          17
+        ],
+        "at": [
+          18
+        ],
+        "link": [
+          19
+        ],
+        "access": [
+          20
+        ],
+        "points,": [
+          21
+        ],
+        "dispersed": [
+          23
+        ],
+        "demand.": [
+          24
+        ],
+        "Traditional": [
+          25
+        ],
+        "inventory": [
+          26,
+          65,
+          83
+        ],
+        "routing": [
+          27,
+          41,
+          66,
+          73,
+          178
+        ],
+        "models": [
+          28
+        ],
+        "often": [
+          29
+        ],
+        "fail": [
+          30
+        ],
+        "to": [
+          31,
+          93,
+          141,
+          190
+        ],
+        "address": [
+          32
+        ],
+        "these": [
+          33
+        ],
+        "complexities,": [
+          34
+        ],
+        "especially": [
+          35
+        ],
+        "in": [
+          36,
+          68,
+          130,
+          180,
+          205
+        ],
+        "rural": [
+          37,
+          69,
+          116,
+          137,
+          181,
+          206
+        ],
+        "contexts": [
+          38
+        ],
+        "where": [
+          39
+        ],
+        "alternative": [
+          40
+        ],
+        "options": [
+          42
+        ],
+        "integrated": [
+          44
+        ],
+        "in-haul/back-haul": [
+          45
+        ],
+        "operations": [
+          46
+        ],
+        "are": [
+          47
+        ],
+        "essential": [
+          48
+        ],
+        "for": [
+          49,
+          63,
+          159,
+          192
+        ],
+        "improving": [
+          50
+        ],
+        "efficiency": [
+          51,
+          161
+        ],
+        "reducing": [
+          53
+        ],
+        "empty": [
+          54
+        ],
+        "miles.": [
+          55
+        ],
+        "This": [
+          56
+        ],
+        "study": [
+          57,
+          125
+        ],
+        "proposes": [
+          58
+        ],
+        "a": [
+          59
+        ],
+        "bi-objective": [
+          60
+        ],
+        "mathematical": [
+          61
+        ],
+        "model": [
+          62,
+          91
+        ],
+        "the": [
+          64,
+          143,
+          171,
+          193,
+          197
+        ],
+        "problem": [
+          67,
+          166
+        ],
+        "logistics,": [
+          70
+        ],
+        "incorporating": [
+          71
+        ],
+        "multiple": [
+          72
+        ],
+        "attributes": [
+          74
+        ],
+        "(transportation": [
+          75
+        ],
+        "link-access": [
+          78
+        ],
+        "tolls,": [
+          79
+        ],
+        "distances)": [
+          81
+        ],
+        "dynamics": [
+          84
+        ],
+        "(integrated": [
+          85
+        ],
+        "in-haul": [
+          86
+        ],
+        "back-haul": [
+          88
+        ],
+        "visits).": [
+          89
+        ],
+        "The": [
+          90
+        ],
+        "aims": [
+          92
+        ],
+        "minimize": [
+          94
+        ],
+        "total": [
+          95
+        ],
+        "costs": [
+          97
+        ],
+        "accident": [
+          99
+        ],
+        "risk": [
+          100
+        ],
+        "while": [
+          101
+        ],
+        "balancing": [
+          102
+        ],
+        "operational": [
+          103
+        ],
+        "expenses": [
+          104
+        ],
+        "considerations.": [
+          107
+        ],
+        "Risk": [
+          108
+        ],
+        "estimation": [
+          109
+        ],
+        "is": [
+          110,
+          139,
+          153
+        ],
+        "derived": [
+          111
+        ],
+        "from": [
+          112
+        ],
+        "crash": [
+          113
+        ],
+        "data": [
+          114
+        ],
+        "along": [
+          115
+        ],
+        "links": [
+          118
+        ],
+        "connecting": [
+          119
+        ],
+        "distribution": [
+          120,
+          128
+        ],
+        "nodes.": [
+          121
+        ],
+        "A": [
+          122,
+          145
+        ],
+        "real-world": [
+          123
+        ],
+        "case": [
+          124
+        ],
+        "involving": [
+          126
+        ],
+        "Walmart": [
+          127
+        ],
+        "centers": [
+          129
+        ],
+        "Macclenny,": [
+          131
+        ],
+        "Baker": [
+          132
+        ],
+        "County,": [
+          133
+        ],
+        "Florida,": [
+          134
+        ],
+        "several": [
+          136
+        ],
+        "Supercenters": [
+          138
+        ],
+        "conducted": [
+          140
+        ],
+        "validate": [
+          142
+        ],
+        "model.": [
+          144
+        ],
+        "modified": [
+          146
+        ],
+        "Non-Dominated": [
+          147
+        ],
+        "Sorting": [
+          148
+        ],
+        "Genetic": [
+          149
+        ],
+        "Algorithm": [
+          150
+        ],
+        "II": [
+          151
+        ],
+        "(NSGA-II)": [
+          152
+        ],
+        "developed": [
+          154
+        ],
+        "compared": [
+          156
+        ],
+        "with": [
+          157
+        ],
+        "CPLEX": [
+          158
+        ],
+        "solution": [
+          160
+        ],
+        "across": [
+          162
+        ],
+        "small": [
+          163
+        ],
+        "large-scale": [
+          165
+        ],
+        "instances.": [
+          167
+        ],
+        "Results": [
+          168
+        ],
+        "indicate": [
+          169
+        ],
+        "that": [
+          170
+        ],
+        "proposed": [
+          172
+        ],
+        "approach": [
+          173
+        ],
+        "outperforms": [
+          174
+        ],
+        "classical": [
+          175
+        ],
+        "methods,": [
+          176
+        ],
+        "improves": [
+          177
+        ],
+        "decisions": [
+          179
+        ],
+        "systems,": [
+          183
+        ],
+        "achieves": [
+          185
+        ],
+        "cost": [
+          186
+        ],
+        "savings": [
+          187
+        ],
+        "of": [
+          188,
+          199
+        ],
+        "up": [
+          189
+        ],
+        "17%": [
+          191
+        ],
+        "evaluated": [
+          194
+        ],
+        "objectives,": [
+          195
+        ],
+        "emphasizing": [
+          196
+        ],
+        "importance": [
+          198
+        ],
+        "using": [
+          200
+        ],
+        "multi-attribute,": [
+          201
+        ],
+        "multi-route": [
+          202
+        ],
+        "network": [
+          203
+        ],
+        "structures": [
+          204
+        ],
+        "optimization.": [
+          208
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7128195441",
+      "counts_by_year": [],
+      "updated_date": "2026-11-22T12:46:00.618207",
+      "created_date": "2026-02-08T00:00:00"
+    }
+  },
+  "crossref:10.1002/mcda.1563": {
+    "status": 200,
+    "url": "https://api.crossref.org/works/10.1002/mcda.1563",
+    "data": {
+      "status": "ok",
+      "message-type": "work",
+      "message-version": "1.0.0",
+      "message": {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              22
+            ]
+          ],
+          "date-time": "2026-08-22T22:14:27Z",
+          "timestamp": 1787436867441,
+          "version": "build-2736575974"
+        },
+        "reference-count": 33,
+        "publisher": "Wiley",
+        "issue": "1-2",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2016,
+                  1,
+                  4
+                ]
+              ],
+              "date-time": "2016-01-04T00:00:00Z",
+              "timestamp": 1451865600000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2016,
+                  2,
+                  2
+                ]
+              ],
+              "date-time": "2016-02-02T00:00:00Z",
+              "timestamp": 1454371200000
+            },
+            "content-version": "vor",
+            "delay-in-days": 29,
+            "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "short-container-title": [
+          "J. Multi-Crit. Decis. Anal."
+        ],
+        "published-print": {
+          "date-parts": [
+            [
+              2016,
+              1,
+              4
+            ]
+          ]
+        },
+        "DOI": "10.1002/mcda.1563",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2016,
+              2,
+              2
+            ]
+          ],
+          "date-time": "2016-02-02T07:44:45Z",
+          "timestamp": 1454399085000
+        },
+        "page": "3-14",
+        "source": "Crossref",
+        "is-referenced-by-count": 9,
+        "title": [
+          "A Recourse Stochastic Goal Programming Approach for the Multi-objective Stochastic Vehicle Routing Problem"
+        ],
+        "prefix": "10.1002",
+        "volume": "23",
+        "author": [
+          {
+            "given": "Hatem",
+            "family": "Masri",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "College of Business Administration; University of Bahrain; Sakhir Bahrain"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Fouad",
+            "family": "Ben Abdelaziz",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "NEOMA Business School; Mont-Saint-Aignan France"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Houda",
+            "family": "Alaya",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Institut Sup\u00e9rieur de Gestion; University of Tunis; Le Bardo Tunisia"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "member": "311",
+        "published-online": {
+          "date-parts": [
+            [
+              2016,
+              2,
+              2
+            ]
+          ]
+        },
+        "reference": [
+          {
+            "issue": "5-6",
+            "key": "10.1002/mcda.1563-BIB0001|mcda1563-cit-0001",
+            "doi-asserted-by": "crossref",
+            "first-page": "185",
+            "DOI": "10.1002/mcda.1466",
+            "article-title": "The stochastic goal programming model: theory and applications",
+            "volume": "19",
+            "author": "Aouni",
+            "year": "2012",
+            "journal-title": "Journal of Multi-Criteria Decision Analysis"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0002|mcda1563-cit-0002",
+            "doi-asserted-by": "crossref",
+            "first-page": "293",
+            "DOI": "10.1007/s11067-006-9285-8",
+            "article-title": "Travel time reliability in vehicle routing and scheduling with time windows",
+            "volume": "6",
+            "author": "Ando",
+            "year": "2006",
+            "journal-title": "Networks and Spatial Economics"
+          },
+          {
+            "issue": "1",
+            "key": "10.1002/mcda.1563-BIB0003|mcda1563-cit-0003",
+            "doi-asserted-by": "crossref",
+            "first-page": "1",
+            "DOI": "10.1016/j.ejor.2011.03.033",
+            "article-title": "Solution approaches for the multiobjective stochastic programming",
+            "volume": "216",
+            "author": "Ben Abdelaziz",
+            "year": "2012",
+            "journal-title": "European Journal of Operational Research"
+          },
+          {
+            "issue": "1",
+            "key": "10.1002/mcda.1563-BIB0004|mcda1563-cit-0004",
+            "doi-asserted-by": "crossref",
+            "first-page": "55",
+            "DOI": "10.1016/j.ejor.2009.05.019",
+            "article-title": "A compromise solution for the multiobjective stochastic linear programming under partial uncertainty",
+            "volume": "202",
+            "author": "Ben Abdelaziz",
+            "year": "2010",
+            "journal-title": "European Journal of Operational Research"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0005|mcda1563-cit-0005",
+            "doi-asserted-by": "crossref",
+            "first-page": "1811",
+            "DOI": "10.1016/j.ejor.2005.10.021",
+            "article-title": "Multi-objective stochastic programming for portfolio selection",
+            "volume": "177",
+            "author": "Ben Abdelaziz",
+            "year": "2007",
+            "journal-title": "European Journal of Operational Research"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0006|mcda1563-cit-0006",
+            "doi-asserted-by": "crossref",
+            "first-page": "574",
+            "DOI": "10.1287/opre.40.3.574",
+            "article-title": "A vehicle routing problem with stochastic demand",
+            "volume": "40",
+            "author": "Bertsimas",
+            "year": "1992",
+            "journal-title": "Operations Research"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0007|mcda1563-cit-0007",
+            "doi-asserted-by": "crossref",
+            "first-page": "1720",
+            "DOI": "10.1016/j.ejor.2005.10.010",
+            "article-title": "A goal programming approach to vehicle routing problems with soft time windows",
+            "volume": "177",
+            "author": "Calavete",
+            "year": "2007",
+            "journal-title": "European Journal of Operational Research"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0008|mcda1563-cit-0008",
+            "first-page": "73",
+            "article-title": "Chance-constrained programming",
+            "volume": "5",
+            "author": "Charnes",
+            "year": "1971",
+            "journal-title": "Management Science"
+          },
+          {
+            "issue": "6",
+            "key": "10.1002/mcda.1563-BIB0009|mcda1563-cit-0009",
+            "doi-asserted-by": "crossref",
+            "first-page": "773",
+            "DOI": "10.1016/j.orl.2006.12.009",
+            "article-title": "A branch-and-price algorithm for the capacitated vehicle routing problem with stochastic demands",
+            "volume": "35",
+            "author": "Christiansen",
+            "year": "2007",
+            "journal-title": "Operations Research Letters"
+          },
+          {
+            "issue": "3",
+            "key": "10.1002/mcda.1563-BIB0010|mcda1563-cit-0010",
+            "doi-asserted-by": "crossref",
+            "first-page": "613",
+            "DOI": "10.1016/0377-2217(95)00234-0",
+            "article-title": "Distribution of gas cylinders",
+            "volume": "87",
+            "author": "F\u00f6lsz",
+            "year": "1995",
+            "journal-title": "European Journal of Operational Research"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0011|mcda1563-cit-0011",
+            "doi-asserted-by": "crossref",
+            "first-page": "39",
+            "DOI": "10.1002/nav.3800020106",
+            "article-title": "The computational algorithm for the parametric objective function",
+            "volume": "2",
+            "author": "Gass",
+            "year": "1955",
+            "journal-title": "Naval Research Logistics Quarterly"
+          },
+          {
+            "issue": "2",
+            "key": "10.1002/mcda.1563-BIB0012|mcda1563-cit-0012",
+            "doi-asserted-by": "crossref",
+            "first-page": "143",
+            "DOI": "10.1287/trsc.29.2.143",
+            "article-title": "An exact algorithm for the vehicle routing problem with stochastic demands and customers",
+            "volume": "29",
+            "author": "Gendreau",
+            "year": "1995",
+            "journal-title": "Transportation Science"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0013|mcda1563-cit-0013",
+            "doi-asserted-by": "crossref",
+            "first-page": "1096",
+            "DOI": "10.1016/j.asoc.2010.04.001",
+            "article-title": "Multi-objective vehicle routing problem with time windows using goal programming and genetic algorithm",
+            "volume": "10",
+            "author": "Ghoseiri",
+            "year": "2010",
+            "journal-title": "Applied Soft Computing"
+          },
+          {
+            "issue": "2",
+            "key": "10.1002/mcda.1563-BIB0014|mcda1563-cit-0014",
+            "doi-asserted-by": "crossref",
+            "first-page": "312",
+            "DOI": "10.1016/j.ejor.2011.09.023",
+            "article-title": "Cyclic-order neighborhoods with application to the vehicle routing problem with stochastic demand",
+            "volume": "227",
+            "author": "Goodson",
+            "year": "2012",
+            "journal-title": "European Journal of Operational Research"
+          },
+          {
+            "issue": "4",
+            "key": "10.1002/mcda.1563-BIB0015|mcda1563-cit-0015",
+            "doi-asserted-by": "crossref",
+            "first-page": "459",
+            "DOI": "10.1007/s10287-013-0179-1",
+            "article-title": "An orienteering model for the search and rescue problem",
+            "volume": "11",
+            "author": "Guitouni",
+            "year": "2014",
+            "journal-title": "Computational Management Science"
+          },
+          {
+            "issue": "2",
+            "key": "10.1002/mcda.1563-BIB0016|mcda1563-cit-0016",
+            "doi-asserted-by": "crossref",
+            "first-page": "293",
+            "DOI": "10.1016/j.ejor.2007.05.055",
+            "article-title": "Multi-objective vehicle routing problems",
+            "volume": "189",
+            "author": "Jozefowiez",
+            "year": "2008",
+            "journal-title": "European Journal of Operational Research"
+          },
+          {
+            "issue": "7",
+            "key": "10.1002/mcda.1563-BIB0017|mcda1563-cit-0017",
+            "doi-asserted-by": "crossref",
+            "first-page": "783",
+            "DOI": "10.1016/0305-0548(93)90064-P",
+            "article-title": "Designing collection routes through bank branches",
+            "volume": "20",
+            "author": "Lambert",
+            "year": "1993",
+            "journal-title": "Computers & Operations Research"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0018|mcda1563-cit-0018",
+            "doi-asserted-by": "crossref",
+            "first-page": "133",
+            "DOI": "10.1016/0167-6377(93)90002-X",
+            "article-title": "The integer L-shaped method for stochastic integer programs with complete recourse",
+            "volume": "13",
+            "author": "Laporte",
+            "year": "1993",
+            "journal-title": "Operations Research Letters"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0019|mcda1563-cit-0019",
+            "doi-asserted-by": "crossref",
+            "first-page": "161",
+            "DOI": "10.1287/trsc.26.3.161",
+            "article-title": "The vehicle routing problem with stochastic travel times",
+            "volume": "26",
+            "author": "Laporte",
+            "year": "1992",
+            "journal-title": "Transportation Science"
+          },
+          {
+            "issue": "1",
+            "key": "10.1002/mcda.1563-BIB0020|mcda1563-cit-0020",
+            "doi-asserted-by": "crossref",
+            "first-page": "71",
+            "DOI": "10.1016/0377-2217(89)90354-8",
+            "article-title": "Models and exact solutions for a class of stochastic location-routing problems",
+            "volume": "39",
+            "author": "Laporte",
+            "year": "1989",
+            "journal-title": "European Journal of Operational Research"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0021|mcda1563-cit-0021",
+            "doi-asserted-by": "crossref",
+            "first-page": "95",
+            "DOI": "10.1287/trsc.28.2.95",
+            "article-title": "Exact solution of a stochastic location problem by an integer L-shaped algorithm",
+            "volume": "28",
+            "author": "Laporte",
+            "year": "1994",
+            "journal-title": "Transportation Science"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0022|mcda1563-cit-0022",
+            "doi-asserted-by": "crossref",
+            "first-page": "137",
+            "DOI": "10.1016/j.ijpe.2010.01.013",
+            "article-title": "Vehicle routing problems with time windows and stochastic travel and service times: models and algorithm",
+            "volume": "125",
+            "author": "Li",
+            "year": "2010",
+            "journal-title": "International Journal of Production Economics"
+          },
+          {
+            "issue": "3",
+            "key": "10.1002/mcda.1563-BIB0023|mcda1563-cit-0023",
+            "first-page": "134",
+            "article-title": "A recourse goal programming approach for the portfolio selection problem",
+            "volume": "50",
+            "author": "Masmoudi",
+            "year": "2012",
+            "journal-title": "INFOR: Information Systems and Operational Research"
+          },
+          {
+            "issue": "7",
+            "key": "10.1002/mcda.1563-BIB0024|mcda1563-cit-0024",
+            "doi-asserted-by": "crossref",
+            "first-page": "1503",
+            "DOI": "10.1007/s11590-012-0555-8",
+            "article-title": "A multi-space sampling heuristic for the vehicle routing problem with stochastic demands",
+            "volume": "7",
+            "author": "Mendoza",
+            "year": "2013",
+            "journal-title": "Optimization Letters"
+          },
+          {
+            "issue": "4",
+            "key": "10.1002/mcda.1563-BIB0025|mcda1563-cit-0025",
+            "first-page": "326",
+            "article-title": "Integer programming formulation of traveling salesman problems",
+            "volume": "7",
+            "author": "Miller",
+            "year": "1960",
+            "journal-title": "ACM"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0026|mcda1563-cit-0026",
+            "doi-asserted-by": "crossref",
+            "first-page": "121",
+            "DOI": "10.1016/0167-188X(86)90033-9",
+            "article-title": "A solution of vehicle routing problems in a multiple objective environment",
+            "volume": "10",
+            "author": "Park",
+            "year": "1986",
+            "journal-title": "Engineering Costs and Production Economics"
+          },
+          {
+            "issue": "1",
+            "key": "10.1002/mcda.1563-BIB0027|mcda1563-cit-0027",
+            "first-page": "85",
+            "volume-title": "Journal of Industrial Engineering and Management",
+            "volume": "8",
+            "author": "Singh",
+            "year": "2015"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0028|mcda1563-cit-0028",
+            "doi-asserted-by": "crossref",
+            "first-page": "371",
+            "DOI": "10.1016/0377-2217(83)90237-0",
+            "article-title": "Stochastic vehicle routing: a comprehensive approach",
+            "volume": "14",
+            "author": "Stewart",
+            "year": "1983",
+            "journal-title": "European Journal of Operational Research"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0029|mcda1563-cit-0029",
+            "doi-asserted-by": "crossref",
+            "first-page": "813",
+            "DOI": "10.1016/j.ejor.2005.12.029",
+            "article-title": "Solving multiobjective vehicle routing problem with stochastic demand via evolutionary computation",
+            "volume": "117",
+            "author": "Tan",
+            "year": "2007",
+            "journal-title": "European Journal of Operational Research"
+          },
+          {
+            "issue": "1",
+            "key": "10.1002/mcda.1563-BIB0030|mcda1563-cit-0030",
+            "doi-asserted-by": "crossref",
+            "first-page": "214",
+            "DOI": "10.1016/j.cor.2012.06.008",
+            "article-title": "Vehicle routing problem with stochastic travel times including soft time windows and service costs",
+            "volume": "40",
+            "author": "Tas",
+            "year": "2013",
+            "journal-title": "Computers and Operations Research"
+          },
+          {
+            "issue": "5",
+            "key": "10.1002/mcda.1563-BIB0031|mcda1563-cit-0031",
+            "doi-asserted-by": "crossref",
+            "first-page": "935",
+            "DOI": "10.1287/opre.41.5.935",
+            "article-title": "Cyclic transfer algorithms for multi-vehicle routing and scheduling problems",
+            "volume": "41",
+            "author": "Thompson",
+            "year": "1993",
+            "journal-title": "Operations Research"
+          },
+          {
+            "issue": "5",
+            "key": "10.1002/mcda.1563-BIB0032|mcda1563-cit-0032",
+            "doi-asserted-by": "crossref",
+            "first-page": "1299",
+            "DOI": "10.1137/0115113",
+            "article-title": "Stochastic programs with recourse",
+            "volume": "15",
+            "author": "Walkup",
+            "year": "1967",
+            "journal-title": "SIAM Journal on Applied Mathematics"
+          },
+          {
+            "key": "10.1002/mcda.1563-BIB0033|mcda1563-cit-0033",
+            "doi-asserted-by": "crossref",
+            "first-page": "153",
+            "DOI": "10.1007/978-3-642-24728-6_21",
+            "article-title": "Research on vehicle routing problem with stochastic demand based on multi-objective method",
+            "volume": "6838",
+            "author": "Zhao",
+            "year": "2011",
+            "journal-title": "Lecture Notes in Computer Science"
+          }
+        ],
+        "container-title": [
+          "Journal of Multi-Criteria Decision Analysis"
+        ],
+        "original-title": [],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fmcda.1563",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fmcda.1563",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://onlinelibrary.wiley.com/wol1/doi/10.1002/mcda.1563/fullpdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2020,
+              6,
+              24
+            ]
+          ],
+          "date-time": "2020-06-24T08:36:32Z",
+          "timestamp": 1592987792000
+        },
+        "score": 1,
+        "resource": {
+          "primary": {
+            "URL": "http://doi.wiley.com/10.1002/mcda.1563"
+          }
+        },
+        "subtitle": [
+          "A Recourse Stochastic Goal Programming Approach for the MSVRP"
+        ],
+        "short-title": [],
+        "issued": {
+          "date-parts": [
+            [
+              2016,
+              1,
+              4
+            ]
+          ]
+        },
+        "references-count": 33,
+        "journal-issue": {
+          "issue": "1-2",
+          "published-print": {
+            "date-parts": [
+              [
+                2016,
+                1,
+                4
+              ]
+            ]
+          }
+        },
+        "URL": "https://doi.org/10.1002/mcda.1563",
+        "archive": [
+          "Portico"
+        ],
+        "relation": {},
+        "ISSN": [
+          "1057-9214"
+        ],
+        "issn-type": [
+          {
+            "value": "1057-9214",
+            "type": "print"
+          }
+        ],
+        "subject": [],
+        "published": {
+          "date-parts": [
+            [
+              2016,
+              1,
+              4
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "openalex:10.1002/mcda.1563": {
+    "status": 200,
+    "url": "https://api.openalex.org/works/https://doi.org/10.1002/mcda.1563",
+    "data": {
+      "id": "https://openalex.org/W2314907002",
+      "doi": "https://doi.org/10.1002/mcda.1563",
+      "title": "A Recourse Stochastic Goal Programming Approach for the Multi-objective Stochastic Vehicle Routing Problem",
+      "display_name": "A Recourse Stochastic Goal Programming Approach for the Multi-objective Stochastic Vehicle Routing Problem",
+      "alternate_titles": [],
+      "publication_year": 2016,
+      "publication_date": "2016-01-04",
+      "ids": {
+        "openalex": "https://openalex.org/W2314907002",
+        "doi": "https://doi.org/10.1002/mcda.1563",
+        "mag": "2314907002"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1002/mcda.1563",
+        "doi": "https://doi.org/10.1002/mcda.1563",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1002/mcda.1563",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S197149224",
+          "display_name": "Journal of Multi-Criteria Decision Analysis",
+          "issn_l": "1057-9214",
+          "issn": [
+            "1057-9214",
+            "1099-1360"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "abdc-b",
+            "anvur-scientific",
+            "cwts-core",
+            "jufo-1",
+            "norway-1",
+            "poland-40",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Multi-Criteria Decision Analysis",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2314907002"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5085073568",
+            "display_name": "Hatem Masri",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2750-129X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2750-129X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I106663880",
+              "display_name": "University of Bahrain",
+              "ror": "https://ror.org/0317ekv86",
+              "country_code": "BH",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I106663880"
+              ]
+            }
+          ],
+          "countries": [
+            "BH"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Hatem Masri",
+          "raw_affiliation_strings": [
+            "College of Business Administration, University of Bahrain, Sakhir, Bahrain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Business Administration, University of Bahrain, Sakhir, Bahrain",
+              "institution_ids": [
+                "https://openalex.org/I106663880"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5059593304",
+            "display_name": "Fouad Ben Abdelaziz",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9489-5743",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9489-5743"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1289910757",
+              "display_name": "NEOMA Business School",
+              "ror": "https://ror.org/01g1pe685",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I1289910757"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Fouad Ben Abdelaziz",
+          "raw_affiliation_strings": [
+            "NEOMA Business School, Mont-Saint-Aignan, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "NEOMA Business School, Mont-Saint-Aignan, France",
+              "institution_ids": [
+                "https://openalex.org/I1289910757"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5039443673",
+            "display_name": "Houda Alaya",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4205-220X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4205-220X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I108714496",
+              "display_name": "Tunis University",
+              "ror": "https://ror.org/02q1spa57",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I108714496"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210140729",
+              "display_name": "Institut Sup\u00e9rieur de Gestion de Tunis",
+              "ror": "https://ror.org/04w9mdw91",
+              "country_code": "TN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I108714496",
+                "https://openalex.org/I4210140729"
+              ]
+            }
+          ],
+          "countries": [
+            "TN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Houda Alaya",
+          "raw_affiliation_strings": [
+            "Institut Sup\u00e9rieur de Gestion; University of Tunis; Le Bardo Tunisia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institut Sup\u00e9rieur de Gestion; University of Tunis; Le Bardo Tunisia",
+              "institution_ids": [
+                "https://openalex.org/I108714496",
+                "https://openalex.org/I4210140729"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 3,
+      "institutions_distinct_count": 4,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5085073568"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I106663880"
+      ],
+      "apc_list": {
+        "value": 2900,
+        "currency": "USD",
+        "value_usd": 2900
+      },
+      "apc_paid": null,
+      "fwci": 1.0454,
+      "has_fulltext": false,
+      "cited_by_count": 10,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.78814012,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 86,
+        "max": 96
+      },
+      "biblio": {
+        "volume": "23",
+        "issue": "1-2",
+        "first_page": "3",
+        "last_page": "14"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10567",
+        "display_name": "Vehicle Routing Optimization Methods",
+        "score": 0.9951000213623047,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2209",
+          "display_name": "Industrial and Manufacturing Engineering"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10567",
+          "display_name": "Vehicle Routing Optimization Methods",
+          "score": 0.9951000213623047,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2209",
+            "display_name": "Industrial and Manufacturing Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12709",
+          "display_name": "Optimization and Mathematical Programming",
+          "score": 0.003800000064074993,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1803",
+            "display_name": "Management Science and Operations Research"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/18",
+            "display_name": "Decision Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11502",
+          "display_name": "Facility Location and Emergency Management",
+          "score": 0.00019999999494757503,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1803",
+            "display_name": "Management Science and Operations Research"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/18",
+            "display_name": "Decision Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/chance-constrained-programming",
+          "display_name": "chance-constrained programming",
+          "score": 0.843999981880188
+        },
+        {
+          "id": "https://openalex.org/keywords/travel-time-minimization",
+          "display_name": "travel time minimization",
+          "score": 0.878000020980835
+        },
+        {
+          "id": "https://openalex.org/keywords/vehicle-count-minimization",
+          "display_name": "vehicle count minimization",
+          "score": 0.7559999823570251
+        },
+        {
+          "id": "https://openalex.org/keywords/accident-probability",
+          "display_name": "accident probability",
+          "score": 0.8999999761581421
+        },
+        {
+          "id": "https://openalex.org/keywords/stochastic-demand",
+          "display_name": "stochastic demand",
+          "score": 0.6729999780654907
+        },
+        {
+          "id": "https://openalex.org/keywords/stochastic-travel-times",
+          "display_name": "stochastic travel times",
+          "score": 0.6299999952316284
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C61157135",
+          "wikidata": "https://www.wikidata.org/wiki/Q1345279",
+          "display_name": "Goal programming",
+          "level": 2,
+          "score": 0.6769371628761292
+        },
+        {
+          "id": "https://openalex.org/C137631369",
+          "wikidata": "https://www.wikidata.org/wiki/Q7617831",
+          "display_name": "Stochastic programming",
+          "level": 2,
+          "score": 0.6572134494781494
+        },
+        {
+          "id": "https://openalex.org/C126255220",
+          "wikidata": "https://www.wikidata.org/wiki/Q141495",
+          "display_name": "Mathematical optimization",
+          "level": 1,
+          "score": 0.6466169357299805
+        },
+        {
+          "id": "https://openalex.org/C123784306",
+          "wikidata": "https://www.wikidata.org/wiki/Q944041",
+          "display_name": "Vehicle routing problem",
+          "level": 3,
+          "score": 0.640968382358551
+        },
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.5896203517913818
+        },
+        {
+          "id": "https://openalex.org/C194387892",
+          "wikidata": "https://www.wikidata.org/wiki/Q1747770",
+          "display_name": "Stochastic optimization",
+          "level": 2,
+          "score": 0.4691927134990692
+        },
+        {
+          "id": "https://openalex.org/C74172769",
+          "wikidata": "https://www.wikidata.org/wiki/Q1446839",
+          "display_name": "Routing (electronic design automation)",
+          "level": 2,
+          "score": 0.3790701627731323
+        },
+        {
+          "id": "https://openalex.org/C42475967",
+          "wikidata": "https://www.wikidata.org/wiki/Q194292",
+          "display_name": "Operations research",
+          "level": 1,
+          "score": 0.35422033071517944
+        },
+        {
+          "id": "https://openalex.org/C33923547",
+          "wikidata": "https://www.wikidata.org/wiki/Q395",
+          "display_name": "Mathematics",
+          "level": 0,
+          "score": 0.22174230217933655
+        },
+        {
+          "id": "https://openalex.org/C31258907",
+          "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+          "display_name": "Computer network",
+          "level": 1,
+          "score": 0.0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1002/mcda.1563",
+          "doi": "https://doi.org/10.1002/mcda.1563",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1002/mcda.1563",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S197149224",
+            "display_name": "Journal of Multi-Criteria Decision Analysis",
+            "issn_l": "1057-9214",
+            "issn": [
+              "1057-9214",
+              "1099-1360"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "abdc-b",
+              "anvur-scientific",
+              "cwts-core",
+              "jufo-1",
+              "norway-1",
+              "poland-40",
+              "russia-white-list-2",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310320595",
+            "host_organization_name": "Wiley",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310320595"
+            ],
+            "host_organization_lineage_names": [
+              "Wiley"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Journal of Multi-Criteria Decision Analysis",
+          "raw_type": "journal-article"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 32,
+      "referenced_works": [
+        "https://openalex.org/W87550408",
+        "https://openalex.org/W619579273",
+        "https://openalex.org/W1905923734",
+        "https://openalex.org/W1965630584",
+        "https://openalex.org/W1978111418",
+        "https://openalex.org/W1984143531",
+        "https://openalex.org/W1991005468",
+        "https://openalex.org/W2018524852",
+        "https://openalex.org/W2021533552",
+        "https://openalex.org/W2022952894",
+        "https://openalex.org/W2026555082",
+        "https://openalex.org/W2027980371",
+        "https://openalex.org/W2029932115",
+        "https://openalex.org/W2030435702",
+        "https://openalex.org/W2031177899",
+        "https://openalex.org/W2037932849",
+        "https://openalex.org/W2042967365",
+        "https://openalex.org/W2044820623",
+        "https://openalex.org/W2049287714",
+        "https://openalex.org/W2049606892",
+        "https://openalex.org/W2051911912",
+        "https://openalex.org/W2057920006",
+        "https://openalex.org/W2074051818",
+        "https://openalex.org/W2075277350",
+        "https://openalex.org/W2085952738",
+        "https://openalex.org/W2087450241",
+        "https://openalex.org/W2105972067",
+        "https://openalex.org/W2118356869",
+        "https://openalex.org/W2126415128",
+        "https://openalex.org/W2139693430",
+        "https://openalex.org/W2147544122",
+        "https://openalex.org/W2165387188"
+      ],
+      "related_works": [
+        "https://openalex.org/W1998110642",
+        "https://openalex.org/W4229698747",
+        "https://openalex.org/W83165212",
+        "https://openalex.org/W2226862401",
+        "https://openalex.org/W2001012897",
+        "https://openalex.org/W7019443529",
+        "https://openalex.org/W2105972067",
+        "https://openalex.org/W7084027232",
+        "https://openalex.org/W2784550197",
+        "https://openalex.org/W7096318513"
+      ],
+      "abstract_inverted_index": {
+        "This": [
+          0
+        ],
+        "paper": [
+          1
+        ],
+        "addresses": [
+          2
+        ],
+        "a": [
+          3,
+          42,
+          49,
+          62,
+          67,
+          70,
+          74
+        ],
+        "multi-objective": [
+          4,
+          55
+        ],
+        "stochastic": [
+          5,
+          43,
+          56
+        ],
+        "vehicle": [
+          6,
+          57
+        ],
+        "routing": [
+          7,
+          58
+        ],
+        "problem": [
+          8
+        ],
+        "where": [
+          9
+        ],
+        "several": [
+          10
+        ],
+        "conflicting": [
+          11
+        ],
+        "objectives": [
+          12
+        ],
+        "such": [
+          13
+        ],
+        "as": [
+          14
+        ],
+        "the": [
+          15,
+          18,
+          25,
+          54
+        ],
+        "travel": [
+          16,
+          38
+        ],
+        "time,": [
+          17
+        ],
+        "number": [
+          19
+        ],
+        "of": [
+          20,
+          27,
+          41
+        ],
+        "vehicles": [
+          21
+        ],
+        "in": [
+          22
+        ],
+        "use": [
+          23
+        ],
+        "and": [
+          24,
+          37,
+          73
+        ],
+        "probability": [
+          26
+        ],
+        "an": [
+          28
+        ],
+        "accident": [
+          29
+        ],
+        "are": [
+          30,
+          40
+        ],
+        "simultaneously": [
+          31
+        ],
+        "minimized.": [
+          32
+        ],
+        "We": [
+          33
+        ],
+        "suppose": [
+          34
+        ],
+        "that": [
+          35
+        ],
+        "demands": [
+          36
+        ],
+        "durations": [
+          39
+        ],
+        "nature.": [
+          44
+        ],
+        "In": [
+          45
+        ],
+        "order": [
+          46
+        ],
+        "to": [
+          47,
+          53,
+          84
+        ],
+        "build": [
+          48
+        ],
+        "certainty": [
+          50,
+          79
+        ],
+        "equivalent": [
+          51,
+          80
+        ],
+        "program": [
+          52,
+          81
+        ],
+        "problem,": [
+          59
+        ],
+        "we": [
+          60
+        ],
+        "propose": [
+          61
+        ],
+        "solution": [
+          63
+        ],
+        "strategy": [
+          64
+        ],
+        "based": [
+          65
+        ],
+        "on": [
+          66
+        ],
+        "recourse": [
+          68
+        ],
+        "approach,": [
+          69
+        ],
+        "chance-constrained": [
+          71
+        ],
+        "approach": [
+          72
+        ],
+        "goal-programming": [
+          75
+        ],
+        "approach.": [
+          76
+        ],
+        "The": [
+          77
+        ],
+        "resulting": [
+          78
+        ],
+        "is": [
+          82
+        ],
+        "solved": [
+          83
+        ],
+        "optimality": [
+          85
+        ],
+        "using": [
+          86
+        ],
+        "CPLEX.": [
+          87
+        ],
+        "Copyright": [
+          88
+        ],
+        "\u00a9": [
+          89
+        ],
+        "2016": [
+          90
+        ],
+        "John": [
+          91
+        ],
+        "Wiley": [
+          92
+        ],
+        "&": [
+          93
+        ],
+        "Sons,": [
+          94
+        ],
+        "Ltd.": [
+          95
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2314907002",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2016-06-24T00:00:00"
+    }
+  },
+  "crossref:10.3390/futuretransp6050200": {
+    "status": 200,
+    "url": "https://api.crossref.org/works/10.3390/futuretransp6050200",
+    "data": {
+      "status": "ok",
+      "message-type": "work",
+      "message-version": "1.0.0",
+      "message": {
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              23
+            ]
+          ],
+          "date-time": "2026-10-23T21:03:47Z",
+          "timestamp": 1792789427514,
+          "version": "4.5.0"
+        },
+        "reference-count": 47,
+        "publisher": "MDPI AG",
+        "issue": "5",
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  9,
+                  21
+                ]
+              ],
+              "date-time": "2026-09-21T00:00:00Z",
+              "timestamp": 1789948800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "funder": [
+          {
+            "name": "Universit\u00e9 Mohammed VI Polytechnique",
+            "id": [
+              {
+                "id": "https://ror.org/03xc55g68",
+                "id-type": "ROR",
+                "asserted-by": "crossref"
+              }
+            ]
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/03xc55g68",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ]
+          }
+        ],
+        "content-domain": {
+          "domain": [],
+          "crossmark-restriction": false
+        },
+        "short-container-title": [
+          "Future Transp.",
+          "Future Transportation"
+        ],
+        "abstract": "<jats:p>Last-mile planning benefits from two complementary predictive signals before routing: expected package demand at candidate consolidation nodes and area-level road risk. This study develops a retrospective, digital-twin-oriented framework for a Los Angeles case study. It aligns delivery, weather, map, and collision records in a provenance-aware analytical state, preserves candidate-node demand and grid-day collision occurrence as separately defined and validated prediction tasks, and exposes both outputs through a common planning interface. Chronological evaluation across statistical, machine learning, neural, rule-based, and spatial-frequency methods identifies complementary strengths: the LSTM provides the strongest package-unit demand accuracy, while frequency-based road-risk models lead discrimination, classification, and probability performance. A held-out counterfactual planning experiment further shows that using both predictive signals improves service reliability and lowers average route-risk intensity while making the associated fleet and distance trade-offs explicit. The principal contribution is an auditable dual predictive architecture that connects heterogeneous urban data, task-specific validation, and operational planning without collapsing distinct demand and safety targets into a single model.</jats:p>",
+        "DOI": "10.3390/futuretransp6050200",
+        "type": "journal-article",
+        "created": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              21
+            ]
+          ],
+          "date-time": "2026-09-21T10:25:43Z",
+          "timestamp": 1789986343000
+        },
+        "page": "200",
+        "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+        "source": "Crossref",
+        "is-referenced-by-count": 0,
+        "title": [
+          "A Digital-Twin-Oriented Framework for Candidate-Locker Demand and Road-Risk Prediction"
+        ],
+        "prefix": "10.3390",
+        "volume": "6",
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0009-0001-5492-2815",
+            "authenticated-orcid": false,
+            "given": "Mohamed-Ali",
+            "family": "Ejjanfi",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "LARILE, ENSEM, Hassan II University of Casablanca, Casablanca 20230, Morocco"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              },
+              {
+                "role": "conceptualization",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "methodology",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "software",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "data-curation",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "investigation",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "visualization",
+                "vocabulary": "credit"
+              }
+            ]
+          },
+          {
+            "given": "Kadim Lahcen",
+            "family": "Nadime",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "LARILE, ENSEM, Hassan II University of Casablanca, Casablanca 20230, Morocco"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              },
+              {
+                "role": "conceptualization",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "methodology",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "validation",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "formal-analysis",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "investigation",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "writing-original-draft",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "writing-review-editing",
+                "vocabulary": "credit"
+              }
+            ]
+          },
+          {
+            "given": "Jamal",
+            "family": "Benhra",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "LARILE, ENSEM, Hassan II University of Casablanca, Casablanca 20230, Morocco"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              },
+              {
+                "role": "writing-review-editing",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "formal-analysis",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "validation",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "methodology",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "conceptualization",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "supervision",
+                "vocabulary": "credit"
+              }
+            ]
+          }
+        ],
+        "member": "1968",
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              21
+            ]
+          ]
+        },
+        "reference": [
+          {
+            "key": "ref_1",
+            "doi-asserted-by": "crossref",
+            "first-page": "1",
+            "DOI": "10.1007/s00291-020-00607-8",
+            "article-title": "Last-mile delivery concepts: A survey from an operational research perspective",
+            "volume": "43",
+            "author": "Boysen",
+            "year": "2020",
+            "journal-title": "OR Spectr."
+          },
+          {
+            "key": "ref_2",
+            "doi-asserted-by": "crossref",
+            "first-page": "164",
+            "DOI": "10.1016/j.tra.2020.01.003",
+            "article-title": "Characterizing urban last-mile distribution strategies in mature and emerging e-commerce markets",
+            "volume": "133",
+            "author": "Janjevic",
+            "year": "2020",
+            "journal-title": "Transp. Res. Part A Policy Pract."
+          },
+          {
+            "key": "ref_3",
+            "doi-asserted-by": "crossref",
+            "first-page": "251",
+            "DOI": "10.1080/00207543.2017.1395490",
+            "article-title": "A parcel locker network as a solution to the logistics last mile problem",
+            "volume": "56",
+            "author": "Deutsch",
+            "year": "2017",
+            "journal-title": "Int. J. Prod. Res."
+          },
+          {
+            "key": "ref_4",
+            "doi-asserted-by": "crossref",
+            "first-page": "102059",
+            "DOI": "10.1016/j.tre.2020.102059",
+            "article-title": "Last-mile delivery: Optimal locker location under multinomial logit choice model",
+            "volume": "142",
+            "author": "Lin",
+            "year": "2020",
+            "journal-title": "Transp. Res. Part E Logist. Transp. Rev."
+          },
+          {
+            "key": "ref_5",
+            "doi-asserted-by": "crossref",
+            "first-page": "2425",
+            "DOI": "10.1287/msom.2021.1000",
+            "article-title": "Last Mile Innovation: The Case of the Locker Alliance Network",
+            "volume": "24",
+            "author": "Lyu",
+            "year": "2022",
+            "journal-title": "Manuf. Serv. Oper. Manag."
+          },
+          {
+            "key": "ref_6",
+            "doi-asserted-by": "crossref",
+            "first-page": "102721",
+            "DOI": "10.1016/j.omega.2022.102721",
+            "article-title": "Determining locations and layouts for parcel lockers to support supply chain viability at the last mile",
+            "volume": "113",
+            "author": "Kahr",
+            "year": "2022",
+            "journal-title": "Omega"
+          },
+          {
+            "key": "ref_7",
+            "doi-asserted-by": "crossref",
+            "first-page": "102910",
+            "DOI": "10.1016/j.omega.2023.102910",
+            "article-title": "Locker box location planning under uncertainty in demand and capacity availability",
+            "volume": "120",
+            "author": "Mancini",
+            "year": "2023",
+            "journal-title": "Omega"
+          },
+          {
+            "key": "ref_8",
+            "doi-asserted-by": "crossref",
+            "first-page": "103216",
+            "DOI": "10.1016/j.tre.2023.103216",
+            "article-title": "The service points\u2019 location and capacity problem",
+            "volume": "176",
+            "author": "Raviv",
+            "year": "2023",
+            "journal-title": "Transp. Res. Part E Logist. Transp. Rev."
+          },
+          {
+            "key": "ref_9",
+            "doi-asserted-by": "crossref",
+            "first-page": "418",
+            "DOI": "10.1108/IJPDLM-01-2023-0055",
+            "article-title": "Integrating mobile parcel lockers into last-mile delivery networks: An operational design for home delivery, stationary, and mobile parcel lockers",
+            "volume": "54",
+            "author": "Peppel",
+            "year": "2024",
+            "journal-title": "Int. J. Phys. Distrib. Logist. Manag."
+          },
+          {
+            "key": "ref_10",
+            "doi-asserted-by": "crossref",
+            "first-page": "103780",
+            "DOI": "10.1016/j.trc.2022.103780",
+            "article-title": "Who moves the locker? A benchmark study of alternative mobile parcel locker concepts",
+            "volume": "142",
+            "author": "Schwerdfeger",
+            "year": "2022",
+            "journal-title": "Transp. Res. Part C Emerg. Technol."
+          },
+          {
+            "key": "ref_11",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Cheng, C., Sakai, T., Alho, A., Cheah, L., and Ben-Akiva, M. (2021). Exploring the Relationship between Locational and Household Characteristics and E-Commerce Home Delivery Demand. Logistics, 5.",
+            "DOI": "10.3390/logistics5020029"
+          },
+          {
+            "key": "ref_12",
+            "doi-asserted-by": "crossref",
+            "first-page": "102864",
+            "DOI": "10.1016/j.jtrangeo.2020.102864",
+            "article-title": "Estimating small area demand for online package delivery",
+            "volume": "88",
+            "author": "Fabusuyi",
+            "year": "2020",
+            "journal-title": "J. Transp. Geogr."
+          },
+          {
+            "key": "ref_13",
+            "doi-asserted-by": "crossref",
+            "first-page": "1002",
+            "DOI": "10.1080/13675567.2023.2213641",
+            "article-title": "Modeling spatial dimensions of parcel delivery demand and its determinants",
+            "volume": "28",
+            "author": "Shin",
+            "year": "2023",
+            "journal-title": "Int. J. Logist. Res. Appl."
+          },
+          {
+            "key": "ref_14",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Kim, E., Amarbayasgalan, T., and Jung, H. (2022). Efficient Weighted Ensemble Method for Predicting Peak-Period Postal Logistics Volume: A South Korean Case Study. Appl. Sci., 12.",
+            "DOI": "10.3390/app122311962"
+          },
+          {
+            "key": "ref_15",
+            "doi-asserted-by": "crossref",
+            "first-page": "2297",
+            "DOI": "10.1007/s40747-021-00297-x",
+            "article-title": "Regional logistics demand forecasting: A BP neural network approach",
+            "volume": "9",
+            "author": "Huang",
+            "year": "2021",
+            "journal-title": "Complex Intell. Syst."
+          },
+          {
+            "key": "ref_16",
+            "doi-asserted-by": "crossref",
+            "first-page": "607",
+            "DOI": "10.1016/j.ifacol.2022.09.465",
+            "article-title": "Demand forecasting for delivery platforms by using neural network",
+            "volume": "55",
+            "author": "Abbate",
+            "year": "2022",
+            "journal-title": "IFAC-PapersOnLine"
+          },
+          {
+            "key": "ref_17",
+            "doi-asserted-by": "crossref",
+            "first-page": "705",
+            "DOI": "10.1016/j.ijforecast.2021.11.001",
+            "article-title": "Forecasting: Theory and practice",
+            "volume": "38",
+            "author": "Petropoulos",
+            "year": "2022",
+            "journal-title": "Int. J. Forecast."
+          },
+          {
+            "key": "ref_18",
+            "doi-asserted-by": "crossref",
+            "first-page": "388",
+            "DOI": "10.1016/j.ijforecast.2020.06.008",
+            "article-title": "Recurrent Neural Networks for Time Series Forecasting: Current status and future directions",
+            "volume": "37",
+            "author": "Hewamalage",
+            "year": "2021",
+            "journal-title": "Int. J. Forecast."
+          },
+          {
+            "key": "ref_19",
+            "doi-asserted-by": "crossref",
+            "first-page": "291",
+            "DOI": "10.1016/j.tra.2010.02.001",
+            "article-title": "The statistical analysis of crash-frequency data: A review and assessment of methodological alternatives",
+            "volume": "44",
+            "author": "Lord",
+            "year": "2010",
+            "journal-title": "Transp. Res. Part A Policy Pract."
+          },
+          {
+            "key": "ref_20",
+            "first-page": "1",
+            "article-title": "Analytic methods in accident research: Methodological frontier and future directions",
+            "volume": "1",
+            "author": "Mannering",
+            "year": "2014",
+            "journal-title": "Anal. Methods Accid. Res."
+          },
+          {
+            "key": "ref_21",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Marcillo, P., Valdivieso Caraguay, \u00c1.L., and Hern\u00e1ndez-\u00c1lvarez, M. (2022). A Systematic Literature Review of Learning-Based Traffic Accident Prediction Models Based on Heterogeneous Sources. Appl. Sci., 12.",
+            "DOI": "10.3390/app12094529"
+          },
+          {
+            "key": "ref_22",
+            "doi-asserted-by": "crossref",
+            "first-page": "107378",
+            "DOI": "10.1016/j.aap.2023.107378",
+            "article-title": "Advances, challenges, and future research needs in machine learning-based crash prediction models: A systematic review",
+            "volume": "194",
+            "author": "Ali",
+            "year": "2024",
+            "journal-title": "Accid. Anal. Prev."
+          },
+          {
+            "key": "ref_23",
+            "doi-asserted-by": "crossref",
+            "first-page": "782",
+            "DOI": "10.1080/08839514.2021.1935588",
+            "article-title": "A New Spatio-Temporal Neural Network Approach for Traffic Accident Forecasting",
+            "volume": "35",
+            "author": "Aznarte",
+            "year": "2021",
+            "journal-title": "Appl. Artif. Intell."
+          },
+          {
+            "key": "ref_24",
+            "doi-asserted-by": "crossref",
+            "first-page": "125315",
+            "DOI": "10.1016/j.eswa.2024.125315",
+            "article-title": "Crash risk prediction using sparse collision data: Granger causal inference and graph convolutional network approaches",
+            "volume": "259",
+            "author": "Hu",
+            "year": "2025",
+            "journal-title": "Expert Syst. Appl."
+          },
+          {
+            "key": "ref_25",
+            "first-page": "100642",
+            "article-title": "Spatiotemporal Risk Mapping of Statewide Weather-related Traffic Crashes: A Machine Learning Approach",
+            "volume": "20",
+            "author": "Ogungbire",
+            "year": "2025",
+            "journal-title": "Mach. Learn. Appl."
+          },
+          {
+            "key": "ref_26",
+            "doi-asserted-by": "crossref",
+            "first-page": "775",
+            "DOI": "10.1080/09537287.2020.1768450",
+            "article-title": "A digital supply chain twin for managing the disruption risks and resilience in the era of Industry 4.0",
+            "volume": "32",
+            "author": "Ivanov",
+            "year": "2020",
+            "journal-title": "Prod. Plan. Control"
+          },
+          {
+            "key": "ref_27",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Gerlach, B., Zarnitz, S., Nitsche, B., and Straube, F. (2021). Digital Supply Chain Twins\u2014Conceptual Clarification, Use Cases and Benefits. Logistics, 5.",
+            "DOI": "10.3390/logistics5040086"
+          },
+          {
+            "key": "ref_28",
+            "doi-asserted-by": "crossref",
+            "first-page": "2216768",
+            "DOI": "10.1080/21650020.2023.2216768",
+            "article-title": "Digital twin applications in urban logistics: An overview",
+            "volume": "11",
+            "author": "Abouelrous",
+            "year": "2023",
+            "journal-title": "Urban Plan. Transp. Res."
+          },
+          {
+            "key": "ref_29",
+            "doi-asserted-by": "crossref",
+            "first-page": "1025",
+            "DOI": "10.1287/mnsc.2018.3253",
+            "article-title": "From Predictive to Prescriptive Analytics",
+            "volume": "66",
+            "author": "Bertsimas",
+            "year": "2020",
+            "journal-title": "Manag. Sci."
+          },
+          {
+            "key": "ref_30",
+            "doi-asserted-by": "crossref",
+            "first-page": "2271",
+            "DOI": "10.1007/s40747-021-00293-1",
+            "article-title": "Data-driven optimization for last-mile delivery",
+            "volume": "9",
+            "author": "Chu",
+            "year": "2021",
+            "journal-title": "Complex Intell. Syst."
+          },
+          {
+            "key": "ref_31",
+            "doi-asserted-by": "crossref",
+            "first-page": "1262",
+            "DOI": "10.1111/poms.13926",
+            "article-title": "Do it right the first time: Vehicle routing with home delivery attempt predictors",
+            "volume": "32",
+            "author": "Lim",
+            "year": "2023",
+            "journal-title": "Prod. Oper. Manag."
+          },
+          {
+            "key": "ref_32",
+            "doi-asserted-by": "crossref",
+            "first-page": "8",
+            "DOI": "10.1287/trsc.2022.1173",
+            "article-title": "2021 Amazon Last Mile Routing Research Challenge: Data Set",
+            "volume": "58",
+            "author": "Arora",
+            "year": "2024",
+            "journal-title": "Transp. Sci."
+          },
+          {
+            "key": "ref_33",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Iannaccone, G., Marcucci, E., and Gatta, V. (2021). What Young E-Consumers Want? Forecasting Parcel Lockers Choice in Rome. Logistics, 5.",
+            "DOI": "10.3390/logistics5030057"
+          },
+          {
+            "key": "ref_34",
+            "doi-asserted-by": "crossref",
+            "first-page": "183",
+            "DOI": "10.18757/ejtir.2022.22.2.6427",
+            "article-title": "Consumer preferences for parcel delivery methods: The potential of parcel locker use in the Netherlands",
+            "volume": "22",
+            "author": "Molin",
+            "year": "2022",
+            "journal-title": "Eur. J. Transp. Infrastruct. Res."
+          },
+          {
+            "key": "ref_35",
+            "doi-asserted-by": "crossref",
+            "first-page": "1266",
+            "DOI": "10.3390/futuretransp4040061",
+            "article-title": "Re-Supplying Autonomous Mobile Parcel Lockers in Last-Mile Distribution",
+            "volume": "4",
+            "author": "Hedayati",
+            "year": "2024",
+            "journal-title": "Future Transp."
+          },
+          {
+            "key": "ref_36",
+            "doi-asserted-by": "crossref",
+            "first-page": "106686",
+            "DOI": "10.1016/j.cor.2024.106686",
+            "article-title": "Out-of-home delivery in last-mile logistics: A review",
+            "volume": "168",
+            "author": "Janinhoff",
+            "year": "2024",
+            "journal-title": "Comput. Oper. Res."
+          },
+          {
+            "key": "ref_37",
+            "doi-asserted-by": "crossref",
+            "first-page": "1735",
+            "DOI": "10.1162/neco.1997.9.8.1735",
+            "article-title": "Long Short-Term Memory",
+            "volume": "9",
+            "author": "Hochreiter",
+            "year": "1997",
+            "journal-title": "Neural Comput."
+          },
+          {
+            "key": "ref_38",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Chen, T., and Guestrin, C. (2016, January 13\u201317). XGBoost. Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, San Francisco, CA, USA.",
+            "DOI": "10.1145/2939672.2939785"
+          },
+          {
+            "key": "ref_39",
+            "doi-asserted-by": "crossref",
+            "first-page": "109086",
+            "DOI": "10.1016/j.engappai.2024.109086",
+            "article-title": "Enhancing road safety with machine learning: Current advances and future directions in accident prediction using non-visual data",
+            "volume": "137",
+            "author": "Chai",
+            "year": "2024",
+            "journal-title": "Eng. Appl. Artif. Intell."
+          },
+          {
+            "key": "ref_40",
+            "doi-asserted-by": "crossref",
+            "first-page": "1",
+            "DOI": "10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2",
+            "article-title": "Verification of Forecasts Expressed in Terms of Probability",
+            "volume": "78",
+            "author": "Brier",
+            "year": "1950",
+            "journal-title": "Mon. Weather. Rev."
+          },
+          {
+            "key": "ref_41",
+            "doi-asserted-by": "crossref",
+            "first-page": "103686",
+            "DOI": "10.1016/j.tra.2023.103686",
+            "article-title": "Resilience towarded Digital Twins to improve the adaptability of transportation systems",
+            "volume": "173",
+            "author": "Feng",
+            "year": "2023",
+            "journal-title": "Transp. Res. Part A Policy Pract."
+          },
+          {
+            "key": "ref_42",
+            "doi-asserted-by": "crossref",
+            "first-page": "103066",
+            "DOI": "10.1016/j.tre.2023.103066",
+            "article-title": "Assessing last-mile distribution resilience under demand disruptions",
+            "volume": "172",
+            "author": "Pahwa",
+            "year": "2023",
+            "journal-title": "Transp. Res. Part E Logist. Transp. Rev."
+          },
+          {
+            "key": "ref_43",
+            "unstructured": "Zippenfenig, P. (2026, September 03). Open-Meteo.com Weather API. Zenodo. Available online: https://zenodo.org/records/14582479."
+          },
+          {
+            "key": "ref_44",
+            "unstructured": "Los Angeles Police Department (2026, September 03). Traffic Collision Data from 2010 to Present. Los Angeles Open Data Portal. Available online: https://data.lacity.org/resource/d5tf-ez2w.json."
+          },
+          {
+            "key": "ref_45",
+            "unstructured": "OpenStreetMap Contributors (2026, September 03). OpenStreetMap Data: Parcel-Locker Elements in Los Angeles. Retrieved Through the Overpass API Using the Tag amenity=parcel_locker. Available online: https://www.openstreetmap.org/."
+          },
+          {
+            "key": "ref_46",
+            "doi-asserted-by": "crossref",
+            "unstructured": "Radwan, A.G., Abd-El-Hafiz, S.K., Abdel Halim, I., Liu, Y., and Qiu, M. (2025). Towards a Data-Driven Predictive Framework: A Comparison of Artificial Neural Networks and Recurrent Models for Financial Time Series. Advanced Research Trends in Sustainable Solutions, Data Analytics, and Security, IGI Global Scientific Publishing.",
+            "DOI": "10.4018/979-8-3693-7117-6"
+          },
+          {
+            "key": "ref_47",
+            "doi-asserted-by": "crossref",
+            "first-page": "8870924",
+            "DOI": "10.1155/je/8870924",
+            "article-title": "A Blockchain- and RFID-Based System for Enhanced Traceability and Fraud Prevention in Supply Chain Management",
+            "volume": "2026",
+            "author": "Nadime",
+            "year": "2026",
+            "journal-title": "J. Eng."
+          }
+        ],
+        "container-title": [
+          "Future Transportation"
+        ],
+        "original-title": [],
+        "language": "en",
+        "link": [
+          {
+            "URL": "https://www.mdpi.com/2673-7590/6/5/200/pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "deposited": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              23
+            ]
+          ],
+          "date-time": "2026-09-23T04:19:27Z",
+          "timestamp": 1790137167000
+        },
+        "score": 1,
+        "resource": {
+          "primary": {
+            "URL": "https://www.mdpi.com/2673-7590/6/5/200"
+          }
+        },
+        "subtitle": [],
+        "short-title": [],
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              21
+            ]
+          ]
+        },
+        "references-count": 47,
+        "journal-issue": {
+          "issue": "5",
+          "published-online": {
+            "date-parts": [
+              [
+                2026,
+                10
+              ]
+            ]
+          }
+        },
+        "alternative-id": [
+          "futuretransp6050200"
+        ],
+        "URL": "https://doi.org/10.3390/futuretransp6050200",
+        "relation": {},
+        "ISSN": [
+          "2673-7590"
+        ],
+        "issn-type": [
+          {
+            "value": "2673-7590",
+            "type": "electronic"
+          }
+        ],
+        "subject": [],
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              21
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "openalex:10.3390/futuretransp6050200": {
+    "status": 200,
+    "url": "https://api.openalex.org/works/https://doi.org/10.3390/futuretransp6050200",
+    "data": {
+      "id": "https://openalex.org/W7213935616",
+      "doi": "https://doi.org/10.3390/futuretransp6050200",
+      "title": "A Digital-Twin-Oriented Framework for Candidate-Locker Demand and Road-Risk Prediction",
+      "display_name": "A Digital-Twin-Oriented Framework for Candidate-Locker Demand and Road-Risk Prediction",
+      "alternate_titles": [],
+      "publication_year": 2026,
+      "publication_date": "2026-09-21",
+      "ids": {
+        "openalex": "https://openalex.org/W7213935616",
+        "doi": "https://doi.org/10.3390/futuretransp6050200"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.3390/futuretransp6050200",
+        "doi": "https://doi.org/10.3390/futuretransp6050200",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/futuretransp6050200",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210217880",
+          "display_name": "Future Transportation",
+          "issn_l": "2673-7590",
+          "issn": [
+            "2673-7590"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "norway-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Future Transportation",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W7213935616"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref",
+        "doaj"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "gold",
+        "oa_url": "https://doi.org/10.3390/futuretransp6050200",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5120276622",
+            "display_name": "Mohamed-Ali Ejjanfi",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0001-5492-2815",
+            "observed_orcids": [
+              "https://orcid.org/0009-0001-5492-2815"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99297268",
+              "display_name": "University of Hassan II Casablanca",
+              "ror": "https://ror.org/001q4kn48",
+              "country_code": "MA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99297268"
+              ]
+            }
+          ],
+          "countries": [
+            "MA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/data-curation",
+              "display_name": "Data curation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/investigation",
+              "display_name": "Investigation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/methodology",
+              "display_name": "Methodology"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/software",
+              "display_name": "Software"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/visualization",
+              "display_name": "Visualization"
+            }
+          ],
+          "raw_author_name": "Mohamed-Ali Ejjanfi",
+          "raw_affiliation_strings": [
+            "LARILE, ENSEM, Hassan II University of Casablanca, Casablanca 20230, Morocco"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0001-5492-2815",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "LARILE, ENSEM, Hassan II University of Casablanca, Casablanca 20230, Morocco",
+              "institution_ids": [
+                "https://openalex.org/I99297268"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5092244587",
+            "display_name": "Kadim Lahcen Nadime",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9350-7422",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9350-7422"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99297268",
+              "display_name": "University of Hassan II Casablanca",
+              "ror": "https://ror.org/001q4kn48",
+              "country_code": "MA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99297268"
+              ]
+            }
+          ],
+          "countries": [
+            "MA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/formal-analysis",
+              "display_name": "Formal analysis"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/investigation",
+              "display_name": "Investigation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/methodology",
+              "display_name": "Methodology"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/validation",
+              "display_name": "Validation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-original-draft",
+              "display_name": "Writing \u2013 original draft"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing \u2013 review & editing"
+            }
+          ],
+          "raw_author_name": "Kadim Lahcen Nadime",
+          "raw_affiliation_strings": [
+            "LARILE, ENSEM, Hassan II University of Casablanca, Casablanca 20230, Morocco"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "LARILE, ENSEM, Hassan II University of Casablanca, Casablanca 20230, Morocco",
+              "institution_ids": [
+                "https://openalex.org/I99297268"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5088174197",
+            "display_name": "Jamal Benhra",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8883-4610",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8883-4610"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99297268",
+              "display_name": "University of Hassan II Casablanca",
+              "ror": "https://ror.org/001q4kn48",
+              "country_code": "MA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99297268"
+              ]
+            }
+          ],
+          "countries": [
+            "MA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/formal-analysis",
+              "display_name": "Formal analysis"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/methodology",
+              "display_name": "Methodology"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/supervision",
+              "display_name": "Supervision"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/validation",
+              "display_name": "Validation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing \u2013 review & editing"
+            }
+          ],
+          "raw_author_name": "Jamal Benhra",
+          "raw_affiliation_strings": [
+            "LARILE, ENSEM, Hassan II University of Casablanca, Casablanca 20230, Morocco"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "LARILE, ENSEM, Hassan II University of Casablanca, Casablanca 20230, Morocco",
+              "institution_ids": [
+                "https://openalex.org/I99297268"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5092244587"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I99297268"
+      ],
+      "apc_list": {
+        "value": 1000,
+        "currency": "CHF",
+        "value_usd": 1207
+      },
+      "apc_paid": {
+        "value": 1000,
+        "currency": "CHF",
+        "value_usd": 1207
+      },
+      "fwci": 0.0,
+      "has_fulltext": false,
+      "cited_by_count": 0,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.0,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": null,
+      "biblio": {
+        "volume": "6",
+        "issue": "5",
+        "first_page": "200",
+        "last_page": "200"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T12306",
+        "display_name": "Urban and Freight Transport Logistics",
+        "score": 0.9994999766349792,
+        "subfield": {
+          "id": "https://openalex.org/subfields/3313",
+          "display_name": "Transportation"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/33",
+          "display_name": "Social Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T12306",
+          "display_name": "Urban and Freight Transport Logistics",
+          "score": 0.9994999766349792,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3313",
+            "display_name": "Transportation"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10567",
+          "display_name": "Vehicle Routing Optimization Methods",
+          "score": 9.999999747378752e-05,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2209",
+            "display_name": "Industrial and Manufacturing Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11344",
+          "display_name": "Traffic Prediction and Management Techniques",
+          "score": 9.999999747378752e-05,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3313",
+            "display_name": "Transportation"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/last-mile-delivery",
+          "display_name": "last-mile delivery",
+          "score": 0.7020000219345093
+        },
+        {
+          "id": "https://openalex.org/keywords/digital-twin",
+          "display_name": "digital twin",
+          "score": 0.8050000071525574
+        },
+        {
+          "id": "https://openalex.org/keywords/collision-prediction",
+          "display_name": "collision prediction",
+          "score": 0.4230000078678131
+        },
+        {
+          "id": "https://openalex.org/keywords/lstm",
+          "display_name": "LSTM",
+          "score": 0.4690000116825104
+        },
+        {
+          "id": "https://openalex.org/keywords/service-reliability",
+          "display_name": "service reliability",
+          "score": 0.8180000185966492
+        },
+        {
+          "id": "https://openalex.org/keywords/data-provenance",
+          "display_name": "data provenance",
+          "score": 0.6779999732971191
+        },
+        {
+          "id": "https://openalex.org/keywords/los-angeles",
+          "display_name": "Los Angeles",
+          "score": 0.8379999995231628
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C108650721",
+          "wikidata": "https://www.wikidata.org/wiki/Q1783253",
+          "display_name": "Counterfactual thinking",
+          "level": 2,
+          "score": 0.772599995136261
+        },
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.6187999844551086
+        },
+        {
+          "id": "https://openalex.org/C43214815",
+          "wikidata": "https://www.wikidata.org/wiki/Q7310987",
+          "display_name": "Reliability (semiconductor)",
+          "level": 3,
+          "score": 0.5069000124931335
+        },
+        {
+          "id": "https://openalex.org/C193809577",
+          "wikidata": "https://www.wikidata.org/wiki/Q3409300",
+          "display_name": "Demand forecasting",
+          "level": 2,
+          "score": 0.505299985408783
+        },
+        {
+          "id": "https://openalex.org/C45804977",
+          "wikidata": "https://www.wikidata.org/wiki/Q7239673",
+          "display_name": "Predictive modelling",
+          "level": 2,
+          "score": 0.4023999869823456
+        },
+        {
+          "id": "https://openalex.org/C42475967",
+          "wikidata": "https://www.wikidata.org/wiki/Q194292",
+          "display_name": "Operations research",
+          "level": 1,
+          "score": 0.3763999938964844
+        },
+        {
+          "id": "https://openalex.org/C2983523559",
+          "wikidata": "https://www.wikidata.org/wiki/Q410657",
+          "display_name": "On demand",
+          "level": 2,
+          "score": 0.37610000371932983
+        },
+        {
+          "id": "https://openalex.org/C2780378061",
+          "wikidata": "https://www.wikidata.org/wiki/Q25351891",
+          "display_name": "Service (business)",
+          "level": 2,
+          "score": 0.3659000098705292
+        },
+        {
+          "id": "https://openalex.org/C121704057",
+          "wikidata": "https://www.wikidata.org/wiki/Q352070",
+          "display_name": "Collision",
+          "level": 2,
+          "score": 0.359499990940094
+        },
+        {
+          "id": "https://openalex.org/C32597650",
+          "wikidata": "https://www.wikidata.org/wiki/Q5255044",
+          "display_name": "Demand patterns",
+          "level": 3,
+          "score": 0.3544999957084656
+        },
+        {
+          "id": "https://openalex.org/C2781007418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1456934",
+          "display_name": "Capacity planning",
+          "level": 2,
+          "score": 0.3416999876499176
+        },
+        {
+          "id": "https://openalex.org/C90673727",
+          "wikidata": "https://www.wikidata.org/wiki/Q901718",
+          "display_name": "Product (mathematics)",
+          "level": 2,
+          "score": 0.334199994802475
+        },
+        {
+          "id": "https://openalex.org/C2780980858",
+          "wikidata": "https://www.wikidata.org/wiki/Q110022",
+          "display_name": "Dual (grammatical number)",
+          "level": 2,
+          "score": 0.3280999958515167
+        },
+        {
+          "id": "https://openalex.org/C2779343474",
+          "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+          "display_name": "Context (archaeology)",
+          "level": 2,
+          "score": 0.32760000228881836
+        },
+        {
+          "id": "https://openalex.org/C144559511",
+          "wikidata": "https://www.wikidata.org/wiki/Q2986279",
+          "display_name": "Principal (computer security)",
+          "level": 2,
+          "score": 0.311599999666214
+        },
+        {
+          "id": "https://openalex.org/C2776014549",
+          "wikidata": "https://www.wikidata.org/wiki/Q3050847",
+          "display_name": "Consolidation (business)",
+          "level": 2,
+          "score": 0.29179999232292175
+        },
+        {
+          "id": "https://openalex.org/C154945302",
+          "wikidata": "https://www.wikidata.org/wiki/Q11660",
+          "display_name": "Artificial intelligence",
+          "level": 1,
+          "score": 0.29100000858306885
+        },
+        {
+          "id": "https://openalex.org/C2780440489",
+          "wikidata": "https://www.wikidata.org/wiki/Q5227278",
+          "display_name": "Data-driven",
+          "level": 2,
+          "score": 0.2745000123977661
+        },
+        {
+          "id": "https://openalex.org/C2780451532",
+          "wikidata": "https://www.wikidata.org/wiki/Q759676",
+          "display_name": "Task (project management)",
+          "level": 2,
+          "score": 0.272599995136261
+        },
+        {
+          "id": "https://openalex.org/C39118121",
+          "wikidata": "https://www.wikidata.org/wiki/Q1034047",
+          "display_name": "Transportation planning",
+          "level": 2,
+          "score": 0.26159998774528503
+        },
+        {
+          "id": "https://openalex.org/C124101348",
+          "wikidata": "https://www.wikidata.org/wiki/Q172491",
+          "display_name": "Data mining",
+          "level": 1,
+          "score": 0.2597000002861023
+        },
+        {
+          "id": "https://openalex.org/C2780864053",
+          "wikidata": "https://www.wikidata.org/wiki/Q5147495",
+          "display_name": "Collision avoidance",
+          "level": 3,
+          "score": 0.2551000118255615
+        },
+        {
+          "id": "https://openalex.org/C119857082",
+          "wikidata": "https://www.wikidata.org/wiki/Q2539",
+          "display_name": "Machine learning",
+          "level": 1,
+          "score": 0.25459998846054077
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.3390/futuretransp6050200",
+          "doi": "https://doi.org/10.3390/futuretransp6050200",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.3390/futuretransp6050200",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4210217880",
+            "display_name": "Future Transportation",
+            "issn_l": "2673-7590",
+            "issn": [
+              "2673-7590"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": true,
+            "listed_in": [
+              "cwts-core",
+              "doaj",
+              "norway-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310310987",
+            "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310310987"
+            ],
+            "host_organization_lineage_names": [
+              "Multidisciplinary Digital Publishing Institute"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Future Transportation",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:doaj.org/article:e7fa551a856b46dfae35c08dfb0b082d",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://doaj.org/article/e7fa551a856b46dfae35c08dfb0b082d",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306401280",
+            "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "Future Transportation, Vol 6, Iss 5, p 200 (2026)",
+          "raw_type": "article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.3390/futuretransp6050200",
+        "doi": "https://doi.org/10.3390/futuretransp6050200",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/futuretransp6050200",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210217880",
+          "display_name": "Future Transportation",
+          "issn_l": "2673-7590",
+          "issn": [
+            "2673-7590"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "norway-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Future Transportation",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [
+        {
+          "id": "https://metadata.un.org/sdg/9",
+          "score": 1.0,
+          "display_name": "Industry, innovation and infrastructure"
+        },
+        {
+          "id": "https://metadata.un.org/sdg/11",
+          "score": 1.0,
+          "display_name": "Sustainable cities and communities"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [
+        {
+          "id": "https://openalex.org/F4320316682",
+          "display_name": "Universit\u00e9 Mohammed VI Polytechnique",
+          "ror": "https://ror.org/03xc55g68"
+        },
+        {
+          "id": "https://openalex.org/F4320329608",
+          "display_name": "Universit\u00e9 Hassan II de Casablanca",
+          "ror": "https://ror.org/001q4kn48"
+        }
+      ],
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 44,
+      "referenced_works": [
+        "https://openalex.org/W1507350577",
+        "https://openalex.org/W1980399291",
+        "https://openalex.org/W2064675550",
+        "https://openalex.org/W2073241381",
+        "https://openalex.org/W2106220766",
+        "https://openalex.org/W2295598076",
+        "https://openalex.org/W2767877925",
+        "https://openalex.org/W2971724044",
+        "https://openalex.org/W3003346777",
+        "https://openalex.org/W3008340615",
+        "https://openalex.org/W3026226282",
+        "https://openalex.org/W3087935424",
+        "https://openalex.org/W3088914339",
+        "https://openalex.org/W3111605943",
+        "https://openalex.org/W3131397694",
+        "https://openalex.org/W3133699534",
+        "https://openalex.org/W3159220646",
+        "https://openalex.org/W3160943158",
+        "https://openalex.org/W3193646631",
+        "https://openalex.org/W4200435247",
+        "https://openalex.org/W4225145440",
+        "https://openalex.org/W4226480765",
+        "https://openalex.org/W4284704201",
+        "https://openalex.org/W4285678942",
+        "https://openalex.org/W4295781069",
+        "https://openalex.org/W4310005528",
+        "https://openalex.org/W4311298597",
+        "https://openalex.org/W4313067472",
+        "https://openalex.org/W4321381292",
+        "https://openalex.org/W4366980306",
+        "https://openalex.org/W4377096622",
+        "https://openalex.org/W4379054049",
+        "https://openalex.org/W4379185430",
+        "https://openalex.org/W4385541366",
+        "https://openalex.org/W4387588845",
+        "https://openalex.org/W4388710632",
+        "https://openalex.org/W4392762496",
+        "https://openalex.org/W4396609868",
+        "https://openalex.org/W4401494156",
+        "https://openalex.org/W4402307842",
+        "https://openalex.org/W4403832723",
+        "https://openalex.org/W4406027344",
+        "https://openalex.org/W4408477819",
+        "https://openalex.org/W7160278140"
+      ],
+      "related_works": [
+        "https://openalex.org/W7202392786",
+        "https://openalex.org/W4409814862",
+        "https://openalex.org/W4293057552",
+        "https://openalex.org/W4407089577",
+        "https://openalex.org/W2994753439",
+        "https://openalex.org/W7221568876",
+        "https://openalex.org/W4292174112",
+        "https://openalex.org/W622816764",
+        "https://openalex.org/W7164818485",
+        "https://openalex.org/W2991585525"
+      ],
+      "abstract_inverted_index": {
+        "Last-mile": [
+          0
+        ],
+        "planning": [
+          1,
+          68,
+          105,
+          149
+        ],
+        "benefits": [
+          2
+        ],
+        "from": [
+          3
+        ],
+        "two": [
+          4
+        ],
+        "complementary": [
+          5,
+          82
+        ],
+        "predictive": [
+          6,
+          112,
+          138
+        ],
+        "signals": [
+          7,
+          113
+        ],
+        "before": [
+          8
+        ],
+        "routing:": [
+          9
+        ],
+        "expected": [
+          10
+        ],
+        "package": [
+          11
+        ],
+        "demand": [
+          12,
+          49,
+          90,
+          153
+        ],
+        "at": [
+          13
+        ],
+        "candidate": [
+          14
+        ],
+        "consolidation": [
+          15
+        ],
+        "nodes": [
+          16
+        ],
+        "and": [
+          17,
+          39,
+          50,
+          57,
+          61,
+          78,
+          99,
+          117,
+          127,
+          147,
+          154
+        ],
+        "area-level": [
+          18
+        ],
+        "road": [
+          19
+        ],
+        "risk.": [
+          20
+        ],
+        "This": [
+          21
+        ],
+        "study": [
+          22
+        ],
+        "develops": [
+          23
+        ],
+        "a": [
+          24,
+          29,
+          43,
+          66,
+          158
+        ],
+        "retrospective,": [
+          25
+        ],
+        "digital-twin-oriented": [
+          26
+        ],
+        "framework": [
+          27
+        ],
+        "for": [
+          28
+        ],
+        "Los": [
+          30
+        ],
+        "Angeles": [
+          31
+        ],
+        "case": [
+          32
+        ],
+        "study.": [
+          33
+        ],
+        "It": [
+          34
+        ],
+        "aligns": [
+          35
+        ],
+        "delivery,": [
+          36
+        ],
+        "weather,": [
+          37
+        ],
+        "map,": [
+          38
+        ],
+        "collision": [
+          40,
+          52
+        ],
+        "records": [
+          41
+        ],
+        "in": [
+          42
+        ],
+        "provenance-aware": [
+          44
+        ],
+        "analytical": [
+          45
+        ],
+        "state,": [
+          46
+        ],
+        "preserves": [
+          47
+        ],
+        "candidate-node": [
+          48
+        ],
+        "grid-day": [
+          51
+        ],
+        "occurrence": [
+          53
+        ],
+        "as": [
+          54
+        ],
+        "separately": [
+          55
+        ],
+        "defined": [
+          56
+        ],
+        "validated": [
+          58
+        ],
+        "prediction": [
+          59
+        ],
+        "tasks,": [
+          60
+        ],
+        "exposes": [
+          62
+        ],
+        "both": [
+          63,
+          111
+        ],
+        "outputs": [
+          64
+        ],
+        "through": [
+          65
+        ],
+        "common": [
+          67
+        ],
+        "interface.": [
+          69
+        ],
+        "Chronological": [
+          70
+        ],
+        "evaluation": [
+          71
+        ],
+        "across": [
+          72
+        ],
+        "statistical,": [
+          73
+        ],
+        "machine": [
+          74
+        ],
+        "learning,": [
+          75
+        ],
+        "neural,": [
+          76
+        ],
+        "rule-based,": [
+          77
+        ],
+        "spatial-frequency": [
+          79
+        ],
+        "methods": [
+          80
+        ],
+        "identifies": [
+          81
+        ],
+        "strengths:": [
+          83
+        ],
+        "the": [
+          84,
+          87,
+          124
+        ],
+        "LSTM": [
+          85
+        ],
+        "provides": [
+          86
+        ],
+        "strongest": [
+          88
+        ],
+        "package-unit": [
+          89
+        ],
+        "accuracy,": [
+          91
+        ],
+        "while": [
+          92,
+          122
+        ],
+        "frequency-based": [
+          93
+        ],
+        "road-risk": [
+          94
+        ],
+        "models": [
+          95
+        ],
+        "lead": [
+          96
+        ],
+        "discrimination,": [
+          97
+        ],
+        "classification,": [
+          98
+        ],
+        "probability": [
+          100
+        ],
+        "performance.": [
+          101
+        ],
+        "A": [
+          102
+        ],
+        "held-out": [
+          103
+        ],
+        "counterfactual": [
+          104
+        ],
+        "experiment": [
+          106
+        ],
+        "further": [
+          107
+        ],
+        "shows": [
+          108
+        ],
+        "that": [
+          109,
+          140
+        ],
+        "using": [
+          110
+        ],
+        "improves": [
+          114
+        ],
+        "service": [
+          115
+        ],
+        "reliability": [
+          116
+        ],
+        "lowers": [
+          118
+        ],
+        "average": [
+          119
+        ],
+        "route-risk": [
+          120
+        ],
+        "intensity": [
+          121
+        ],
+        "making": [
+          123
+        ],
+        "associated": [
+          125
+        ],
+        "fleet": [
+          126
+        ],
+        "distance": [
+          128
+        ],
+        "trade-offs": [
+          129
+        ],
+        "explicit.": [
+          130
+        ],
+        "The": [
+          131
+        ],
+        "principal": [
+          132
+        ],
+        "contribution": [
+          133
+        ],
+        "is": [
+          134
+        ],
+        "an": [
+          135
+        ],
+        "auditable": [
+          136
+        ],
+        "dual": [
+          137
+        ],
+        "architecture": [
+          139
+        ],
+        "connects": [
+          141
+        ],
+        "heterogeneous": [
+          142
+        ],
+        "urban": [
+          143
+        ],
+        "data,": [
+          144
+        ],
+        "task-specific": [
+          145
+        ],
+        "validation,": [
+          146
+        ],
+        "operational": [
+          148
+        ],
+        "without": [
+          150
+        ],
+        "collapsing": [
+          151
+        ],
+        "distinct": [
+          152
+        ],
+        "safety": [
+          155
+        ],
+        "targets": [
+          156
+        ],
+        "into": [
+          157
+        ],
+        "single": [
+          159
+        ],
+        "model.": [
+          160
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7213935616",
+      "counts_by_year": [],
+      "updated_date": "2026-11-22T12:46:00.618207",
+      "created_date": "2026-09-22T00:00:00"
+    }
+  }
+}
