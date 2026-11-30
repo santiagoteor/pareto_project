@@ -62,6 +62,9 @@ def validate_rows(rows,cat,instance,rule,rates,costfn):
 
 def worker(specfile):
     spec=read(specfile);out=Path(spec['out']);out.mkdir(parents=True,exist_ok=True)
+    if spec.get('kind')=='exact':
+        from experiments.path_exact_study import run_exact
+        return run_exact(spec)
     def interrupt(*_):raise KeyboardInterrupt('Session watchdog interruption')
     if hasattr(signal,'SIGBREAK'):signal.signal(signal.SIGBREAK,interrupt)
     start=time.perf_counter();cat,instance,rule,rates,costfn,scales,meta=load_case(spec['size'],spec['area'],spec['mode']);loading=time.perf_counter()-start
@@ -148,21 +151,21 @@ class OwnedJob:
         if self.handle:self.k.CloseHandle(self.handle);self.handle=None
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--worker',type=Path);ap.add_argument('--clock',type=Path);ap.add_argument('--size',type=int,default=8);ap.add_argument('--cases',nargs='*');ap.add_argument('--variants',nargs='+',default=['baseline','dp']);ap.add_argument('--iterations',type=int,default=40);ap.add_argument('--plan-limit',type=int,default=400);ap.add_argument('--seeds',type=int,nargs='+',default=[42]);ap.add_argument('--case-seconds',type=int,default=300);a=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--worker',type=Path);ap.add_argument('--clock',type=Path);ap.add_argument('--size',type=int,default=8);ap.add_argument('--cases',nargs='*');ap.add_argument('--variants',nargs='+',default=['baseline','dp']);ap.add_argument('--iterations',type=int,default=40);ap.add_argument('--plan-limit',type=int,default=400);ap.add_argument('--seeds',type=int,nargs='+',default=[42]);ap.add_argument('--case-seconds',type=int,default=300);ap.add_argument('--exact',action='store_true');a=ap.parse_args()
     if a.worker:return worker(a.worker)
     if not a.clock:ap.error('--clock is required')
     clock=read(a.clock);cutoff=datetime.datetime.fromisoformat(clock['experiment_stop']).timestamp();OUT.mkdir(parents=True,exist_ok=True)
     cases=a.cases or [b+':'+m for b in ['B08','B04','B10'] for m in ['cycling','driving','walking']]
     for case in cases:
       area,mode=case.split(':')
-      for variant in a.variants:
+      for variant in (['exact'] if a.exact else a.variants):
         out=OUT/f"N{a.size}-{area}-{mode}-{variant}-i{a.iterations}-b{a.plan_limit}-s{'_'.join(map(str,a.seeds))}"
         if (out/'COMPLETE.json').exists():print('SEALED - skip',out,flush=True);continue
         remaining=cutoff-time.time()
         if remaining<30:print('Experiment cutoff; no new worker',flush=True);return
         out.mkdir(parents=True,exist_ok=True)
         spec=dict(size=a.size,area=area,mode=mode,variant=variant,iterations=a.iterations,patience=20,plan_limit=a.plan_limit,seeds=a.seeds,
-          weights=[0.,.5,1.],epsilon_fractions=[.25,.5,.75],epsilon_guides=[.25,.75],deadline_epoch=min(cutoff,time.time()+a.case_seconds),out=str(out))
+          weights=[0.,.5,1.],epsilon_fractions=[.25,.5,.75],epsilon_guides=[.25,.75],deadline_epoch=min(cutoff,time.time()+a.case_seconds),out=str(out),kind='exact' if a.exact else 'search')
         save(out/'TASK.json',spec)
         env=dict(os.environ,PARETO_PROJECT_ROOT=str(PROJECT),PYTHONPATH=str(CODE),PYTHONDONTWRITEBYTECODE='1')
         with (out/'stdout.log').open('a',encoding='utf-8') as stdout,(out/'stderr.log').open('a',encoding='utf-8') as stderr:
@@ -178,6 +181,7 @@ def main():
                     except subprocess.TimeoutExpired:code=-999
             finally:owner.close()
         save(out/'EXIT.json',dict(code=code,complete=(out/'COMPLETE.json').exists(),deadline_enforced=True,worker_tree_closed=True))
+        save(OUT/'ACTIVE.json',dict(status='idle',last=str(out),owned_worker_closed=True))
         print(case,variant,'exit',code,'complete',(out/'COMPLETE.json').exists(),flush=True)
     save(OUT/'COORDINATOR_FINISHED.json',dict(time_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),all_owned_workers_closed=True))
 
