@@ -1,0 +1,30 @@
+{
+  "status": "isolated_development_pilot_not_definitive_campaign",
+  "session_clock": "docs/development-20261201/SESSION_CLOCK.json",
+  "output_directory": "outputs/development/path-dp-20261201",
+  "principal_field": {"years": [2024, 2025], "representation": "observed", "component": "existing_partial_corridor_index"},
+  "instances": "existing frozen N8 and N20; no customer or demand regeneration",
+  "core_cases": ["B04:driving", "B04:cycling", "B04:walking", "B08:driving", "B08:cycling", "B08:walking", "B10:driving", "B10:cycling", "B10:walking"],
+  "sensitivity_cases": ["B08:cycling", "B10:driving", "B08:walking"],
+  "n8_seeds": [42],
+  "n20_seeds": [42, 101, 202, 307, 509],
+  "distinct_complete_plan_ceiling_per_job": 200,
+  "iterations": [40, 100],
+  "patience": 20,
+  "weights": [0.0, 0.5, 1.0],
+  "epsilon_fractions": [0.25, 0.5, 0.75],
+  "epsilon_targets_source": "previous saved observed-field endpoints; shared across paired arms, no exact-reference injection",
+  "legacy_guides": [0.25, 0.75],
+  "adaptive_guide": "linear 0.9 near minimum-H target to 0.1 near cost-endpoint-H target; paired adaptive arms use one guide each",
+  "exact_reference": "all nine N8 acquired-path domains, capacity/duration/continuity and tour partitioning",
+  "single_path_rule": "exactly one previously acquired economic_priority path per directed OD; no arbitrary fallback",
+  "alternative_representations": {
+    "status": "pending Mario coefficient delivery and scientific adoption",
+    "interface": "src/arc_routing/rate_interface.py:RateBundle",
+    "procedure": "retain principal-field complete solution portfolio and reevaluate identical physical paths under separately versioned validated fields; do not claim independent optimization under alternate fields"
+  },
+  "nodal_component": "diagnostic only; no addition to corridor objective",
+  "demand_1_to_3": "isolated seeded diagnostic, never modifies original instance",
+  "resource_policy": "sequential owned Windows worker tree; 300 seconds per case and session experiment cutoff; label guards fail explicitly, never truncate fronts",
+  "prohibition": "no old N50 resume, definitive campaign, native GLIMS modification, manuscript rewrite, imputation or speculative SPF fit"
+}

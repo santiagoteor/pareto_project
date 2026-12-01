@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "screens": [
+    {
+      "width": 1366,
+      "height": 768,
+      "dark": false,
+      "point_inspection": true,
+      "exact_overlay": true,
+      "missing_case_explicit": true,
+      "no_page_overflow": true,
+      "screenshot": "1366-768-light.png"
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "dark": true,
+      "point_inspection": true,
+      "exact_overlay": true,
+      "missing_case_explicit": true,
+      "no_page_overflow": true,
+      "screenshot": "1366-768-dark.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "dark": false,
+      "point_inspection": true,
+      "exact_overlay": true,
+      "missing_case_explicit": true,
+      "no_page_overflow": true,
+      "screenshot": "1920-1080-light.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "dark": false,
+      "point_inspection": true,
+      "exact_overlay": true,
+      "missing_case_explicit": true,
+      "no_page_overflow": true,
+      "screenshot": "390-844-light.png"
+    }
+  ],
+  "scientific_evaluations": 0,
+  "browser_stopped": true
+}

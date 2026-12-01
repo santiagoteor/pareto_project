@@ -1,0 +1,39 @@
+{
+  "complete": true,
+  "derived_validation_subset": "First5frozenN8SantAntoni driving customers; original demand and paths, not a new experimental instance",
+  "input_identity": {
+    "catalogue": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\driving\\catalogue.json",
+    "catalogue_sha256": "5e04407dd76118df15bbe1b2c1d9050951acc1fa764f853f4c9324be98e510cd",
+    "instance": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\definitive\\20261128T125420Z\\N8\\B10\\instance.json",
+    "instance_sha256": "fe68928ff7dcd19b0086e955f81a98c6331335ea189bb310906b1124d2e71399",
+    "field": "2024-2025-observed-driving",
+    "field_source": {
+      "file": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\cache\\fitting\\63701cbfbb01a193\\2024-2025-observed-driving\\model.json",
+      "sha256": "67f19696a171b340aab586f5779bf2eb217a80556a518305979a58a8d2385d6c",
+      "units": "observed-assigned-event-equivalents/year"
+    },
+    "paths": 89,
+    "pairs": 72,
+    "historical_reference": [
+      17.997634458376062,
+      23.057498485583952
+    ],
+    "reference": [
+      47.19554933333333,
+      183.02037771188122
+    ],
+    "reference_definition": "Original prospective case bound; shared by every paired evaluator, not recomputed from attained fronts",
+    "historical_objective": "Existing partial corridor index only; nodal and unknown contributions remain separate",
+    "old_optimization_used": "Saved H endpoints determine common epsilon targets; old solutions are NOT injected into new search",
+    "path_count_distribution": {
+      "1": 56,
+      "2": 15,
+      "3": 1
+    }
+  },
+  "plans": 501,
+  "physical_combinations": 3350,
+  "vectors": 7,
+  "exact_matches_brute": true,
+  "seconds": 0.3595452000008663
+}

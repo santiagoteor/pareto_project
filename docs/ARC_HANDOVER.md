@@ -1,3 +1,10 @@
+﻿# Completed isolated development - 1 December 2026
+
+READ FIRST: AGENTS.md, RESEARCH_CHARTER.md, docs/development-20261201/PROGRESS.md and SESSION_REPORT.md when present. This isolated branch implements the researcher-authorized path-DP pilot; it does not authorize a definitive replacement campaign. Old N50 was safely STOPPED on30November. Older running PIDs below are historical and MUST NOT be resumed automatically. Authoritative shutdown receipts remain outputs/arc/shutdown-20261130 in the main project. Preserve all original results and main's uncommitted handover changes.
+
+Final status01:31CET:206sealed development tasks,18tests passed, no relevant process alive. OldN50 remains stopped. See docs/development-20261201/SESSION_REPORT.md and SESSION_COMPLETE.json. Do not restart the old campaign or silently extend the completed session clock.
+
+Development worktree: pareto_project_dp_20261201; data root: pareto_project; output: outputs/development/path-dp-20261201. Experimental cutoff05:11:04CET and hard end05:26:04CET. Development subprocesses are sequential, deadline-limited and Windows JobObject-owned. Never run two coordinators against the same case directory. COMPLETE receipts are sealed and skipped. No updated collaborator PDF or full task text is uploaded pending explicit sharing permission.
 # Latest execution handover -30 November2026,13:05CET
 
 READ FIRST: root AGENTS.md, RESEARCH_CHARTER.md, this latest section and CLAUDE_REVIEW_HANDOVER.md. Older sections below are historical snapshots; their PIDs/counts may be superseded. Keep biobjective logistics Pareto alternatives central. Mario's PDF and DOCX are under collaborative scientific review, NOT an approved replacement methodology or campaign. Do not change demand, models, objectives, assignment, node aggregation, search budgets or path rules on that basis.

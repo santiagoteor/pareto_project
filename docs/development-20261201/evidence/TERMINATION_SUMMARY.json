@@ -1,0 +1,123 @@
+[
+  {
+    "size": 20,
+    "variant": "baseline",
+    "limit": 40,
+    "jobs": 375,
+    "reached_iteration_limit": 149,
+    "hit_plan_ceiling": 20,
+    "patience_stop": 216,
+    "median_iterations": 36,
+    "maximum_iterations": 40
+  },
+  {
+    "size": 20,
+    "variant": "dp",
+    "limit": 40,
+    "jobs": 375,
+    "reached_iteration_limit": 150,
+    "hit_plan_ceiling": 20,
+    "patience_stop": 215,
+    "median_iterations": 36,
+    "maximum_iterations": 40
+  },
+  {
+    "size": 20,
+    "variant": "baseline",
+    "limit": 100,
+    "jobs": 135,
+    "reached_iteration_limit": 0,
+    "hit_plan_ceiling": 13,
+    "patience_stop": 122,
+    "median_iterations": 37,
+    "maximum_iterations": 90
+  },
+  {
+    "size": 20,
+    "variant": "baseline_adaptive",
+    "limit": 40,
+    "jobs": 90,
+    "reached_iteration_limit": 35,
+    "hit_plan_ceiling": 4,
+    "patience_stop": 52,
+    "median_iterations": 33.5,
+    "maximum_iterations": 40
+  },
+  {
+    "size": 20,
+    "variant": "dp",
+    "limit": 100,
+    "jobs": 135,
+    "reached_iteration_limit": 0,
+    "hit_plan_ceiling": 13,
+    "patience_stop": 122,
+    "median_iterations": 37,
+    "maximum_iterations": 90
+  },
+  {
+    "size": 20,
+    "variant": "dp_adaptive",
+    "limit": 40,
+    "jobs": 90,
+    "reached_iteration_limit": 35,
+    "hit_plan_ceiling": 4,
+    "patience_stop": 52,
+    "median_iterations": 33.5,
+    "maximum_iterations": 40
+  },
+  {
+    "size": 20,
+    "variant": "dp_single",
+    "limit": 40,
+    "jobs": 135,
+    "reached_iteration_limit": 57,
+    "hit_plan_ceiling": 3,
+    "patience_stop": 76,
+    "median_iterations": 36,
+    "maximum_iterations": 40
+  },
+  {
+    "size": 8,
+    "variant": "baseline",
+    "limit": 40,
+    "jobs": 63,
+    "reached_iteration_limit": 1,
+    "hit_plan_ceiling": 2,
+    "patience_stop": 60,
+    "median_iterations": 23,
+    "maximum_iterations": 40
+  },
+  {
+    "size": 8,
+    "variant": "dp",
+    "limit": 40,
+    "jobs": 63,
+    "reached_iteration_limit": 1,
+    "hit_plan_ceiling": 2,
+    "patience_stop": 60,
+    "median_iterations": 23,
+    "maximum_iterations": 40
+  },
+  {
+    "size": 8,
+    "variant": "baseline_adaptive",
+    "limit": 40,
+    "jobs": 30,
+    "reached_iteration_limit": 7,
+    "hit_plan_ceiling": 0,
+    "patience_stop": 25,
+    "median_iterations": 30.5,
+    "maximum_iterations": 40
+  },
+  {
+    "size": 8,
+    "variant": "dp_adaptive",
+    "limit": 40,
+    "jobs": 30,
+    "reached_iteration_limit": 7,
+    "hit_plan_ceiling": 0,
+    "patience_stop": 25,
+    "median_iterations": 30.5,
+    "maximum_iterations": 40
+  }
+]
