@@ -1,0 +1,51 @@
+{
+  "events": 4013,
+  "rules": {
+    "excluded_unassignable": 436,
+    "excluded_level_conflict": 372,
+    "original_confirmed": 1565,
+    "excluded_outside": 106,
+    "cascade_uniform_corridors": 467,
+    "cascade_intersection_priority": 666,
+    "cascade_single": 401
+  },
+  "groups": {
+    "all": 4013,
+    "motorised": 3820,
+    "pedestrian": 655,
+    "cycling": 604,
+    "unclassifiable": 6
+  },
+  "assigned": {
+    "all": 3099,
+    "motorised": 2943,
+    "pedestrian": 503,
+    "cycling": 498,
+    "unclassifiable": 4
+  },
+  "excluded": {
+    "all": 914,
+    "motorised": 877,
+    "pedestrian": 152,
+    "cycling": 106,
+    "unclassifiable": 2
+  },
+  "exact_conservation": true,
+  "group_overlap": "Allowed; never sum modal groups to infer distinct accidents",
+  "target": "Fractional assigned-event mass; not injuries, exposure, physical certainty or accident probability",
+  "years": [
+    2024,
+    2025
+  ],
+  "units": 5197,
+  "recovered_events": 1534,
+  "original_confirmed": 1565,
+  "policy": "Preserve confirmed; exclude original outside/unassignable; exclude remaining level conflicts; single candidate; prefer intersection candidates; uniform within selected type. Multiple intersection candidates split equally; no geometric deduplication.",
+  "caveats": [
+    "Original evidence/classifications unchanged; allocation does not establish physical certainty",
+    "Unassignable events may also have level flags: exclusions are disjoint by original-state precedence",
+    "Zero means zero weighted assigned records in this inventory, never proven absence of crashes",
+    "Fractional counts require a suitable statistical treatment owned by Mario/Claude",
+    "Only the supplied2024-2025reference inventory is included; no new2023association or spatial audit"
+  ]
+}
