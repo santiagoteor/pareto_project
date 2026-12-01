@@ -1,0 +1,12 @@
+{
+  "status": "complete_pending_PR_review",
+  "branch": "santiago/explorer-method-comparison",
+  "scientific_executions": 0,
+  "website": "research-explorer/index.html",
+  "validation": "docs/explorer-method-comparison/VALIDATION.json",
+  "pending_scientific_work": [
+    "numerical SPF output files not present locally",
+    "Empirical Bayes/intersection modelling/adoption",
+    "definitive experiment execution and actual future result rows"
+  ]
+}

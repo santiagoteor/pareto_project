@@ -1,0 +1,55 @@
+{
+  "schema": "vehicles-spf-presentation-1",
+  "sources": [
+    "https://github.com/santiagoteor/pareto_project/pull/5",
+    "https://github.com/santiagoteor/pareto_project/pull/6"
+  ],
+  "source_files": {
+    "rates\\spf.py": "1719837a673a0ca7147d5a50d3390a7b2387aa29c3ff1b13e7eeca0dc44f5d9b",
+    "rates\\features.py": "3dc96880e1a02edcafbbb31b7d43539fc500e7a9e02511af771f417ae5a3e672",
+    "rates\\counts.py": "14620ffbc142d9f98d6bbc9782a9f88b21f8e44c6347f1a18fb9d56714f5919c",
+    "rates\\run_spf.py": "67a33b4bc5176e4773124eb6f114eaea462ac1e3577dd5d1f516fe78e39e373e"
+  },
+  "model": "NB2; log mean=log(reference_km*years)+linear predictor; HC0 robust/quasi-likelihood for fractional counts",
+  "default_covariates": [
+    "road type (local reference)",
+    "oneway",
+    "cycle infrastructure from relations only"
+  ],
+  "speed_limit": "excluded from default; implemented sensitivity option",
+  "reported_results": {
+    "corridors": 3364,
+    "fitted": 2709,
+    "unknown": 655,
+    "excluded_zero_km": 652,
+    "excluded_no_lineage": 3,
+    "k": {
+      "motorised": 0.74,
+      "cycling": 0.56,
+      "pedestrian": 0.017
+    },
+    "converged_groups": 3,
+    "rank_correlation": {
+      "motorised": 0.998,
+      "cycling": 0.974
+    },
+    "top_decile_overlap_pct": {
+      "motorised": 100,
+      "cycling": 98
+    },
+    "median_absolute_rate_change_pct": {
+      "motorised": 1.2,
+      "cycling": 2.4
+    }
+  },
+  "local_outputs_present": false,
+  "verification": "Implementation read and merged-result descriptions consulted. Numerical fits not reproduced; no local fit-output validation asserted.",
+  "pending": [
+    "Empirical Bayes",
+    "intersection model",
+    "temporal/spatial validation and adoption",
+    "unknown-support predictions",
+    "route-level effects"
+  ],
+  "new_fits": 0
+}

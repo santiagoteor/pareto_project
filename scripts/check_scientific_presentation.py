@@ -44,7 +44,7 @@ def main():
         (out/'methodology.png').write_bytes(base64.b64decode(c.call('Page.captureScreenshot',format='png')['data']))
         c.call('Page.navigate',url=(CODE/'research-explorer/development/index.html').as_uri())
         wait('window.developmentReady===true');neutral()
-        c.evaluate("document.querySelector('#plot circle').dispatchEvent(new MouseEvent('click'));document.querySelector('#detail button').click()")
+        c.evaluate("document.querySelector('#plot [data-pareto-point]').dispatchEvent(new MouseEvent('click'));document.querySelector('#detail button').click()")
         assert c.evaluate("document.querySelector('#route-details').open&&document.querySelector('#development-routes').legs.length>0")
         neutral()
         result=dict(passed=True,neutral_main_and_comparison=True,scientific_readers=5,original_manuscript_unchanged=True,topics=31,hidden_route_playback=True,individual_tour=True,main_plot_to_route=True,comparison_plot_to_route=True,viewports=[[1366,768],[1920,1080]],themes=['light','dark'],scientific_experiments=0)

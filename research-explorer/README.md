@@ -157,3 +157,17 @@ Both reuse saved evidence. Do not refresh scientific results for editorial edits
 Focused browser check: `python -B -m scripts.check_scientific_presentation`.
 The existing plot-link regression reads the solution ID from an internal DOM
 attribute rather than a visible identifier; the actual archived binding is intact.
+
+## Archived method comparison and scientific figures
+
+The main plot's Conjunto selector preserves consolidated common portfolios and
+offers preliminary DP archives with four method views. Method provenance is
+explicitly unavailable for the full historical common pool. Do not assign methods
+using objective values or OSRM acquisition weights. The comparison page also uses
+the shared ScientificParetoPlot renderer. All coincident witnesses remain linked
+to their archived physical geometry; fixed axes and standalone SVG/PNG export
+are covered by the focused browser check.
+
+See docs/explorer-method-comparison/README.md for exact generation commands,
+SPF source/validation limits and reporting/ for real archive tables plus an empty
+definitive template. Local entry point remains index.html; no service is needed.
