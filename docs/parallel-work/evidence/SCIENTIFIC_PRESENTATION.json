@@ -1,0 +1,48 @@
+{
+  "scope": "Presentation only; no scientific methods/data/results changed",
+  "branch": "santiago/explorer-scientific-presentation",
+  "browser": {
+    "passed": true,
+    "neutral_main_and_comparison": true,
+    "scientific_readers": 5,
+    "original_manuscript_unchanged": true,
+    "topics": 31,
+    "hidden_route_playback": true,
+    "individual_tour": true,
+    "main_plot_to_route": true,
+    "comparison_plot_to_route": true,
+    "viewports": [
+      [
+        1366,
+        768
+      ],
+      [
+        1920,
+        1080
+      ]
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "scientific_experiments": 0
+  },
+  "preservation": {
+    "preserved_files": {
+      "research-explorer\\data.json": "3dbabe66f23df621b2142021c829f3957e245ae35bffc93ad1658f23d99f5fd2",
+      "research-explorer\\route-data.js": "1f2d095f3cdff8e1417a3347371a221c57dcbdaadf950422b40a546b633a68b9"
+    },
+    "development_payload_sha256": "dcf183c817ad7ad32e7ddbeb9c24830bd8af40de6e465ce5e49e48b01c85a2e5",
+    "player_logic_preserved": true
+  },
+  "manual_player_methods_preserved": [
+    "prepare(){",
+    "shownTours(",
+    "playerState(){",
+    "cursor(){",
+    "play(){",
+    "pause(){",
+    "disconnectedCallback(){"
+  ],
+  "history": "Original coordination and scientific records retained in repository docs and Git; scientific summaries replace their presentation-facing readers"
+}
