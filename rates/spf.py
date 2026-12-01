@@ -20,11 +20,12 @@ import statsmodels.api as sm
 
 DUMMIES = ('principal', 'conexion', 'calmada')
 BINARIES = ('oneway', 'carril_bici')
+# Intersection models use the same code with their own variables (rates/junctions.py).
 VARIABLES = DUMMIES + BINARIES
 SENSITIVITY_VARIABLES = VARIABLES + ('limite_30',)
 ROAD_TYPES = DUMMIES + ('local',)
 # Order in which variables are removed if a model does not converge.
-REMOVAL_ORDER = ('limite_30', 'carril_bici', 'oneway', 'calmada', 'conexion', 'principal')
+REMOVAL_ORDER = ('limite_30', 'carril_bici', 'oneway', 'semaforo', 'ramas_4mas', 'calmada', 'conexion', 'principal')
 DEFAULT_MODELS = Path(__file__).resolve().parents[1] / 'outputs' / 'rates' / 'spf_models.json'
 
 
@@ -72,17 +73,17 @@ class SPFModel:
         return km * years * self.rate(features)
 
 
-def _usable_variables(rows, y, group, decisions, candidates):
+def _usable_variables(rows, y, group, decisions, candidates, noun):
     """Drop dummies and indicators that cannot be estimated in this model."""
     variables = []
     for variable in candidates:
         column = np.array([design_value(r, variable) for r in rows])
         if column.sum() == 0:
-            reason = 'ningún corredor con valor 1'
+            reason = f'ningún {noun} con valor 1'
         elif column.sum() == len(column):
-            reason = 'todos los corredores con valor 1'
+            reason = 'todos los ' + ('cruces' if noun == 'cruce' else 'corredores') + ' con valor 1'
         elif y[column == 1].sum() == 0:
-            reason = 'ningún accidente en los corredores con valor 1'
+            reason = 'ningún accidente en los ' + ('cruces' if noun == 'cruce' else 'corredores') + ' con valor 1'
         else:
             variables.append(variable)
             continue
@@ -110,16 +111,21 @@ def _try_fit(y, x, offset):
     return None
 
 
-def fit_spf(rows, counts, group, years, variables=VARIABLES):
-    """rows: corridor feature dicts with reference_km > 0; counts: mass per row over the period."""
+def fit_spf(rows, counts, group, years, variables=VARIABLES, exposure=None, noun='corredor'):
+    """rows: feature dicts with tipo_via; counts: mass per row over the period.
+
+    exposure: one positive value per row; by default reference_km x years (corridors).
+    """
     y = np.asarray([float(c) for c in counts])
     if len(rows) != len(y) or not len(rows) or y.sum() <= 0 or (y < 0).any():
         raise ValueError('Rows and non-negative counts with some accidents are required')
     if any(r['tipo_via'] not in ROAD_TYPES for r in rows):
         raise ValueError('Rows of other road types must be excluded before fitting')
-    offset = np.log([r['reference_km'] * years for r in rows])
+    if exposure is None:
+        exposure = [r['reference_km'] * years for r in rows]
+    offset = np.log(exposure)
     decisions = []
-    variables = _usable_variables(rows, y, group, decisions, variables)
+    variables = _usable_variables(rows, y, group, decisions, variables, noun)
     while True:
         x = np.column_stack([np.ones(len(rows))] + [[design_value(r, v) for r in rows] for v in variables])
         result = None
