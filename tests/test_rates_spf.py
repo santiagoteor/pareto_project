@@ -1,12 +1,14 @@
 import math
 import tempfile
 import unittest
+from fractions import Fraction
 from pathlib import Path
 
 import numpy as np
 
-from rates.run_spf import rate_bundle
-from rates.spf import SENSITIVITY_VARIABLES, fit_spf, load_models, predict_mu, save_models
+from rates.run_spf import corridor_eb, rate_bundle
+from rates.spf import SENSITIVITY_VARIABLES, fit_spf, load_models, offset_check, predict_mu, save_models
+from src.arc_routing.rate_integration import evaluate_components, require_dimensions
 from src.arc_routing.rate_interface import RateBundle
 
 
@@ -62,19 +64,40 @@ class SPFTests(unittest.TestCase):
         model = fit_spf(self.rows, self.counts, 'cycling', 2, SENSITIVITY_VARIABLES)
         self.assertIn('limite_30', model.variables)
 
+    def test_no_overdispersion_falls_back_to_poisson(self):
+        rows, _ = synthetic(400)
+        counts = [int(i % 5 == 0) for i in range(len(rows))]  # at most one accident: underdispersed
+        model = fit_spf(rows, counts, 'pedestrian', 2)
+        self.assertTrue(model.converged)
+        self.assertEqual(model.k, 0)
+        self.assertTrue(any('k = 0' in d for d in model.decisions))
+
     def test_fractional_counts(self):
         model = fit_spf(self.rows, [c / 2 for c in self.counts], 'cycling', 2)
         self.assertTrue(model.converged)
 
-    def test_bundle_readable_and_excluded_corridor_stays_unknown(self):
+    def test_bundle_validated_readable_and_excluded_corridor_stays_unknown(self):
         rows = [self.rows[0], dict(self.rows[1], exclusion='tipo_de_via_otro')]
-        data = rate_bundle(self.model, rows, 'asignacion_actual')
-        bundle = RateBundle.parse(data, mode='cycling', years=[2024, 2025], allow_test_fixture=True)
-        self.assertGreater(bundle.corridor_rates(['c0'])['c0'], 0)
+        counts = {('c0', 2024, 'cycling'): Fraction(1, 2)}
+        estimates = corridor_eb(self.model, rows, counts)
+        self.assertEqual(list(estimates), ['c0'])
+        data = rate_bundle(self.model, rows, 'cascada', estimates)
+        bundle = RateBundle.parse(data, mode='cycling', years=[2024, 2025])  # no test-fixture permission
+        require_dimensions(bundle)
+        self.assertAlmostEqual(bundle.corridor_rates(['c0'])['c0'], estimates['c0'].rate)
+        self.assertEqual(data['corridors']['c0']['kind'], 'estimated')
+        for token in ('mu=', 'N=0.5', 'w=', 'k='):
+            self.assertIn(token, data['corridors']['c0']['provenance'])
+        self.assertEqual((data['corridors']['c1']['mean'], data['corridors']['c1']['kind']), (None, 'unknown'))
         with self.assertRaises(ValueError):
             bundle.corridor_rates(['c1'])
-        with self.assertRaises(ValueError):
-            RateBundle.parse(data, mode='cycling', years=[2024, 2025])
+        path = dict(distance_m=100, unit_lengths_m={'c0': 100})
+        self.assertAlmostEqual(evaluate_components(bundle, [path])['linear_partial'], 0.1 * estimates['c0'].rate)
+
+    def test_offset_check_recovers_proportional_length(self):
+        check = offset_check(self.rows, self.counts, 2, self.model.variables)
+        self.assertAlmostEqual(check['beta'], 1.0, delta=0.2)
+        self.assertTrue(check['low'] < check['beta'] < check['high'])
 
 
 if __name__ == '__main__':

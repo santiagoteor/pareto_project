@@ -7,24 +7,26 @@ The speed limit (limite_30) is left out of the model; it can be added back for a
 sensitivity analysis with variables=SENSITIVITY_VARIABLES.
 
 Standard errors are sandwich (HC0) errors, so that fractional counts are treated
-as a quasi-likelihood fit. Empirical Bayes is not implemented here.
+as a quasi-likelihood fit. Empirical Bayes lives in rates/eb.py.
 """
 import json
 import math
 import warnings
 from dataclasses import asdict, dataclass
 from pathlib import Path
+from types import SimpleNamespace
 
 import numpy as np
 import statsmodels.api as sm
 
 DUMMIES = ('principal', 'conexion', 'calmada')
 BINARIES = ('oneway', 'carril_bici')
+# Intersection models use the same code with their own variables (rates/junctions.py).
 VARIABLES = DUMMIES + BINARIES
 SENSITIVITY_VARIABLES = VARIABLES + ('limite_30',)
 ROAD_TYPES = DUMMIES + ('local',)
 # Order in which variables are removed if a model does not converge.
-REMOVAL_ORDER = ('limite_30', 'carril_bici', 'oneway', 'calmada', 'conexion', 'principal')
+REMOVAL_ORDER = ('limite_30', 'carril_bici', 'oneway', 'semaforo', 'ramas_4mas', 'calmada', 'conexion', 'principal')
 DEFAULT_MODELS = Path(__file__).resolve().parents[1] / 'outputs' / 'rates' / 'spf_models.json'
 
 
@@ -72,17 +74,17 @@ class SPFModel:
         return km * years * self.rate(features)
 
 
-def _usable_variables(rows, y, group, decisions, candidates):
+def _usable_variables(rows, y, group, decisions, candidates, noun):
     """Drop dummies and indicators that cannot be estimated in this model."""
     variables = []
     for variable in candidates:
         column = np.array([design_value(r, variable) for r in rows])
         if column.sum() == 0:
-            reason = 'ningún corredor con valor 1'
+            reason = f'ningún {noun} con valor 1'
         elif column.sum() == len(column):
-            reason = 'todos los corredores con valor 1'
+            reason = 'todos los ' + ('cruces' if noun == 'cruce' else 'corredores') + ' con valor 1'
         elif y[column == 1].sum() == 0:
-            reason = 'ningún accidente en los corredores con valor 1'
+            reason = 'ningún accidente en los ' + ('cruces' if noun == 'cruce' else 'corredores') + ' con valor 1'
         else:
             variables.append(variable)
             continue
@@ -95,7 +97,15 @@ def _try_fit(y, x, offset):
     with warnings.catch_warnings():
         warnings.simplefilter('ignore')
         try:
-            poisson = sm.Poisson(y, x, offset=offset).fit(method='newton', maxiter=200, disp=0)
+            poisson = sm.Poisson(y, x, offset=offset).fit(method='newton', maxiter=200, disp=0, cov_type='HC0')
+            mu = np.exp(x @ poisson.params + offset)
+            # Score of the NB2 likelihood at k = 0. Without overdispersion its maximum is that boundary,
+            # which the NB optimisers cannot reach: the model is then the Poisson one with k = 0.
+            if ((y - mu) ** 2 - y).sum() <= 0:
+                if not (poisson.mle_retvals.get('converged') and np.all(np.isfinite(poisson.bse))):
+                    return None
+                return SimpleNamespace(params=np.append(poisson.params, 0.0), bse=np.append(poisson.bse, 0.0),
+                                       pvalues=np.append(poisson.pvalues, 1.0), llf=poisson.llf)
             start = np.append(poisson.params, 1.0)
             model = sm.NegativeBinomial(y, x, loglike_method='nb2', offset=offset)
             for method in ('bfgs', 'nm'):
@@ -110,16 +120,21 @@ def _try_fit(y, x, offset):
     return None
 
 
-def fit_spf(rows, counts, group, years, variables=VARIABLES):
-    """rows: corridor feature dicts with reference_km > 0; counts: mass per row over the period."""
+def fit_spf(rows, counts, group, years, variables=VARIABLES, exposure=None, noun='corredor'):
+    """rows: feature dicts with tipo_via; counts: mass per row over the period.
+
+    exposure: one positive value per row; by default reference_km x years (corridors).
+    """
     y = np.asarray([float(c) for c in counts])
     if len(rows) != len(y) or not len(rows) or y.sum() <= 0 or (y < 0).any():
         raise ValueError('Rows and non-negative counts with some accidents are required')
     if any(r['tipo_via'] not in ROAD_TYPES for r in rows):
         raise ValueError('Rows of other road types must be excluded before fitting')
-    offset = np.log([r['reference_km'] * years for r in rows])
+    if exposure is None:
+        exposure = [r['reference_km'] * years for r in rows]
+    offset = np.log(exposure)
     decisions = []
-    variables = _usable_variables(rows, y, group, decisions, variables)
+    variables = _usable_variables(rows, y, group, decisions, variables, noun)
     while True:
         x = np.column_stack([np.ones(len(rows))] + [[design_value(r, v) for r in rows] for v in variables])
         result = None
@@ -137,10 +152,31 @@ def fit_spf(rows, counts, group, years, variables=VARIABLES):
         name: dict(beta=float(result.params[i]), se=float(result.bse[i]), p=float(result.pvalues[i]))
         for i, name in enumerate(['const'] + variables + ['alpha'])
     }
+    if coefficients['alpha']['beta'] == 0:
+        decisions.append(f'{group}: sin sobredispersión, k = 0 (modelo de Poisson; error y p-valor de k no definidos)')
     k = coefficients.pop('alpha')
     coefficients['alpha'] = k
     return SPFModel(group, years, variables, coefficients, k['beta'], len(rows), float(y.sum()), True,
                     decisions, float(result.llf))
+
+
+def offset_check(rows, counts, years, variables):
+    """Same model with log(reference_km) as a free covariate and offset log(years).
+
+    Returns beta of log length with its HC0 95 % interval, or None if it does not converge.
+    """
+    y = np.asarray([float(c) for c in counts])
+    x = np.column_stack([np.ones(len(rows))] + [[design_value(r, v) for r in rows] for v in variables]
+                        + [np.log([r['reference_km'] for r in rows])])
+    if np.linalg.matrix_rank(x) != x.shape[1]:
+        return None
+    result = _try_fit(y, x, np.full(len(rows), math.log(years)))
+    if result is None:
+        return None
+    beta, se = float(result.params[-2]), float(result.bse[-2])
+    low, high = beta - 1.959963984540054 * se, beta + 1.959963984540054 * se
+    return dict(beta=beta, se=se, low=low, high=high, contains_one=bool(low <= 1 <= high),
+                k=float(result.params[-1]), log_likelihood=float(result.llf))
 
 
 def save_models(models, path):
