@@ -1,0 +1,19 @@
+{
+  "schema": "vehicles-rates-1",
+  "group": "cycling",
+  "years": [
+    2024,
+    2025
+  ],
+  "source": "SYNTHETIC SOFTWARE TEST ONLY",
+  "representation": "synthetic_fixture",
+  "units": "assigned-events/km/year",
+  "status": "synthetic_test",
+  "corridors": {
+    "C": {
+      "mean": 2,
+      "kind": "observed",
+      "provenance": "synthetic fixture only"
+    }
+  }
+}

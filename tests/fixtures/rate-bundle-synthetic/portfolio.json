@@ -1,0 +1,30 @@
+[
+  {
+    "id": "synthetic-a",
+    "objectives": [
+      10,
+      1
+    ],
+    "tours": [
+      {
+        "path_ids": [
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "synthetic-b",
+    "objectives": [
+      12,
+      0.4
+    ],
+    "tours": [
+      {
+        "path_ids": [
+          "b"
+        ]
+      }
+    ]
+  }
+]

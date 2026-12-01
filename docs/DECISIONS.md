@@ -1443,3 +1443,19 @@ Status: IMPLEMENTED; FOCUSED27/27REGRESSION PASSED; NO NODAL OBJECTIVE ACTIVATIO
 Status: APPROVED TECHNICAL CONSOLIDATION; SCIENTIFIC ADOPTION DISTINCT. Researcher explicitly authorizes merging tested DP/global-epsilon/archive/counter/exact-reference and validated visit-composition work into main. Preserve legacy implementation, manuscript, outputs and N50checkpoints; keep Mario/Claude pending statistics separate. Fetch before integration and again before publication; no force push or collaborator-branch change. Pre-existing main shutdown/progress edits preserved exactly under docs/recovery-20261130 and local premerge backup/stash.
 
 The read-only website export exposes370archived fronts and2169distinct profile/physical path records with complete physical payloads, local OSM context and independent representative visibility/playback. Up to3representatives: minC, minH, and an interior vector minimizing squared normalized distance to the ideal; ties byID. Less than3vectors never forces an intermediate. This is a presentation selection, not a new scalar objective or a restriction on optimization output. Comparison series are independently switchable; coincident vectors use centered rings, never coordinate jitter. Evaluations, retained solutions and objective vectors are distinguished; unavailable unique physical-evaluation counts stay missing. Catalogue compressed with standard gzip/native browser decompression; no new dependencies, routing, models or campaigns. Native fullscreen has viewport-expanded fallback. Twelve focused regression tests and offline UI checks passed, including laptop/desktop/mobile, light/dark, playback, progress, visibility and plot-to-route navigation. Existing frozen data/manuscript preserved. Repository restored public→private only after explicit researcher permission; sharing/access receipt preserved. No updated collaborator source document uploaded.
+
+## TEC-068 — Parallel cascade delivery and synthetic integration (1 December 2026)
+Status: RESEARCHER-AUTHORIZED TECHNICAL IMPLEMENTATION; D1–D3 STILL PENDING.
+Point8 uses existing2024–2025 reference candidates only:4013unique events,
+1565unchanged confirmed+1534weighted allocations=3099;914excluded. Exact
+rational event/group conservation; seven tests. Dedicated inventory PR#2 enables
+Mario's statistical work; fractional likelihood remains his responsibility.
+RateBundle adapters retain corridor/nodal separation, missing/zero/provenance,
+duration/cost identity, and reject synthetic OSRM activation by default. Fourteen
+contract/integration tests pass; no statistical model, nodal sum or new OSRM build.
+Existing27/27visits validation reused. A saved N50/B10/cycling fixed plan yields
+161feasible vectors in0.102sDP after159.84sloading,~495MiBpeak; not search adequacy.
+Future100/20DP campaign config is gated, four preferences prepared without deleting
+old paths. Reusable same-portfolio reporting and Explorer H dimensions distinguish
+count-model from planar KDE units. No manuscript, rates/, old results or N50
+checkpoints modified. Details and recoverable state:docs/parallel-work/.

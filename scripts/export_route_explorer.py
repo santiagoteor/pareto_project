@@ -49,7 +49,7 @@ def write_payload(payload,site):
                 f=folder/name
                 if f.exists() and str(f) not in payload['sources']:payload['sources'][str(f)]=sha(f)
     payload['documents']={}
-    for key,name in [('decisions','docs/DECISIONS.md'),('handover','docs/ARC_HANDOVER.md'),('point-status','docs/development-20261201/MARIO_POINT_STATUS.md'),('visit-followup','docs/development-20261201/INTERSECTION_VISITS.md')]:
+    for key,name in [('decisions','docs/DECISIONS.md'),('handover','docs/ARC_HANDOVER.md'),('point-status','docs/development-20261201/MARIO_POINT_STATUS.md'),('visit-followup','docs/development-20261201/INTERSECTION_VISITS.md'),('parallel-work','docs/parallel-work/INTEGRATION.md')]:
         p=CODE/name;payload['documents'][key]=p.read_text(encoding='utf-8-sig');payload['sources'][str(p)]=sha(p)
     raw=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode();encoded=base64.b64encode(gzip.compress(raw,compresslevel=6,mtime=0)).decode()
     loader="const encoded='"+encoded+"';\nwindow.routeArchiveReady=(async()=>{if(!window.DecompressionStream)throw Error('Este navegador necesita DecompressionStream para el catálogo local comprimido.');const bytes=Uint8Array.from(atob(encoded),c=>c.charCodeAt(0));const text=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text();window.VEHICLES_ARCHIVE=JSON.parse(text);return window.VEHICLES_ARCHIVE;})();\n"

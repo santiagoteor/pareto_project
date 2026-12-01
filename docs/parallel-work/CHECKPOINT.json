@@ -1,0 +1,25 @@
+{
+  "schema": "vehicles-parallel-progress-1",
+  "status": "unblocked_implementation_complete_pending_review_and_D1_D3",
+  "branch": "santiago/integration-rates",
+  "inventory_pr": 2,
+  "inventory_head": "ef30e2c",
+  "completed": [
+    "point8_inventory",
+    "point9_reused",
+    "synthetic_rate_integration",
+    "separate_nodal_diagnostic",
+    "prepared_campaign",
+    "same_portfolio_reporting",
+    "bounded_N50_fixed_plan",
+    "explorer_milestone"
+  ],
+  "pending": [
+    "Mario validated rates",
+    "D1-D3",
+    "review PRs",
+    "future approved RateBundle-aware campaign orchestrator"
+  ],
+  "running_workers": [],
+  "old_campaign_resumed": false
+}

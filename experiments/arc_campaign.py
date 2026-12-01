@@ -22,6 +22,7 @@ def wait_pressure():
 def main():
  global LAST_OUT
  ap=argparse.ArgumentParser();ap.add_argument('--config',default='configs/arc-definitive.json');ap.add_argument('--resume');a=ap.parse_args();cfg=read(PROJECT/a.config)
+ if cfg.get('schema')=='vehicles-parallel-campaign-1':raise RuntimeError('Prepared RateBundle campaign is gated by D1-D3; do not use the legacy runner')
  gate=read(PROJECT/cfg['readiness_receipt']);assert gate['passed'],'Definitive gate not passed'
  out=Path(a.resume) if a.resume else PROJECT/'outputs/arc/definitive'/datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ');out.mkdir(parents=True,exist_ok=bool(a.resume));print('Output directory:',out,flush=True);LAST_OUT=out
  files=[Path(__file__),PROJECT/'experiments/arc_pilot.py',PROJECT/'experiments/report_arc.py',PROJECT/'experiments/arc_extension.py',PROJECT/'experiments/arc_robustness.py',PROJECT/a.config,*list((PROJECT/'src/arc_routing').glob('*.py'))];sources={str(p.relative_to(PROJECT)):sha(p) for p in files}

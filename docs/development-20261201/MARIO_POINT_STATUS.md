@@ -1,3 +1,7 @@
+> Follow-up: this is the preserved earlier development-session status.
+> The researcher subsequently authorized point8 and parallel integration; current
+> evidence/allocation is in ../parallel-work/PROGRESS.md and INTEGRATION.md.
+
 # Mario updated document: implementation status
 
 1 December 2026. Source consulted locally: `Vehicles conclusiones por tema-1.pdf`, 16 pages. This table records the isolated development session, not collective approval of a replacement scientific methodology. The original paper, evidence and stopped campaign remain preserved. The updated collaborator document itself is not republished pending explicit sharing permission.

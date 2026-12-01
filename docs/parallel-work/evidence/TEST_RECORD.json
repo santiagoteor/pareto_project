@@ -1,0 +1,14 @@
+{
+  "command": "python -B -m unittest tests.test_assignment_cascade tests.test_rate_interface tests.test_rate_integration",
+  "tests": 21,
+  "passed": true,
+  "synthetic_cli": {
+    "passed": true,
+    "solutions": 2
+  },
+  "legacy_config_gate": {
+    "passed": true,
+    "rejected_before_execution": true
+  },
+  "point9_validation": "existing27/27reused_without_rerun"
+}

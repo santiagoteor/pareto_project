@@ -1,0 +1,15 @@
+{
+  "files": {
+    "src/arc_routing/path_dp.py": "13a68a3a9147a92f127c3b7234ed2431d8162c216fd2eeff465a403440f23da9",
+    "src/arc_routing/catalogue.py": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b",
+    "experiments/n50_dp_feasibility.py": "393c7b25e5570b8fbca0e7d70ef7533eb1d02f7f2c5d4495c6dcd071e27e00f2"
+  },
+  "outputs": {
+    "CONTROLLER_CHECK.json": "e2b3d3b979058ff0cc0391a59ef0483c8f6e89a2d28af0a92cd4e546708b5532",
+    "INPUTS.json": "de52f0df8c212ac4caf7ac96d7ce21a73666fe4ef6d546020a79f0549a86948b",
+    "labels.json": "4320a63f66a38daceba7e29f4e3d612650772d2cf1aa13aedda7b6b0924b8229",
+    "RESULT.json": "eac3e29dc1b7ae9af632a7e9937dec19349f3b94e02a8d67f52108d54d1b827c",
+    "SPEC.json": "58d4aa082e3881d9cb849368be291bb9864ffdc8e8b5bf10f72181bcc720c2ac"
+  },
+  "note": "Post-completion receipt; DP/catalogue source unchanged throughout this one-plan check. Earlier campaign sources/checkpoints untouched."
+}

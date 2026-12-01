@@ -1,0 +1,29 @@
+{
+  "schema": "vehicles-same-portfolio-1",
+  "inputs": {
+    "bundle": {
+      "file": "tests\\fixtures\\rate-bundle-synthetic\\bundle.json",
+      "sha256": "3e9f848220a12c695625b1aebd4802797eaac7afb551f1219686f932babc61d2"
+    },
+    "catalogue": {
+      "file": "tests\\fixtures\\rate-bundle-synthetic\\catalogue.json",
+      "sha256": "813c33579f0d42a3f6c2942dd6270cf506801db5df91ebe0a267f0120fa6d355"
+    },
+    "portfolio": {
+      "file": "tests\\fixtures\\rate-bundle-synthetic\\portfolio.json",
+      "sha256": "f8fe00c49048275365503fd46f9f3fb673d669d3e444e491eb985c7c826d06e7"
+    }
+  },
+  "status": "synthetic_test",
+  "solutions": 2,
+  "nondominated_vectors": 2,
+  "nodal": "Not evaluated by this CLI: provide the cached PathVisitIndex through the library, never reconstruct visits from path counts",
+  "production_gates": "D1-D3 pending; synthetic is not evidence",
+  "outputs": {
+    "components.json": "0c70c7ab15fcb76d477c5b7beefa696e487ffefb568edf5ce45a7f1859826751",
+    "pareto.svg": "28ebda9643ea87d0d93e5525c045beb8fea7fd1f096252258cee822adab57c37",
+    "representatives.json": "66ff681449f1c2c33a1873215426fc8c853101f9d7a3f12f12a412e892229a66",
+    "rows.csv": "bd8dcfd516e7a5f67c0bdf3ad1494f328cbd6b57fdb1383cb0bc483dd7129469",
+    "rows.json": "0ec140399c3e353001c84950954e8549f0a7b71fb8d3a541452c8382289fa08c"
+  }
+}
