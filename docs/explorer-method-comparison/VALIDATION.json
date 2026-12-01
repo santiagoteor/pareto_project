@@ -68,8 +68,12 @@
     "method_asset_sha256": "0f0f14e5611ccdff1c8c7bf3ec299d494f9b0ddca7a5ed0ebb6c2c80816604d8"
   },
   "pending": [
-    "numerical SPF output files not present locally",
-    "Empirical Bayes/intersection modelling/adoption",
-    "definitive experiment execution and actual future result rows"
-  ]
+    "Scientific adoption D1-D3 and route/Pareto comparison",
+    "Length offset diagnostics for motorised/cycling",
+    "Intersection branch semantics and predicted excluded units",
+    "Unknown-support transfer and linear/nodal aggregation",
+    "Definitive experiment execution and actual future result rows"
+  ],
+  "latest_synced_main": "b1bb63e",
+  "pull_request": "https://github.com/santiagoteor/pareto_project/pull/11"
 }

@@ -57,15 +57,21 @@ event-equivalents/year. Planar KDE coefficient and route units differ and remain
 separate. Neither is individual accident probability or complete-route safety.
 
 ## SPF explanations
-SPF_EVIDENCE.json records exact source-code hashes and merged PR5/6 references.
+SPF_EVIDENCE.json records exact source-code hashes and merged PR5/6/8/9/10 references.
 NB2, offset length×years, road type/oneway/cycle covariates, HC0 fractional-count
 quasi-likelihood and removal of speed from the default model are explained.
 Three converged models and the documented k/ranking sensitivity figures are
 labelled as reported merged-work evidence, not locally reproduced fits. The
 local outputs/rates/spf_models.json is absent. No coefficients were invented.
-Bundles retain test status. Empirical Bayes, intersections, unknown-support
-prediction, route effects and scientific adoption remain pending. The historical
-NB/Gamma–Poisson route results are not relabelled as outputs of the new SPF.
+Since that initial inspection, main b1bb63e (PR8–10) has been merged into this
+feature branch. Corridor EB, intersection SPF/EB and quick temporal/spatial
+validation are now implemented. RateBundle status `validated` is a technical
+format/admission label, not scientific adoption. Numerical results in the UI
+are explicitly attributed to merged-work reports, not locally repeated fits.
+Length-offset diagnostics, branch semantics, calibration and transfer to routes
+remain open. No new rates were substituted into existing route fronts and no
+linear/nodal sum was adopted. SPF_EVIDENCE.json records the current source hashes.
+The historical NB/Gamma–Poisson results retain their original identities.
 
 ## Reproducible commands (repository root)
 ```
