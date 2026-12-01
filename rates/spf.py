@@ -14,6 +14,7 @@ import math
 import warnings
 from dataclasses import asdict, dataclass
 from pathlib import Path
+from types import SimpleNamespace
 
 import numpy as np
 import statsmodels.api as sm
@@ -96,7 +97,15 @@ def _try_fit(y, x, offset):
     with warnings.catch_warnings():
         warnings.simplefilter('ignore')
         try:
-            poisson = sm.Poisson(y, x, offset=offset).fit(method='newton', maxiter=200, disp=0)
+            poisson = sm.Poisson(y, x, offset=offset).fit(method='newton', maxiter=200, disp=0, cov_type='HC0')
+            mu = np.exp(x @ poisson.params + offset)
+            # Score of the NB2 likelihood at k = 0. Without overdispersion its maximum is that boundary,
+            # which the NB optimisers cannot reach: the model is then the Poisson one with k = 0.
+            if ((y - mu) ** 2 - y).sum() <= 0:
+                if not (poisson.mle_retvals.get('converged') and np.all(np.isfinite(poisson.bse))):
+                    return None
+                return SimpleNamespace(params=np.append(poisson.params, 0.0), bse=np.append(poisson.bse, 0.0),
+                                       pvalues=np.append(poisson.pvalues, 1.0), llf=poisson.llf)
             start = np.append(poisson.params, 1.0)
             model = sm.NegativeBinomial(y, x, loglike_method='nb2', offset=offset)
             for method in ('bfgs', 'nm'):
@@ -143,6 +152,8 @@ def fit_spf(rows, counts, group, years, variables=VARIABLES, exposure=None, noun
         name: dict(beta=float(result.params[i]), se=float(result.bse[i]), p=float(result.pvalues[i]))
         for i, name in enumerate(['const'] + variables + ['alpha'])
     }
+    if coefficients['alpha']['beta'] == 0:
+        decisions.append(f'{group}: sin sobredispersión, k = 0 (modelo de Poisson; error y p-valor de k no definidos)')
     k = coefficients.pop('alpha')
     coefficients['alpha'] = k
     return SPFModel(group, years, variables, coefficients, k['beta'], len(rows), float(y.sum()), True,
