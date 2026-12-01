@@ -1,0 +1,5072 @@
+[
+  {
+    "case": "low-demand-N8-B04-walking",
+    "source": "experiments\\path_dp_low_demand.py",
+    "sha256": "000225618829d74574583128a674a107bc7beee9137776c2ce4b8ef1e1c21f07"
+  },
+  {
+    "case": "low-demand-N8-B04-walking",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "low-demand-N8-B04-walking",
+    "source": "src\\arc_routing\\path_exact.py",
+    "sha256": "cf94de1a2b6a1dea7490bcc183d27a13870c974f8c203718abe85c3119c064cb"
+  },
+  {
+    "case": "low-demand-N8-B08-walking",
+    "source": "experiments\\path_dp_low_demand.py",
+    "sha256": "000225618829d74574583128a674a107bc7beee9137776c2ce4b8ef1e1c21f07"
+  },
+  {
+    "case": "low-demand-N8-B08-walking",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "low-demand-N8-B08-walking",
+    "source": "src\\arc_routing\\path_exact.py",
+    "sha256": "cf94de1a2b6a1dea7490bcc183d27a13870c974f8c203718abe85c3119c064cb"
+  },
+  {
+    "case": "low-demand-N8-B10-walking",
+    "source": "experiments\\path_dp_low_demand.py",
+    "sha256": "000225618829d74574583128a674a107bc7beee9137776c2ce4b8ef1e1c21f07"
+  },
+  {
+    "case": "low-demand-N8-B10-walking",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "low-demand-N8-B10-walking",
+    "source": "src\\arc_routing\\path_exact.py",
+    "sha256": "cf94de1a2b6a1dea7490bcc183d27a13870c974f8c203718abe85c3119c064cb"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-cycling-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-cycling-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-driving-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-driving-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-walking-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B04-walking-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i100-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i100-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-cycling-dp_single-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-driving-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-driving-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i100-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp-i100-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B08-walking-dp_single-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-cycling-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-cycling-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i100-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp-i100-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "e60bc4a999d172427a1db6613ca8fcc66e5627dff301aee643dc4cc304079922"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-driving-dp_single-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-walking-baseline-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N20-B10-walking-dp-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B04-cycling-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B04-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B04-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B04-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B04-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B04-cycling-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B04-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B04-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B04-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B04-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B04-cycling-exact-i40-b200-s42",
+    "source": "experiments\\path_exact_study.py",
+    "sha256": "d0b9c24c8b965fcb09ce4ad6a0972af41c55a5fd2d812764cee5f83057a48fb5"
+  },
+  {
+    "case": "N8-B04-cycling-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_exact.py",
+    "sha256": "cf94de1a2b6a1dea7490bcc183d27a13870c974f8c203718abe85c3119c064cb"
+  },
+  {
+    "case": "N8-B04-cycling-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B04-cycling-exact-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N8-B04-driving-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B04-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B04-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B04-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B04-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B04-driving-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B04-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B04-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B04-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B04-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B04-driving-exact-i40-b200-s42",
+    "source": "experiments\\path_exact_study.py",
+    "sha256": "d0b9c24c8b965fcb09ce4ad6a0972af41c55a5fd2d812764cee5f83057a48fb5"
+  },
+  {
+    "case": "N8-B04-driving-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_exact.py",
+    "sha256": "cf94de1a2b6a1dea7490bcc183d27a13870c974f8c203718abe85c3119c064cb"
+  },
+  {
+    "case": "N8-B04-driving-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B04-driving-exact-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N8-B04-walking-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B04-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B04-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B04-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B04-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B04-walking-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B04-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B04-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B04-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B04-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B04-walking-exact-i40-b200-s42",
+    "source": "experiments\\path_exact_study.py",
+    "sha256": "d0b9c24c8b965fcb09ce4ad6a0972af41c55a5fd2d812764cee5f83057a48fb5"
+  },
+  {
+    "case": "N8-B04-walking-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_exact.py",
+    "sha256": "cf94de1a2b6a1dea7490bcc183d27a13870c974f8c203718abe85c3119c064cb"
+  },
+  {
+    "case": "N8-B04-walking-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B04-walking-exact-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N8-B08-cycling-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B08-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B08-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-cycling-diagnostics-i40-b200-s42",
+    "source": "experiments\\path_dp_diagnostics.py",
+    "sha256": "d8b113be6e192b6975c625aa82555a3bd04cc8e63906e48b901297ef799d01eb"
+  },
+  {
+    "case": "N8-B08-cycling-diagnostics-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-cycling-diagnostics-i40-b200-s42",
+    "source": "src\\arc_routing\\path_exact.py",
+    "sha256": "cf94de1a2b6a1dea7490bcc183d27a13870c974f8c203718abe85c3119c064cb"
+  },
+  {
+    "case": "N8-B08-cycling-diagnostics-i40-b200-s42",
+    "source": "tests\\test_path_dp.py",
+    "sha256": "4dee2b75f87078930b2169f92905666391def323e38170c2934848735cb827d7"
+  },
+  {
+    "case": "N8-B08-cycling-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B08-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B08-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-cycling-exact-i40-b200-s42",
+    "source": "experiments\\path_exact_study.py",
+    "sha256": "d0b9c24c8b965fcb09ce4ad6a0972af41c55a5fd2d812764cee5f83057a48fb5"
+  },
+  {
+    "case": "N8-B08-cycling-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_exact.py",
+    "sha256": "cf94de1a2b6a1dea7490bcc183d27a13870c974f8c203718abe85c3119c064cb"
+  },
+  {
+    "case": "N8-B08-cycling-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-cycling-exact-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N8-B08-driving-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B08-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B08-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-driving-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B08-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B08-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-driving-exact-i40-b200-s42",
+    "source": "experiments\\path_exact_study.py",
+    "sha256": "d0b9c24c8b965fcb09ce4ad6a0972af41c55a5fd2d812764cee5f83057a48fb5"
+  },
+  {
+    "case": "N8-B08-driving-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_exact.py",
+    "sha256": "cf94de1a2b6a1dea7490bcc183d27a13870c974f8c203718abe85c3119c064cb"
+  },
+  {
+    "case": "N8-B08-driving-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-driving-exact-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N8-B08-walking-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B08-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B08-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-walking-baseline_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-walking-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B08-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B08-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s101",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s101",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s202",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s202",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s307",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s307",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s509",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3167c3c714fb6a677f6e7899807401c3753f45f8f8b49447ea834ec8a8bacec2"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "954fe8ee5e6ad6e7d159c46b7d80a433895c1731f80d36e575c83efa230eec2a"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B08-walking-dp_adaptive-i40-b200-s509",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B08-walking-exact-i40-b200-s42",
+    "source": "experiments\\path_exact_study.py",
+    "sha256": "d0b9c24c8b965fcb09ce4ad6a0972af41c55a5fd2d812764cee5f83057a48fb5"
+  },
+  {
+    "case": "N8-B08-walking-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_exact.py",
+    "sha256": "cf94de1a2b6a1dea7490bcc183d27a13870c974f8c203718abe85c3119c064cb"
+  },
+  {
+    "case": "N8-B08-walking-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B08-walking-exact-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N8-B10-cycling-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B10-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B10-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B10-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B10-cycling-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B10-cycling-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B10-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B10-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B10-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B10-cycling-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B10-cycling-exact-i40-b200-s42",
+    "source": "experiments\\path_exact_study.py",
+    "sha256": "d0b9c24c8b965fcb09ce4ad6a0972af41c55a5fd2d812764cee5f83057a48fb5"
+  },
+  {
+    "case": "N8-B10-cycling-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_exact.py",
+    "sha256": "cf94de1a2b6a1dea7490bcc183d27a13870c974f8c203718abe85c3119c064cb"
+  },
+  {
+    "case": "N8-B10-cycling-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B10-cycling-exact-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N8-B10-driving-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B10-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B10-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B10-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B10-driving-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B10-driving-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B10-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B10-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B10-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B10-driving-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B10-driving-exact-i40-b200-s42",
+    "source": "experiments\\path_exact_study.py",
+    "sha256": "d0b9c24c8b965fcb09ce4ad6a0972af41c55a5fd2d812764cee5f83057a48fb5"
+  },
+  {
+    "case": "N8-B10-driving-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_exact.py",
+    "sha256": "cf94de1a2b6a1dea7490bcc183d27a13870c974f8c203718abe85c3119c064cb"
+  },
+  {
+    "case": "N8-B10-driving-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B10-driving-exact-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  },
+  {
+    "case": "N8-B10-walking-baseline-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B10-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B10-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B10-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B10-walking-baseline-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B10-walking-dp-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "3fd6d935e5111d19073b37e6e2c4d28c48f0241be5559c8d61639255e59567b7"
+  },
+  {
+    "case": "N8-B10-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B10-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\dp_search.py",
+    "sha256": "e6f188df0ae87eac320ac9336c3877775153c286d4f53958704b56ad28eee8d8"
+  },
+  {
+    "case": "N8-B10-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\search.py",
+    "sha256": "b778f02796a6b99064f4d277c4340a1696e21bda79a1ed7c7114b12697894fe6"
+  },
+  {
+    "case": "N8-B10-walking-dp-i40-b200-s42",
+    "source": "src\\arc_routing\\catalogue.py",
+    "sha256": "6643c0aa284750b86ed2e7309974137793947255e70d62e4f28acafb393f0c2b"
+  },
+  {
+    "case": "N8-B10-walking-exact-i40-b200-s42",
+    "source": "experiments\\path_exact_study.py",
+    "sha256": "d0b9c24c8b965fcb09ce4ad6a0972af41c55a5fd2d812764cee5f83057a48fb5"
+  },
+  {
+    "case": "N8-B10-walking-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_exact.py",
+    "sha256": "cf94de1a2b6a1dea7490bcc183d27a13870c974f8c203718abe85c3119c064cb"
+  },
+  {
+    "case": "N8-B10-walking-exact-i40-b200-s42",
+    "source": "src\\arc_routing\\path_dp.py",
+    "sha256": "715ce3dfa9041a3835cd3d947e93fbee90898ef3cbd6760c8c49c5cfba445cac"
+  },
+  {
+    "case": "N8-B10-walking-exact-i40-b200-s42",
+    "source": "experiments\\path_dp_study.py",
+    "sha256": "044c19bd0bb7b8c684d9a1f78db1b90632aa7fa8fc812927b2fce0d655ccefdf"
+  }
+]

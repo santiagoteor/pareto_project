@@ -1,0 +1,2 @@
+﻿# Frozen development evidence
+Read-only derived tables/figures from outputs/development/path-dp-20261201. INTEGRITY.json and SOURCE_MANIFEST.json record raw receipt/input hashes. frozen_sources/ contains byte-addressed historical source objects, not a second active implementation: never add this directory to PYTHONPATH. INDEX.json maps original source names/cases to hashes. Original outputs, checkpoints, data and campaign remain in the main project, unchanged. Raw exact floating labels differ from scientific reporting projection only as documented in SESSION_REPORT.md.

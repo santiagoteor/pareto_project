@@ -1,0 +1,13 @@
+﻿{
+    "session":  "2026-12-01",
+    "status":  "passed_during_recorded_session_not_rerun_for_report",
+    "tests":  {
+                  "tests.test_path_dp":  6,
+                  "tests.test_path_exact":  2,
+                  "tests.test_arc_routing":  6,
+                  "tests.test_rate_interface":  2,
+                  "tests.test_path_dp_acquisition":  2
+              },
+    "total":  18,
+    "note":  "Independent correctness, existing regression and two incremental interface/provenance checks; actual pilot solutions additionally replayed per case."
+}

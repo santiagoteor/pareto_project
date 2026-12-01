@@ -1,4 +1,4 @@
-﻿"""Read sealed development outputs into comparisons; no search or model replay."""
+"""Read sealed development outputs into comparisons; no search or model replay."""
 import csv,html,json,statistics
 from collections import defaultdict
 from pathlib import Path
@@ -9,6 +9,7 @@ from experiments.path_dp_study import OUT,archive_add
 from statistical_campaign import hypervolume
 from evolution import igd_plus
 from extension_projection import distinct_vectors
+from framework import nondominated
 
 def figure(file,items,title):
     values=[r['objectives'] for _,rows in items for r in rows]
@@ -35,7 +36,9 @@ def main():
         if r.get('kind')=='diagnostics':continue
         spec=read(f.parent/'TASK.json');front=read(f.parent/'front.json');sources[str(f.relative_to(PROJECT))]=sha(f)
         row=dict(result=r,spec=spec,front=front,root=f.parent)
-        if r['variant']=='exact':exact[r['size'],r['area'],r['mode']]=row
+        if r['variant']=='exact':
+            row['front']=nondominated(front) # Scientific1e-9 projection; keep raw exact receipt unchanged.
+            exact[r['size'],r['area'],r['mode']]=row
         else:groups[r['size'],r['area'],r['mode'],spec['iterations'],spec['plan_limit'],tuple(spec['seeds'])].append(row)
     references=defaultdict(list)
     for key,items in groups.items():
@@ -81,11 +84,10 @@ def main():
         with (out/'COMPARISONS.csv').open('w',encoding='utf-8',newline='') as f:w=csv.DictWriter(f,fieldnames=list(records[0]));w.writeheader();w.writerows(records)
     save(out/'SOURCE_MANIFEST.json',sources)
     lines=['# Development pilot evidence','', 'Existing observed2024-2025 partial corridor index; common original acquired path pool and frozen instances. Not a definitive campaign or a complete-route safety comparison.','',
-      'Distinct-vector counts use existing1e-9 tolerance. IGD+ uses the exact acquired-domain reference when complete, otherwise the union of matched pilot portfolios (not ground truth). Reference normalization uses original prospective case bounds. Runtime includes per-job validation/observer work; preprocessing is not repeated. One-seed timings are descriptive, not a hardware-controlled superiority claim.','',
+      'Distinct-vector counts use existing1e-9 tolerance and scientific dominance. Conservative raw exact labels are preserved; their reporting projection removes floating-only apparent compromises. IGD+ uses the exact acquired-domain reference when complete, otherwise the union of matched pilot portfolios (not ground truth). Reference normalization uses original prospective case bounds. Runtime includes per-job validation/observer work; preprocessing is not repeated. One-seed timings are descriptive, not a hardware-controlled superiority claim.','',
       '|Case|Variant|Vectors|HV normalized|IGD+|epsilon reached|Search+validation s|Peak MB|', '|---|---|---:|---:|---:|---|---:|---:|']
     for r in records:lines.append(f"|N{r['size']}/{r['area']}/{r['mode']}/i{r['iterations']}/s{r['seeds']}|{r['variant']}|{r['vectors']}|{r['normalized_hypervolume']:.6g}|{r['normalized_igd_plus'] if r['normalized_igd_plus'] is not None else 'NA'}|{r['epsilon_targets_attained']}/{r['epsilon_targets']}|{r['seconds']:.3f}|{r['peak_rss_mb']:.1f}|")
     lines+=['','Completed exact references: '+', '.join('/'.join(map(str,k)) for k in exact),
       '', 'Allocated search ceilings, seed and native stopping rules match within each comparison group; realized unique plans may differ. DP guide-duration screens use optimistic minimum OD travel times; native sequence screens remain heuristic. All fixed-plan combinations enter the existing feasible Pareto observer; path/label counters are distinct from complete-plan counters.']
     (out/'SUMMARY.md').write_text('\n'.join(lines)+'\n',encoding='utf-8');print(out,len(records),'search rows',len(exact),'exact cases')
 if __name__=='__main__':main()
-

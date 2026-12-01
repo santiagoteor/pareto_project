@@ -1,6 +1,8 @@
-﻿# Current development handover - 1 December 2026
+﻿# Completed isolated development - 1 December 2026
 
 READ FIRST: AGENTS.md, RESEARCH_CHARTER.md, docs/development-20261201/PROGRESS.md and SESSION_REPORT.md when present. This isolated branch implements the researcher-authorized path-DP pilot; it does not authorize a definitive replacement campaign. Old N50 was safely STOPPED on30November. Older running PIDs below are historical and MUST NOT be resumed automatically. Authoritative shutdown receipts remain outputs/arc/shutdown-20261130 in the main project. Preserve all original results and main's uncommitted handover changes.
+
+Final status01:31CET:206sealed development tasks,18tests passed, no relevant process alive. OldN50 remains stopped. See docs/development-20261201/SESSION_REPORT.md and SESSION_COMPLETE.json. Do not restart the old campaign or silently extend the completed session clock.
 
 Development worktree: pareto_project_dp_20261201; data root: pareto_project; output: outputs/development/path-dp-20261201. Experimental cutoff05:11:04CET and hard end05:26:04CET. Development subprocesses are sequential, deadline-limited and Windows JobObject-owned. Never run two coordinators against the same case directory. COMPLETE receipts are sealed and skipped. No updated collaborator PDF or full task text is uploaded pending explicit sharing permission.
 # Latest execution handover -30 November2026,13:05CET
@@ -113,4 +115,3 @@ The corrected N20/B08/driving block is fully complete:10 searches and10 robustne
 Original N50 remains running. Correction controller23212 now waits for the original N50/B08/driving catalogue before strictly certifying only existing path pairs. Source-aware final index PID10904 waits for parent1184 and correction23212, then reads sealed source-specific reports into outputs/arc/aligned-matrix-20261130. It never reruns science or overwrites the manuscript. Original matrix7924 and sensitivity27428 collectors remain separate. Current root source changes are outside the active frozen runtimes. Do not start duplicate wrappers. Resume commands after all previous related workers exit: .venv/Scripts/python.exe -B scripts/recover_arc_campaigns.py and .venv/Scripts/python.exe -B -m scripts.run_continuity_supplement. Their checkpoints skip sealed cases. Update waiting-PID receipts when recovering controllers after another external interruption.
 
 Current common-portfolio controls are complete for all168 N8/N20 usable cases, not only the earlier158-case freeze. The ten repaired comparison positions are source-qualified in corrected-common/CONSOLIDATED_COMMON.csv. Current N20 front changes80/84, A/B minimum-loss counts79/84 and80/84; all N8 control counts unchanged. Original source outputs remain preserved. N50 controls/final interpretation await completion; do not extrapolate these counts to N50.
-

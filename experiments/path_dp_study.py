@@ -16,6 +16,18 @@ def archive_add(front,row):
     if not row['feasible'] or any(dominates(x['objectives'],row['objectives']) for x in front):return front
     return [x for x in front if x['id']!=row['id'] and not dominates(row['objectives'],x['objectives'])]+[row]
 
+def economic_path_ids(cat,pair):
+    # Merged catalogues can retain the original acquisition attempt while a
+    # later identical-path payload carries only its last acquisition tag.
+    # Exact archived PID provenance is stronger than an absent summary tag.
+    ids={a['path_id'] for a in cat.get('attempts',[]) if a.get('preference')=='economic_priority' and a.get('origin')==pair['u'] and a.get('destination')==pair['v']}
+    ids.update(pid for pid in pair['paths'] if 'economic_priority' in cat['paths'][pid].get('preferences',[]))
+    if len(ids)!=1 or not ids.issubset(set(pair['paths'])):
+        raise ValueError('Single-path ablation requires unique archived economic acquisition provenance; no substitute')
+    pid=next(iter(ids));path=cat['paths'][pid]
+    if path['origin']!=pair['u'] or path['destination']!=pair['v']:raise ValueError('Acquired economic path OD mismatch')
+    return [pid]
+
 def load_case(size,area,mode):
     root=BASE
     if size in (20,50) and area=='B08' and mode=='driving':root=PROJECT/f'outputs/arc/continuity-20261130/N{size}'
@@ -74,11 +86,10 @@ def worker(specfile):
     if spec['variant']=='dp_single':
         selected=[];pairs=[]
         for pair in cat['pairs']:
-            preferred=[pid for pid in pair['paths'] if 'economic_priority' in cat['paths'][pid].get('preferences',[])]
-            if len(preferred)!=1:raise ValueError('Single-path ablation requires one archived economic-priority identity per OD; no silent substitute')
+            preferred=economic_path_ids(cat,pair)
             selected.extend(preferred);pairs.append(dict(pair,paths=preferred))
         cat=dict(cat,paths={pid:cat['paths'][pid] for pid in selected},pairs=pairs)
-        meta['active_paths']=len(selected);meta['single_path_rule']='Original economic_priority path identity per directed OD; no new query'
+        meta['active_paths']=len(selected);meta['single_path_rule']='Unique archived economic_priority acquisition PID per directed OD, corroborated by original attempt or preserved preference tag; no new query or arbitrary substitute'
     is_baseline=spec['variant'].startswith('baseline')
     save(out/'INPUTS.json',meta);save(out/'SPEC.json',spec)
     source_files=[Path(__file__),CODE/'src/arc_routing/path_dp.py',CODE/'src/arc_routing/dp_search.py',CODE/'src/arc_routing/search.py',CODE/'src/arc_routing/catalogue.py']

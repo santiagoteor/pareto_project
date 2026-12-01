@@ -74,3 +74,6 @@ byte. Source templates, CSS and dynamic UI wording remain authoritative for the
 generated index.html. A normal evidence refresh with --editorial remains an
 explicit separate operation. qa/VALIDATION.json records viewport/theme checks,
 computed typography and scientific-export preservation hashes.
+
+## Isolated development evidence — 1 December 2026
+Open development/index.html for sealed path-DP pilot comparisons, acquired-domain exact N8 references and separately labeled diagnostics. This does not update or replace data.json, the manuscript or the original campaign snapshot. The old N50 campaign is stopped. Regenerate only this view after the read-only analysis scripts with: python -B scripts/export_path_dp_explorer.py. See docs/development-20261201/SESSION_REPORT.md. Browser profiles under development/qa/profile-* are ignored; no hosting or external service is used.

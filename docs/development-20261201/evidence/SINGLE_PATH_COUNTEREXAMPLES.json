@@ -1,0 +1,317 @@
+[
+  {
+    "area": "B08",
+    "mode": "walking",
+    "seed": "42",
+    "HV_change": -0.0005807653562667214,
+    "uncovered_single_path_witnesses": [
+      {
+        "id": "119ee99f8e896d130ebff45da8975f71a952870cc29c8b8465d0069ca5a9e879",
+        "objectives": [
+          54.68366666666667,
+          2.2019444686493457
+        ],
+        "plan": [
+          [
+            1
+          ],
+          [
+            4
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            12,
+            14,
+            6
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            7,
+            15,
+            8
+          ],
+          [
+            18,
+            3,
+            11
+          ],
+          [
+            20,
+            9
+          ]
+        ],
+        "plan_visited_in_multigraph_search": false
+      },
+      {
+        "id": "497926d5ed195d29fe388913f9d01e274a4020bd447814f65a559f085a1357bf",
+        "objectives": [
+          49.45933333333333,
+          2.512878797464256
+        ],
+        "plan": [
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            19,
+            15
+          ],
+          [
+            4
+          ],
+          [
+            6,
+            14,
+            12
+          ],
+          [
+            10,
+            8,
+            18
+          ],
+          [
+            13
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            17,
+            7,
+            9
+          ],
+          [
+            20,
+            2
+          ]
+        ],
+        "plan_visited_in_multigraph_search": false
+      },
+      {
+        "id": "eb48d76ba256f20df483b7b804c9b16fa4458302973b5c0d612e0af873dec420",
+        "objectives": [
+          49.297333333333334,
+          2.8666522576443376
+        ],
+        "plan": [
+          [
+            1
+          ],
+          [
+            2,
+            20
+          ],
+          [
+            9,
+            17,
+            7,
+            18
+          ],
+          [
+            10
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            12,
+            14,
+            15
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            19,
+            8,
+            3
+          ]
+        ],
+        "plan_visited_in_multigraph_search": false
+      },
+      {
+        "id": "3380b1ea164dfbfe392febe38e7248b0d3c952835461354def41797e45a34647",
+        "objectives": [
+          49.297333333333334,
+          2.8666522576443376
+        ],
+        "plan": [
+          [
+            1
+          ],
+          [
+            2,
+            20
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            9,
+            17,
+            7,
+            18
+          ],
+          [
+            10
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            12,
+            14,
+            15
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            19,
+            8,
+            3
+          ]
+        ],
+        "plan_visited_in_multigraph_search": false
+      }
+    ],
+    "interpretation": "A larger acquired path domain does not guarantee a better bounded heuristic sequence search. Check retained visited-plan evidence; do not infer inferior finite-domain optimum."
+  },
+  {
+    "area": "B10",
+    "mode": "driving",
+    "seed": "202",
+    "HV_change": -0.00010488473885239546,
+    "uncovered_single_path_witnesses": [
+      {
+        "id": "71092654a0fd9d5f5ae75b7b48952ac51934d4d52700462615768abb1148f9e1",
+        "objectives": [
+          28.662775000000003,
+          23.335929699001234
+        ],
+        "plan": [
+          [
+            8,
+            14,
+            15,
+            20,
+            12,
+            19,
+            7,
+            13,
+            5,
+            3,
+            2,
+            6,
+            17,
+            16,
+            9,
+            18,
+            1,
+            4,
+            11,
+            10
+          ]
+        ],
+        "plan_visited_in_multigraph_search": false
+      },
+      {
+        "id": "c23aa1892cd41cc9a070e19b29ee51c1631a021b5ae96fcb33bd1a8d136d3a29",
+        "objectives": [
+          28.387400000000003,
+          23.33612313238462
+        ],
+        "plan": [
+          [
+            8,
+            14,
+            15,
+            20,
+            12,
+            19,
+            7,
+            13,
+            5,
+            3,
+            2,
+            6,
+            17,
+            16,
+            9,
+            18,
+            1,
+            10,
+            11,
+            4
+          ]
+        ],
+        "plan_visited_in_multigraph_search": false
+      }
+    ],
+    "interpretation": "A larger acquired path domain does not guarantee a better bounded heuristic sequence search. Check retained visited-plan evidence; do not infer inferior finite-domain optimum."
+  },
+  {
+    "area": "B10",
+    "mode": "driving",
+    "seed": "509",
+    "HV_change": -0.002358181467948861,
+    "uncovered_single_path_witnesses": [
+      {
+        "id": "e37e5617071320515a88f6fc58ae1d28d021cc784e242a2e21ebd3aa59d01162",
+        "objectives": [
+          28.707766666666668,
+          23.835241691423388
+        ],
+        "plan": [
+          [
+            4,
+            10,
+            11,
+            9,
+            12,
+            15,
+            7,
+            13,
+            5,
+            3,
+            2,
+            6,
+            17,
+            16,
+            8,
+            14,
+            19,
+            20,
+            18,
+            1
+          ]
+        ],
+        "plan_visited_in_multigraph_search": false
+      }
+    ],
+    "interpretation": "A larger acquired path domain does not guarantee a better bounded heuristic sequence search. Check retained visited-plan evidence; do not infer inferior finite-domain optimum."
+  }
+]

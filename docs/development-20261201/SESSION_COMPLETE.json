@@ -1,0 +1,17 @@
+﻿{
+    "time":  "2026-12-01T01:31:15.3385711+01:00",
+    "status":  "completed",
+    "sealed_tasks":  206,
+    "search_portfolios":  193,
+    "scalarization_jobs":  1521,
+    "exact_original_N8_cases":  9,
+    "low_demand_diagnostics":  3,
+    "focused_tests_passed":  18,
+    "relevant_processes":  [
+
+                           ],
+    "old_N50":  "preserved_stopped_not_resumed",
+    "definitive_campaign":  "not_launched",
+    "deadline_respected":  true,
+    "source_integrity_missing_objects":  0
+}
