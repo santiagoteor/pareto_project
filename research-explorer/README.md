@@ -122,3 +122,19 @@ reproduction; it should fail on the repaired version and is not a routine test.
 The source component, template and cached archive remain the regeneration inputs.
 Scientific data, figures' objective values, rates, manuscript and Mario's branch
 were not modified. No campaign or OSRM request was executed.
+
+### Researcher-confirmed manual player correction
+
+The manually replaced `research-explorer/route-explorer.js` is authoritative.
+It restores a hidden selected solution when playing, seeking or restarting,
+and disables animation for stationary routes. Its implementation was preserved,
+not redesigned. Main and development pages both load this file through
+`ui-boot.js`; there is no separate generated player implementation to edit.
+The scoped `.gitattributes` keeps its exact source bytes during Git transport.
+
+`build.py --reuse-data` leaves the canonical player unchanged. Exporting to a
+different output folder copies the current shared runtime files from this source,
+replacing stale exported players. Do not copy a player back from an old export.
+Generation regressions: `python -B -m unittest tests.test_explorer_generation`.
+Focused browser regression: `python -B -m scripts.check_route_playback --visibility-only`.
+Evidence: `docs/parallel-work/evidence/MANUAL_PLAYER_PRESERVATION.json`.

@@ -6,8 +6,8 @@ sys.path.insert(0,str(CODE/'research-explorer'))
 from browser_check import connect
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--expect-bugs',action='store_true');a=ap.parse_args()
-    out=CODE/'outputs/development/explorer-playback-20261201'/('before' if a.expect_bugs else 'after')
+    ap=argparse.ArgumentParser();ap.add_argument('--expect-bugs',action='store_true');ap.add_argument('--visibility-only',action='store_true');a=ap.parse_args()
+    out=CODE/'outputs/development/explorer-playback-20261201'/('visibility' if a.visibility_only else 'before' if a.expect_bugs else 'after')
     out.mkdir(parents=True,exist_ok=True);profile=out/('chrome-'+str(os.getpid()));c=None
     process=subprocess.Popen(['C:/Program Files/Google/Chrome/Application/chrome.exe','--headless=new','--disable-background-networking','--disable-extensions','--disable-sync','--no-first-run','--disable-gpu','--user-data-dir='+str(profile),'--remote-debugging-port=0','about:blank'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
     try:
@@ -18,6 +18,20 @@ def main():
             time.sleep(.1)
         else:raise AssertionError('Viewer did not initialize')
         c.evaluate("window.viewer=document.querySelector('route-explorer')")
+        if a.visibility_only:
+            c.evaluate("viewer.select('development|8|B08|walking|40|42|dp');viewer.q('[data-control=tour]').value='0';viewer.q('[data-control=tour]').dispatchEvent(new Event('change'));viewer.visible.delete(viewer.point.id);viewer.draw()")
+            assert c.evaluate("!viewer.q('[data-action=play]').disabled"),'Hidden route cannot be replayed'
+            c.evaluate("viewer.q('[data-action=play]').click()")
+            time.sleep(.2)
+            assert c.evaluate('viewer.playing && viewer.progress>0 && viewer.visible.has(viewer.point.id)'),'Play does not restore hidden route'
+            c.evaluate("viewer.pause();viewer.visible.delete(viewer.point.id);viewer.draw();viewer.q('[data-control=progress]').value='500';viewer.q('[data-control=progress]').dispatchEvent(new Event('input'))")
+            assert c.evaluate('viewer.progress===.5 && viewer.visible.has(viewer.point.id)'),'Seek does not restore hidden route'
+            c.evaluate("viewer.visible.delete(viewer.point.id);viewer.draw();viewer.q('[data-action=restart]').click()")
+            assert c.evaluate('viewer.progress===0 && viewer.visible.has(viewer.point.id)'),'Restart does not restore hidden route'
+            c.evaluate("viewer.q('[data-control=tour]').value='1';viewer.q('[data-control=tour]').dispatchEvent(new Event('change'))")
+            assert c.evaluate("viewer.legs.every(l=>l.tour===2) && [...viewer.querySelectorAll('.route-line')].every(e=>e.dataset.tour==='1')"),'Individual tour selection regressed'
+            result=dict(passed=True,researcher_manual_player_preserved=True,hidden_route_play=True,hidden_route_seek=True,hidden_route_restart=True,individual_tour=True,scientific_experiments=0)
+            (out/'RESULT.json').write_text(json.dumps(result,indent=2),encoding='utf-8');print(json.dumps(result));return
         initial=c.evaluate('''(()=>{const DATA=JSON.parse(document.getElementById('research-data').textContent),A=VEHICLES_ARCHIVE,missing=[],bad=[],unique=new Set();let points=0,tours=0;for(const f of A.fronts)for(const p of f.points){points++;unique.add([f.size,f.area,f.mode,p.id].join('|'));if(!p.tours?.length)missing.push([f.key,p.id]);for(const t of p.tours||[]){tours++;if(t.paths.length!==t.order.length+1)bad.push([f.key,p.id,'leg count']);for(const key of t.paths){const q=A.paths[key];if(!q?.coordinates?.length||!q.coordinates.every(c=>c.length>=2&&c.slice(0,2).every(Number.isFinite)))bad.push([f.key,p.id,key]);}}}let mainMissing=0;for(const f of DATA.fronts){const archived=A.fronts.find(g=>g.key===['legacy',f.size,f.area,f.mode,f.field].join('|'));for(const p of f.points)if(!archived?.points.some(q=>q.id===p.id&&q.tours?.length))mainMissing++;}return {fronts:A.fronts.length,point_appearances:points,unique_solutions_by_case:unique.size,tours,paths:Object.keys(A.paths).length,missing:missing.length,bad:bad.length,main_plot_missing_links:mainMissing};})()''')
         assert not initial['missing'] and not initial['bad'] and not initial['main_plot_missing_links'],initial
         empty=c.evaluate('''(()=>{try{viewer.q('[data-control=scope]').value='development/exact';viewer.q('[data-control=size]').value='20';viewer.populate();return {error:null,empty:!viewer.front}}catch(e){return {error:e.message,empty:!viewer.front}}})()''')
