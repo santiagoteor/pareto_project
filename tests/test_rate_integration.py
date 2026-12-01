@@ -26,8 +26,8 @@ class IntegrationTests(unittest.TestCase):
         r=acquisition_weights(bundle(),t,predictor=lambda row:dict(mean=4,units='assigned-events/km/year',kind='predicted',provenance='synthetic callback'))
         self.assertEqual(r['values']['a'],(2.,0.))
         with self.assertRaises(ValueError):acquisition_weights(bundle(),t,predictor=lambda row:dict(mean=4))
-    def test_repeated_traversal_and_missing(self):
-        p=dict(distance_m=1000,unit_lengths_m={'C':400,'zero':200,'missing':100})
+    def test_repeated_traversal_and_unassociated_geometry(self):
+        p=dict(distance_m=1000,unit_lengths_m={'C':400,'zero':200})
         r=evaluate_components(bundle(),[p,p]);self.assertEqual(r['linear_partial'],1.6)
         self.assertEqual((r['supported_m'],r['unsupported_m']),(1200,800));self.assertIsNone(r['combined_objective'])
     def test_nodal_uses_tour_composer_not_path_counts(self):
@@ -36,9 +36,10 @@ class IntegrationTests(unittest.TestCase):
             def evaluate(self,keys):
                 self.calls.append(keys)
                 return [dict(unit='J',accepted=True,origin_inside=False),dict(unit='X',accepted=True,origin_inside=False),dict(unit='Y',accepted=False,origin_inside=False)]
-        i=Index();r=evaluate_components(bundle(),[],visit_index=i,tours=[['a','b']])
+        i=Index();b=bundle();b.payload['intersections']['X']=dict(mean=0.,kind='observed',provenance='fixture zero')
+        r=evaluate_components(b,[],visit_index=i,tours=[['a','b']])
         self.assertEqual(i.calls,[['a','b']]);self.assertEqual(r['nodal_partial'],3)
-        self.assertEqual(r['visits_without_coefficient'],{'X':1});self.assertEqual(r['pending_visits'],{'Y':1})
+        self.assertEqual(r['visits_without_coefficient'],{});self.assertEqual(r['pending_visits'],{'Y':1})
     def test_dp_consumes_bundle_without_changing_cost_or_paths(self):
         cat,inst,rule=fixture();snapshot=copy.deepcopy(cat);engine=build_dp(bundle(),cat,inst,rule)
         self.assertTrue(engine.plan_front([[1,2],[3,4]]));self.assertEqual(cat,snapshot)

@@ -38,10 +38,13 @@ contract; its status remains validated or explicitly synthetic_test. It provides
   missing required coefficients fail instead of becoming zero.
 - `evaluate_components`: separate linear and experimental nodal results; complete
   tour visits use `PathVisitIndex`, never sums of legwise visit counts. Accepted
-  visits without rates and pending visits remain explicit. `combined_objective`
-  stays absent. Point 9's existing 27/27 validation is reused, not repeated.
+  visits require non-null rates; an absent/null accepted-visit coefficient raises.
+  Pending visits remain separate. `combined_objective` stays absent. Point 9's existing 27/27 validation is reused, not repeated.
 - `reevaluate_portfolio`: fixed physical paths and costs retained under a new
-  supplied field. This is not a new independent search under that field.
+  supplied field. Every referenced corridor requires a non-null rate; absent/null
+  rates abort the entire reevaluation before the CLI writes files or computes a
+  Pareto front. Explicit observed zero is valid. This is not a new independent
+  search under that field.
 
 The scalar DP is **not** claimed exact for a combined nodal objective. Its current
 dominance/pruning state covers additive corridor H and continuation. A nodal
@@ -142,3 +145,50 @@ Final focused suite:21tests passed; synthetic reporting CLI and gated legacy
 configuration checks passed. Old27tour validation was not repeated. The prepared
 principal model remains a D3placeholder; old full-model campaign configuration
 is not silently inherited as a newly approved design.
+
+## PR #4 review correction — 1 December 2026
+
+Source: Mario/Claude review6131881438, requested changes, read directly on GitHub.
+`evaluate_components` and portfolio reevaluation now require a supplied non-null
+rate for every referenced corridor, consistent with `corridor_rates`/`build_dp`.
+When nodal evaluation is requested, accepted visits also require their node rate.
+No zero, mean or incomplete-coefficient fallback is returned. The reporting CLI
+evaluates before creating outputs, so missing/null rates cannot produce a new
+Pareto front. Pending visits and geometry without U2 support retain their separate
+uncertainty; complete required coefficients do not establish complete-route risk.
+
+The legacy historical partial-index implementation and all old results remain
+unchanged. This stricter adapter is not retroactively applied to old portfolios.
+
+**Why acquisition differs:** OSRM acquisition explores physical paths using a
+preference impedance, not a certified historical objective. Until Mario provides
+admissible imputed rates, the existing unsupported-fraction guard remains explicit
+and provisional (600s/km in the prepared configuration). It changes routing
+preference only; it is not an estimated crash coefficient, actual duration or
+operating cost. Acquiring a guarded path does not make it evaluable: if it later
+references a unit without a valid supplied rate, definitive evaluation raises.
+The review notes655unknown corridors in the proposed #5bundle; no imputation or
+statistical fit is added here. D1–D3 remain required for a definitive campaign.
+
+**Host settings:** the prepared configuration uses `glims_root: ../../GLIMS`,
+resolved against the project root (preserves the current local resource location).
+Override with an absolute JSON path or `PARETO_GLIMS_ROOT`. This OSRM/data resource
+root is distinct from the existing pinned economic dependency's `GLIMS_ROOT`,
+which may point at a legacy code snapshot without OSRM data. Cost behavior and
+dependency validation are unchanged. `CHROME_EXECUTABLE` overrides the executable
+used by all three Explorer browser checks; otherwise Chrome/Chromium is found on
+PATH or at existing Windows installation locations. No browser installation.
+
+PowerShell examples (replace locations for the destination machine):
+```
+$env:PARETO_GLIMS_ROOT = 'D:/research/GLIMS'
+$env:CHROME_EXECUTABLE = 'C:/Program Files/Google/Chrome/Application/chrome.exe'
+python -B -m unittest tests.test_rate_interface tests.test_rate_integration tests.test_rate_strictness tests.test_host_paths tests.test_explorer_generation
+```
+On Linux use `export PARETO_GLIMS_ROOT=/data/GLIMS` and, if needed,
+`export CHROME_EXECUTABLE=/usr/bin/chromium`. Paths change deployment only, not
+scientific settings.24focused tests pass, including missing/null corridor and
+nodal rates, CLI no-output-on-error, confirmed zero, and configurable host paths.
+No experiment was launched. The manually supplied player remains byte-identical;
+its canonical-source/export preservation and generation tests remain in place.
+PR#2 is merged (46d6088); PR#4 can target main without merging Mario's branch.

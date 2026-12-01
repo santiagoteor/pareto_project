@@ -22,6 +22,8 @@ def acquisition_weights(bundle,transfer,*,predictor=None):
     predictor(row) returns a corridor-rate record for the unsupported fraction,
     not an additive path count. It must preserve per-record source and units.
     No callback is supplied by this project and missing is never a zero rate.
+    Acquisition provisionally keeps the unsupported routing-impedance guard;
+    unlike evaluate_components, it does not certify a historical objective.
     """
     require_dimensions(bundle)
     records=bundle.payload.get('corridors',{})
@@ -55,7 +57,10 @@ def acquisition_weights(bundle,transfer,*,predictor=None):
         source=bundle.payload['source'],status=bundle.payload['status'],units=CORRIDOR_UNITS)
 
 def evaluate_components(bundle,paths,*,visit_index=None,tours=None):
-    """Repeated traversals count repeatedly; full-tour visits never legwise sums."""
+    """Strict supplied-rate evaluation; legacy partial-index code is unchanged."""
+    paths=list(paths)
+    required={u for path in paths for u in path['unit_lengths_m']}
+    rates=bundle.corridor_rates(required)
     coefficient_units=bundle.payload['units']
     if coefficient_units in CORRIDOR_LABELS:route_units=NODE_UNITS
     elif coefficient_units=='estimated-assigned-events/km^2/year':route_units='estimated-assigned-events/km/year'
@@ -68,8 +73,7 @@ def evaluate_components(bundle,paths,*,visit_index=None,tours=None):
         length+=d;unknown+=max(0.,d-mapped)
         for u,m in path['unit_lengths_m'].items():
             r=bundle.payload.get('corridors',{}).get(u);unit_lengths[u]+=m
-            if r is None or r['mean'] is None:unknown+=m;continue
-            known+=m;linear+=m/1000*r['mean'];kinds[r['kind']]+=m
+            known+=m;linear+=m/1000*rates[u];kinds[r['kind']]+=m
     result=dict(linear_partial=linear,linear_units=route_units,coefficient_units=coefficient_units,travel_m=length,supported_m=known,
         unsupported_m=unknown,coverage=known/length if length else None,support_by_kind_m=dict(kinds),
         corridor_lengths_m=dict(unit_lengths),nodal_partial=None,nodal_units=NODE_UNITS,nodal_status='not_evaluated',
@@ -83,8 +87,8 @@ def evaluate_components(bundle,paths,*,visit_index=None,tours=None):
         node=0.;missing=Counter()
         for u,n in accepted.items():
             r=bundle.payload.get('intersections',{}).get(u)
-            if r is None or r['mean'] is None:missing[u]=n
-            else:node+=n*r['mean']
+            if r is None or r['mean'] is None:raise ValueError('No valid intersection coefficient for '+u+'; no zero/mean fallback')
+            node+=n*r['mean']
         result.update(nodal_partial=node,nodal_status='experimental_separate_component_D2_pending',
             accepted_visits=dict(accepted),pending_visits=dict(pending),visits_without_coefficient=dict(missing))
     return result
@@ -103,6 +107,7 @@ def reevaluate_portfolio(bundle,catalogue,solutions,*,visit_index=None):
         tours=[t['path_ids'] for t in solution['tours']]
         paths=[catalogue['paths'][pid] for tour in tours for pid in tour]
         cost=solution['cost_eur'] if 'cost_eur' in solution else solution['objectives'][0]
-        result.append(dict(solution_id=solution['id'],cost_eur=cost,
-            components=evaluate_components(bundle,paths,visit_index=visit_index,tours=tours)))
+        try:components=evaluate_components(bundle,paths,visit_index=visit_index,tours=tours)
+        except ValueError as exc:raise ValueError('Cannot reevaluate solution '+str(solution['id'])+': '+str(exc)) from exc
+        result.append(dict(solution_id=solution['id'],cost_eur=cost,components=components))
     return result

@@ -1,3 +1,4 @@
+from src.runtime.host_paths import chrome_executable
 """Focused offline route playback and series-control regression; no experiments."""
 import json,sys,os,time,subprocess,base64
 from pathlib import Path
@@ -7,7 +8,7 @@ from browser_check import connect
 
 def main():
     root=CODE/'research-explorer';qa=root/'qa';profile=qa/('profile-collab-'+str(os.getpid()));screens=[]
-    browser='C:/Program Files/Google/Chrome/Application/chrome.exe'
+    browser=chrome_executable()
     process=subprocess.Popen([browser,'--headless=new','--disable-background-networking','--disable-extensions','--disable-sync','--no-first-run','--disable-gpu','--user-data-dir='+str(profile),'--remote-debugging-port=0','about:blank'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0));c=None
     def wait(expression):
         for _ in range(300):

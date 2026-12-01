@@ -23,7 +23,8 @@ def dataset(mode,pref,alpha,rates,transfer,settings,rule,*,rate_bundle=None,pred
  elif predictor is not None:raise ValueError('SPF callback requires an explicit RateBundle')
  image=docker(['inspect','osrm-barcelona-'+mode,'--format','{{.Image}}'])
  base=docker(['exec','osrm-barcelona-'+mode,'cat','/opt/'+NAMES[mode]+'.lua'])
- pbf=Path(settings['glims_root'])/'data/osrm/barcelona.osm.pbf'
+ from src.runtime.host_paths import glims_root
+ pbf=glims_root(settings)/'data/osrm/barcelona.osm.pbf'
  binding={'generator_sha256':sha(Path(__file__)),'image':image,'profile_sha':key(base),'pbf_sha':sha(pbf),'mode':mode,'alpha':alpha,'rates':key(rates),'transfer':transfer['identity'],'rule':rule.__dict__,'unknown_guard_seconds_per_km':settings['unknown_guard_seconds_per_km']}
  if bundle_weights is not None:binding['rate_bundle_weights']=key(bundle_weights)
  identity=key(binding)[:18]

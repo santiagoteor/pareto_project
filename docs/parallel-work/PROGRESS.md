@@ -52,3 +52,11 @@ conversion. No definitive launch or oldN50resume. No manuscript changes.
 
 Next session: fetch branches/check PRs and Mario's delivered contract changes;
 review PRs first. Continue only genuine unfinished integration dependencies.
+
+## PR #4 review follow-up
+Mario/Claude's review6131881438 addressed: strict missing/null required rates in
+new component/portfolio evaluation; old partial-index code/results preserved.
+Acquisition guard remains a provisional routing preference only. Host resource
+and Chrome paths are overridable;24focused tests pass. PR#2 merged; PR#4 retarget
+to main is authorized. No rates/, Mario branch or manual player changes.
+See INTEGRATION.md for distinctions and exact commands.

@@ -1,3 +1,4 @@
+from src.runtime.host_paths import chrome_executable
 """One focused offline milestone check; no scientific recomputation."""
 import base64,json,os,subprocess,sys,time
 from pathlib import Path
@@ -8,7 +9,7 @@ from browser_check import connect
 def main():
     out=CODE/'outputs/development/parallel-20261201/ui';out.mkdir(parents=True,exist_ok=True)
     profile=out/('chrome-'+str(os.getpid()));c=None
-    process=subprocess.Popen(['C:/Program Files/Google/Chrome/Application/chrome.exe','--headless=new','--disable-background-networking','--disable-extensions','--disable-sync','--no-first-run','--disable-gpu','--user-data-dir='+str(profile),'--remote-debugging-port=0','about:blank'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+    process=subprocess.Popen([chrome_executable(),'--headless=new','--disable-background-networking','--disable-extensions','--disable-sync','--no-first-run','--disable-gpu','--user-data-dir='+str(profile),'--remote-debugging-port=0','about:blank'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
     try:
         c=connect(profile);c.call('Emulation.setDeviceMetricsOverride',width=1366,height=768,deviceScaleFactor=1,mobile=False)
         c.call('Page.navigate',url=(CODE/'research-explorer/index.html').as_uri())

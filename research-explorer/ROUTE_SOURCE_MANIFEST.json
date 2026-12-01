@@ -2682,13 +2682,13 @@
     "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\submission-evidence-20261129\\comparisons\\N8-B10-walking-2024-2025\\SEARCH_JOBS.csv": "9834dbcc2f901b881833bc12e097f922e5c7cf37f32206800b8991706c08fd91",
     "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\alignment-20261130\\corrected-common\\2023-2025\\COMMON.csv": "86515d305c261ccf217e80302fafb1928a9811362bd798d23d669de68206163f",
     "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\alignment-20261130\\corrected-common\\2024-2025\\COMMON.csv": "035061a9044929227481ad8dc24e81b3030c8ebd42661529f32c10c0827096fc",
-    "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\docs\\parallel-work\\INTEGRATION.md": "065afd81f69a19a58408724a84e518544fe63e79052ef4383b0fad8e4281957f"
+    "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\docs\\parallel-work\\INTEGRATION.md": "679cb772c3c2e6d0b354573e4bdd25b7951587eae7d12ce8bd56cba3461efcb6"
   },
   "fronts": 370,
   "paths": 2169,
   "missing_payloads": 0,
   "representative_rule": "Extremos por coste e \u00edndice. Entre vectores interiores, m\u00ednima distancia eucl\u00eddea al ideal normalizada por el rango de cada objetivo; desempate por ID. Tolerancia existente1e-9. Sin intermedio con menos de3vectores.",
-  "uncompressed_sha256": "337123904020c90fd3033feff316c4fd56db075894a7870160b5097ed656553d",
-  "compressed_asset_bytes": 5730453,
+  "uncompressed_sha256": "098b54bfe99fbee2ecf5a9c6f0aa46f6ea4a247692949764da5abd16f10e8e6b",
+  "compressed_asset_bytes": 5732089,
   "codec": "gzip + native browser DecompressionStream; no external dependency"
 }
