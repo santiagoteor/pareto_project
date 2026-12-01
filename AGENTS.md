@@ -10,3 +10,11 @@ Researcher instruction,1December2026: choose the simplest evidence-consistent im
 
 ## Shared validated reference
 Researcher policy,1December2026: main is the shared reference for technically validated work. Keep unfinished developments on separate branches and preserve collaborator changes. Scientific adoption remains distinct from technical validation; pending SPF/EB, imputation and nodal aggregation belong to Mario/Claude and must not be duplicated or activated implicitly. Fetch before integration and again before pushing; never force-push or overwrite another contributor's branch. Current consolidation is explicitly researcher-authorized.
+
+## Parallel plan allocation (researcher instruction, 1 December 2026)
+Read docs/parallel-work/PROGRESS.md. Santiago owns assignment/routing/optimization,
+integration, execution preparation and Explorer on santiago/* PR branches.
+Mario/Claude own mario/indice-spf, rates/ and manuscript. Do not edit their work.
+Small reviewed PRs; no automatic main merge. Source collaborator documents remain
+local unless separately authorized. D1-D3 gate the definitive campaign; synthetic
+RateBundles are integration fixtures only. Do not resume the old N50 campaign.

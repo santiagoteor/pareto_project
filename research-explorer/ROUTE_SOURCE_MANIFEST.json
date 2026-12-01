@@ -2607,9 +2607,9 @@
     "E:\\UPV\\Proyectos\\Vehicles\\pareto_project_dp_20261201\\docs\\ARC_HANDOVER.md": "3951be2cc2251a09709e10ea881c43160ace848dda6fd8bbdf9b02369e765a1a",
     "E:\\UPV\\Proyectos\\Vehicles\\pareto_project_dp_20261201\\docs\\development-20261201\\MARIO_POINT_STATUS.md": "1ce7d6b281a35afe122899b5249c1752a15b16ea7bb6ce31a8346e0d401d947f",
     "E:\\UPV\\Proyectos\\Vehicles\\pareto_project_dp_20261201\\docs\\development-20261201\\INTERSECTION_VISITS.md": "6b6fdf6999c0ba414d8c5c8decd417661882bcb295c1473ad5bf024442339113",
-    "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\docs\\DECISIONS.md": "a83ba23988baf8fa212c2da4e76fc25035ad953f6dc732863c1a906d106dc77c",
+    "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\docs\\DECISIONS.md": "32f1a5d74dc6247462663424ad178a7e0f1dfcd9d7d707940beba7fdb30bf703",
     "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\docs\\ARC_HANDOVER.md": "b40925dad0d72fdd53a35ba12495e23d6c5082d1ae580a64051ba5403fccefba",
-    "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\docs\\development-20261201\\MARIO_POINT_STATUS.md": "1ce7d6b281a35afe122899b5249c1752a15b16ea7bb6ce31a8346e0d401d947f",
+    "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\docs\\development-20261201\\MARIO_POINT_STATUS.md": "d851223cbf57a9e5f4d68bb5a34237e6c23fc8ee88123536a860cd4d3d1a0700",
     "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\docs\\development-20261201\\INTERSECTION_VISITS.md": "113211ae5e8bd5cf5dc26ef5196b7e31789baf6e6b748c41e5707dd9544f08f5",
     "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\research-explorer\\data.json": "3dbabe66f23df621b2142021c829f3957e245ae35bffc93ad1658f23d99f5fd2",
     "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\submission-evidence-20261129\\comparisons\\N20-B04-cycling-2023-2025\\COMMON.csv": "c1b8d65cce174a5b94c5d7ee104881dc36bcfb857b010e3419809321f1e47dd3",
@@ -2681,13 +2681,14 @@
     "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\submission-evidence-20261129\\comparisons\\N8-B10-walking-2024-2025\\COMMON.csv": "2770f1d2b68192299ef481c3e83078d9fe090c46baceed6293cf6fd215e72365",
     "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\submission-evidence-20261129\\comparisons\\N8-B10-walking-2024-2025\\SEARCH_JOBS.csv": "9834dbcc2f901b881833bc12e097f922e5c7cf37f32206800b8991706c08fd91",
     "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\alignment-20261130\\corrected-common\\2023-2025\\COMMON.csv": "86515d305c261ccf217e80302fafb1928a9811362bd798d23d669de68206163f",
-    "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\alignment-20261130\\corrected-common\\2024-2025\\COMMON.csv": "035061a9044929227481ad8dc24e81b3030c8ebd42661529f32c10c0827096fc"
+    "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\alignment-20261130\\corrected-common\\2024-2025\\COMMON.csv": "035061a9044929227481ad8dc24e81b3030c8ebd42661529f32c10c0827096fc",
+    "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\docs\\parallel-work\\INTEGRATION.md": "679cb772c3c2e6d0b354573e4bdd25b7951587eae7d12ce8bd56cba3461efcb6"
   },
   "fronts": 370,
   "paths": 2169,
   "missing_payloads": 0,
   "representative_rule": "Extremos por coste e \u00edndice. Entre vectores interiores, m\u00ednima distancia eucl\u00eddea al ideal normalizada por el rango de cada objetivo; desempate por ID. Tolerancia existente1e-9. Sin intermedio con menos de3vectores.",
-  "uncompressed_sha256": "4a2a97318566236b72ea996986ac88d24fc86e9a61eef3e4908f9882c2597424",
-  "compressed_asset_bytes": 5724649,
+  "uncompressed_sha256": "098b54bfe99fbee2ecf5a9c6f0aa46f6ea4a247692949764da5abd16f10e8e6b",
+  "compressed_asset_bytes": 5732089,
   "codec": "gzip + native browser DecompressionStream; no external dependency"
 }

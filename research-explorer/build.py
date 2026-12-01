@@ -3,9 +3,21 @@ from pathlib import Path
 import argparse, csv, datetime, hashlib, json, shutil, subprocess
 
 HERE = Path(__file__).resolve().parent
+
+# Authoritative hand-maintained runtime. Both main and development pages load
+# this same player through ui-boot.js; never reconstruct it from older exports.
+SHARED_RUNTIME = ('route-explorer.js','route-explorer.css','ui-boot.js',
+                  'route-data.js','content.js','app.js')
+
+def copy_shared_runtime(out):
+    out=Path(out)
+    if out.resolve()==HERE.resolve():return  # Preserve local manual fixes byte-for-byte.
+    for name in SHARED_RUNTIME:shutil.copy2(HERE/name,out/name)
+
 def render_html(dataset,out):
     serialized=json.dumps(dataset,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     html=(HERE/'template.html').read_text(encoding='utf-8').replace('/*__CSS__*/',(HERE/'style.css').read_text(encoding='utf-8')).replace('/*__DATA__*/',serialized).replace('/*__CONTENT__*/',(HERE/'content.js').read_text(encoding='utf-8')).replace('/*__APP__*/',(HERE/'app.js').read_text(encoding='utf-8'))
+    copy_shared_runtime(out)
     (out/'index.html').write_text(html,encoding='utf-8')
     return html
 def main():

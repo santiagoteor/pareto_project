@@ -1,0 +1,83 @@
+{
+  "scope": "Existing Research Explorer archive; UI-only regression, no routing or scientific evaluations",
+  "before": {
+    "stage": "before",
+    "archive": {
+      "fronts": 370,
+      "point_appearances": 16864,
+      "unique_solutions_by_case": 7055,
+      "tours": 80271,
+      "paths": 2169,
+      "missing": 0,
+      "bad": 0,
+      "main_plot_missing_links": 0
+    },
+    "empty_selection": {
+      "error": "reference is not defined",
+      "empty": true
+    },
+    "individual_tour": {
+      "animationTours": [
+        1
+      ],
+      "mapPaths": 36,
+      "expected": 3,
+      "selectedMapTours": [
+        null
+      ]
+    }
+  },
+  "after": {
+    "passed": true,
+    "archive": {
+      "fronts": 370,
+      "point_appearances": 16864,
+      "unique_solutions_by_case": 7055,
+      "tours": 80271,
+      "paths": 2169,
+      "missing": 0,
+      "bad": 0,
+      "main_plot_missing_links": 0
+    },
+    "prepared": {
+      "prepared_points": 16864,
+      "prepared_legs": 379307
+    },
+    "empty_selection": {
+      "error": null,
+      "empty": true
+    },
+    "individual_tour": {
+      "animationTours": [
+        1
+      ],
+      "mapPaths": 3,
+      "expected": 3,
+      "selectedMapTours": [
+        "0"
+      ]
+    },
+    "repeated_complete_playbacks": 3,
+    "tours_tested": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "representative_navigations": 7,
+    "actual_plot_to_geometry_clicks": 4,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "viewport": [
+      1366,
+      768
+    ],
+    "scientific_experiments": 0
+  },
+  "preserved_assets": {
+    "data.json": "3dbabe66f23df621b2142021c829f3957e245ae35bffc93ad1658f23d99f5fd2",
+    "route-data.js": "ecb42025d2edf35306dac693c42f30f9fb6d4650ad227a32e04bd6d5eac08e4d"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "loading_seconds": 159.83647380000002,
+  "objective_vectors": 161,
+  "labels": 161,
+  "feasible": true,
+  "evaluation_seconds": 0.10200830000030692,
+  "peak_rss_bytes": 519069696,
+  "stats": {
+    "plan_requests": 1,
+    "tour_requests": 7,
+    "labels_generated": 1561,
+    "labels_pruned": 848,
+    "maximum_bucket_labels": 161,
+    "continuation_checks": 109
+  },
+  "scope": "One fixed plan only; not N50 search adequacy or new-rate validation"
+}

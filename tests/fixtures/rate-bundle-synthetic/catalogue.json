@@ -1,0 +1,16 @@
+{
+  "paths": {
+    "a": {
+      "distance_m": 1000,
+      "unit_lengths_m": {
+        "C": 500
+      }
+    },
+    "b": {
+      "distance_m": 1200,
+      "unit_lengths_m": {
+        "C": 200
+      }
+    }
+  }
+}

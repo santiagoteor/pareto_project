@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "viewport": [
+    1366,
+    768
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "new_document": true,
+  "ratios_zero_safe": true,
+  "play_pause_seek": true,
+  "no_overflow": true,
+  "scientific_experiments": 0
+}

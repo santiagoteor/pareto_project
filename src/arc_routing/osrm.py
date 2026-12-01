@@ -11,11 +11,22 @@ def docker(args,log=None):
   with log.open('a',encoding='utf-8') as f:f.write(r.stdout+r.stderr)
  if r.returncode:raise RuntimeError('Docker failed: '+' '.join(args)+'\n'+r.stderr[-2000:])
  return r.stdout.strip()
-def dataset(mode,pref,alpha,rates,transfer,settings,rule):
+def dataset(mode,pref,alpha,rates,transfer,settings,rule,*,rate_bundle=None,predictor=None,allow_synthetic=False):
+ bundle_weights=None
+ if rate_bundle is not None:
+  from .rate_interface import GROUP
+  if rate_bundle.payload['group']!=GROUP[mode]:raise ValueError('RateBundle modal group does not match OSRM profile')
+  if rate_bundle.payload['status']=='synthetic_test' and not allow_synthetic:
+   raise ValueError('Synthetic RateBundle cannot build a scientific OSRM dataset')
+  from .rate_integration import acquisition_weights
+  bundle_weights=acquisition_weights(rate_bundle,transfer,predictor=predictor)
+ elif predictor is not None:raise ValueError('SPF callback requires an explicit RateBundle')
  image=docker(['inspect','osrm-barcelona-'+mode,'--format','{{.Image}}'])
  base=docker(['exec','osrm-barcelona-'+mode,'cat','/opt/'+NAMES[mode]+'.lua'])
- pbf=Path(settings['glims_root'])/'data/osrm/barcelona.osm.pbf'
+ from src.runtime.host_paths import glims_root
+ pbf=glims_root(settings)/'data/osrm/barcelona.osm.pbf'
  binding={'generator_sha256':sha(Path(__file__)),'image':image,'profile_sha':key(base),'pbf_sha':sha(pbf),'mode':mode,'alpha':alpha,'rates':key(rates),'transfer':transfer['identity'],'rule':rule.__dict__,'unknown_guard_seconds_per_km':settings['unknown_guard_seconds_per_km']}
+ if bundle_weights is not None:binding['rate_bundle_weights']=key(bundle_weights)
  identity=key(binding)[:18]
  # Reuse the separately validated car adapter's compiled input, not its solutions.
  if mode=='driving':
@@ -40,6 +51,7 @@ def dataset(mode,pref,alpha,rates,transfer,settings,rule):
    h=sum(w*rates[u] for u,w in row['fractions'].items() if u in rates)
    # Guard is routing impedance only, never an estimated historical coefficient.
    values[row['coordinate_key']]=(h/scale, max(0.,1-known))
+  if bundle_weights is not None:values=bundle_weights['values']
   entries='\n'.join('['+json.dumps(k)+']={'+f'{v[0]:.12g},{v[1]:.12g}'+'},' for k,v in values.items())
   (folder/'weights.lua').write_text('return {\n'+entries+'\n}\n',encoding='utf-8')
   distance_seconds=rule.cost_per_km/1000/(rule.labor_per_hour/3600)

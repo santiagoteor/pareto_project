@@ -1,3 +1,14 @@
+# Latest collaborative integration handover — 1 December 2026
+Read RESEARCH_CHARTER.md, AGENTS.md and docs/parallel-work/PROGRESS.md first.
+Point8inventory delivered in PR#2. Remaining tested synthetic interfaces and
+Explorer updates are on santiago/integration-rates for a separate stacked PR.
+Mario/Claude own rates/ and manuscript; D1–D3 remain pending. No new definitive
+campaign, oldN50resume or nodal objective activation. Previous review evidence
+below remains historical and unaltered. Current technical details are in
+docs/parallel-work/INTEGRATION.md; checkpoint in docs/parallel-work/CHECKPOINT.json.
+
+---
+
 # Shared validated reference — 1 December2026
 
 The researcher explicitly authorizes consolidation of tested development into **main**. Technical validation does not imply final scientific approval. Read AGENTS.md, RESEARCH_CHARTER.md, docs/DECISIONS.md and this latest section first. Older sections remain historical evidence.

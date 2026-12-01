@@ -1,0 +1,17 @@
+{
+  "authority": "Researcher supplied and manually confirmed corrected player; exact bytes retained",
+  "player_sha256": "f8286acb9b960ac93a39757e5847ebcfd0b335fd19783e901d08de4967c01272",
+  "in_place_regeneration_preserved": true,
+  "generation_tests": 2,
+  "browser": {
+    "passed": true,
+    "researcher_manual_player_preserved": true,
+    "hidden_route_play": true,
+    "hidden_route_seek": true,
+    "hidden_route_restart": true,
+    "individual_tour": true,
+    "scientific_experiments": 0
+  },
+  "scope": "Website runtime/generation only; no scientific methodology or data changes",
+  "transient_validation_note": "First browser start encountered a temporary Chrome DevToolsActivePort lock; fresh focused retry passed without changing the player"
+}
