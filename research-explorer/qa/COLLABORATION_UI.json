@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "screens": [
+    {
+      "width": 1366,
+      "height": 768,
+      "dark": false,
+      "original_smoke": true,
+      "play_pause_restart": true,
+      "progress_speed": true,
+      "tour_selection": true,
+      "independent_visibility": true,
+      "no_overflow": true,
+      "screenshot": "collab-1366-768-light.png"
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "dark": true,
+      "original_smoke": true,
+      "play_pause_restart": true,
+      "progress_speed": true,
+      "tour_selection": true,
+      "independent_visibility": true,
+      "no_overflow": true,
+      "screenshot": "collab-1366-768-dark.png"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "dark": false,
+      "original_smoke": true,
+      "play_pause_restart": true,
+      "progress_speed": true,
+      "tour_selection": true,
+      "independent_visibility": true,
+      "no_overflow": true,
+      "screenshot": "collab-1920-1080-light.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "dark": false,
+      "original_smoke": true,
+      "play_pause_restart": true,
+      "progress_speed": true,
+      "tour_selection": true,
+      "independent_visibility": true,
+      "no_overflow": true,
+      "screenshot": "collab-390-844-light.png"
+    }
+  ],
+  "fullscreen_verified": true,
+  "native_fullscreen": false,
+  "series_visibility": true,
+  "coincident_coordinates_unchanged": true,
+  "plot_to_physical_route": true,
+  "scientific_experiments": 0
+}

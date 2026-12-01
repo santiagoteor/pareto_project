@@ -12,7 +12,7 @@
 |6 Intersections in H|Separate rate import prepared. No nodal/linear sum adopted. Units, origin policy and rates require agreement.|
 |7 Junction radius|Unchanged; no spatial reconstruction or tolerance relaxation.|
 |8 Uncertain accidents|No automatic redistribution or reassignment. Updated cascade proposal remains pending evidence and agreement.|
-|9 Stop inside intersection|Actual full-tour versus precomputed-leg diagnostic completed. Equality in22/27 tours, disagreement in5. `VISIT_DIFFERENCES.csv` preserves unit-specific counts. Simple origin exclusion is not generally equivalent; retain full-tour certification.|
+|9 Stop inside intersection|Validated correction: cached entry/exit boundary composition matches27/27tours, including pending/type/reentry classification;7tests pass. Original naive22/27evidence preserved. Keep independent full-tour certification and nodal rates/aggregation pending. See INTERSECTION_VISITS.md and TEC-066.|
 |10 OSRM weight mechanism|Existing acquired paths and physical durations preserved; no new OSRM queries or profile changes needed for these pilots.|
 |11 Weight formula|Future validated coefficients may be imported. No artificial penalties, new nodal weighting or unapproved rate activation.|
 |12 Unsupported routing|Original acquired pool/support guard retained. Unknown support is not treated as an observed zero.|
@@ -43,3 +43,6 @@
 3. Whether synthetic1–3 demand is an appropriate future scenario, with actual capacity implications and a scientific justification independent of the RNG.
 
 Implementation authorization is distinct from definitive adoption in the article. Numerical session findings and final execution status are in `SESSION_REPORT.md`.
+
+## Shared reference and responsibility update
+Researcher-authorized consolidation promotes technically validated optimization/visit modules and frozen evidence to main. It does not approve the pending statistical methodology. Mario/Claude own SPF/EB, imputation and corresponding validation. Main contains a tested import interface only. Use separate branches for unfinished work; preserve all earlier results. See root CLAUDE_REVIEW_HANDOVER.md.

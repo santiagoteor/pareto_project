@@ -23,6 +23,7 @@ def main():
     visits=read(diagnostics/'VISIT_BOUNDARIES.json') if (diagnostics/'VISIT_BOUNDARIES.json').exists() else None
     payload=dict(generated=datetime.datetime.now(datetime.timezone.utc).isoformat(),rows=rows,fronts=fronts,exact=exact,aggregates=read(OUT/'analysis/AGGREGATES.json'),
       visits={k:v for k,v in visits.items() if k!='cases'} if visits else None,
+      visit_composition={k:v for k,v in read(PROJECT/'outputs/development/intersection-visits-v1/VALIDATION.json').items() if k!='cases'},
       iteration_sensitivity=read(OUT/'analysis/SENSITIVITY_SUMMARY.json'),
       single_path_counterexamples=read(OUT/'analysis/SINGLE_PATH_COUNTEREXAMPLES.json'),
       sources=sources,status='Desarrollo aislado; pendiente de revisión antes de adoptar una metodología definitiva')

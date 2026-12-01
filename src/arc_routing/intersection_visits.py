@@ -1,0 +1,129 @@
+"""Compose cached visits across OD boundaries; no geometry or I/O in evaluation.
+
+Interior episodes are final. Only unfinished head/tail episodes retain small
+entry/exit facts. Unknown support never proves an exit or an extra reentry.
+This does not add a nodal term to the historical objective.
+"""
+from dataclasses import dataclass
+from math import dist
+from src.spatial.visits import classify_visit
+
+UNKNOWN={'unmatched_physical','uncertain_geometry'}
+
+@dataclass(frozen=True,slots=True)
+class Fact:
+    inside:bool
+    uncertain:bool
+    entry:tuple|None=None
+    exit:tuple|None=None
+    gate_entry:tuple|None=None
+    gate_exit:tuple|None=None
+    positive:bool=True
+
+class Episode:
+    """One open episode: entry/exit and unmatched gates across zero-distance gaps."""
+    def __init__(self,origin=False):
+        self.origin=origin;self.inside=False;self.unknown=False;self.pending=False
+        self.entry=self.exit=None;self.first_pair=self.last_pair=None
+        self.waiting={};self.position=0
+    def feed(self,facts):
+        for f in facts:
+            self.inside|=f.inside;self.unknown|=not f.inside;self.pending|=f.uncertain
+            if self.entry is None and f.entry is not None:self.entry=f.entry
+            if f.exit is not None:self.exit=f.exit
+            if f.gate_exit is not None:
+                for position,entry in self.waiting.pop(f.gate_exit[0],[]):
+                    pair=(position,entry,f.gate_exit)
+                    if self.first_pair is None or position<self.first_pair[0]:self.first_pair=pair
+                    if self.last_pair is None or position>self.last_pair[0]:self.last_pair=pair
+            # A positive traversal breaks gate adjacency after its own exit.
+            if f.positive:self.waiting.clear()
+            if f.gate_entry is not None:
+                node=f.gate_entry[0];item=(self.position,f.gate_entry)
+                previous=self.waiting.get(node)
+                self.waiting[node]=[previous[0],item] if previous else [item,item]
+            self.position+=1
+    def finish(self,destination=False):
+        if not self.inside:return None
+        eligible=bool(self.entry or self.exit or self.origin or destination) and not self.pending
+        typ=classify_visit(self.origin,destination,self.entry,self.exit,eligible,self.pending)
+        resolution='legacy_confirmed' if typ!='pending' else 'pending'
+        if typ=='pending' and not self.unknown and not self.origin and not destination and self.first_pair:
+            typ=classify_visit(False,False,self.first_pair[1],self.last_pair[2],True)
+            resolution='ordered_osm_gate_passage'
+        reason=None if typ!='pending' else ('unmatched_geometry_gap' if self.unknown else 'origin_destination_membership_uncertain' if self.origin or destination else 'no_verified_entry_exit_pair')
+        return dict(type=typ,accepted=typ!='pending',origin_inside=self.origin,destination_inside=destination,
+                    resolution=resolution,pending_reason=reason)
+
+@dataclass(frozen=True,slots=True)
+class BoundarySummary:
+    whole:tuple|None  # None means that a verified outside piece separates ends.
+    head:tuple=()
+    tail:tuple=()
+    interior:tuple=()
+
+def compress(facts):
+    """None is an outside separator. Keep raw facts only at open path ends."""
+    outside=[i for i,f in enumerate(facts) if f is None]
+    if not outside:return BoundarySummary(whole=tuple(facts))
+    first,last=outside[0],outside[-1];interior=[];run=[]
+    for f in facts[first+1:last+1]:
+        if f is None:
+            state=Episode();state.feed(run);event=state.finish()
+            if event:interior.append(event)
+            run=[]
+        else:run.append(f)
+    return BoundarySummary(None,tuple(facts[:first]),tuple(facts[last+1:]),tuple(interior))
+
+class PathVisitIndex:
+    """Immutable per-path summaries, intended to be bound to one support version.
+
+    Keys must include profile/provenance when shared across modal catalogues.
+    Precomputation reads existing directed OSM nodes and literal level tags only.
+    """
+    def __init__(self,evaluator):
+        if not evaluator.visit_options.get('ordered_gate_passages'):raise ValueError('This composer requires the existing ordered-gate visit contract')
+        self.ev=evaluator;self.paths={};self.edges={};self.pieces=0;self.boundary_facts=0
+    def fact(self,p,unit):
+        evidence=next((e for e in p['evidence'] if e['unit']==unit['id']),None)
+        if evidence is None:return Fact(False,True,positive=p['osrm_m']>1e-8) if p['state'] in UNKNOWN else None
+        u,v=p['u'],p['v'];length=self.edges.setdefault((u,v),dist(self.ev.coords[u],self.ev.coords[v]))
+        a,b=p['edge_start_m'],p['edge_end_m'];low=max(0.,min(length,min(a,b)));high=max(0.,min(length,max(a,b)))
+        # Equivalent endpoint tests on the existing straight directed edge;
+        # no new tolerance, buffer, snapping or level normalization.
+        entry=(v,u) if v in unit['nodes'] and length-high<=.2 else None
+        exit=(u,v) if u in unit['nodes'] and low<=.2 else None
+        segment=self.ev.segment_map.get(p.get('segment'))
+        eligible=bool(segment and not p.get('source_area') and p['state'] not in UNKNOWN|{'zero_distance'}
+                      and tuple(segment['tags'].get(k) for k in ('layer','level','bridge','tunnel'))==tuple(unit['signature']))
+        gin=(v,u) if eligible and v in unit['nodes'] and abs(b-length)<=.2 else None
+        gout=(u,v) if eligible and u in unit['nodes'] and a<=.2 else None
+        return Fact(True,evidence['status'] not in ('lineage','context_accepted'),entry,exit,gin,gout,p['osrm_m']>1e-8)
+    def add(self,key,ledger):
+        if key in self.paths:raise ValueError('Path already compiled; use an explicit profile/provenance key')
+        units={e['unit'] for p in ledger for e in p['evidence'] if self.ev.units[e['unit']]['type']=='intersection'}
+        default=compress([Fact(False,True,positive=p['osrm_m']>1e-8) if p['state'] in UNKNOWN else None for p in ledger])
+        summaries={uid:compress([self.fact(p,self.ev.units[uid]) for p in ledger]) for uid in units}
+        self.paths[key]=(default,summaries);self.pieces+=len(ledger)
+        self.boundary_facts+=sum(len(s.whole) if s.whole is not None else len(s.head)+len(s.tail) for s in [default,*summaries.values()])
+    def evaluate(self,keys):
+        paths=[self.paths[k] for k in keys];units=set().union(*(s.keys() for _,s in paths));visits=[]
+        for uid in sorted(units):
+            state=Episode(origin=True);events=[]
+            for default,summaries in paths:
+                summary=summaries.get(uid,default)
+                if summary.whole is not None:state.feed(summary.whole);continue
+                state.feed(summary.head);event=state.finish()
+                if event:events.append(event)
+                events.extend(summary.interior)
+                state=Episode();state.feed(summary.tail)
+            event=state.finish(destination=True)
+            if event:events.append(event)
+            for number,event in enumerate(events,1):visits.append(dict(event,unit=uid,episode=number,reentry=number>1))
+        return visits
+
+def visit_counts(visits,exclude_origin=True):
+    """Known and pending counts stay separate; no implicit nodal weighting."""
+    from collections import Counter
+    return dict(accepted=dict(Counter(v['unit'] for v in visits if v['accepted'] and not(exclude_origin and v['origin_inside']))),
+                pending=dict(Counter(v['unit'] for v in visits if not v['accepted'])))

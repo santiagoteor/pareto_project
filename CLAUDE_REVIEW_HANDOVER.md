@@ -1,3 +1,27 @@
+# Shared validated reference — 1 December2026
+
+The researcher explicitly authorizes consolidation of tested development into **main**. Technical validation does not imply final scientific approval. Read AGENTS.md, RESEARCH_CHARTER.md, docs/DECISIONS.md and this latest section first. Older sections remain historical evidence.
+
+## Starting point for Mario and Claude
+Use origin/main after synchronization. Preserve local work before pulling; develop pending statistics on a separate branch, for example stats/mario-spf-eb. Do not edit another contributor's branch. This consolidation does not implement Mario's SPF/EB, imputation or nodal aggregation.
+
+Validated optimization: src/arc_routing/path_dp.py (fixed-plan cost/history/duration labels), dp_search.py (native BR-CWS/ILS adapter, global epsilon, counters and discoveries), path_exact.py (acquired-domain Held–Karp/tour partition), intersection_visits.py (cached boundary composition,27/27tours). Legacy search.py and original campaign source/checkpoints are preserved. No replacement campaign is launched or automatically enabled. Old N50 remains stopped:238/252source-qualified cases complete,14pending; read shutdown receipts before any separately approved recovery.
+
+Mario/Claude own the pending statistical deliverables: actual SPF/EB rates, provenance, period, units, observed/estimated/imputed distinction and validation. RateBundle is a tested import contract only. Keep intersection rates and corridor rates separate until agreement. Do not add a nodal term to H simply because visit counting is validated; joint path selection must respect boundary state. Parcels1–3remain an isolated diagnostic, not replacement demand. See the updated31-point status in docs/development-20261201/MARIO_POINT_STATUS.md.
+
+## Evidence and tools
+- Frozen session report/tables: docs/development-20261201/SESSION_REPORT.md and evidence/.193search portfolios,1521scalarization jobs,9exactN8references; no global-road-network optimality claim.
+- Intersection follow-up: docs/development-20261201/INTERSECTION_VISITS.md and intersection-visits/;7focused tests and128partition checks.
+- Website: research-explorer/index.html; comparison view: research-explorer/development/index.html.370archived fronts and2169physical paths. Representatives do not restrict the generated fronts.
+- Focused commands: python -B -m unittest tests.test_intersection_visits tests.test_explorer_representatives; python -B scripts/check_collaborative_explorer.py. These are validations, not campaign launches.
+- Main's pre-existing shutdown/progress edits were preserved byte-for-byte in docs/recovery-20261130/ and outputs/development/consolidation-20261201/premerge. A named Git stash retains their original working state. The original untracked.editorconfig remains local.
+
+## Access and collaboration
+GitHub visibility was found public and restored to private with explicit researcher permission before synchronization. Owner santiagoteor has admin; Mariosoto709 has write, verified in docs/COLLABORATION_ACCESS_20261201.json. No invitations, account connections or collaborator permissions changed. Claude must use an appropriately authorized repository connection or Mario's local checkout; no independent Claude account access is assumed. Private visibility cannot recall previously obtained public copies. Updated collaborator PDF/full session instructions remain local under the existing sharing restriction; do not upload them.
+
+
+---
+
 # Collaborative scientific review — Mario, Claude and researchers
 
 Read this snapshot before suggesting a replacement methodology. **No new methodology is approved by publication of this review.** The original purpose is biobjective urban last-mile planning: operating-cost versus historical crash-involvement Pareto alternatives, premiums and operational changes using Barcelona open data. It is not algorithm superiority, crash prediction or an individual-safety guarantee.

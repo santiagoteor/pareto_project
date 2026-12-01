@@ -1,0 +1,39 @@
+{
+  "checked": "2026-12-01T11:50:07.399576+01:00",
+  "repository": "santiagoteor/pareto_project",
+  "visibility": "private",
+  "actor_permissions": {
+    "admin": true,
+    "maintain": true,
+    "push": true,
+    "triage": true,
+    "pull": true
+  },
+  "collaborators": [
+    {
+      "login": "santiagoteor",
+      "role": "admin",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
+    },
+    {
+      "login": "Mariosoto709",
+      "role": "write",
+      "permissions": {
+        "admin": false,
+        "maintain": false,
+        "push": true,
+        "triage": true,
+        "pull": true
+      }
+    }
+  ],
+  "visibility_change": "Researcher explicitly authorized restoration from public to private before synchronization",
+  "sharing_changes": "No invitations, collaborator branches, account connections or permissions modified",
+  "limitation": "Private visibility does not recall copies obtained while the repository was public"
+}

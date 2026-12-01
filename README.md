@@ -121,3 +121,6 @@ Arc refinement and conditional definitive execution: [docs/ARC_REFINEMENT.md](do
 
 ## Scientific direction and current arc study
 Read [RESEARCH_CHARTER.md](RESEARCH_CHARTER.md) before substantive work. It is the single scientific authority shared with the editorial workspace. Planning trade-offs, economic premiums and nondominated delivery alternatives are central; statistical/spatial/search diagnostics support them. Closest precedents: docs/LITERATURE_GAP.md. Current state and exact source-qualified recovery commands: docs/ARC_HANDOVER.md. Current scripts resume only unfinished arc stages; do not use a legacy statistical-008 resume command for this study. Manuscript sources remain in the separate Scientific-Papers editorial repository.
+
+## Shared validated optimization and research companion
+Main includes the researcher-authorized DP/epsilon/archive/counter/exact-N8 and intersection-boundary implementations. Native GLIMS and historical campaigns remain preserved. Pending statistical work belongs to Mario/Claude on separate branches; no replacement campaign is active. Start with CLAUDE_REVIEW_HANDOVER.md, RESEARCH_CHARTER.md and docs/DECISIONS.md. Open research-explorer/index.html locally for actual archived routes, playback, representatives and comparison controls; see research-explorer/README.md for regeneration and provenance.

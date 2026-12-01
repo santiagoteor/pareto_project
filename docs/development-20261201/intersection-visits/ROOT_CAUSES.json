@@ -1,0 +1,840 @@
+[
+  {
+    "area": "B04",
+    "mode": "driving",
+    "id": "3cf4b3cfdf33edf59d2232bf72ac5ff2d9a0a9074ac7eb65d4809525d2ec3b09",
+    "tour": "0",
+    "unit": "J-5e82b8a31f091d49",
+    "full_tour_count": "1",
+    "sum_legs_count": "0",
+    "pending_full": "17",
+    "pending_legs": "22",
+    "full_visits": [
+      {
+        "unit": "J-5e82b8a31f091d49",
+        "type": "complete_through_or_turn",
+        "accepted": true,
+        "reentry": false,
+        "origin_inside": false,
+        "destination_inside": false,
+        "episode": 1,
+        "start_piece": 228,
+        "end_piece": 232,
+        "resolution": "ordered_osm_gate_passage",
+        "pending_reason": null,
+        "gate_pairs": [
+          {
+            "node": "30238420",
+            "entry_arm": [
+              "30238420",
+              "7056814946"
+            ],
+            "exit_arm": [
+              "30238420",
+              "9291542853"
+            ],
+            "entry_piece": 229,
+            "exit_piece": 230,
+            "entry_interval": 90,
+            "exit_interval": 91
+          }
+        ]
+      }
+    ],
+    "legs": [
+      {
+        "leg": 3,
+        "path": "473460d15fe042e35b4149d79f9f4523907b70b025e6e1f662cb55e3ab238267",
+        "visits": [
+          {
+            "unit": "J-5e82b8a31f091d49",
+            "type": "pending",
+            "accepted": false,
+            "reentry": false,
+            "origin_inside": false,
+            "destination_inside": true,
+            "episode": 1,
+            "start_piece": 81,
+            "end_piece": 82,
+            "resolution": "pending",
+            "pending_reason": "origin_destination_membership_uncertain"
+          }
+        ],
+        "boundary_tokens": [
+          "outside",
+          "outside",
+          "outside",
+          "inside"
+        ]
+      },
+      {
+        "leg": 4,
+        "path": "aafa5a0cf3af27213add75d74b66b196b7124d2a1a1460b70c38ffaf406168d0",
+        "visits": [
+          {
+            "unit": "J-5e82b8a31f091d49",
+            "type": "origin_inside",
+            "accepted": true,
+            "reentry": false,
+            "origin_inside": true,
+            "destination_inside": false,
+            "episode": 1,
+            "start_piece": 0,
+            "end_piece": 3,
+            "resolution": "legacy_confirmed",
+            "pending_reason": null
+          }
+        ],
+        "boundary_tokens": [
+          "inside",
+          "inside",
+          "outside",
+          "outside"
+        ]
+      }
+    ]
+  },
+  {
+    "area": "B04",
+    "mode": "driving",
+    "id": "3cf4b3cfdf33edf59d2232bf72ac5ff2d9a0a9074ac7eb65d4809525d2ec3b09",
+    "tour": "0",
+    "unit": "J-d2e354eb8189fc57",
+    "full_tour_count": "1",
+    "sum_legs_count": "0",
+    "pending_full": "17",
+    "pending_legs": "22",
+    "full_visits": [
+      {
+        "unit": "J-d2e354eb8189fc57",
+        "type": "complete_through_or_turn",
+        "accepted": true,
+        "reentry": false,
+        "origin_inside": false,
+        "destination_inside": false,
+        "episode": 1,
+        "start_piece": 143,
+        "end_piece": 149,
+        "resolution": "ordered_osm_gate_passage",
+        "pending_reason": null,
+        "gate_pairs": [
+          {
+            "node": "4212111678",
+            "entry_arm": [
+              "4212111678",
+              "11298541585"
+            ],
+            "exit_arm": [
+              "4212111678",
+              "4212111679"
+            ],
+            "entry_piece": 146,
+            "exit_piece": 147,
+            "entry_interval": 63,
+            "exit_interval": 64
+          }
+        ]
+      }
+    ],
+    "legs": [
+      {
+        "leg": 2,
+        "path": "3e8e93a76466d3fd334da31be8d6baf01208303b908b09ad48cd1894b1bc5c74",
+        "visits": [
+          {
+            "unit": "J-d2e354eb8189fc57",
+            "type": "pending",
+            "accepted": false,
+            "reentry": false,
+            "origin_inside": false,
+            "destination_inside": true,
+            "episode": 1,
+            "start_piece": 6,
+            "end_piece": 10,
+            "resolution": "pending",
+            "pending_reason": "origin_destination_membership_uncertain"
+          }
+        ],
+        "boundary_tokens": [
+          "outside",
+          "outside",
+          "inside",
+          "inside"
+        ]
+      },
+      {
+        "leg": 3,
+        "path": "473460d15fe042e35b4149d79f9f4523907b70b025e6e1f662cb55e3ab238267",
+        "visits": [
+          {
+            "unit": "J-d2e354eb8189fc57",
+            "type": "pending",
+            "accepted": false,
+            "reentry": false,
+            "origin_inside": true,
+            "destination_inside": false,
+            "episode": 1,
+            "start_piece": 0,
+            "end_piece": 2,
+            "resolution": "pending",
+            "pending_reason": "origin_destination_membership_uncertain"
+          }
+        ],
+        "boundary_tokens": [
+          "inside",
+          "inside",
+          "outside",
+          "outside"
+        ]
+      }
+    ]
+  },
+  {
+    "area": "B04",
+    "mode": "driving",
+    "id": "3cf4b3cfdf33edf59d2232bf72ac5ff2d9a0a9074ac7eb65d4809525d2ec3b09",
+    "tour": "0",
+    "unit": "J-f4a7971a32d30382",
+    "full_tour_count": "1",
+    "sum_legs_count": "0",
+    "pending_full": "17",
+    "pending_legs": "22",
+    "full_visits": [
+      {
+        "unit": "J-f4a7971a32d30382",
+        "type": "complete_through_or_turn",
+        "accepted": true,
+        "reentry": false,
+        "origin_inside": false,
+        "destination_inside": false,
+        "episode": 1,
+        "start_piece": 144,
+        "end_piece": 151,
+        "resolution": "ordered_osm_gate_passage",
+        "pending_reason": null,
+        "gate_pairs": [
+          {
+            "node": "4212111679",
+            "entry_arm": [
+              "4212111679",
+              "4212111678"
+            ],
+            "exit_arm": [
+              "4212111679",
+              "4212111680"
+            ],
+            "entry_piece": 147,
+            "exit_piece": 148,
+            "entry_interval": 64,
+            "exit_interval": 65
+          }
+        ]
+      }
+    ],
+    "legs": [
+      {
+        "leg": 2,
+        "path": "3e8e93a76466d3fd334da31be8d6baf01208303b908b09ad48cd1894b1bc5c74",
+        "visits": [
+          {
+            "unit": "J-f4a7971a32d30382",
+            "type": "pending",
+            "accepted": false,
+            "reentry": false,
+            "origin_inside": false,
+            "destination_inside": true,
+            "episode": 1,
+            "start_piece": 7,
+            "end_piece": 10,
+            "resolution": "pending",
+            "pending_reason": "origin_destination_membership_uncertain"
+          }
+        ],
+        "boundary_tokens": [
+          "outside",
+          "outside",
+          "inside",
+          "inside"
+        ]
+      },
+      {
+        "leg": 3,
+        "path": "473460d15fe042e35b4149d79f9f4523907b70b025e6e1f662cb55e3ab238267",
+        "visits": [
+          {
+            "unit": "J-f4a7971a32d30382",
+            "type": "origin_inside",
+            "accepted": true,
+            "reentry": false,
+            "origin_inside": true,
+            "destination_inside": false,
+            "episode": 1,
+            "start_piece": 0,
+            "end_piece": 4,
+            "resolution": "legacy_confirmed",
+            "pending_reason": null
+          }
+        ],
+        "boundary_tokens": [
+          "inside",
+          "inside",
+          "outside",
+          "outside"
+        ]
+      }
+    ]
+  },
+  {
+    "area": "B04",
+    "mode": "driving",
+    "id": "6188af22d6d791ed5310478affe690530eccdcc113b9307190b16b27af707503",
+    "tour": "0",
+    "unit": "J-5e82b8a31f091d49",
+    "full_tour_count": "1",
+    "sum_legs_count": "0",
+    "pending_full": "21",
+    "pending_legs": "26",
+    "full_visits": [
+      {
+        "unit": "J-5e82b8a31f091d49",
+        "type": "complete_through_or_turn",
+        "accepted": true,
+        "reentry": false,
+        "origin_inside": false,
+        "destination_inside": false,
+        "episode": 1,
+        "start_piece": 404,
+        "end_piece": 408,
+        "resolution": "ordered_osm_gate_passage",
+        "pending_reason": null,
+        "gate_pairs": [
+          {
+            "node": "30238420",
+            "entry_arm": [
+              "30238420",
+              "7056814946"
+            ],
+            "exit_arm": [
+              "30238420",
+              "9291542853"
+            ],
+            "entry_piece": 405,
+            "exit_piece": 406,
+            "entry_interval": 194,
+            "exit_interval": 195
+          }
+        ]
+      }
+    ],
+    "legs": [
+      {
+        "leg": 4,
+        "path": "473460d15fe042e35b4149d79f9f4523907b70b025e6e1f662cb55e3ab238267",
+        "visits": [
+          {
+            "unit": "J-5e82b8a31f091d49",
+            "type": "pending",
+            "accepted": false,
+            "reentry": false,
+            "origin_inside": false,
+            "destination_inside": true,
+            "episode": 1,
+            "start_piece": 81,
+            "end_piece": 82,
+            "resolution": "pending",
+            "pending_reason": "origin_destination_membership_uncertain"
+          }
+        ],
+        "boundary_tokens": [
+          "outside",
+          "outside",
+          "outside",
+          "inside"
+        ]
+      },
+      {
+        "leg": 5,
+        "path": "eecc6a934796bbd6e0e3f0b9ea1e68e2a6ef0659eef292be3dac7c72f0e8ce02",
+        "visits": [
+          {
+            "unit": "J-5e82b8a31f091d49",
+            "type": "origin_inside",
+            "accepted": true,
+            "reentry": false,
+            "origin_inside": true,
+            "destination_inside": false,
+            "episode": 1,
+            "start_piece": 0,
+            "end_piece": 3,
+            "resolution": "legacy_confirmed",
+            "pending_reason": null
+          }
+        ],
+        "boundary_tokens": [
+          "inside",
+          "inside",
+          "outside",
+          "outside"
+        ]
+      }
+    ]
+  },
+  {
+    "area": "B04",
+    "mode": "driving",
+    "id": "6188af22d6d791ed5310478affe690530eccdcc113b9307190b16b27af707503",
+    "tour": "0",
+    "unit": "J-d2e354eb8189fc57",
+    "full_tour_count": "1",
+    "sum_legs_count": "0",
+    "pending_full": "21",
+    "pending_legs": "26",
+    "full_visits": [
+      {
+        "unit": "J-d2e354eb8189fc57",
+        "type": "complete_through_or_turn",
+        "accepted": true,
+        "reentry": false,
+        "origin_inside": false,
+        "destination_inside": false,
+        "episode": 1,
+        "start_piece": 319,
+        "end_piece": 325,
+        "resolution": "ordered_osm_gate_passage",
+        "pending_reason": null,
+        "gate_pairs": [
+          {
+            "node": "4212111678",
+            "entry_arm": [
+              "4212111678",
+              "11298541585"
+            ],
+            "exit_arm": [
+              "4212111678",
+              "4212111679"
+            ],
+            "entry_piece": 322,
+            "exit_piece": 323,
+            "entry_interval": 167,
+            "exit_interval": 168
+          }
+        ]
+      }
+    ],
+    "legs": [
+      {
+        "leg": 3,
+        "path": "3e8e93a76466d3fd334da31be8d6baf01208303b908b09ad48cd1894b1bc5c74",
+        "visits": [
+          {
+            "unit": "J-d2e354eb8189fc57",
+            "type": "pending",
+            "accepted": false,
+            "reentry": false,
+            "origin_inside": false,
+            "destination_inside": true,
+            "episode": 1,
+            "start_piece": 6,
+            "end_piece": 10,
+            "resolution": "pending",
+            "pending_reason": "origin_destination_membership_uncertain"
+          }
+        ],
+        "boundary_tokens": [
+          "outside",
+          "outside",
+          "inside",
+          "inside"
+        ]
+      },
+      {
+        "leg": 4,
+        "path": "473460d15fe042e35b4149d79f9f4523907b70b025e6e1f662cb55e3ab238267",
+        "visits": [
+          {
+            "unit": "J-d2e354eb8189fc57",
+            "type": "pending",
+            "accepted": false,
+            "reentry": false,
+            "origin_inside": true,
+            "destination_inside": false,
+            "episode": 1,
+            "start_piece": 0,
+            "end_piece": 2,
+            "resolution": "pending",
+            "pending_reason": "origin_destination_membership_uncertain"
+          }
+        ],
+        "boundary_tokens": [
+          "inside",
+          "inside",
+          "outside",
+          "outside"
+        ]
+      }
+    ]
+  },
+  {
+    "area": "B04",
+    "mode": "driving",
+    "id": "6188af22d6d791ed5310478affe690530eccdcc113b9307190b16b27af707503",
+    "tour": "0",
+    "unit": "J-f4a7971a32d30382",
+    "full_tour_count": "1",
+    "sum_legs_count": "0",
+    "pending_full": "21",
+    "pending_legs": "26",
+    "full_visits": [
+      {
+        "unit": "J-f4a7971a32d30382",
+        "type": "complete_through_or_turn",
+        "accepted": true,
+        "reentry": false,
+        "origin_inside": false,
+        "destination_inside": false,
+        "episode": 1,
+        "start_piece": 320,
+        "end_piece": 327,
+        "resolution": "ordered_osm_gate_passage",
+        "pending_reason": null,
+        "gate_pairs": [
+          {
+            "node": "4212111679",
+            "entry_arm": [
+              "4212111679",
+              "4212111678"
+            ],
+            "exit_arm": [
+              "4212111679",
+              "4212111680"
+            ],
+            "entry_piece": 323,
+            "exit_piece": 324,
+            "entry_interval": 168,
+            "exit_interval": 169
+          }
+        ]
+      }
+    ],
+    "legs": [
+      {
+        "leg": 3,
+        "path": "3e8e93a76466d3fd334da31be8d6baf01208303b908b09ad48cd1894b1bc5c74",
+        "visits": [
+          {
+            "unit": "J-f4a7971a32d30382",
+            "type": "pending",
+            "accepted": false,
+            "reentry": false,
+            "origin_inside": false,
+            "destination_inside": true,
+            "episode": 1,
+            "start_piece": 7,
+            "end_piece": 10,
+            "resolution": "pending",
+            "pending_reason": "origin_destination_membership_uncertain"
+          }
+        ],
+        "boundary_tokens": [
+          "outside",
+          "outside",
+          "inside",
+          "inside"
+        ]
+      },
+      {
+        "leg": 4,
+        "path": "473460d15fe042e35b4149d79f9f4523907b70b025e6e1f662cb55e3ab238267",
+        "visits": [
+          {
+            "unit": "J-f4a7971a32d30382",
+            "type": "origin_inside",
+            "accepted": true,
+            "reentry": false,
+            "origin_inside": true,
+            "destination_inside": false,
+            "episode": 1,
+            "start_piece": 0,
+            "end_piece": 4,
+            "resolution": "legacy_confirmed",
+            "pending_reason": null
+          }
+        ],
+        "boundary_tokens": [
+          "inside",
+          "inside",
+          "outside",
+          "outside"
+        ]
+      }
+    ]
+  },
+  {
+    "area": "B04",
+    "mode": "cycling",
+    "id": "cd61e0a7696bb459662b16a815abb62a733378bb5f65f11a41c03ed2b07d6efc",
+    "tour": "0",
+    "unit": "J-e903b9c626d6b055",
+    "full_tour_count": "0",
+    "sum_legs_count": "1",
+    "pending_full": "34",
+    "pending_legs": "33",
+    "full_visits": [
+      {
+        "unit": "J-e903b9c626d6b055",
+        "type": "pending",
+        "accepted": false,
+        "reentry": false,
+        "origin_inside": false,
+        "destination_inside": false,
+        "episode": 1,
+        "start_piece": 322,
+        "end_piece": 324,
+        "resolution": "pending",
+        "pending_reason": "no_verified_entry_exit_pair"
+      }
+    ],
+    "legs": [
+      {
+        "leg": 6,
+        "path": "500eec6ec6864ba5a352e293c6af17f6fc75fdec61ea610f0ffd52301cfa5148",
+        "visits": [
+          {
+            "unit": "J-e903b9c626d6b055",
+            "type": "destination_inside",
+            "accepted": true,
+            "reentry": false,
+            "origin_inside": false,
+            "destination_inside": true,
+            "episode": 1,
+            "start_piece": 28,
+            "end_piece": 29,
+            "resolution": "legacy_confirmed",
+            "pending_reason": null
+          }
+        ],
+        "boundary_tokens": [
+          "outside",
+          "outside",
+          "outside",
+          "inside"
+        ]
+      },
+      {
+        "leg": 7,
+        "path": "cd24196fa792ed98903ab99a5f2dd73741a027b4c8f4ac7e99e644eb25242165",
+        "visits": [
+          {
+            "unit": "J-e903b9c626d6b055",
+            "type": "origin_inside",
+            "accepted": true,
+            "reentry": false,
+            "origin_inside": true,
+            "destination_inside": false,
+            "episode": 1,
+            "start_piece": 0,
+            "end_piece": 1,
+            "resolution": "legacy_confirmed",
+            "pending_reason": null
+          }
+        ],
+        "boundary_tokens": [
+          "inside",
+          "outside",
+          "outside",
+          "outside"
+        ]
+      }
+    ]
+  },
+  {
+    "area": "B08",
+    "mode": "cycling",
+    "id": "217334f0f8f9f98606b26e5f68c90da0fa6bc8fcfbc742b3037d1098f99e02d3",
+    "tour": "0",
+    "unit": "J-79ff02d1e7b40606",
+    "full_tour_count": "1",
+    "sum_legs_count": "0",
+    "pending_full": "8",
+    "pending_legs": "10",
+    "full_visits": [
+      {
+        "unit": "J-79ff02d1e7b40606",
+        "type": "complete_through_or_turn",
+        "accepted": true,
+        "reentry": false,
+        "origin_inside": false,
+        "destination_inside": false,
+        "episode": 1,
+        "start_piece": 138,
+        "end_piece": 143,
+        "resolution": "ordered_osm_gate_passage",
+        "pending_reason": null,
+        "gate_pairs": [
+          {
+            "node": "555187278",
+            "entry_arm": [
+              "555187278",
+              "6985826701"
+            ],
+            "exit_arm": [
+              "555187278",
+              "4022831610"
+            ],
+            "entry_piece": 141,
+            "exit_piece": 142,
+            "entry_interval": 74,
+            "exit_interval": 75
+          }
+        ]
+      }
+    ],
+    "legs": [
+      {
+        "leg": 2,
+        "path": "a19918b001d8aff2816f6ab081060e66b5067bf00ec790790dcf10c9a86a6fe5",
+        "visits": [
+          {
+            "unit": "J-79ff02d1e7b40606",
+            "type": "pending",
+            "accepted": false,
+            "reentry": false,
+            "origin_inside": false,
+            "destination_inside": true,
+            "episode": 1,
+            "start_piece": 68,
+            "end_piece": 70,
+            "resolution": "pending",
+            "pending_reason": "origin_destination_membership_uncertain"
+          }
+        ],
+        "boundary_tokens": [
+          "outside",
+          "outside",
+          "inside",
+          "inside"
+        ]
+      },
+      {
+        "leg": 3,
+        "path": "8a72ccbd8daaaf35a5204b96eb2da93a0db7fb80d8d293924aa5c0176fa35969",
+        "visits": [
+          {
+            "unit": "J-79ff02d1e7b40606",
+            "type": "pending",
+            "accepted": false,
+            "reentry": false,
+            "origin_inside": true,
+            "destination_inside": false,
+            "episode": 1,
+            "start_piece": 0,
+            "end_piece": 3,
+            "resolution": "pending",
+            "pending_reason": "origin_destination_membership_uncertain"
+          }
+        ],
+        "boundary_tokens": [
+          "inside",
+          "inside",
+          "outside",
+          "outside"
+        ]
+      }
+    ]
+  },
+  {
+    "area": "B08",
+    "mode": "cycling",
+    "id": "9446adfae4df1fa3a6b2406ff4401f246683ca65f31266a40aa0f5e9dde7f347",
+    "tour": "0",
+    "unit": "J-79ff02d1e7b40606",
+    "full_tour_count": "1",
+    "sum_legs_count": "0",
+    "pending_full": "13",
+    "pending_legs": "15",
+    "full_visits": [
+      {
+        "unit": "J-79ff02d1e7b40606",
+        "type": "complete_through_or_turn",
+        "accepted": true,
+        "reentry": false,
+        "origin_inside": false,
+        "destination_inside": false,
+        "episode": 1,
+        "start_piece": 273,
+        "end_piece": 280,
+        "resolution": "ordered_osm_gate_passage",
+        "pending_reason": null,
+        "gate_pairs": [
+          {
+            "node": "555187278",
+            "entry_arm": [
+              "555187278",
+              "11376966492"
+            ],
+            "exit_arm": [
+              "555187278",
+              "6985826701"
+            ],
+            "entry_piece": 275,
+            "exit_piece": 276,
+            "entry_interval": 185,
+            "exit_interval": 186
+          }
+        ]
+      }
+    ],
+    "legs": [
+      {
+        "leg": 4,
+        "path": "5fcab4b14125222ad429176b1247cde7da8d4a64d28ab4950d2fb388bf1b6d9a",
+        "visits": [
+          {
+            "unit": "J-79ff02d1e7b40606",
+            "type": "pending",
+            "accepted": false,
+            "reentry": false,
+            "origin_inside": false,
+            "destination_inside": true,
+            "episode": 1,
+            "start_piece": 23,
+            "end_piece": 28,
+            "resolution": "pending",
+            "pending_reason": "origin_destination_membership_uncertain"
+          }
+        ],
+        "boundary_tokens": [
+          "outside",
+          "outside",
+          "inside",
+          "inside"
+        ]
+      },
+      {
+        "leg": 5,
+        "path": "43c76f5e2281b57ceecc11970e8398ccd689770bf1d0992b5c3c7a5d33d75791",
+        "visits": [
+          {
+            "unit": "J-79ff02d1e7b40606",
+            "type": "pending",
+            "accepted": false,
+            "reentry": false,
+            "origin_inside": true,
+            "destination_inside": false,
+            "episode": 1,
+            "start_piece": 0,
+            "end_piece": 2,
+            "resolution": "pending",
+            "pending_reason": "origin_destination_membership_uncertain"
+          }
+        ],
+        "boundary_tokens": [
+          "inside",
+          "inside",
+          "outside",
+          "outside"
+        ]
+      }
+    ]
+  }
+]

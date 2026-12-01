@@ -1,4 +1,4 @@
-# Isolated path-DP development session
+﻿# Isolated path-DP development session
 
 Started00:26CET,1December2026. Hard end05:26CET; no experiments after05:11CET. Clock record:SESSION_CLOCK.json. Branch:development/path-dp-20261201. Main remains unchanged; oldN50 stays stopped.
 
@@ -16,3 +16,5 @@ Next: completeN20matrix; replicate selected or allpairedcases with additional se
 Completed206sealed development tasks:193search portfolios/1521scalarization jobs,9exactN8references,1combined diagnostic and3low-demand exactdiagnostics. All18focused/regression tests passed. No development, recovery, old arc-campaign or owned browser process remains; SESSION_COMPLETE.json records the focused process check. OldN50 stays stopped. See SESSION_REPORT.md, MARIO_POINT_STATUS.md, COMMANDS.ps1 and evidence/. No further experiment is authorized by this completed session clock. Review before adopting any new methodology or launching a replacement campaign.
 
 Scientific results: all9N8exact objective fronts recovered; N20DP40HV improved20/45and tied25;40to100iterations improved8/15for each evaluator. Multigraph12/15better,3worse dueunvisitedplans; no universal superiority. Per-leg nodal shortcut fails5/27tours and remains unadopted. Fourteen sourceobjects preserveallruntimehashes; no missingobjects. A reporting-only1e-9dominance projection removes an artificial floating-point compromise in rawexactRibera driving; rawreceipts unchanged. Details and honest dependencies onMario are in finalreport.
+
+10:36CET focused follow-up: TEC-066. Cached boundary composition reproduces27/27tours and resolves all5previous discrepancies;7tests/128partitions passed. See INTERSECTION_VISITS.md. Existing206tasks untouched; no campaign. Source changes are local on the same development branch. Nodal objective not activated.

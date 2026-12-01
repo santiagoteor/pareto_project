@@ -1,0 +1,9 @@
+﻿{
+    "status":  "passed",
+    "tests":  7,
+    "synthetic_partitions":  128,
+    "test_module":  "tests.test_intersection_visits",
+    "source_sha256":  "df9445c6c41a513735cd0b747953341cac6140e25cf8fff51f1b41042d6b22aa",
+    "elapsed_seconds":  0.194,
+    "scientific_campaigns_launched":  0
+}

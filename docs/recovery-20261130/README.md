@@ -1,0 +1,1 @@
+Read-only exact preservation of pre-existing main shutdown/progress edits before the researcher-authorized consolidation on1December2026. Active guidance remains docs/ARC_HANDOVER.md; old recovery commands are historical and do not authorize a campaign restart. Originals also remain in the named Git stash and local premerge backup. No checkpoint/output was changed.

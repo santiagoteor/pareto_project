@@ -77,3 +77,17 @@ computed typography and scientific-export preservation hashes.
 
 ## Isolated development evidence — 1 December 2026
 Open development/index.html for sealed path-DP pilot comparisons, acquired-domain exact N8 references and separately labeled diagnostics. This does not update or replace data.json, the manuscript or the original campaign snapshot. The old N50 campaign is stopped. Regenerate only this view after the read-only analysis scripts with: python -B scripts/export_path_dp_explorer.py. See docs/development-20261201/SESSION_REPORT.md. Browser profiles under development/qa/profile-* are ignored; no hosting or external service is used.
+
+## Current shared viewer and regeneration
+Open index.html locally in modern Chrome/Edge/Firefox/Safari with native DecompressionStream. Keep the folder together: the5.7MBroute-data.js asset uses standard gzip decoded in the browser, with no server/CDN/npm. route-explorer.js/css is the single shared player used by both pages; development-view.js provides independent comparison-series controls. Claude can edit these plain files and templates.
+
+370archived front selections expose all available retained points. Three representatives are optional: mincost, normalized-ideal interior compromise, minindex; singleton/two-vector fronts show only what exists. Checkbox controls retain actual coordinates. Route animation follows actual stored polylines, visit order and independent tours; playback speed is visual, not modeled travel time, and service/preparation is not animated. Native fullscreen falls back to viewport expansion where unavailable. Local OSM segments are background context, not a new routing graph or evidence of legality.
+
+For presentation/document updates only, from the project root and existing environment:
+```
+python -B scripts/export_route_explorer.py --reuse-routes
+python -B research-explorer/build.py --reuse-data
+python -B scripts/export_path_dp_explorer.py
+python -B scripts/check_collaborative_explorer.py
+```
+Only run export_route_explorer.py without --reuse-routes when the retained scientific results change: it reads the existing archived payloads and caches, not routing/search/models, but can take minutes on the external disk. ROUTE_SOURCE_MANIFEST.json records the inputs and uncompressed checksum. Original data.json, manuscript/proposal assets and SOURCE_MANIFEST.json remain frozen historical evidence. Current reading copies of handover/decisions come from the separate route export and have their own hashes. No new experimental campaign is launched by these commands.
