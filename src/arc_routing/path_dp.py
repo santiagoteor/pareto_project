@@ -23,6 +23,7 @@ class Label:
     paths:tuple=()
     order:tuple=()
     parts:tuple=()
+    boundary:tuple|None=None
 
 def resource_dominates(a,b):
     # Conservative: never use positive tolerance to claim no-worse resources.
@@ -50,6 +51,13 @@ class FixedPlanDP:
         for pid,p in catalogue['paths'].items():
             if not all(isfinite(x) and x>=0 for x in [p['travel_cost_eur'],p['duration_s'],self.history[pid]]):
                 raise ValueError('Path coefficients must be finite and nonnegative')
+    def initial_label(self,cost,duration,order=()):
+        return Label(cost,0.,duration,order=order)
+    def extend_label(self,old,pid,duration,order,extra_cost=0.):
+        return Label(old.cost+self.cat['paths'][pid]['travel_cost_eur']+extra_cost,
+                     old.history+self.history[pid],duration,old.paths+(pid,),order)
+    def finish_label(self,label):return label
+    def continuation_key(self,pid,label):return pid
     def check(self):
         if self.deadline is not None and time()>=self.deadline:raise DeadlineReached('Experimental deadline reached; no approximate front returned')
     def compatible(self,stop,incoming,outgoing):
@@ -76,23 +84,25 @@ class FixedPlanDP:
         if not order or len(order)!=len(set(order)) or any(i not in self.load for i in order):raise ValueError('Invalid fixed tour')
         if sum(self.load[i] for i in order)>self.rule.capacity:self.tour_cache[order]=[];return []
         service=self.rule.service_min*len(order)
-        initial=Label(service/60*self.rule.labor_per_hour,0.,self.rule.preparation_min+service,order=order)
+        initial=self.initial_label(service/60*self.rule.labor_per_hour,self.rule.preparation_min+service,order)
         states={None:[initial]};chain=(0,*order,0)
         for u,v in zip(chain,chain[1:]):
             self.check();next_states=defaultdict(list)
-            for incoming,labels in states.items():
+            for state_key,labels in states.items():
+                incoming=labels[0].paths[-1] if labels[0].paths else None
                 for pid in self.options.get((u,v),()):
                     if incoming is not None and not self.compatible(u,incoming,pid):continue
                     path=self.cat['paths'][pid]
                     for old in labels:
                         duration=old.duration+path['duration_s']/60
                         if duration>self.rule.maximum_duration_min+1e-8:self.stats['duration_rejections']+=1;continue
-                        self.insert(next_states[pid],Label(old.cost+path['travel_cost_eur'],old.history+self.history[pid],duration,old.paths+(pid,),order))
+                        label=self.extend_label(old,pid,duration,order)
+                        self.insert(next_states[self.continuation_key(pid,label)],label)
             states=next_states
             if sum(map(len,states.values()))>self.max_labels:raise LabelLimit('Layer guard reached; evaluation uncompleted')
         result=[]
         for labels in states.values():
-            for label in labels:self.insert(result,label)
+            for label in labels:self.insert(result,self.finish_label(label))
         self.tour_cache[order]=result;return result
     def plan_front(self,plan):
         self.check();plan=tuple(sorted(tuple(r) for r in plan if r));self.stats['plan_requests']+=1

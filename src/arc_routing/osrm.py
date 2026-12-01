@@ -11,7 +11,9 @@ def docker(args,log=None):
   with log.open('a',encoding='utf-8') as f:f.write(r.stdout+r.stderr)
  if r.returncode:raise RuntimeError('Docker failed: '+' '.join(args)+'\n'+r.stderr[-2000:])
  return r.stdout.strip()
-def dataset(mode,pref,alpha,rates,transfer,settings,rule,*,rate_bundle=None,predictor=None,allow_synthetic=False):
+def dataset(mode,pref,alpha,rates,transfer,settings,rule,*,rate_bundle=None,predictor=None,allow_synthetic=False,historical_objective='corridor'):
+ if historical_objective!='corridor':
+  raise NotImplementedError('Combined intersection visits need boundary-aware acquisition; no approved lossless OSRM edge mapping. Use explicit isolated-path scoring, not corridor-only weights labelled combined.')
  bundle_weights=None
  if rate_bundle is not None:
   from .rate_interface import GROUP

@@ -41,7 +41,12 @@ class DPOracle(PlanBudget,Oracle):
         chosen=self.engine.select(labels,self.alpha,self.epsilon,self.cscale,self.hscale)
         result=None
         for label in labels:
-            row=self.assemble(plan,[self.engine.tour_row(t) for t in label.parts]);self.record(row)
+            row=self.assemble(plan,[self.engine.tour_row(t) for t in label.parts])
+            if all('historical_combined' in t for t in row['tours']):
+                row.update(historical_objective_kind='experimental_combined_supported_corridor_plus_intersections',
+                    historical_units='assigned-events/year',historical_linear=sum(t['historical_linear'] for t in row['tours']),
+                    historical_nodal=sum(t['historical_nodal'] for t in row['tours']))
+            self.record(row)
             if label is chosen:result=row
         if result is None:
             result=self.assemble(plan,[self.one_route(r) for r in plan]);result['feasible']=False

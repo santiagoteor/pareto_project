@@ -1,0 +1,7488 @@
+[
+  {
+    "first": "J-a839f1f0bdfb7720",
+    "second": "J-b98ee2671a4d1d0a",
+    "distance_m": 11.676576489742173,
+    "first_node": "240949045",
+    "second_node": "12590167324",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-a839f1f0bdfb7720",
+    "second": "J-b3800c2d6246bf2a",
+    "distance_m": 12.169697879430037,
+    "first_node": "240949045",
+    "second_node": "240936347",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-624f25afa1a67423",
+    "second": "J-ebb460f2dc243299",
+    "distance_m": 10.984631715371089,
+    "first_node": "240951418",
+    "second_node": "240952463",
+    "shared_ways": [
+      "4785319"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6b326494655d51f7",
+    "second": "J-b48201ef568595aa",
+    "distance_m": 9.162205217491698,
+    "first_node": "219018794",
+    "second_node": "219018793",
+    "shared_ways": [
+      "450613271"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2da38b169721ede6",
+    "second": "J-31a7476da579ccbe",
+    "distance_m": 8.799295407263742,
+    "first_node": "3439182035",
+    "second_node": "30243997",
+    "shared_ways": [
+      "312564230"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2da38b169721ede6",
+    "second": "J-6e99b539f570d78d",
+    "distance_m": 10.92942772375447,
+    "first_node": "3439182035",
+    "second_node": "10302152604",
+    "shared_ways": [
+      "336830642"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-69d21c910a9da69b",
+    "second": "J-a04fd92453ed468d",
+    "distance_m": 4.343048503039062,
+    "first_node": "1400693909",
+    "second_node": "30252173",
+    "shared_ways": [
+      "235748484"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-ccd17266193578ab",
+    "second": "J-f39f1bd484e1c642",
+    "distance_m": 14.217058514212495,
+    "first_node": "442540252",
+    "second_node": "33098957",
+    "shared_ways": [
+      "908375880"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-1039f68041e4797e",
+    "second": "J-75462a50da51a793",
+    "distance_m": 14.911764972421034,
+    "first_node": "30237637",
+    "second_node": "1362899971",
+    "shared_ways": [
+      "536376965"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-01bf9dd04a05afb3",
+    "second": "J-f653b7f3a0e37f01",
+    "distance_m": 9.73263788318003,
+    "first_node": "359104407",
+    "second_node": "6634825854",
+    "shared_ways": [
+      "257568501"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4eeec85c6c95bd1f",
+    "second": "J-e2ef2cf21f3eae33",
+    "distance_m": 10.895070189001862,
+    "first_node": "30646612",
+    "second_node": "443039333",
+    "shared_ways": [
+      "4743458"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-08f2024a9af19d3d",
+    "second": "J-fc3b10a220f07c23",
+    "distance_m": 4.221979904959643,
+    "first_node": "10302152602",
+    "second_node": "10302152603",
+    "shared_ways": [
+      "22413068"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-08f2024a9af19d3d",
+    "second": "J-f68e4b5a78fe6e98",
+    "distance_m": 8.954369431012251,
+    "first_node": "10302152602",
+    "second_node": "240978204",
+    "shared_ways": [
+      "312564230"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9120e2d27a10cabe",
+    "second": "J-ace92609a5e62c00",
+    "distance_m": 9.340299904081633,
+    "first_node": "30297712",
+    "second_node": "240877443",
+    "shared_ways": [
+      "22413068"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-72eea2f15187204d",
+    "second": "J-b77ca1d642af7bc7",
+    "distance_m": 7.377528904685974,
+    "first_node": "2692906148",
+    "second_node": "2559057359",
+    "shared_ways": [
+      "245958399"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-93cd5952317afe6e",
+    "second": "J-bbd985b92a3431a0",
+    "distance_m": 4.638190967844813,
+    "first_node": "30254244",
+    "second_node": "2559036002",
+    "shared_ways": [
+      "4785133"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-1ada6ff0d1988359",
+    "second": "J-836ed8ea4124ded9",
+    "distance_m": 10.467432220994121,
+    "first_node": "126800097",
+    "second_node": "126798002",
+    "shared_ways": [
+      "450613272"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-099e275bf6a3844a",
+    "second": "J-a5fbb1e86b91de62",
+    "distance_m": 1.9257621620096723,
+    "first_node": "30647222",
+    "second_node": "194573115",
+    "shared_ways": [
+      "18831579"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4bd8f20c7e24fc3b",
+    "second": "J-cc393079957318ad",
+    "distance_m": 5.189491600018311,
+    "first_node": "30297904",
+    "second_node": "389805841",
+    "shared_ways": [
+      "19917910"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4bd8f20c7e24fc3b",
+    "second": "J-52cbae88e4537c02",
+    "distance_m": 14.97560344726291,
+    "first_node": "30297904",
+    "second_node": "690293412",
+    "shared_ways": [
+      "30516623"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-577db264f9696d16",
+    "second": "J-a666c5ee9fc847a5",
+    "distance_m": 2.239003527839137,
+    "first_node": "2683365361",
+    "second_node": "2683365360",
+    "shared_ways": [
+      "19916419"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-ab629ab15e145b99",
+    "second": "J-ad74fa1806a5b644",
+    "distance_m": 13.983700330781089,
+    "first_node": "690295786",
+    "second_node": "30297917",
+    "shared_ways": [
+      "645915429"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-8aa606944aff5a8b",
+    "second": "J-ed72b052017463bc",
+    "distance_m": 14.829914056675696,
+    "first_node": "359104405",
+    "second_node": "1311619488",
+    "shared_ways": [
+      "675395642"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-23dc8507d9942517",
+    "second": "J-2e82373ef770335f",
+    "distance_m": 14.943515011436547,
+    "first_node": "1636238522",
+    "second_node": "30343285",
+    "shared_ways": [
+      "359739473"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-f0e842e409bc035f",
+    "second": "J-f36e2ecad81ce6e5",
+    "distance_m": 14.711169431251648,
+    "first_node": "30343265",
+    "second_node": "30343266",
+    "shared_ways": [
+      "4754981"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6e2ac614f9767f52",
+    "second": "J-fd9bd5774c42c9d8",
+    "distance_m": 6.800594621368909,
+    "first_node": "209132797",
+    "second_node": "30252199",
+    "shared_ways": [
+      "247413101"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-900bd349f6131885",
+    "second": "J-fe81d4067c50ce37",
+    "distance_m": 7.906258481399591,
+    "first_node": "7416011507",
+    "second_node": "1479390232",
+    "shared_ways": [
+      "450369478"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0f744f9216937729",
+    "second": "J-c8e221e4e6067e02",
+    "distance_m": 5.0814582484346955,
+    "first_node": "1092685726",
+    "second_node": "2022888132",
+    "shared_ways": [
+      "136362726"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-496fdd0e918adee7",
+    "second": "J-6683c5a1be362673",
+    "distance_m": 9.307840396258559,
+    "first_node": "4834501661",
+    "second_node": "4834501662",
+    "shared_ways": [
+      "895189307"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-7a4e7f9d399522d1",
+    "second": "J-c753b230a64180c9",
+    "distance_m": 9.345448404365383,
+    "first_node": "30297911",
+    "second_node": "209064954",
+    "shared_ways": [
+      "19918287"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-a296cc9636549fbf",
+    "second": "J-e4450984e7f556d0",
+    "distance_m": 2.686377706850698,
+    "first_node": "8221931732",
+    "second_node": "30247060",
+    "shared_ways": [
+      "250368909"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-c5a75a99d0a285fe",
+    "second": "J-f9144e279cbf435d",
+    "distance_m": 13.99863351744574,
+    "first_node": "30238428",
+    "second_node": "12590242172",
+    "shared_ways": [
+      "1360096418"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-df270f7910396474",
+    "second": "J-f31eab937fc925ff",
+    "distance_m": 13.371823831717604,
+    "first_node": "194551073",
+    "second_node": "1400723040",
+    "shared_ways": [
+      "126334641"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2a0706432e310946",
+    "second": "J-df270f7910396474",
+    "distance_m": 13.948562950830437,
+    "first_node": "1400723038",
+    "second_node": "194551073",
+    "shared_ways": [
+      "126334641"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2a0706432e310946",
+    "second": "J-bc182b9003cb2043",
+    "distance_m": 10.546082760956994,
+    "first_node": "1400723038",
+    "second_node": "3497472682",
+    "shared_ways": [
+      "342792631"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2a0706432e310946",
+    "second": "J-f31eab937fc925ff",
+    "distance_m": 11.8249538742354,
+    "first_node": "1400723038",
+    "second_node": "1400723040",
+    "shared_ways": [
+      "126334641"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-bc182b9003cb2043",
+    "second": "J-df270f7910396474",
+    "distance_m": 8.283594342942722,
+    "first_node": "3497472682",
+    "second_node": "194551073",
+    "shared_ways": [
+      "1436366168"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-bc182b9003cb2043",
+    "second": "J-f31eab937fc925ff",
+    "distance_m": 5.106609942392884,
+    "first_node": "3497472682",
+    "second_node": "1400723040",
+    "shared_ways": [
+      "342792644"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-998ac6074d5f1e64",
+    "second": "J-d1b6a61a7c00f49a",
+    "distance_m": 10.819141778399388,
+    "first_node": "3084846773",
+    "second_node": "30252197",
+    "shared_ways": [
+      "126334602"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-b4b310f176a8a938",
+    "second": "J-b6eec7bc366143e6",
+    "distance_m": 13.584528144649008,
+    "first_node": "240928090",
+    "second_node": "2710653046",
+    "shared_ways": [
+      "22414513"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-b4b310f176a8a938",
+    "second": "J-e1685c3a53c06dbe",
+    "distance_m": 3.016044209629313,
+    "first_node": "240928090",
+    "second_node": "216293035",
+    "shared_ways": [
+      "22414513"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-26d8f55e0c5afa0e",
+    "second": "J-6c41258192b6e32e",
+    "distance_m": 13.33713319017925,
+    "first_node": "1485622290",
+    "second_node": "1485622254",
+    "shared_ways": [
+      "450373519"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4d7bff4019cc9cf7",
+    "second": "J-9897c0bb22604a7d",
+    "distance_m": 13.975858781685783,
+    "first_node": "690293410",
+    "second_node": "690292179",
+    "shared_ways": [
+      "54844584"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4d7bff4019cc9cf7",
+    "second": "J-9f9681b511ff6fa8",
+    "distance_m": 12.691033306148633,
+    "first_node": "690293410",
+    "second_node": "690292183",
+    "shared_ways": [
+      "54844584"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9c3e4178906b6ff7",
+    "second": "J-c0fc8c9f7302badc",
+    "distance_m": 5.323818173476104,
+    "first_node": "12945382589",
+    "second_node": "12945382588",
+    "shared_ways": [
+      "450581320"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4e66b8923c4756f4",
+    "second": "J-9c3e4178906b6ff7",
+    "distance_m": 5.620644422992205,
+    "first_node": "30242971",
+    "second_node": "12945382589",
+    "shared_ways": [
+      "1408659413"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4e66b8923c4756f4",
+    "second": "J-c0fc8c9f7302badc",
+    "distance_m": 7.9387062941776705,
+    "first_node": "30242971",
+    "second_node": "12945382588",
+    "shared_ways": [
+      "65184547"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-e50e6cbf53c65cfa",
+    "second": "J-f1c34385c9ec5968",
+    "distance_m": 12.44448240537146,
+    "first_node": "1479334915",
+    "second_node": "750591202",
+    "shared_ways": [
+      "1409641110"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-27617b13f4cb14a9",
+    "second": "J-a669df9e540694ac",
+    "distance_m": 14.389789708264619,
+    "first_node": "216376035",
+    "second_node": "30884387",
+    "shared_ways": [
+      "4809751"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9d6644a4cfc7e93d",
+    "second": "J-f39e4b1ff6e95e7a",
+    "distance_m": 14.865585904223185,
+    "first_node": "4690881902",
+    "second_node": "2457878233",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-1b211f87ed728632",
+    "second": "J-ded838eb0aa6d683",
+    "distance_m": 14.625589819079462,
+    "first_node": "1362900013",
+    "second_node": "430535694",
+    "shared_ways": [
+      "451607872"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-7ab47dcddbf1079f",
+    "second": "J-a0fd7489642cfb10",
+    "distance_m": 14.706137838098353,
+    "first_node": "30884410",
+    "second_node": "30243990",
+    "shared_ways": [
+      "4809758"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-63f8eec20f09e3b5",
+    "second": "J-b0a21b737d6f13e8",
+    "distance_m": 6.596043229241219,
+    "first_node": "2262898997",
+    "second_node": "30254316",
+    "shared_ways": [
+      "323277625"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-1e63b306a963f917",
+    "second": "J-efcfa6429df5c357",
+    "distance_m": 12.700932177970342,
+    "first_node": "194563288",
+    "second_node": "30254307",
+    "shared_ways": [
+      "323277625"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3a9ba47bc4efec2a",
+    "second": "J-e4301e1a412a3eba",
+    "distance_m": 13.379094831400195,
+    "first_node": "240948713",
+    "second_node": "30884405",
+    "shared_ways": [
+      "22415809"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3a9ba47bc4efec2a",
+    "second": "J-c8257935d915091c",
+    "distance_m": 14.153735401357705,
+    "first_node": "240948713",
+    "second_node": "240950216",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2b054469069ac239",
+    "second": "J-3a9ba47bc4efec2a",
+    "distance_m": 10.170414041682493,
+    "first_node": "240950218",
+    "second_node": "240948713",
+    "shared_ways": [
+      "22588034"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2b054469069ac239",
+    "second": "J-c8257935d915091c",
+    "distance_m": 8.42260240430439,
+    "first_node": "240950218",
+    "second_node": "240950216",
+    "shared_ways": [
+      "22419851"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2b054469069ac239",
+    "second": "J-f519adc0b6fc37ff",
+    "distance_m": 13.79248950846313,
+    "first_node": "240950218",
+    "second_node": "240949598",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2b054469069ac239",
+    "second": "J-99c83d2bec4a3c36",
+    "distance_m": 14.871083474935652,
+    "first_node": "240950218",
+    "second_node": "240949599",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-99c83d2bec4a3c36",
+    "second": "J-c8257935d915091c",
+    "distance_m": 12.767255052759154,
+    "first_node": "240949599",
+    "second_node": "240950216",
+    "shared_ways": [
+      "22417155"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-99c83d2bec4a3c36",
+    "second": "J-f519adc0b6fc37ff",
+    "distance_m": 6.514802029219932,
+    "first_node": "240949599",
+    "second_node": "240949598",
+    "shared_ways": [
+      "22588036"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-90dc0e839cc11fa7",
+    "second": "J-9a126400e6632783",
+    "distance_m": 13.764778796609603,
+    "first_node": "30343261",
+    "second_node": "30343260",
+    "shared_ways": [
+      "4754981"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-23a35ecefe8d8dfe",
+    "second": "J-78f14bc68f759af5",
+    "distance_m": 13.78776044177475,
+    "first_node": "216278102",
+    "second_node": "2692906157",
+    "shared_ways": [
+      "263665168"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9ae1cf3d5ef7aa91",
+    "second": "J-f99ddc5af61e44f1",
+    "distance_m": 10.682026878777506,
+    "first_node": "240881512",
+    "second_node": "3439160185",
+    "shared_ways": [
+      "22413432",
+      "263665168"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-205be5472eb7b827",
+    "second": "J-dd88cab25a2efdde",
+    "distance_m": 6.450435379997657,
+    "first_node": "30227198",
+    "second_node": "192078176",
+    "shared_ways": [
+      "246630090"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4abd58916ca3f6bc",
+    "second": "J-67bd6b02f81f8097",
+    "distance_m": 7.55062030203984,
+    "first_node": "30647860",
+    "second_node": "3587718237",
+    "shared_ways": [
+      "246630090"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9eb496899c691592",
+    "second": "J-ae22d6d52c8f4171",
+    "distance_m": 14.661402629929658,
+    "first_node": "2302549242",
+    "second_node": "30242972",
+    "shared_ways": [
+      "404402521"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2431fac8b71b1af1",
+    "second": "J-5c8b7cdbed6e52e3",
+    "distance_m": 14.059963026321173,
+    "first_node": "192046649",
+    "second_node": "3865315728",
+    "shared_ways": [
+      "4745024"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-7da155c910ca8663",
+    "second": "J-7dea78bdae350aec",
+    "distance_m": 11.08426305084786,
+    "first_node": "30237873",
+    "second_node": "5749299505",
+    "shared_ways": [
+      "552422735"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-bf630af3eb79df2c",
+    "second": "J-f61cd1693f03d44f",
+    "distance_m": 10.834389017428466,
+    "first_node": "126800081",
+    "second_node": "213942769",
+    "shared_ways": [
+      "450613273"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-29774c4edf08748e",
+    "second": "J-ecb5b767c2a36a67",
+    "distance_m": 14.936965977294014,
+    "first_node": "1400442248",
+    "second_node": "344992884",
+    "shared_ways": [
+      "526129884"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-01f2f6e6f67e2e38",
+    "second": "J-1b2308bda57dac1e",
+    "distance_m": 9.653212097190648,
+    "first_node": "1362899977",
+    "second_node": "9788449184",
+    "shared_ways": [
+      "1065887039"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-01f2f6e6f67e2e38",
+    "second": "J-947336b729e16963",
+    "distance_m": 13.123944657183591,
+    "first_node": "1362899977",
+    "second_node": "1400465774",
+    "shared_ways": [
+      "295263592"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-1b2308bda57dac1e",
+    "second": "J-947336b729e16963",
+    "distance_m": 10.405987481237798,
+    "first_node": "9788449184",
+    "second_node": "1400465774",
+    "shared_ways": [
+      "1065887038"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-5080b804c9630294",
+    "second": "J-ee0eca65e0074e91",
+    "distance_m": 4.430621803302938,
+    "first_node": "211637737",
+    "second_node": "216350784",
+    "shared_ways": [
+      "140001534"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-947336b729e16963",
+    "second": "J-ce802b1b759e5329",
+    "distance_m": 14.258389571670284,
+    "first_node": "1400465774",
+    "second_node": "1362900007",
+    "shared_ways": [
+      "880144105"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4c7f7582a4e81da6",
+    "second": "J-d44fdf021f64d70e",
+    "distance_m": 13.848198734820746,
+    "first_node": "30238230",
+    "second_node": "30238379",
+    "shared_ways": [
+      "4785424"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-abe4a51de070325c",
+    "second": "J-d961a046fae4e404",
+    "distance_m": 14.07626488121259,
+    "first_node": "30227460",
+    "second_node": "1400544019",
+    "shared_ways": [
+      "246638752"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-35954fffec2cd3f4",
+    "second": "J-8672a94731f82ca7",
+    "distance_m": 11.484466172936681,
+    "first_node": "1595240068",
+    "second_node": "30343272",
+    "shared_ways": [
+      "4754981"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4789f7f711d54064",
+    "second": "J-c5e83bfdac88bad8",
+    "distance_m": 13.923396121851262,
+    "first_node": "191880325",
+    "second_node": "30227028",
+    "shared_ways": [
+      "423945726"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-13e779329d09bd0a",
+    "second": "J-4083409f219932f4",
+    "distance_m": 11.896799979780535,
+    "first_node": "11276298354",
+    "second_node": "11282472009",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-13e779329d09bd0a",
+    "second": "J-c4e803ba91ef0fe2",
+    "distance_m": 9.248206360054278,
+    "first_node": "11276298354",
+    "second_node": "11282472027",
+    "shared_ways": [
+      "1252144028"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-13e779329d09bd0a",
+    "second": "J-cf62b2deab15c93c",
+    "distance_m": 8.02553946794111,
+    "first_node": "11276298354",
+    "second_node": "1311619517",
+    "shared_ways": [
+      "1217655912"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6bfb42640257095d",
+    "second": "J-cab0dc090ca651ea",
+    "distance_m": 7.594200541949624,
+    "first_node": "11282472003",
+    "second_node": "11282472015",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4083409f219932f4",
+    "second": "J-6bfb42640257095d",
+    "distance_m": 10.7945090787076,
+    "first_node": "11282472009",
+    "second_node": "11282472003",
+    "shared_ways": [
+      "1217655910"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4083409f219932f4",
+    "second": "J-cab0dc090ca651ea",
+    "distance_m": 13.34700487359272,
+    "first_node": "11282472009",
+    "second_node": "11282472015",
+    "shared_ways": [
+      "1217655905"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3a9e596a572efe5c",
+    "second": "J-47b3446ed339b230",
+    "distance_m": 14.06318908457205,
+    "first_node": "12884439770",
+    "second_node": "442540249",
+    "shared_ways": [
+      "401951396"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2bea6ccb05102364",
+    "second": "J-43d695f6e4383a6e",
+    "distance_m": 12.593369237940092,
+    "first_node": "240928087",
+    "second_node": "2710653054",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2bea6ccb05102364",
+    "second": "J-bd4a4edee66609f6",
+    "distance_m": 12.802614441965169,
+    "first_node": "240928087",
+    "second_node": "30884406",
+    "shared_ways": [
+      "22414599"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-b2bdab2212de2a75",
+    "second": "J-d4f9eb79e02ad0a3",
+    "distance_m": 6.042360348060278,
+    "first_node": "4029816820",
+    "second_node": "30243951",
+    "shared_ways": [
+      "281056199"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-82eb92b33f2563d2",
+    "second": "J-c8f569fe5e6e6b1d",
+    "distance_m": 9.223653609753192,
+    "first_node": "216286306",
+    "second_node": "10197302450",
+    "shared_ways": [
+      "1114932067"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-17f1869ae24e92b5",
+    "second": "J-187115784ca53afc",
+    "distance_m": 12.565872851750413,
+    "first_node": "219011811",
+    "second_node": "13199678813",
+    "shared_ways": [
+      "307054782"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-c1ee8b9a5a5cc977",
+    "second": "J-d45795604cafd343",
+    "distance_m": 13.01873527961673,
+    "first_node": "30244000",
+    "second_node": "13199461400",
+    "shared_ways": [
+      "1436076868"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-315191db75850466",
+    "second": "J-b748cc1d35f99908",
+    "distance_m": 12.96437424601213,
+    "first_node": "7862216634",
+    "second_node": "219011804",
+    "shared_ways": [
+      "22658522"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0cb15eeafee15abc",
+    "second": "J-c4ba2b54ba2f6f7b",
+    "distance_m": 6.362542355505767,
+    "first_node": "4690881901",
+    "second_node": "4139413963",
+    "shared_ways": [
+      "1360091550"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-5469d02b8a58ac4f",
+    "second": "J-86b9bfb0b3a4b26c",
+    "distance_m": 5.2023095078652295,
+    "first_node": "2589662118",
+    "second_node": "30252518",
+    "shared_ways": [
+      "4809706"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4dacce6d9de9e179",
+    "second": "J-ab763a4488d9a3d1",
+    "distance_m": 14.638880982266487,
+    "first_node": "30243319",
+    "second_node": "3181254555",
+    "shared_ways": [
+      "1226855077"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-24a499b7709cd8e7",
+    "second": "J-8db547545b49db8d",
+    "distance_m": 14.96125078867144,
+    "first_node": "5766518989",
+    "second_node": "13172123800",
+    "shared_ways": [
+      "1433167613"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-97834b67ce5a70df",
+    "second": "J-df04df9cf9a7889b",
+    "distance_m": 6.70171438053234,
+    "first_node": "5644344622",
+    "second_node": "7966536069",
+    "shared_ways": [
+      "591247635"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-38151810b2d6a26e",
+    "second": "J-a46f95fc087553e4",
+    "distance_m": 13.303641530719409,
+    "first_node": "4538123419",
+    "second_node": "4834501656",
+    "shared_ways": [
+      "1187017264"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-262a208004685f2e",
+    "second": "J-3f07dea9b8047f96",
+    "distance_m": 13.264930338845751,
+    "first_node": "412398695",
+    "second_node": "412398689",
+    "shared_ways": [
+      "263505497"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-1d577b87cd4d6e04",
+    "second": "J-81755876d64af1f2",
+    "distance_m": 14.551977271813064,
+    "first_node": "30685337",
+    "second_node": "1479334626",
+    "shared_ways": [
+      "1369695507"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3aa06e92fcafee7f",
+    "second": "J-ae4060bf40c31fd8",
+    "distance_m": 13.896695309667251,
+    "first_node": "4470657984",
+    "second_node": "30313113",
+    "shared_ways": [
+      "570380997"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-147b9637d5ab5bd1",
+    "second": "J-a5f3e104e6d1ade3",
+    "distance_m": 13.755847131343748,
+    "first_node": "10140262450",
+    "second_node": "4834501645",
+    "shared_ways": [
+      "457712202"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-76b8d7ca951172f2",
+    "second": "J-a5f3e104e6d1ade3",
+    "distance_m": 9.493813007731521,
+    "first_node": "30248293",
+    "second_node": "4834501645",
+    "shared_ways": [
+      "457712202"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6e47860057c39e63",
+    "second": "J-dfd5659bec606f45",
+    "distance_m": 8.2652976320829,
+    "first_node": "240951420",
+    "second_node": "3497473095",
+    "shared_ways": [
+      "245958401"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6e47860057c39e63",
+    "second": "J-c04bb7b8336a1f0b",
+    "distance_m": 12.581120299530577,
+    "first_node": "240951420",
+    "second_node": "3497473099",
+    "shared_ways": [
+      "19919810"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6e47860057c39e63",
+    "second": "J-80fee44f99d696af",
+    "distance_m": 14.173968967600636,
+    "first_node": "240951420",
+    "second_node": "3497473102",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-80fee44f99d696af",
+    "second": "J-dfd5659bec606f45",
+    "distance_m": 11.554604798197472,
+    "first_node": "3497473102",
+    "second_node": "3497473095",
+    "shared_ways": [
+      "342792650"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-80fee44f99d696af",
+    "second": "J-c04bb7b8336a1f0b",
+    "distance_m": 10.919321401900161,
+    "first_node": "3497473102",
+    "second_node": "3497473099",
+    "shared_ways": [
+      "342792618"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3d0b1b75df35db53",
+    "second": "J-f248e26a39bbfaef",
+    "distance_m": 14.644462548922117,
+    "first_node": "242285099",
+    "second_node": "242285100",
+    "shared_ways": [
+      "19919810"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-8db547545b49db8d",
+    "second": "J-a7af6f59bf2adfb2",
+    "distance_m": 4.797336857014952,
+    "first_node": "13172123800",
+    "second_node": "5644344624",
+    "shared_ways": [
+      "591247634"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-7d81e5f5ba93cbf3",
+    "second": "J-8db547545b49db8d",
+    "distance_m": 13.359172747827303,
+    "first_node": "5644344621",
+    "second_node": "13172123800",
+    "shared_ways": [
+      "591247634"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4d6710526d0e967a",
+    "second": "J-7d81e5f5ba93cbf3",
+    "distance_m": 7.614901606426196,
+    "first_node": "13172220511",
+    "second_node": "5644344621",
+    "shared_ways": [
+      "237655873"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-259253120cf4a39a",
+    "second": "J-e4b360b099befb56",
+    "distance_m": 14.989495569534347,
+    "first_node": "240974283",
+    "second_node": "1437452103",
+    "shared_ways": [
+      "22427970"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-31a7476da579ccbe",
+    "second": "J-6e99b539f570d78d",
+    "distance_m": 14.979909708813699,
+    "first_node": "30243997",
+    "second_node": "10302152604",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6fba89bd90f207e6",
+    "second": "J-84f3646a9db5d59a",
+    "distance_m": 3.005658522364906,
+    "first_node": "2061652273",
+    "second_node": "9803583623",
+    "shared_ways": [
+      "303746218"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4b6fb2b06dbe967f",
+    "second": "J-f4e6632fee4430ac",
+    "distance_m": 12.82949778524743,
+    "first_node": "5749287817",
+    "second_node": "30237772",
+    "shared_ways": [
+      "237960945"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-adc7d9b273e5cc0b",
+    "second": "J-ead54f09aabd0138",
+    "distance_m": 6.2339017497528415,
+    "first_node": "2457812284",
+    "second_node": "2457812287",
+    "shared_ways": [
+      "1360091564"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-65a321b65d887e26",
+    "second": "J-fed41f5ba91f766a",
+    "distance_m": 14.234066743963876,
+    "first_node": "240929286",
+    "second_node": "240937635",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-94c72881790d3b24",
+    "second": "J-bb40fc5f460f92ad",
+    "distance_m": 10.012430699556253,
+    "first_node": "1193548816",
+    "second_node": "26057050",
+    "shared_ways": [
+      "1245524404"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3556252ac24509f3",
+    "second": "J-50061b322f32c54a",
+    "distance_m": 11.61798747156496,
+    "first_node": "219007990",
+    "second_node": "10173812376",
+    "shared_ways": [
+      "246642906"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-37c87254d40d1b81",
+    "second": "J-3d18f58acfa9938a",
+    "distance_m": 8.647196829947886,
+    "first_node": "1840721019",
+    "second_node": "269381314",
+    "shared_ways": [
+      "542169701"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-918a09b329923018",
+    "second": "J-a1fc7a1dbc2e1846",
+    "distance_m": 8.758871858017386,
+    "first_node": "364811900",
+    "second_node": "1840720995",
+    "shared_ways": [
+      "1391901666"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0aba9f1411c7b5b7",
+    "second": "J-a2e8d8877fbf34e2",
+    "distance_m": 14.752361956413091,
+    "first_node": "1311619340",
+    "second_node": "442540300",
+    "shared_ways": [
+      "450280363"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0aba9f1411c7b5b7",
+    "second": "J-ee4f13db814ff846",
+    "distance_m": 14.002242482236273,
+    "first_node": "1311619340",
+    "second_node": "3213093363",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-41f164569f4dddef",
+    "second": "J-eb4eba5a3b0dc628",
+    "distance_m": 13.827294909728469,
+    "first_node": "1311619445",
+    "second_node": "442540299",
+    "shared_ways": [
+      "658706631"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4a878fefd7a23d05",
+    "second": "J-6239e645af7b0931",
+    "distance_m": 9.066426429672422,
+    "first_node": "1840720982",
+    "second_node": "269381078",
+    "shared_ways": [
+      "538722960"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3787f7b9f67ef6ce",
+    "second": "J-7dd4b805360672d6",
+    "distance_m": 11.302730327112005,
+    "first_node": "7416011508",
+    "second_node": "7416011509",
+    "shared_ways": [
+      "793077572"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-c4e803ba91ef0fe2",
+    "second": "J-cf62b2deab15c93c",
+    "distance_m": 6.983682176453085,
+    "first_node": "11282472027",
+    "second_node": "1311619517",
+    "shared_ways": [
+      "1252144027"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-1e2610cdfa1a39c6",
+    "second": "J-41f164569f4dddef",
+    "distance_m": 14.06098694661784,
+    "first_node": "1311619368",
+    "second_node": "1311619445",
+    "shared_ways": [
+      "284386839"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-7bf6dbe1a1d54183",
+    "second": "J-eb4eba5a3b0dc628",
+    "distance_m": 10.695767595244204,
+    "first_node": "442540298",
+    "second_node": "442540299",
+    "shared_ways": [
+      "165524142"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-a2e8d8877fbf34e2",
+    "second": "J-ee4f13db814ff846",
+    "distance_m": 1.8085017348879249,
+    "first_node": "442540300",
+    "second_node": "3213093363",
+    "shared_ways": [
+      "905205418"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4ba3a300d819a5ca",
+    "second": "J-7f19e4c979b303e7",
+    "distance_m": 11.759010281355636,
+    "first_node": "442540243",
+    "second_node": "1311619363",
+    "shared_ways": [
+      "115676121"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4024ade58682f13b",
+    "second": "J-be94e351b7744d66",
+    "distance_m": 5.487619702557663,
+    "first_node": "211204554",
+    "second_node": "30254236",
+    "shared_ways": [
+      "4785217"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-110b354fc6d6b6bf",
+    "second": "J-e5088b849f5fa87c",
+    "distance_m": 11.913977962549257,
+    "first_node": "1622002024",
+    "second_node": "536428062",
+    "shared_ways": [
+      "384819099"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-726dd61c48086986",
+    "second": "J-e5e4cb21ade4863c",
+    "distance_m": 7.46679370462264,
+    "first_node": "100409764",
+    "second_node": "2264150798",
+    "shared_ways": [
+      "295215807"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-851a3e7fbcfb89c5",
+    "second": "J-94f234e920f35e43",
+    "distance_m": 11.067991509093991,
+    "first_node": "21638922",
+    "second_node": "21638921",
+    "shared_ways": [
+      "246638753"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9cc0ca7ef4c99537",
+    "second": "J-bd2a856044639dd9",
+    "distance_m": 10.947009385129162,
+    "first_node": "2264150807",
+    "second_node": "4554626934",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-752d092380cba059",
+    "second": "J-9cc0ca7ef4c99537",
+    "distance_m": 10.81000740199712,
+    "first_node": "10266016765",
+    "second_node": "2264150807",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-752d092380cba059",
+    "second": "J-bd2a856044639dd9",
+    "distance_m": 1.4357141190060962,
+    "first_node": "10266016765",
+    "second_node": "4554626934",
+    "shared_ways": [
+      "1427141856"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-752d092380cba059",
+    "second": "J-cc2f0bc2bc671de6",
+    "distance_m": 12.42312744054344,
+    "first_node": "10266016765",
+    "second_node": "3743057429",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-bd2a856044639dd9",
+    "second": "J-cc2f0bc2bc671de6",
+    "distance_m": 11.366139484607872,
+    "first_node": "4554626934",
+    "second_node": "3743057429",
+    "shared_ways": [
+      "919076824"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6ef70e8109a50b8e",
+    "second": "J-9cc0ca7ef4c99537",
+    "distance_m": 5.341234627795038,
+    "first_node": "2264150813",
+    "second_node": "2264150807",
+    "shared_ways": [
+      "459667609"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6ef70e8109a50b8e",
+    "second": "J-bd2a856044639dd9",
+    "distance_m": 9.433693470338973,
+    "first_node": "2264150813",
+    "second_node": "4554626934",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6ef70e8109a50b8e",
+    "second": "J-752d092380cba059",
+    "distance_m": 8.615137813901738,
+    "first_node": "2264150813",
+    "second_node": "10266016765",
+    "shared_ways": [
+      "459667610"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4517e97cf54d8b52",
+    "second": "J-851a3e7fbcfb89c5",
+    "distance_m": 10.348093245556216,
+    "first_node": "11243529761",
+    "second_node": "21638922",
+    "shared_ways": [
+      "1213588507"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4517e97cf54d8b52",
+    "second": "J-49bd288c4de7f611",
+    "distance_m": 1.7834779660514148,
+    "first_node": "11243529761",
+    "second_node": "11369675082",
+    "shared_ways": [
+      "1408620377"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-317fa4553aafca3a",
+    "second": "J-6626751ded06a613",
+    "distance_m": 7.684430458263289,
+    "first_node": "2203749740",
+    "second_node": "100409765",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6cbd2ecb578caeb1",
+    "second": "J-9cc0ca7ef4c99537",
+    "distance_m": 7.603903444693317,
+    "first_node": "4554626933",
+    "second_node": "2264150807",
+    "shared_ways": [
+      "610191184"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6cbd2ecb578caeb1",
+    "second": "J-6ef70e8109a50b8e",
+    "distance_m": 10.501327715844269,
+    "first_node": "4554626933",
+    "second_node": "2264150813",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6cbd2ecb578caeb1",
+    "second": "J-bd2a856044639dd9",
+    "distance_m": 8.09281348440329,
+    "first_node": "4554626933",
+    "second_node": "4554626934",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6cbd2ecb578caeb1",
+    "second": "J-752d092380cba059",
+    "distance_m": 8.988792509578708,
+    "first_node": "4554626933",
+    "second_node": "10266016765",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-23af877a141e99c0",
+    "second": "J-b199bb12d0e4ea55",
+    "distance_m": 7.057024651073537,
+    "first_node": "10000125873",
+    "second_node": "3497460954",
+    "shared_ways": [
+      "296447802"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-50cca8eccac21274",
+    "second": "J-70a3d77d0bfd51f4",
+    "distance_m": 14.778079102524954,
+    "first_node": "30248279",
+    "second_node": "6578488269",
+    "shared_ways": [
+      "940755519"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6b2b0ce7cc453f42",
+    "second": "J-b77ca1d642af7bc7",
+    "distance_m": 9.260233355681288,
+    "first_node": "30647327",
+    "second_node": "2559057359",
+    "shared_ways": [
+      "1126657271"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6b2b0ce7cc453f42",
+    "second": "J-72eea2f15187204d",
+    "distance_m": 13.626662271527412,
+    "first_node": "30647327",
+    "second_node": "2692906148",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-18b9748c2dfd8252",
+    "second": "J-95776219f1f67483",
+    "distance_m": 9.420252602313374,
+    "first_node": "243748972",
+    "second_node": "3439182099",
+    "shared_ways": [
+      "22448142",
+      "22724669"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-417ea3ee1b5559d3",
+    "second": "J-d06e3b4b5b254a6c",
+    "distance_m": 13.004290281891972,
+    "first_node": "1479334886",
+    "second_node": "1121909742",
+    "shared_ways": [
+      "1409614864"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-a7e426d1e540292f",
+    "second": "J-f9144e279cbf435d",
+    "distance_m": 1.9578210495860386,
+    "first_node": "216365680",
+    "second_node": "12590242172",
+    "shared_ways": [
+      "1360096423"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6ea71a86f34b12ed",
+    "second": "J-ca1536c9478967ef",
+    "distance_m": 9.633387774897974,
+    "first_node": "30243942",
+    "second_node": "30243943",
+    "shared_ways": [
+      "281056199"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-668b5f17c8cd75dc",
+    "second": "J-f4c56584c6b2f98a",
+    "distance_m": 8.362851381965898,
+    "first_node": "30243946",
+    "second_node": "30243945",
+    "shared_ways": [
+      "281056199"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4b0217f0929336a9",
+    "second": "J-d4f9eb79e02ad0a3",
+    "distance_m": 8.922948682379255,
+    "first_node": "3439181950",
+    "second_node": "30243951",
+    "shared_ways": [
+      "281056199"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4b0217f0929336a9",
+    "second": "J-b2bdab2212de2a75",
+    "distance_m": 14.655345493283706,
+    "first_node": "3439181950",
+    "second_node": "4029816820",
+    "shared_ways": [
+      "281056199"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-bee488a53184537d",
+    "second": "J-eb243bb99bb64975",
+    "distance_m": 9.58193385326129,
+    "first_node": "803435608",
+    "second_node": "1193548761",
+    "shared_ways": [
+      "208708602"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-5d27e57c02acf7a6",
+    "second": "J-8015a3c10fd51fba",
+    "distance_m": 11.066065729431672,
+    "first_node": "431107481",
+    "second_node": "11992146961",
+    "shared_ways": [
+      "1117840346"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-1d4caa17e977e5f7",
+    "second": "J-c0296d8503fe162b",
+    "distance_m": 7.671832344798757,
+    "first_node": "243748042",
+    "second_node": "4865979272",
+    "shared_ways": [
+      "22445897"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2fa406db6e8d5488",
+    "second": "J-ee0eca65e0074e91",
+    "distance_m": 13.717368929891618,
+    "first_node": "12945354883",
+    "second_node": "216350784",
+    "shared_ways": [
+      "140001504"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-1b1ebc05ec74b91b",
+    "second": "J-9c04abc5812b86a8",
+    "distance_m": 12.164778337014571,
+    "first_node": "11349543910",
+    "second_node": "3417299048",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-695f9b1cb98b90d3",
+    "second": "J-fbf334b46f0ab452",
+    "distance_m": 14.193487338724806,
+    "first_node": "8204017822",
+    "second_node": "11348304191",
+    "shared_ways": [
+      "882175547"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-8e9bc020ae387138",
+    "second": "J-d6b15dc3b79ca90f",
+    "distance_m": 12.04599499340976,
+    "first_node": "243347134",
+    "second_node": "243346367",
+    "shared_ways": [
+      "307054783"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-146afd0d3e136ca6",
+    "second": "J-9650e81d30be6551",
+    "distance_m": 14.800803835870838,
+    "first_node": "30343262",
+    "second_node": "30343263",
+    "shared_ways": [
+      "4754981"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9650e81d30be6551",
+    "second": "J-c37a18e79fe2f1eb",
+    "distance_m": 14.980142132128801,
+    "first_node": "30343263",
+    "second_node": "30343264",
+    "shared_ways": [
+      "4754981"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-5c3ae921d5d25e9e",
+    "second": "J-877b1e03bf4dafec",
+    "distance_m": 14.743152927567957,
+    "first_node": "30343267",
+    "second_node": "30343268",
+    "shared_ways": [
+      "4754981"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-99fafbe912951ddd",
+    "second": "J-a3cc1053a5e01cc2",
+    "distance_m": 9.850651290692653,
+    "first_node": "30556619",
+    "second_node": "1485622270",
+    "shared_ways": [
+      "98746955"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-71dcabc1c0de9e7e",
+    "second": "J-ad15fb3496e89a8f",
+    "distance_m": 2.078973187918574,
+    "first_node": "11367386984",
+    "second_node": "11367386983",
+    "shared_ways": [
+      "1225770985"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2d87b6465d2c49da",
+    "second": "J-e569a677e8a819c5",
+    "distance_m": 13.207805025634697,
+    "first_node": "1400448339",
+    "second_node": "11466476299",
+    "shared_ways": [
+      "1235264095"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-919d940ad6f858a8",
+    "second": "J-bd78ca94c69a88c8",
+    "distance_m": 7.361786375776645,
+    "first_node": "2495598155",
+    "second_node": "9788435899",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-919d940ad6f858a8",
+    "second": "J-bc71a6df9ab1ca8c",
+    "distance_m": 6.93112321177811,
+    "first_node": "2495598155",
+    "second_node": "1382922538",
+    "shared_ways": [
+      "542963106"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-68dee4e9f66aaa49",
+    "second": "J-cb81514fef8960f7",
+    "distance_m": 6.890149466262799,
+    "first_node": "301572132",
+    "second_node": "2521199755",
+    "shared_ways": [
+      "673080428"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-883e66a8b937fa2c",
+    "second": "J-8e66fe43f421ef75",
+    "distance_m": 12.08634606007336,
+    "first_node": "26057307",
+    "second_node": "559765959",
+    "shared_ways": [
+      "527376547"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3366e6322d2c5a6b",
+    "second": "J-fea673f260ab3864",
+    "distance_m": 12.320430334460845,
+    "first_node": "30254350",
+    "second_node": "559787232",
+    "shared_ways": [
+      "1157644014"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3366e6322d2c5a6b",
+    "second": "J-b52ce0af3b8911ba",
+    "distance_m": 12.88927206554879,
+    "first_node": "30254350",
+    "second_node": "7515360156",
+    "shared_ways": [
+      "1157644013"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-bc71a6df9ab1ca8c",
+    "second": "J-bd78ca94c69a88c8",
+    "distance_m": 5.806990512550551,
+    "first_node": "1382922538",
+    "second_node": "9788435899",
+    "shared_ways": [
+      "44027231"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-00517db96363bc91",
+    "second": "J-f296f16ff4de72fe",
+    "distance_m": 11.97022921543952,
+    "first_node": "269369082",
+    "second_node": "26057312",
+    "shared_ways": [
+      "304693491"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-1821dd7ddd4a9658",
+    "second": "J-f0d7029df9c93019",
+    "distance_m": 11.169869546796724,
+    "first_node": "559765970",
+    "second_node": "301573130",
+    "shared_ways": [
+      "673080417"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-066e0761c57ed072",
+    "second": "J-b52ce0af3b8911ba",
+    "distance_m": 14.17305301084818,
+    "first_node": "7515360144",
+    "second_node": "7515360156",
+    "shared_ways": [
+      "1144052331"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9370114db77ca67f",
+    "second": "J-e2a8e5a4459f748a",
+    "distance_m": 13.771390734444076,
+    "first_node": "71709881",
+    "second_node": "253795221",
+    "shared_ways": [
+      "243591205"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9341a76ef7cc8333",
+    "second": "J-a1903dd146c00482",
+    "distance_m": 12.977096922367876,
+    "first_node": "253795578",
+    "second_node": "253795579",
+    "shared_ways": [
+      "23433074"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9341a76ef7cc8333",
+    "second": "J-9370114db77ca67f",
+    "distance_m": 12.075513927573033,
+    "first_node": "253795578",
+    "second_node": "71709881",
+    "shared_ways": [
+      "366442490"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2de10be8e6f9fadf",
+    "second": "J-482e99e77c127e4b",
+    "distance_m": 10.874923903366629,
+    "first_node": "30242976",
+    "second_node": "71709940",
+    "shared_ways": [
+      "546607924"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-15d192b2845cc990",
+    "second": "J-84cc3eab56ba50f0",
+    "distance_m": 11.855429666466106,
+    "first_node": "30227473",
+    "second_node": "192551166",
+    "shared_ways": [
+      "241868444"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0733e0e5c7b83d6a",
+    "second": "J-0f4cbaeca8ed4dd8",
+    "distance_m": 8.658766488426213,
+    "first_node": "11246028716",
+    "second_node": "26057347",
+    "shared_ways": [
+      "237566144"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-63e8104a14df2e0b",
+    "second": "J-add03a8e5b886d48",
+    "distance_m": 13.824932009750981,
+    "first_node": "30252176",
+    "second_node": "194580864",
+    "shared_ways": [
+      "235748484"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-21eb26cb61647190",
+    "second": "J-ca69d0227c99cee3",
+    "distance_m": 13.98088692805601,
+    "first_node": "10173687169",
+    "second_node": "557187269",
+    "shared_ways": [
+      "1408579953"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-21eb26cb61647190",
+    "second": "J-2ae7319bc3c28a03",
+    "distance_m": 14.979387309181632,
+    "first_node": "10173687169",
+    "second_node": "30251207",
+    "shared_ways": [
+      "1408579952"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-49bd288c4de7f611",
+    "second": "J-851a3e7fbcfb89c5",
+    "distance_m": 12.119340514941175,
+    "first_node": "11369675082",
+    "second_node": "21638922",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-eb2e6f3ed82eac45",
+    "second": "J-ffd571b22953915d",
+    "distance_m": 12.960399822575742,
+    "first_node": "30243955",
+    "second_node": "30243954",
+    "shared_ways": [
+      "4745581"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-b3800c2d6246bf2a",
+    "second": "J-b98ee2671a4d1d0a",
+    "distance_m": 2.568531188159301,
+    "first_node": "240936347",
+    "second_node": "12590167324",
+    "shared_ways": [
+      "1360091557"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-b3800c2d6246bf2a",
+    "second": "J-fd963ed91f1f4b7a",
+    "distance_m": 9.345697233080916,
+    "first_node": "240936347",
+    "second_node": "240967261",
+    "shared_ways": [
+      "22417155"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-711eb7309afb8243",
+    "second": "J-f4bda54927caf011",
+    "distance_m": 4.317828896827626,
+    "first_node": "8712467951",
+    "second_node": "9125887468",
+    "shared_ways": [
+      "940755519"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-711eb7309afb8243",
+    "second": "J-c72c60644c589a25",
+    "distance_m": 4.616204143451541,
+    "first_node": "8712467951",
+    "second_node": "4584646402",
+    "shared_ways": [
+      "700523235"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-c72c60644c589a25",
+    "second": "J-f4bda54927caf011",
+    "distance_m": 5.8561723557492895,
+    "first_node": "4584646402",
+    "second_node": "9125887468",
+    "shared_ways": [
+      "700523238"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-778329f99275f1c7",
+    "second": "J-db9e5382ce46cb64",
+    "distance_m": 14.02274621363082,
+    "first_node": "30343290",
+    "second_node": "30343480",
+    "shared_ways": [
+      "918566072"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-25627121832599f9",
+    "second": "J-60367c8af93ce58a",
+    "distance_m": 13.767906437855084,
+    "first_node": "1121909724",
+    "second_node": "2189785040",
+    "shared_ways": [
+      "905524537"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-39ff60d9df076909",
+    "second": "J-a21b5363a02d8fa9",
+    "distance_m": 2.271879450489386,
+    "first_node": "13205651414",
+    "second_node": "190878380",
+    "shared_ways": [
+      "1436780739"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2979eb3822c2317d",
+    "second": "J-47d4f5c5331de0d3",
+    "distance_m": 2.8916019307285685,
+    "first_node": "13272713375",
+    "second_node": "2264151050",
+    "shared_ways": [
+      "295215803"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2b2c2c2177d08d6a",
+    "second": "J-e6ddb09507928039",
+    "distance_m": 9.730103036217272,
+    "first_node": "5306386378",
+    "second_node": "4397169306",
+    "shared_ways": [
+      "246630088"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-1f9533c61d512ac5",
+    "second": "J-84cc3eab56ba50f0",
+    "distance_m": 7.459999606512618,
+    "first_node": "442537842",
+    "second_node": "192551166",
+    "shared_ways": [
+      "241868444"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-b6e8e8659beb9367",
+    "second": "J-e6ddb09507928039",
+    "distance_m": 9.955974876934116,
+    "first_node": "4397169303",
+    "second_node": "4397169306",
+    "shared_ways": [
+      "553234918"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3c0f839bbbad80b5",
+    "second": "J-801fd9609b54037c",
+    "distance_m": 12.623117911771075,
+    "first_node": "4690881899",
+    "second_node": "30297921",
+    "shared_ways": [
+      "475335690"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3c0f839bbbad80b5",
+    "second": "J-851b5bb54e246edf",
+    "distance_m": 12.541933541757473,
+    "first_node": "4690881899",
+    "second_node": "4690881900",
+    "shared_ways": [
+      "475335690"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-a40e2a5259d58f04",
+    "second": "J-d4da44d25a16e64f",
+    "distance_m": 10.626072959275545,
+    "first_node": "2264456446",
+    "second_node": "30298886",
+    "shared_ways": [
+      "654337203"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-047ec11663220324",
+    "second": "J-df528f362a76adbd",
+    "distance_m": 11.343670577698406,
+    "first_node": "11240086942",
+    "second_node": "3805966095",
+    "shared_ways": [
+      "208007495"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9b3ee747530df8e2",
+    "second": "J-df8bc573d6a7da8e",
+    "distance_m": 12.240429451651238,
+    "first_node": "536428053",
+    "second_node": "30312828",
+    "shared_ways": [
+      "450617296"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6938aa89dd2dd0eb",
+    "second": "J-885a91afc4a868d6",
+    "distance_m": 1.0086858849581941,
+    "first_node": "2704433482",
+    "second_node": "30556621",
+    "shared_ways": [
+      "268565422"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4b5330610b6867b7",
+    "second": "J-97238427e4490f4e",
+    "distance_m": 13.57883658807495,
+    "first_node": "30556620",
+    "second_node": "412398683",
+    "shared_ways": [
+      "98746957"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0e4c44a1f04ea682",
+    "second": "J-2e82373ef770335f",
+    "distance_m": 14.182893713790556,
+    "first_node": "30343284",
+    "second_node": "30343285",
+    "shared_ways": [
+      "359739473"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3f48c238ffc21ba3",
+    "second": "J-791f0752dba64548",
+    "distance_m": 11.114298650963482,
+    "first_node": "4149862956",
+    "second_node": "4149862955",
+    "shared_ways": [
+      "217517136"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2bd1cda1ba52dddb",
+    "second": "J-5dc165a4615cbc4b",
+    "distance_m": 12.358748781212778,
+    "first_node": "30343292",
+    "second_node": "30343293",
+    "shared_ways": [
+      "918566071"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-1d4c3bb193cfe741",
+    "second": "J-56043fff3de15373",
+    "distance_m": 14.636163925911822,
+    "first_node": "21638882",
+    "second_node": "30343282",
+    "shared_ways": [
+      "359739473"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-118712cbd5a3581d",
+    "second": "J-844c4044db6716f4",
+    "distance_m": 14.59923237529761,
+    "first_node": "30343288",
+    "second_node": "30343287",
+    "shared_ways": [
+      "918566072"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-294625adde6188b0",
+    "second": "J-df85677ae47b692f",
+    "distance_m": 12.91795915299071,
+    "first_node": "30244373",
+    "second_node": "30244372",
+    "shared_ways": [
+      "1360091596"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-28e238501367e9b9",
+    "second": "J-e0f4eb11eb1b843c",
+    "distance_m": 12.162100773301402,
+    "first_node": "1621899817",
+    "second_node": "1622002042",
+    "shared_ways": [
+      "412891586"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-8874f157f35f5076",
+    "second": "J-d4154bad60ad57ba",
+    "distance_m": 7.300590216931132,
+    "first_node": "1622002046",
+    "second_node": "347353579",
+    "shared_ways": [
+      "426809897"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6de7cff392f8bd81",
+    "second": "J-c58eabcfd8d58f06",
+    "distance_m": 12.790450982742556,
+    "first_node": "536428072",
+    "second_node": "600821408",
+    "shared_ways": [
+      "243591202"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-1d7b5957cd83af21",
+    "second": "J-a1a42cf1d5fbd77f",
+    "distance_m": 10.55473862887346,
+    "first_node": "190971702",
+    "second_node": "190983324",
+    "shared_ways": [
+      "514849724"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9b5cfb1ac556db2a",
+    "second": "J-b60aece22d613d23",
+    "distance_m": 11.073929327008441,
+    "first_node": "3592013495",
+    "second_node": "190972365",
+    "shared_ways": [
+      "1531019687"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0ee652c42d8ecd78",
+    "second": "J-a1a42cf1d5fbd77f",
+    "distance_m": 8.617633632232645,
+    "first_node": "21638891",
+    "second_node": "190983324",
+    "shared_ways": [
+      "293505299"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-23943bf915a52378",
+    "second": "J-23d623eb35887ef0",
+    "distance_m": 12.540308565401675,
+    "first_node": "242284801",
+    "second_node": "190971704",
+    "shared_ways": [
+      "237725961"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-257e7d4a9075d861",
+    "second": "J-a7a82012bb95e46b",
+    "distance_m": 12.884325089960353,
+    "first_node": "216297930",
+    "second_node": "216293031",
+    "shared_ways": [
+      "22414556"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-f4bcdde611906b74",
+    "second": "J-f818454e3b84af8d",
+    "distance_m": 4.230300207321758,
+    "first_node": "240985916",
+    "second_node": "30244380",
+    "shared_ways": [
+      "20347585"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6a7fea4636ed6592",
+    "second": "J-9d4b38e97403c024",
+    "distance_m": 10.187091479075436,
+    "first_node": "30647350",
+    "second_node": "30243970",
+    "shared_ways": [
+      "22423190"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-92a6fda09f419a0d",
+    "second": "J-ca296eb2f5dae3c8",
+    "distance_m": 14.05212104410971,
+    "first_node": "899314397",
+    "second_node": "10092003377",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-7446ea6b3b1b4203",
+    "second": "J-ca296eb2f5dae3c8",
+    "distance_m": 13.797259803139282,
+    "first_node": "899314390",
+    "second_node": "10092003377",
+    "shared_ways": [
+      "237529478"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-7d93221dea2a7bd2",
+    "second": "J-ee2fea4173e8ce59",
+    "distance_m": 11.263366461764733,
+    "first_node": "3439160191",
+    "second_node": "3439182093",
+    "shared_ways": [
+      "553238927"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3029c144aa86055a",
+    "second": "J-58049eaa2985a73e",
+    "distance_m": 10.663394981286888,
+    "first_node": "240974764",
+    "second_node": "240970117",
+    "shared_ways": [
+      "20355652"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3029c144aa86055a",
+    "second": "J-489c2ee6e45600ec",
+    "distance_m": 5.153121644711188,
+    "first_node": "240974764",
+    "second_node": "4212111676",
+    "shared_ways": [
+      "421452586"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-68e786118601e6f8",
+    "second": "J-82bced463ea5d4b2",
+    "distance_m": 10.061092270596596,
+    "first_node": "7866434035",
+    "second_node": "5278618281",
+    "shared_ways": [
+      "1530523966"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-06b87a7922146df5",
+    "second": "J-7a6c064f8e336aed",
+    "distance_m": 14.56512603136323,
+    "first_node": "30227137",
+    "second_node": "30227230",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-45a60e47f3161bd2",
+    "second": "J-665a7fa1069dd31a",
+    "distance_m": 14.201654802189191,
+    "first_node": "4538123437",
+    "second_node": "30238385",
+    "shared_ways": [
+      "553309959"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-54f47a7a937ae1b3",
+    "second": "J-9cc0ca7ef4c99537",
+    "distance_m": 10.700246108086933,
+    "first_node": "30248345",
+    "second_node": "2264150807",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-54f47a7a937ae1b3",
+    "second": "J-6cbd2ecb578caeb1",
+    "distance_m": 6.053332664996923,
+    "first_node": "30248345",
+    "second_node": "4554626933",
+    "shared_ways": [
+      "553234916"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-54f47a7a937ae1b3",
+    "second": "J-6ef70e8109a50b8e",
+    "distance_m": 10.525467528268777,
+    "first_node": "30248345",
+    "second_node": "2264150813",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-54f47a7a937ae1b3",
+    "second": "J-bd2a856044639dd9",
+    "distance_m": 2.6735417538576596,
+    "first_node": "30248345",
+    "second_node": "4554626934",
+    "shared_ways": [
+      "553238923"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-54f47a7a937ae1b3",
+    "second": "J-752d092380cba059",
+    "distance_m": 4.043431409485008,
+    "first_node": "30248345",
+    "second_node": "10266016765",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-54f47a7a937ae1b3",
+    "second": "J-cc2f0bc2bc671de6",
+    "distance_m": 10.589501544686861,
+    "first_node": "30248345",
+    "second_node": "3743057429",
+    "shared_ways": [
+      "919076823"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-79df220818f2bc03",
+    "second": "J-d2ba6ff15c8abe4c",
+    "distance_m": 10.572848764668546,
+    "first_node": "240984716",
+    "second_node": "2482703292",
+    "shared_ways": [
+      "1436076874"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0529aa51c08e10c9",
+    "second": "J-7c5145fd4a0c1533",
+    "distance_m": 4.1851183445927544,
+    "first_node": "12590242171",
+    "second_node": "13954701568",
+    "shared_ways": [
+      "1360096424"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-48c36ec4b5572f0a",
+    "second": "J-cfacbe1ad30540d0",
+    "distance_m": 10.050253785783786,
+    "first_node": "209071243",
+    "second_node": "30254246",
+    "shared_ways": [
+      "645915426"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-ac38a6517b468a76",
+    "second": "J-cf837c656a360058",
+    "distance_m": 11.449715775940588,
+    "first_node": "12880667080",
+    "second_node": "30227134",
+    "shared_ways": [
+      "1391552737"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2b371ea72def17b9",
+    "second": "J-6683c5a1be362673",
+    "distance_m": 14.992329293073679,
+    "first_node": "6833338778",
+    "second_node": "4834501662",
+    "shared_ways": [
+      "729398000"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-a744df4b98294935",
+    "second": "J-b7fa90e598b0a408",
+    "distance_m": 13.57853645382904,
+    "first_node": "4538123416",
+    "second_node": "4834501649",
+    "shared_ways": [
+      "601816557"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-c07b160b6afaac94",
+    "second": "J-df70d595e9bd4030",
+    "distance_m": 13.724635045060014,
+    "first_node": "2264456451",
+    "second_node": "13734642240",
+    "shared_ways": [
+      "753508653"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-78fe676668f37557",
+    "second": "J-83e571ab0d548fe2",
+    "distance_m": 14.679043737119665,
+    "first_node": "4538123610",
+    "second_node": "2984948749",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3b36cf291fbe3f3a",
+    "second": "J-b60aece22d613d23",
+    "distance_m": 7.289858267585329,
+    "first_node": "13953923381",
+    "second_node": "190972365",
+    "shared_ways": [
+      "1531019689"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-06599b8d193e6fbe",
+    "second": "J-b80f89d941fed12b",
+    "distance_m": 14.405595223568344,
+    "first_node": "190981834",
+    "second_node": "21638916",
+    "shared_ways": [
+      "246639229"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-06599b8d193e6fbe",
+    "second": "J-f991acc1f3b8dbc5",
+    "distance_m": 5.004462859129409,
+    "first_node": "190981834",
+    "second_node": "11369675074",
+    "shared_ways": [
+      "1228418637"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-51410a3445a5e135",
+    "second": "J-dc8cc8ce19f85f50",
+    "distance_m": 8.88392406694441,
+    "first_node": "190985499",
+    "second_node": "190985498",
+    "shared_ways": [
+      "18512791"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4ae21d8cfae2d0d1",
+    "second": "J-51410a3445a5e135",
+    "distance_m": 8.881762146572356,
+    "first_node": "533663031",
+    "second_node": "190985499",
+    "shared_ways": [
+      "293505298"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9653343d380b13f6",
+    "second": "J-c4e803ba91ef0fe2",
+    "distance_m": 11.627977267394245,
+    "first_node": "8043162354",
+    "second_node": "11282472027",
+    "shared_ways": [
+      "1217655904"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-09a175ee245819c7",
+    "second": "J-cdd10de1d7f0729c",
+    "distance_m": 9.108736356811805,
+    "first_node": "2952200687",
+    "second_node": "30343257",
+    "shared_ways": [
+      "785372924"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-550cd47f118b0830",
+    "second": "J-d2e354eb8189fc57",
+    "distance_m": 14.898361632817855,
+    "first_node": "11298541576",
+    "second_node": "4212111678",
+    "shared_ways": [
+      "1219370222"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-cb269fc4c9b6b216",
+    "second": "J-dff3948108a0140b",
+    "distance_m": 12.798266441394944,
+    "first_node": "4212111673",
+    "second_node": "4212111683",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-b91624950c15e5cf",
+    "second": "J-dff3948108a0140b",
+    "distance_m": 5.08503357051673,
+    "first_node": "13197779092",
+    "second_node": "4212111683",
+    "shared_ways": [
+      "1219370223"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-b91624950c15e5cf",
+    "second": "J-cb269fc4c9b6b216",
+    "distance_m": 9.329886741871652,
+    "first_node": "13197779092",
+    "second_node": "4212111673",
+    "shared_ways": [
+      "1435904942"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-413bfe78d83fee95",
+    "second": "J-622e26e2375e9a06",
+    "distance_m": 14.523597211305146,
+    "first_node": "240969019",
+    "second_node": "4212111685",
+    "shared_ways": [
+      "1219370221"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-622e26e2375e9a06",
+    "second": "J-d2e354eb8189fc57",
+    "distance_m": 12.417665818693147,
+    "first_node": "4212111685",
+    "second_node": "4212111678",
+    "shared_ways": [
+      "1219370221"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0a031d371be0ae26",
+    "second": "J-dff3948108a0140b",
+    "distance_m": 13.728896732094643,
+    "first_node": "4212111672",
+    "second_node": "4212111683",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0a031d371be0ae26",
+    "second": "J-cb269fc4c9b6b216",
+    "distance_m": 6.744286891569617,
+    "first_node": "4212111672",
+    "second_node": "4212111673",
+    "shared_ways": [
+      "1435904945"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0a031d371be0ae26",
+    "second": "J-b91624950c15e5cf",
+    "distance_m": 12.654729906993795,
+    "first_node": "4212111672",
+    "second_node": "13197779092",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-d2e354eb8189fc57",
+    "second": "J-f4a7971a32d30382",
+    "distance_m": 3.5511767029209675,
+    "first_node": "4212111678",
+    "second_node": "4212111679",
+    "shared_ways": [
+      "421452585"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-603a034147a45191",
+    "second": "J-8516b89b59188d4a",
+    "distance_m": 9.003392904870609,
+    "first_node": "126798005",
+    "second_node": "3761510949",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-332d63ea4a4a13f5",
+    "second": "J-5a5db72ca94b5194",
+    "distance_m": 13.748714106026359,
+    "first_node": "219029429",
+    "second_node": "219029426",
+    "shared_ways": [
+      "237725965"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-800b2238ee733f09",
+    "second": "J-a03e93459dab3ad6",
+    "distance_m": 14.818111290821925,
+    "first_node": "219029432",
+    "second_node": "219029434",
+    "shared_ways": [
+      "20478115"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6b190c5a99c9c973",
+    "second": "J-93fa49c06326774a",
+    "distance_m": 10.063635796464304,
+    "first_node": "1479161502",
+    "second_node": "1479161523",
+    "shared_ways": [
+      "553983043"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3f71d1c2ce6a9269",
+    "second": "J-bcab1629289b6340",
+    "distance_m": 10.76546144788892,
+    "first_node": "1479161820",
+    "second_node": "5278618160",
+    "shared_ways": [
+      "548522728"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2e65e54cb774cec9",
+    "second": "J-5a5db72ca94b5194",
+    "distance_m": 11.888524689195506,
+    "first_node": "219029423",
+    "second_node": "219029426",
+    "shared_ways": [
+      "404402535"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2e65e54cb774cec9",
+    "second": "J-8516b89b59188d4a",
+    "distance_m": 8.101760003265218,
+    "first_node": "219029423",
+    "second_node": "3761510949",
+    "shared_ways": [
+      "372803786"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-428cde1ce2e31d4f",
+    "second": "J-fda8b0badbe7c30d",
+    "distance_m": 10.42548327925478,
+    "first_node": "13953923366",
+    "second_node": "243336865",
+    "shared_ways": [
+      "1531019686"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-135d04fa66adce49",
+    "second": "J-229374ad4fb2f6fc",
+    "distance_m": 6.854110584541548,
+    "first_node": "243336646",
+    "second_node": "243347086",
+    "shared_ways": [
+      "450581323"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-135d04fa66adce49",
+    "second": "J-fda8b0badbe7c30d",
+    "distance_m": 14.998914692099275,
+    "first_node": "243336646",
+    "second_node": "243336865",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-135d04fa66adce49",
+    "second": "J-366ea20a71b88afa",
+    "distance_m": 6.860348652866422,
+    "first_node": "243336646",
+    "second_node": "3184350832",
+    "shared_ways": [
+      "312564227"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-366ea20a71b88afa",
+    "second": "J-fda8b0badbe7c30d",
+    "distance_m": 11.723967160712569,
+    "first_node": "3184350832",
+    "second_node": "243336865",
+    "shared_ways": [
+      "753216806"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-052e4be9dae190a2",
+    "second": "J-2dc869f591658786",
+    "distance_m": 13.34812831315085,
+    "first_node": "30244001",
+    "second_node": "243347133",
+    "shared_ways": [
+      "450581321"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-229374ad4fb2f6fc",
+    "second": "J-366ea20a71b88afa",
+    "distance_m": 13.678797137358023,
+    "first_node": "243347086",
+    "second_node": "3184350832",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-2a6f2260bdff72bf",
+    "second": "J-f4ee207c8bc0ed69",
+    "distance_m": 10.630659824947106,
+    "first_node": "7866434044",
+    "second_node": "30243128",
+    "shared_ways": [
+      "843296931"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-024cb42ba06b0f49",
+    "second": "J-2e65e54cb774cec9",
+    "distance_m": 14.12885132717449,
+    "first_node": "211616876",
+    "second_node": "219029423",
+    "shared_ways": [
+      "404402534"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-489c2ee6e45600ec",
+    "second": "J-58049eaa2985a73e",
+    "distance_m": 5.512545339735957,
+    "first_node": "4212111676",
+    "second_node": "240970117",
+    "shared_ways": [
+      "1360091562"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3fe28244747e361e",
+    "second": "J-b77ca1d642af7bc7",
+    "distance_m": 4.435443663150722,
+    "first_node": "3439182025",
+    "second_node": "2559057359",
+    "shared_ways": [
+      "336830729"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3fe28244747e361e",
+    "second": "J-6b2b0ce7cc453f42",
+    "distance_m": 13.502020300297916,
+    "first_node": "3439182025",
+    "second_node": "30647327",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3fe28244747e361e",
+    "second": "J-72eea2f15187204d",
+    "distance_m": 5.653444303499798,
+    "first_node": "3439182025",
+    "second_node": "2692906148",
+    "shared_ways": [
+      "336830712"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9cedc6145b68e079",
+    "second": "J-dfd9ed3a77d905cf",
+    "distance_m": 3.701444799175658,
+    "first_node": "240886321",
+    "second_node": "3439182100",
+    "shared_ways": [
+      "1185062403"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4792ceaf31e0072c",
+    "second": "J-a0fd7489642cfb10",
+    "distance_m": 11.687646516937676,
+    "first_node": "240929976",
+    "second_node": "30243990",
+    "shared_ways": [
+      "1360091564"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-4792ceaf31e0072c",
+    "second": "J-65a321b65d887e26",
+    "distance_m": 11.400899212677276,
+    "first_node": "240929976",
+    "second_node": "240929286",
+    "shared_ways": [
+      "22414663"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-aaad1c09191a71b5",
+    "second": "J-dbe9bc3b129d8ae5",
+    "distance_m": 14.989113033767351,
+    "first_node": "2978991806",
+    "second_node": "11077506717",
+    "shared_ways": [
+      "20355847"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-f68e4b5a78fe6e98",
+    "second": "J-fc3b10a220f07c23",
+    "distance_m": 11.217710232371552,
+    "first_node": "240978204",
+    "second_node": "10302152603",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-309bac251e1c1e2b",
+    "second": "J-f68e4b5a78fe6e98",
+    "distance_m": 6.069397033434798,
+    "first_node": "13199678806",
+    "second_node": "240978204",
+    "shared_ways": [
+      "1436076869"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-309bac251e1c1e2b",
+    "second": "J-d45795604cafd343",
+    "distance_m": 14.764681151316621,
+    "first_node": "13199678806",
+    "second_node": "13199461400",
+    "shared_ways": [
+      "1436415160",
+      "236322683"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-43d695f6e4383a6e",
+    "second": "J-adc7d9b273e5cc0b",
+    "distance_m": 10.599051825879293,
+    "first_node": "2710653054",
+    "second_node": "2457812284",
+    "shared_ways": [
+      "1360091564"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-6a2fcce394c3f895",
+    "second": "J-e569a677e8a819c5",
+    "distance_m": 11.891612755731947,
+    "first_node": "11466476297",
+    "second_node": "11466476299",
+    "shared_ways": [
+      "1451848921"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-3f7d67538494d384",
+    "second": "J-73feebdbda7a34a5",
+    "distance_m": 13.570063289177723,
+    "first_node": "4397169294",
+    "second_node": "5306386388",
+    "shared_ways": [
+      "246630085"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-a51079e346b55a25",
+    "second": "J-fa88cfd52fbf4226",
+    "distance_m": 14.00223518960865,
+    "first_node": "4397168781",
+    "second_node": "5306386384",
+    "shared_ways": [
+      "553234917"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-133bbb1cd19f78d1",
+    "second": "J-7d144818e458587a",
+    "distance_m": 14.725368000223376,
+    "first_node": "1636238518",
+    "second_node": "1403050972",
+    "shared_ways": [
+      "146257421"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-652d2ec257dea149",
+    "second": "J-dc5434826fc14269",
+    "distance_m": 10.258038667887869,
+    "first_node": "12351352586",
+    "second_node": "13992869609",
+    "shared_ways": [
+      "1433159892"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-652d2ec257dea149",
+    "second": "J-b4febcdd083b3e41",
+    "distance_m": 13.413547637751865,
+    "first_node": "12351352586",
+    "second_node": "30227228",
+    "shared_ways": [
+      "1335081722"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-ab8f744ca0306a45",
+    "second": "J-e4cbe2eb263e432d",
+    "distance_m": 6.497014932828927,
+    "first_node": "30227160",
+    "second_node": "30227232",
+    "shared_ways": [
+      "241618932"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-44588f80db1b2dac",
+    "second": "J-7d3c4899386f95e1",
+    "distance_m": 12.82097404501746,
+    "first_node": "1479334819",
+    "second_node": "750591204",
+    "shared_ways": [
+      "450610283"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-42d8aa008b94e9f6",
+    "second": "J-da23fa8722e656ce",
+    "distance_m": 14.102509150995086,
+    "first_node": "1479334935",
+    "second_node": "1479334732",
+    "shared_ways": [
+      "237805213"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-37c290c6e4daaaa1",
+    "second": "J-6fa536cf6ef028de",
+    "distance_m": 3.476022768192643,
+    "first_node": "240974148",
+    "second_node": "243347239",
+    "shared_ways": [
+      "130533460"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0ef46cddd912664a",
+    "second": "J-c8f569fe5e6e6b1d",
+    "distance_m": 9.109953168947055,
+    "first_node": "3441107996",
+    "second_node": "10197302450",
+    "shared_ways": [
+      "1114932068"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0ef46cddd912664a",
+    "second": "J-82eb92b33f2563d2",
+    "distance_m": 9.651991539475258,
+    "first_node": "3441107996",
+    "second_node": "216286306",
+    "shared_ways": [
+      "337014803"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9d2cc5285d076ee5",
+    "second": "J-f4d1ba9d9bd312c0",
+    "distance_m": 11.155758922399688,
+    "first_node": "3439182095",
+    "second_node": "243748975",
+    "shared_ways": [
+      "336830720"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9650db64c7c25992",
+    "second": "J-c8257935d915091c",
+    "distance_m": 11.615485092285601,
+    "first_node": "10223685815",
+    "second_node": "240950216",
+    "shared_ways": [
+      "1360091559"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9650db64c7c25992",
+    "second": "J-99c83d2bec4a3c36",
+    "distance_m": 13.917346679309254,
+    "first_node": "10223685815",
+    "second_node": "240949599",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9650db64c7c25992",
+    "second": "J-bc01b552b2e4d558",
+    "distance_m": 14.018361071351356,
+    "first_node": "10223685815",
+    "second_node": "30884392",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0aa17909b4343c7f",
+    "second": "J-99c83d2bec4a3c36",
+    "distance_m": 11.163242116325806,
+    "first_node": "12590167323",
+    "second_node": "240949599",
+    "shared_ways": [
+      "1360091560"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-0aa17909b4343c7f",
+    "second": "J-9650db64c7c25992",
+    "distance_m": 9.021179393072893,
+    "first_node": "12590167323",
+    "second_node": "10223685815",
+    "shared_ways": [
+      "1117834047"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-b98ee2671a4d1d0a",
+    "second": "J-fd963ed91f1f4b7a",
+    "distance_m": 8.733742193892116,
+    "first_node": "12590167324",
+    "second_node": "240967261",
+    "shared_ways": [
+      "1360091561"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-de4772aeb0a60631",
+    "second": "J-ffd571b22953915d",
+    "distance_m": 11.111824610205053,
+    "first_node": "359115390",
+    "second_node": "30243954",
+    "shared_ways": [
+      "19922498"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-d42d60a7e91cc7ee",
+    "second": "J-efea90a9e044a35a",
+    "distance_m": 9.69672198651847,
+    "first_node": "12537591928",
+    "second_node": "3439181965",
+    "shared_ways": [
+      "1117835655"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-d4db01023464f520",
+    "second": "J-f0caee829903eb2f",
+    "distance_m": 6.074726794822042,
+    "first_node": "11795828534",
+    "second_node": "3439181963",
+    "shared_ways": [
+      "336830730"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-23a7e711ce133cd6",
+    "second": "J-c50ba65859099015",
+    "distance_m": 11.958210601202264,
+    "first_node": "3439181966",
+    "second_node": "209057499",
+    "shared_ways": [
+      "336830730"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-07390e307ca9516c",
+    "second": "J-14365fa249194146",
+    "distance_m": 13.522248831029415,
+    "first_node": "3497473097",
+    "second_node": "3497473096",
+    "shared_ways": [],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9ee243f1c71d4217",
+    "second": "J-cb7293488f1f3053",
+    "distance_m": 12.378546177115881,
+    "first_node": "12919487176",
+    "second_node": "2189785059",
+    "shared_ways": [
+      "1395746248"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-521a5c6e66379756",
+    "second": "J-863c575a29dde71b",
+    "distance_m": 13.948407034751273,
+    "first_node": "2482703305",
+    "second_node": "2483209123",
+    "shared_ways": [
+      "240543250"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-9d6544da4fae3457",
+    "second": "J-ca04900b5e68cdb2",
+    "distance_m": 13.912353648475879,
+    "first_node": "30244368",
+    "second_node": "30244367",
+    "shared_ways": [
+      "4745603"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  },
+  {
+    "first": "J-1e447633c9a41b68",
+    "second": "J-af2c9aa55a7e4058",
+    "distance_m": 8.147219571355238,
+    "first_node": "30246773",
+    "second_node": "252825034",
+    "shared_ways": [
+      "237655872"
+    ],
+    "first_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "second_signature": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "decision": "pending cartographic review; proximity is not identity"
+  }
+]

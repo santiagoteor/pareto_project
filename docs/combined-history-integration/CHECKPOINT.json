@@ -1,0 +1,27 @@
+{
+  "status": "validated_opt_in_development_pending_review_and_production_dependencies",
+  "new_campaigns": 0,
+  "new_fits": 0,
+  "pr12_merged": false,
+  "branch": "santiago/combined-history-integration",
+  "next_action": "review PR12 evidence and origin/assignment/acquisition contracts with final statistical delivery",
+  "files": {
+    "src/arc_routing/combined_history.py": "fe31e27b5841e3893317fe55f0eb144b687382a24ce0b03cd9a067d0294bcba9",
+    "src/arc_routing/path_dp.py": "b05e1088ae25b00bee271b3ff936b29da243178d4e461eb621f09257385cf7e8",
+    "src/arc_routing/path_exact.py": "eff69d81eaff21cc14f9fc0bebe6f999b199997622522e43d5a8a5455711d1a5",
+    "src/arc_routing/dp_search.py": "862615a9831d6bf1b0e30516faf9a27875fc087bc0c4c7c9188ddf68e399df1a",
+    "src/arc_routing/osrm.py": "aef92d28a7f3cf5d4aa51b4340eb71afc77a7d9a92edd58ee09d6ab4775af4dc",
+    "src/arc_routing/intersection_visits.py": "f4e5080ca08864a446339ec3aaf599fe9d736cf85f8249091c4413dfe9a5b4f3",
+    "tests/test_combined_history.py": "8b86995c1d60127db6271a8fe434db2e3d1769e053e0036ecd51a59b31048133",
+    "scripts/inspect_intersection_branches.py": "433ddc77aa51f3c022b4a8b7df67d1da7da68cfde9422919e6e1ed328d3d5721"
+  },
+  "preserved_reference": "outputs/development/intersection-visits-v1/VALIDATION.json",
+  "preserved_reference_sha256": "6171cb96490828cac77a5717924870a74514b634c1ab24693f5952c50760ea2f",
+  "tests": {
+    "passed": 37,
+    "new_combined_tests": 8,
+    "unittest_seconds_reported": 0.744,
+    "campaigns_launched": 0,
+    "fixture_scope": "synthetic tiny acquired multigraph enumeration; no real N8 campaign"
+  }
+}

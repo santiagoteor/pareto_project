@@ -1459,3 +1459,16 @@ Future100/20DP campaign config is gated, four preferences prepared without delet
 old paths. Reusable same-portfolio reporting and Explorer H dimensions distinguish
 count-model from planar KDE units. No manuscript, rates/, old results or N50
 checkpoints modified. Details and recoverable state:docs/parallel-work/.
+
+## Additive objective routing integration — 2 December2026
+Status: SYNTHETIC DEVELOPMENT; SCIENTIFIC ACTIVATION AND OSRM MAPPING PENDING.
+Researcher proposes additive corridor-distance and intersection-visit H. Opt-in
+evaluation/DP/exact hooks retain complete boundary state for valid pruning and
+require an explicit origin policy, strict rates and interval partition evidence.
+No global D2policy, imputation or production objective activation was inferred.
+PR12cartographic inspection reproduces1724/109and38area cases, but the explicit
+nearby query yields479units/329pairs versus266reported: reconcile source list.
+Boundary-sensitive full-tour visits cannot silently become OSRM segment tolls;
+combined OSRM dataset requests fail until an agreed mapping exists. No rates/,
+old campaign, configuration or scientific result changed. See
+docs/combined-history-integration/README.md and its review evidence.

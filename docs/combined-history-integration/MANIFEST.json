@@ -1,0 +1,19 @@
+{
+  "pr": 12,
+  "inspection": "prioritized evidence for manual review; no automatic physical unification",
+  "units": 1833,
+  "fitted": 1724,
+  "excluded": 109,
+  "fitted_with_neighbor_15m": 479,
+  "fitted_with_area_branch": 38,
+  "flagged_union": 495,
+  "unique_near_pairs": 329,
+  "pr_reported_nearby_units": 266,
+  "nearby_discrepancy": "Local 15m fitted-unit query differs from PR prose; compare exact selection and source list before approval",
+  "map_cards": 12,
+  "sources": {
+    "research\\experiment\\outputs\\harmonized-history\\support\\units.geojson": "4b29d547292d8917c261fb8d8ac23b2c927c55af0f4208dff166787aba11872e",
+    "research\\experiment\\outputs\\harmonized-history\\support\\segments.geojson": "dd16b7c722a2fea5007057e1f4eb51c1463a2f72f3f94c060d89ab7864c5c9a2"
+  },
+  "statistical_fits": 0
+}
