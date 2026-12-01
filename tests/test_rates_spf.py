@@ -64,6 +64,14 @@ class SPFTests(unittest.TestCase):
         model = fit_spf(self.rows, self.counts, 'cycling', 2, SENSITIVITY_VARIABLES)
         self.assertIn('limite_30', model.variables)
 
+    def test_no_overdispersion_falls_back_to_poisson(self):
+        rows, _ = synthetic(400)
+        counts = [int(i % 5 == 0) for i in range(len(rows))]  # at most one accident: underdispersed
+        model = fit_spf(rows, counts, 'pedestrian', 2)
+        self.assertTrue(model.converged)
+        self.assertEqual(model.k, 0)
+        self.assertTrue(any('k = 0' in d for d in model.decisions))
+
     def test_fractional_counts(self):
         model = fit_spf(self.rows, [c / 2 for c in self.counts], 'cycling', 2)
         self.assertTrue(model.converged)
