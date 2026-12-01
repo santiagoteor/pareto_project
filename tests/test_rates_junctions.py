@@ -31,12 +31,12 @@ SEGMENTS = [
 
 
 class JunctionFeatureTests(unittest.TestCase):
-    def test_branches_are_distinct_road_ways(self):
+    def test_branches_are_road_segment_ends(self):
         row = junction_features([junction('n')], SEGMENTS, project=metres)[0]
-        self.assertEqual((row['ramas'], row['ramas_extremos'], row['tipo_via']), (2, 3, 'principal'))
-        self.assertEqual((row['semaforo'], row['exclusion']), (1, 'ramas_2_o_menos'))
-        row = junction_features([junction('n')], SEGMENTS, project=metres, branch_key='ramas_extremos')[0]
-        self.assertEqual((row['ramas_4mas'], row['exclusion']), (0, None))
+        self.assertEqual((row['ramas'], row['vias'], row['tipo_via']), (3, 2, 'principal'))
+        self.assertEqual((row['semaforo'], row['ramas_4mas'], row['exclusion']), (1, 0, None))
+        row = junction_features([junction('n')], SEGMENTS, project=metres, branch_key='vias')[0]
+        self.assertEqual(row['exclusion'], 'ramas_2_o_menos')
 
     def test_signal_radius(self):
         far = SEGMENTS[:4] + [segment('lights', ['e', 'f'], [(31, 0), (40, 0)], crossing='traffic_signals')]

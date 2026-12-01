@@ -91,17 +91,15 @@ def report(features, counts, models, rates, source, sensitivity, alternative):
     fitted_ids = {r['unit'] for r in fitted}
     excluded_ids = ids - fitted_ids
     branches = Counter(r['ramas'] for r in features)
-    ends = Counter(r['ramas_extremos'] for r in features)
+    by_ways = sum(r['vias'] <= 2 for r in features)
 
     parts = ['# Cruces: SPF y Bayes empírico', '',
              f'Datos: reference-inputs-v1. Periodo 2024–2025 (2023 aplazado). Asignación: {source}.', '',
-             '## Aviso principal: cómo se cuentan las ramas', '',
-             'Siguiendo el encargo, las ramas son **vías de OSM distintas** (way) con un extremo en el nodo. Una calle '
-             'que atraviesa el cruce es una sola vía, así que un cruce en cruz de dos calles pasantes cuenta como 2 '
-             f'ramas y queda fuera del ajuste. Resultado: {len(excluded)} de {len(features)} cruces '
-             f'({share(len(excluded), len(features))} %) quedan fuera. Contando **extremos de tramo** serían '
-             f'{sum(n for k, n in ends.items() if k <= 2)}. Ver "Sensibilidad" al final. Conviene revisarlo antes de '
-             'usar estas tasas.', '']
+             '## Cómo se cuentan las ramas', '',
+             'Las ramas son los **extremos de tramo** de calzada que llegan al nodo: una calle que atraviesa el cruce '
+             f'aporta 2. Quedan fuera del ajuste {len(excluded)} de {len(features)} cruces '
+             f'({share(len(excluded), len(features))} %). Contando vías de OSM distintas (criterio anterior) serían '
+             f'{by_ways}, porque la calle pasante cuenta una sola vez; ver "Sensibilidad" al final.', '']
     for g in GROUPS:
         parts.append(f'- {g}: los excluidos reúnen {mass(g, excluded_ids):.1f} de {mass(g, ids):.1f} accidentes '
                      f'de cruce ({share(mass(g, excluded_ids), mass(g, ids))} %); su tasa no usa esos conteos.')
@@ -148,7 +146,7 @@ def report(features, counts, models, rates, source, sensitivity, alternative):
 
     decisions = [d for m in models.values() for d in m.decisions] or ['No se ha quitado ninguna variable.']
     parts += ['', '## Decisiones automáticas', ''] + ['- ' + d for d in decisions + [
-        'Ramas: vías distintas con highway de calzada (grupos de corredores) y un extremo de tramo en el nodo.',
+        'Ramas: extremos de tramo con highway de calzada (grupos de corredores) en el nodo.',
         'Clase máxima: principal > conexion > local > calmada entre esas ramas.',
         f'Semáforo: algún tramo con crossing=traffic_signals a {SIGNAL_RADIUS_M:.0f} m o menos del nodo (EPSG:25831).',
         'Cruces con 0 accidentes: entran en el ajuste.',
@@ -158,7 +156,7 @@ def report(features, counts, models, rates, source, sensitivity, alternative):
         'No se suman estas tasas a las de corredor: los metros y accidentes de los corredores de longitud cero '
         'siguen pendientes de acordar.']]
 
-    parts += ['', '## Sensibilidad: ramas contadas como extremos de tramo', '',
+    parts += ['', '## Sensibilidad: ramas contadas como vías de OSM distintas', '',
               f'Cruces en el ajuste: {sum(not r["exclusion"] for r in alternative)} (frente a {len(fitted)}). '
               'Solo informativo: no genera tasas.']
     for g, model in sensitivity.items():
@@ -179,7 +177,7 @@ def main():
     all_events = read(args.data / 'events_enriched.json')
     events = [e for e in all_events if int(e['year']) in YEARS]
     features = junction_features(units, segments)
-    alternative = junction_features(units, segments, branch_key='ramas_extremos')
+    alternative = junction_features(units, segments, branch_key='vias')
     source, weights = load_weights(all_events, args.cascade)
     weights = {e['event_id']: weights[e['event_id']] for e in events}
     counts = unit_counts(events, weights, [r['unit'] for r in features])

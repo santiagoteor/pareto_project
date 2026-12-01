@@ -1,8 +1,8 @@
 """Intersection covariates from the OSM segments that end at each junction node.
 
-branches (ramas) = distinct OSM ways of a road class with a segment end at the node.
-A street that runs through the node is a single way, so it counts once; the number
-of segment ends (ramas_extremos) is kept only for a sensitivity analysis.
+branches (ramas) = ends of road-class segments at the node, so a street that runs
+through the node gives two branches. The number of distinct OSM ways (vias), in
+which such a street counts once, is kept only for a sensitivity analysis.
 """
 from collections import defaultdict
 
@@ -29,8 +29,8 @@ def junction_features(units, segments, project=None, branch_key='ramas'):
     """One record per intersection unit.
 
     units: unit property dicts. segments: dicts with way, nodes, tags and coords
-    ((lon, lat) pairs aligned with nodes). branch_key selects which branch count
-    decides exclusion and ramas_4mas ('ramas' or 'ramas_extremos').
+    ((lon, lat) pairs aligned with nodes). branch_key selects which count decides
+    exclusion and ramas_4mas: 'ramas' (segment ends) or 'vias' (distinct ways).
     """
     project = project or projector()
     junctions = [u for u in units if u['type'] == 'intersection']
@@ -62,7 +62,7 @@ def junction_features(units, segments, project=None, branch_key='ramas'):
         branches = ends[node]
         classes = [road_group(s['tags']['highway']) for s in branches]
         kind = min(classes, key=CLASS_ORDER.index) if classes else None
-        counts = dict(ramas=len({s['way'] for s in branches}), ramas_extremos=len(branches))
+        counts = dict(ramas=len(branches), vias=len({s['way'] for s in branches}))
         n = counts[branch_key]
         signal = any(signals[i].distance(point) <= SIGNAL_RADIUS_M
                      for i in tree.query(point, predicate='dwithin', distance=SIGNAL_RADIUS_M + 1))
