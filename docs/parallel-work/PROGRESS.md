@@ -10,7 +10,9 @@ The original PDF/updated proposals remain local; no publication is authorized.
   https://github.com/santiagoteor/pareto_project/pull/2
   Latest inventory transport fix ef30e2c. Exact indexed data hashes verified.
 - Remaining integration on santiago/integration-rates, stacked on point8;
-  separate PR against santiago/cascade-assignment. Do not auto-merge either PR.
+  PR#4 against santiago/cascade-assignment:
+  https://github.com/santiagoteor/pareto_project/pull/4
+  Tracking issue#3; implementation80ff74f. Do not auto-merge either PR.
 - Mario/Claude own mario/indice-spf, rates/ and manuscript. No files there changed.
 
 ## Completed

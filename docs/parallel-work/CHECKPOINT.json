@@ -21,5 +21,10 @@
     "future approved RateBundle-aware campaign orchestrator"
   ],
   "running_workers": [],
-  "old_campaign_resumed": false
+  "old_campaign_resumed": false,
+  "integration_pr": 4,
+  "integration_implementation_commit": "80ff74f",
+  "tracking_issue": 3,
+  "inventory_url": "https://github.com/santiagoteor/pareto_project/pull/2",
+  "integration_url": "https://github.com/santiagoteor/pareto_project/pull/4"
 }
