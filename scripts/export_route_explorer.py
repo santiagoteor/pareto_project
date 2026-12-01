@@ -1,5 +1,5 @@
-"""Read archived fronts and physical payloads into an offline route explorer."""
-import json,math,datetime,argparse,gzip,base64,re,hashlib
+﻿"""Read archived fronts and physical payloads into an offline route explorer."""
+import json,math,datetime,argparse,gzip,base64,re,hashlib,csv
 from collections import defaultdict
 from pathlib import Path
 from bootstrap import activate,PROJECT,CODE,DATA
@@ -26,7 +26,28 @@ def representatives(rows):
         result.append(dict(role='intermediate',id=m['id']))
     result.append(dict(role='minimum_index',id=b['id']));return result
 
+def common_portfolio_counts(folder,field):
+    result={}
+    common=folder/'COMMON.csv';jobs=folder/'SEARCH_JOBS.csv'
+    if common.exists():
+        with common.open(encoding='utf-8-sig') as stream:rows=[r for r in csv.DictReader(stream) if r['field']==field]
+        if len(rows)==1:result['retained_common_pool']=int(rows[0]['pool'])
+    if jobs.exists():
+        with jobs.open(encoding='utf-8-sig') as stream:rows=[r for r in csv.DictReader(stream) if r['field']==field]
+        if rows:
+            values=[int(r['proposals']) for r in rows if r.get('proposals')];result['recorded_search_proposals']=sum(values) if values else None
+            values=[int(r['distinct_plans']) for r in rows if r.get('distinct_plans')];result['distinct_plans_job_sum']=sum(values) if values else None
+    return result
+
 def write_payload(payload,site):
+    payload['sources'][str(site/'data.json')]=sha(site/'data.json')
+    for front in payload['fronts']:
+        if front['kind']=='previous_common_portfolio':
+            folder=PROJECT/front['source'];folder=folder.parent
+            front['counts'].update(common_portfolio_counts(folder,front['field']))
+            for name in ['COMMON.csv','SEARCH_JOBS.csv']:
+                f=folder/name
+                if f.exists() and str(f) not in payload['sources']:payload['sources'][str(f)]=sha(f)
     payload['documents']={}
     for key,name in [('decisions','docs/DECISIONS.md'),('handover','docs/ARC_HANDOVER.md'),('point-status','docs/development-20261201/MARIO_POINT_STATUS.md'),('visit-followup','docs/development-20261201/INTERSECTION_VISITS.md')]:
         p=CODE/name;payload['documents'][key]=p.read_text(encoding='utf-8-sig');payload['sources'][str(p)]=sha(p)

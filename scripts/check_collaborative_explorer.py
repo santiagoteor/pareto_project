@@ -51,6 +51,10 @@ def main():
         fullscreen=c.evaluate("!!document.fullscreenElement || document.querySelector('route-explorer .route-shell').classList.contains('route-expanded')")
         assert fullscreen,'Neither native fullscreen nor expanded-view fallback works'
         c.call('Runtime.evaluate',expression="document.querySelector('route-explorer [data-action=fullscreen]').onclick()",userGesture=True,awaitPromise=True)
+        c.evaluate("viewer.select('development|8|B08|cycling|40|42|dp');window.extra=viewer.front.points.filter(p=>!viewer.front.representatives.some(r=>r.id===p.id)).slice(0,2);extra.forEach(p=>viewer.choose(p.id))")
+        assert c.evaluate("[...viewer.visible].every(id=>[...viewer.querySelectorAll('[data-visible]')].some(c=>c.dataset.visible===id))"),'Selected extra routes lack visibility controls'
+        c.evaluate("window.firstExtra=extra[0].id;window.toggle=[...viewer.querySelectorAll('[data-visible]')].find(x=>x.dataset.visible===firstExtra);toggle.checked=false;toggle.dispatchEvent(new Event('change'))")
+        assert c.evaluate("[...viewer.querySelectorAll('[data-visible]')].some(x=>x.dataset.visible===firstExtra&&!x.checked)"),'Hidden selected alternative lost its control'
         c.call('Page.navigate',url=(root/'development/index.html').as_uri());wait('window.developmentReady===true')
         assert c.evaluate("document.querySelectorAll('#legend input').length>=2"),'Independent series controls missing'
         assert c.evaluate("[...document.querySelectorAll('#plot [data-group]')].every(e=>[...document.querySelectorAll('#plot [data-group=\"'+e.dataset.group+'\"]')].every(x=>x.getAttribute('cx')===e.getAttribute('cx')&&x.getAttribute('cy')===e.getAttribute('cy')))")

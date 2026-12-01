@@ -1,4 +1,4 @@
-﻿# Shared validated reference — 1 December2026
+# Shared validated reference — 1 December2026
 
 The researcher explicitly authorizes consolidation of tested development into **main**. Technical validation does not imply final scientific approval. Read AGENTS.md, RESEARCH_CHARTER.md, docs/DECISIONS.md and this latest section first. Older sections remain historical evidence.
 
@@ -17,7 +17,7 @@ Mario/Claude own the pending statistical deliverables: actual SPF/EB rates, prov
 - Main's pre-existing shutdown/progress edits were preserved byte-for-byte in docs/recovery-20261130/ and outputs/development/consolidation-20261201/premerge. A named Git stash retains their original working state. The original untracked.editorconfig remains local.
 
 ## Access and collaboration
-GitHub visibility was found public and restored to private with explicit researcher permission before synchronization. Owner santiagoteor has admin; Mariosoto709 has write, verified in docs/COLLABORATION_ACCESS_20261201.json. No invitations, account connections or collaborator permissions changed. Claude must use an appropriately authorized repository connection or Mario's local checkout; no independent Claude account access is assumed. Private visibility cannot recall previously obtained public copies. Updated collaborator PDF/full session instructions remain local under the existing sharing restriction; do not upload them.
+GitHub visibility was found public and restored to private with explicit researcher permission before synchronization. Owner santiagoteor has admin; Mariosoto709 has write, verified in docs/COLLABORATION_ACCESS_20261201.json. No invitations, account connections or collaborator permissions changed. The connected GitHub app returns404for this private repository, while local authenticated Git/API access is verified. Claude must use an appropriately authorized private-repository connection or Mario's local checkout; no independent Claude account access is assumed. Private visibility cannot recall previously obtained public copies. Updated collaborator PDF/full session instructions remain local under the existing sharing restriction; do not upload them.
 
 
 ---

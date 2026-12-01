@@ -1,0 +1,22 @@
+{
+  "checked": "2026-12-01T12:26:56.273777+01:00",
+  "validated_implementation_commit": "ee227ca",
+  "preserved_collaborator_main_commit": "cc5b85e",
+  "publication_branch": "main",
+  "physical_objective_payload_sha256": "0290b53a3f5aa7cbb6a2c44ed294f764f9a49d80be93ccd2bf725015c0b9cb9e",
+  "frozen_manuscript_evidence_preserved": true,
+  "original_progress_preserved": true,
+  "original_untracked_editorconfig_preserved": true,
+  "fronts": 370,
+  "physical_paths": 2169,
+  "missing_geometry_payloads": 0,
+  "focused_regression_tests": 12,
+  "ui_passed": true,
+  "native_fullscreen_available_in_headless": false,
+  "expanded_view_fallback_passed": true,
+  "scientific_experiments": 0,
+  "previous_N50": "preserved_stopped",
+  "collaboration": "Mario/Claude pending statistics remain isolated; no new SPF/EB, imputation or nodal objective activated",
+  "access_receipt": "docs/COLLABORATION_ACCESS_20261201.json",
+  "preserved_stash": "ba7b61c6e49286f2810fe7b3645e452297a68d3d"
+}
