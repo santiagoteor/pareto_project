@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 
 from rates.run_spf import rate_bundle
-from rates.spf import fit_spf, load_models, predict_mu, save_models
+from rates.spf import SENSITIVITY_VARIABLES, fit_spf, load_models, predict_mu, save_models
 from src.arc_routing.rate_interface import RateBundle
 
 
@@ -54,6 +54,13 @@ class SPFTests(unittest.TestCase):
         self.assertTrue(model.converged)
         self.assertNotIn('calmada', model.variables)
         self.assertTrue(any('calmada' in d for d in model.decisions))
+
+    def test_speed_limit_only_in_sensitivity_model(self):
+        self.assertNotIn('limite_30', self.model.variables)
+        without = {k: v for k, v in self.rows[0].items() if k != 'limite_30'}
+        self.assertGreater(self.model.predict_mu(without), 0)
+        model = fit_spf(self.rows, self.counts, 'cycling', 2, SENSITIVITY_VARIABLES)
+        self.assertIn('limite_30', model.variables)
 
     def test_fractional_counts(self):
         model = fit_spf(self.rows, [c / 2 for c in self.counts], 'cycling', 2)

@@ -1,6 +1,7 @@
 """Fit the corridor SPFs and write coefficients, test RateBundles and the report.
 
     python -B rates/run_spf.py
+    python -B rates/run_spf.py --with-speed-limit   # sensitivity analysis
 """
 import argparse
 import csv
@@ -17,7 +18,7 @@ if str(ROOT) not in sys.path:
 
 from rates.counts import CASCADE, GROUPS, YEARS, corridor_counts, load_weights  # noqa: E402
 from rates.features import OTHER_GROUP, corridor_features  # noqa: E402
-from rates.spf import fit_spf, save_models  # noqa: E402
+from rates.spf import SENSITIVITY_VARIABLES, VARIABLES, fit_spf, save_models  # noqa: E402
 from src.arc_routing.rate_interface import RateBundle  # noqa: E402
 
 DATA = ROOT / 'resources' / 'data' / 'outputs' / 'harmonized-history'
@@ -61,7 +62,7 @@ def table(header, rows):
     return '\n'.join(lines)
 
 
-def report(features, counts, models, source, events, weights):
+def report(features, counts, models, source, events, weights, with_limit=False):
     fitted = [r for r in features if not r['exclusion']]
     excluded = [r for r in features if r['exclusion']]
     km = lambda rows: sum(r['reference_km'] or 0 for r in rows)
@@ -137,9 +138,11 @@ def report(features, counts, models, source, events, weights):
               f'- {tiny} corredores del ajuste miden menos de 10 m de referencia.',
               f'- {invalid} corredores del ajuste tienen denominator_valid = false; se incluyen porque el '
               'criterio de exclusión pedido es solo reference_km 0 o nulo.',
-              '- El documento de conclusiones (punto 1) descarta la velocidad máxima y define la infraestructura '
-              'ciclista incluyendo etiquetas cycleway*. Aquí se ha seguido el encargo: se incluye limite_30 y '
-              'carril_bici sale de relations.json. Conviene fijar cuál vale.',
+              ('- ANÁLISIS DE SENSIBILIDAD: este ajuste incluye limite_30; no es el modelo principal.' if with_limit
+               else '- limite_30 no entra en el modelo (punto 1 de las conclusiones); las columnas de velocidad son '
+                    'solo descriptivas. Sensibilidad: `run_spf.py --with-speed-limit`.'),
+              '- carril_bici sale de relations.json; el documento de conclusiones incluye además etiquetas '
+              'cycleway*. Decidido: no se usan esas etiquetas.',
               '- Pendiente: Bayes empírico, imputación, comprobación con β libre en log L y validación.']
     return '\n'.join(parts) + '\n'
 
@@ -148,8 +151,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--data', type=Path, default=DATA)
     parser.add_argument('--cascade', type=Path, default=CASCADE_WEIGHTS)
-    parser.add_argument('--out', type=Path, default=OUT)
+    parser.add_argument('--out', type=Path)
+    parser.add_argument('--with-speed-limit', action='store_true',
+                        help='sensitivity analysis with limite_30; writes to outputs/rates/con_limite30')
     args = parser.parse_args()
+    args.out = args.out or (OUT / 'con_limite30' if args.with_speed_limit else OUT)
+    variables = SENSITIVITY_VARIABLES if args.with_speed_limit else VARIABLES
 
     inputs = [args.data / 'support' / name for name in ('units.geojson', 'segments.geojson', 'relations.json')]
     inputs.append(args.data / 'events_enriched.json')
@@ -166,7 +173,7 @@ def main():
     models = {}
     for group in GROUPS:
         y = [sum((counts.get((r['unit'], year, group), Fraction()) for year in YEARS), Fraction()) for r in fitted]
-        models[group] = fit_spf(fitted, y, group, len(YEARS))
+        models[group] = fit_spf(fitted, y, group, len(YEARS), variables)
 
     args.out.mkdir(parents=True, exist_ok=True)
     write_csv(args.out / 'corredores_variables.csv', features)
@@ -184,7 +191,7 @@ def main():
         bundle = rate_bundle(model, features, source)
         RateBundle.parse(bundle, mode=MODE[group], years=list(YEARS), allow_test_fixture=True)
         path.write_text(json.dumps(bundle, ensure_ascii=False, allow_nan=False), encoding='utf-8')
-    (args.out / 'INFORME.md').write_text(report(features, counts, models, source, events, weights),
+    (args.out / 'INFORME.md').write_text(report(features, counts, models, source, events, weights, args.with_speed_limit),
                                          encoding='utf-8')
     (args.out / 'inputs.json').write_text(json.dumps(
         {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in inputs}, indent=2), encoding='utf-8')

@@ -1,7 +1,10 @@
 """Negative binomial (NB2) safety performance functions for corridors.
 
 log mu = log(reference_km * years) + b0 + road-type dummies (reference: local)
-         + oneway + carril_bici + limite_30
+         + oneway + carril_bici
+
+The speed limit (limite_30) is left out of the model; it can be added back for a
+sensitivity analysis with variables=SENSITIVITY_VARIABLES.
 
 Standard errors are sandwich (HC0) errors, so that fractional counts are treated
 as a quasi-likelihood fit. Empirical Bayes is not implemented here.
@@ -16,8 +19,9 @@ import numpy as np
 import statsmodels.api as sm
 
 DUMMIES = ('principal', 'conexion', 'calmada')
-BINARIES = ('oneway', 'carril_bici', 'limite_30')
+BINARIES = ('oneway', 'carril_bici')
 VARIABLES = DUMMIES + BINARIES
+SENSITIVITY_VARIABLES = VARIABLES + ('limite_30',)
 ROAD_TYPES = DUMMIES + ('local',)
 # Order in which variables are removed if a model does not converge.
 REMOVAL_ORDER = ('limite_30', 'carril_bici', 'oneway', 'calmada', 'conexion', 'principal')
@@ -58,8 +62,8 @@ class SPFModel:
     def predict_mu(self, features):
         """Expected accidents over the period for one stretch.
 
-        features: tipo_via, oneway, carril_bici, limite_30, reference_km and,
-        optionally, years (default: the number of years used in the fit).
+        features: tipo_via, oneway, carril_bici, reference_km (plus limite_30 for a
+        sensitivity model that includes it) and, optionally, years (default: the number of years used in the fit).
         """
         km = features['reference_km']
         years = features.get('years', self.years)
@@ -68,10 +72,10 @@ class SPFModel:
         return km * years * self.rate(features)
 
 
-def _usable_variables(rows, y, group, decisions):
+def _usable_variables(rows, y, group, decisions, candidates):
     """Drop dummies and indicators that cannot be estimated in this model."""
     variables = []
-    for variable in VARIABLES:
+    for variable in candidates:
         column = np.array([design_value(r, variable) for r in rows])
         if column.sum() == 0:
             reason = 'ningún corredor con valor 1'
@@ -106,7 +110,7 @@ def _try_fit(y, x, offset):
     return None
 
 
-def fit_spf(rows, counts, group, years):
+def fit_spf(rows, counts, group, years, variables=VARIABLES):
     """rows: corridor feature dicts with reference_km > 0; counts: mass per row over the period."""
     y = np.asarray([float(c) for c in counts])
     if len(rows) != len(y) or not len(rows) or y.sum() <= 0 or (y < 0).any():
@@ -115,7 +119,7 @@ def fit_spf(rows, counts, group, years):
         raise ValueError('Rows of other road types must be excluded before fitting')
     offset = np.log([r['reference_km'] * years for r in rows])
     decisions = []
-    variables = _usable_variables(rows, y, group, decisions)
+    variables = _usable_variables(rows, y, group, decisions, variables)
     while True:
         x = np.column_stack([np.ones(len(rows))] + [[design_value(r, v) for r in rows] for v in variables])
         result = None
