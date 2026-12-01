@@ -142,7 +142,7 @@ def report(features, counts, models, source, events, weights, with_limit=False):
                else '- limite_30 no entra en el modelo (punto 1 de las conclusiones); las columnas de velocidad son '
                     'solo descriptivas. Sensibilidad: `run_spf.py --with-speed-limit`.'),
               '- carril_bici sale de relations.json; el documento de conclusiones incluye además etiquetas '
-              'cycleway*. Pendiente de decidir.',
+              'cycleway*. Decidido: no se usan esas etiquetas.',
               '- Pendiente: Bayes empírico, imputación, comprobación con β libre en log L y validación.']
     return '\n'.join(parts) + '\n'
 
