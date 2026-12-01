@@ -3,6 +3,11 @@
   "baseline_main": "ad3141c",
   "browser": {
     "passed": true,
+    "exact_reference": {
+      "references": 9,
+      "matched_cases": 28,
+      "route": true
+    },
     "math_fixture": {
       "weighted": 3,
       "epsilon": 2,
@@ -14,24 +19,24 @@
     "views": {
       "epsilon": {
         "markers": 31,
-        "witnesses": 31
+        "witnesses": 62
       },
       "weighted": {
         "markers": 31,
-        "witnesses": 31
+        "witnesses": 62
       },
       "both": {
         "markers": 31,
-        "witnesses": 62
+        "witnesses": 93
       },
       "union": {
         "markers": 31,
-        "witnesses": 62
+        "witnesses": 93
       }
     },
     "fixed_axes": true,
     "one_marker_per_vector": true,
-    "coincident_witness_routes": 2,
+    "coincident_witness_routes": 3,
     "zoom_reset": true,
     "svg_export": true,
     "png_pixels": [
@@ -75,5 +80,6 @@
     "Definitive experiment execution and actual future result rows"
   ],
   "latest_synced_main": "b1bb63e",
-  "pull_request": "https://github.com/santiagoteor/pareto_project/pull/11"
+  "pull_request": "https://github.com/santiagoteor/pareto_project/pull/11",
+  "exact_reference_scope": "Fixed acquired multigraph, certified continuations and original operational constraints; not global road-network optimality"
 }

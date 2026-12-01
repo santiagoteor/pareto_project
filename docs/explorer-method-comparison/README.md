@@ -102,3 +102,26 @@ route playback, both real plot-to-route links and SVG/PNG exports pass. Two focu
 generation tests pass. No general computational validation campaign was repeated.
 See VALIDATION.json and outputs/development/explorer-method-plots-20261201/ for
 the raw UI receipt, screenshots and example exports. Examples remain preliminary.
+
+## Archived exact N8 overlay
+Nine exact acquired-multigraph references remain in the original route archive.
+The main method explorer and the existing method-comparison plot now overlay
+those references when instance, acquired-catalogue and historical-field hashes
+and units match. export_exact_references.py reads only archived INPUTS/COMPLETE
+records; it records source hashes and links28compatible retained method cases.
+The dp_single reduced-domain variant is excluded. No original archive is changed.
+
+Each reference includes all archived exact objective vectors and witness geometries.
+Exactness concerns fixed acquired directed paths, certified customer continuations
+and original operational constraints; not every road-network path or all tied
+physical realizations. A reference is not included in heuristic dominance sets.
+The four method views retain fixed axes including the reference domain. Recovery
+counts are vector matches at the existing1e-9tolerance, not hypervolume or an
+inferred guarantee about unobserved solutions. Missing exact references are explicit.
+
+Focused browser validation confirms9references/28compatible cases, exact-witness
+route access, coincident vector selection, four views and exports. The displayed
+N8 Antiga Esquerra cycling case recovers31/31exact vectors in each method. This
+case does not establish recovery in every archived configuration.
+Regenerate the metadata with `python -B -m scripts.export_exact_references`, then
+use the existing presentation-only build commands above. No experiments are run.

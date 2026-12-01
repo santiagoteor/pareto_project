@@ -32,5 +32,8 @@ svgBlob(){const clone=this.svg.cloneNode(true);clone.setAttribute('xmlns',NS);cl
 async pngBlob(){const url=URL.createObjectURL(this.svgBlob());try{const image=new Image();await new Promise((ok,bad)=>{image.onload=ok;image.onerror=bad;image.src=url});const canvas=document.createElement('canvas');canvas.width=3000;canvas.height=1680;canvas.getContext('2d').drawImage(image,0,0,3000,1680);return await new Promise(resolve=>canvas.toBlob(resolve,'image/png'))}finally{URL.revokeObjectURL(url)}}
 download(blob,suffix){const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=(this.config.filename||'pareto')+suffix;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}
 }
-window.ParetoMath={equal,dominates,nd,groups,methods,seriesFor};window.ScientificParetoPlot=ScientificParetoPlot;
+function exactReference(record){const key=window.EXACT_REFERENCE?.matches[record?.key],front=window.VEHICLES_ARCHIVE?.fronts.find(f=>f.key===key);return front?{...front,points:nd(front.points)}:null;}
+function exactSeries(front){return {id:'exact',label:'Referencia exacta · multigrafo adquirido',color:'#009E73',shape:'triangle',points:front.points,routeKey:front.key};}
+function exactSummary(result,front){if(!front)return 'No hay referencia exacta archivada comparable para esta instancia y dominio.';const n=groups([{points:front.points}]).length,count=points=>groups([{points:front.points.filter(p=>points.some(q=>equal(p.objectives,q.objectives)))}]).length;return `Referencia exacta: ${n} vectores; recuperados por suma ponderada ${count(result.ws)}/${n}, por ε ${count(result.ep)}/${n}, por su unión ${count(result.union)}/${n} (tolerancia 1e-9). Exactitud en el multigrafo adquirido con sus restricciones; no sobre toda la red vial ni sobre todas las realizaciones físicas empatadas.`;}
+window.ParetoMath={equal,dominates,nd,groups,methods,seriesFor,exactReference,exactSeries,exactSummary};window.ScientificParetoPlot=ScientificParetoPlot;
 })();
