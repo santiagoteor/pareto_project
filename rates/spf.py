@@ -7,7 +7,7 @@ The speed limit (limite_30) is left out of the model; it can be added back for a
 sensitivity analysis with variables=SENSITIVITY_VARIABLES.
 
 Standard errors are sandwich (HC0) errors, so that fractional counts are treated
-as a quasi-likelihood fit. Empirical Bayes is not implemented here.
+as a quasi-likelihood fit. Empirical Bayes lives in rates/eb.py.
 """
 import json
 import math
@@ -141,6 +141,25 @@ def fit_spf(rows, counts, group, years, variables=VARIABLES):
     coefficients['alpha'] = k
     return SPFModel(group, years, variables, coefficients, k['beta'], len(rows), float(y.sum()), True,
                     decisions, float(result.llf))
+
+
+def offset_check(rows, counts, years, variables):
+    """Same model with log(reference_km) as a free covariate and offset log(years).
+
+    Returns beta of log length with its HC0 95 % interval, or None if it does not converge.
+    """
+    y = np.asarray([float(c) for c in counts])
+    x = np.column_stack([np.ones(len(rows))] + [[design_value(r, v) for r in rows] for v in variables]
+                        + [np.log([r['reference_km'] for r in rows])])
+    if np.linalg.matrix_rank(x) != x.shape[1]:
+        return None
+    result = _try_fit(y, x, np.full(len(rows), math.log(years)))
+    if result is None:
+        return None
+    beta, se = float(result.params[-2]), float(result.bse[-2])
+    low, high = beta - 1.959963984540054 * se, beta + 1.959963984540054 * se
+    return dict(beta=beta, se=se, low=low, high=high, contains_one=bool(low <= 1 <= high),
+                k=float(result.params[-1]), log_likelihood=float(result.llf))
 
 
 def save_models(models, path):
