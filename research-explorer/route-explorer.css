@@ -2,3 +2,5 @@ route-explorer{display:block;color:var(--ink,#203b30);font:16px/1.55 Inter,"Sego
 route-explorer select{min-width:0;width:100%}
 
 route-explorer .route-shell.route-expanded{position:fixed;inset:0;z-index:10000;border-radius:0;height:100vh;overflow:auto;background:var(--r-bg)}route-explorer .route-shell.route-expanded #city-map{height:72vh;max-height:none}
+
+route-explorer button:disabled,route-explorer input:disabled{opacity:.5;cursor:default}

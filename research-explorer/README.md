@@ -91,3 +91,34 @@ python -B scripts/export_path_dp_explorer.py
 python -B scripts/check_collaborative_explorer.py
 ```
 Only run export_route_explorer.py without --reuse-routes when the retained scientific results change: it reads the existing archived payloads and caches, not routing/search/models, but can take minutes on the external disk. ROUTE_SOURCE_MANIFEST.json records the inputs and uncompressed checksum. Original data.json, manuscript/proposal assets and SOURCE_MANIFEST.json remain frozen historical evidence. Current reading copies of handover/decisions come from the separate route export and have their own hashes. No new experimental campaign is launched by these commands.
+
+## Playback correction — 1 December 2026
+
+Open `E:/UPV/Proyectos/Vehicles/pareto_project/research-explorer/index.html` directly
+in Chrome/Edge. Reload with Ctrl+F5 if an older tab retains cached JavaScript.
+Choose a case and any archived solution, then choose `Todos` or an individual
+tour. The map and playback use the same selected physical tour. `Reproducir de
+nuevo` starts from the beginning after completion; pause and seek are independent.
+Other alternatives remain selected but are drawn again only when `Todos` is used.
+
+The existing archive has370fronts and16,864solution appearances, corresponding
+to7,055distinct IDs within size/area/mode. All reference geometry;80,271tour
+appearances and379,307leg appearances prepare successfully using2,169saved path
+records. These are website/archive counts, not new optimization results or a
+claim to expose unretained search proposals. No absent geometry is fabricated.
+
+Reproduced bugs: an unavailable case referenced variables outside their scope;
+individual-tour selection filtered only the moving marker, leaving36map paths
+instead of the selected tour's3. Both corrected. Browser regression verifies
+empty→valid navigation, three complete repeated playback cycles, all four tours
+of a real walking solution, seven representative selections, four actual
+plot-to-route clicks across modes/sizes, and light/dark1366×768 without overflow.
+
+From repository root: `python -B -m scripts.check_route_playback`.
+Evidence: `docs/parallel-work/evidence/EXPLORER_PLAYBACK.json`; local screenshots
+and raw receipts: `outputs/development/explorer-playback-20261201/`.
+The `--expect-bugs` option was used once on the pre-fix source to preserve the
+reproduction; it should fail on the repaired version and is not a routine test.
+The source component, template and cached archive remain the regeneration inputs.
+Scientific data, figures' objective values, rates, manuscript and Mario's branch
+were not modified. No campaign or OSRM request was executed.
