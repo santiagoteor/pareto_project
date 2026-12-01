@@ -1,0 +1,21 @@
+{
+  "schema": "vehicles-weighted-inventory-1",
+  "original_sources": {
+    "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\research\\experiment\\outputs\\harmonized-history\\events_enriched.json": "8a8d208791fa4c76e9890920df4034b90394503bde3912b7660bc2a858386ae1",
+    "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\research\\experiment\\outputs\\harmonized-history\\support\\units.geojson": "4b29d547292d8917c261fb8d8ac23b2c927c55af0f4208dff166787aba11872e"
+  },
+  "files": {
+    "EVENT_INVENTORY.csv": "ca1635d92721f8ba9eb18cedfabdef74a892ec9573c268b0495d2b056e00b96f",
+    "EVENT_WEIGHTS.csv": "099733fb3db1a3dd3ae75fcdc9f8305fbfba96dbd639796ceedec4792bd4994d",
+    "source_events.json": "b29229a4f21d7497f9ededdcdf454314603f212cdd5974aca9ed945152cc706e",
+    "source_units.json": "d88680b888b31e466ba48cd4ab5e374e1b3b2275526949f504086b7b3ff5e351",
+    "SUMMARY.json": "f5980d6c74b6e72a1d14328c5cded2f0d6d712d8c9165f20435d3a6c00cf4767",
+    "UNITS.csv": "725ebd3172150a298710191648967ae45a8b9fe46afdd6637370e1c48678a324",
+    "WEIGHTED_COUNTS.csv": "08efeaf9e331e58575a03622bd031d49565c80732c189d7b3a026aaf75b8c11a"
+  },
+  "code": {
+    "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\experiments\\prepare_weighted_inventory.py": "6451790cc15729699ec76bba3b948baff47cfe69bcc7826853c0f601f33a00ca",
+    "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\src\\spatial\\assignment_cascade.py": "3f16401830933291ff3760d48c5d8a550e0b43b09ddef73ec220abe2b45e853a"
+  },
+  "reproduction": "python -B -m experiments.prepare_weighted_inventory --events resources/weighted-inventory-v1/source_events.json --units resources/weighted-inventory-v1/source_units.json --out NEW_DIRECTORY"
+}
