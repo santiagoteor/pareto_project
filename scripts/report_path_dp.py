@@ -1,4 +1,4 @@
-"""Read sealed development outputs into comparisons; no search or model replay."""
+﻿"""Read sealed development outputs into comparisons; no search or model replay."""
 import csv,html,json,statistics
 from collections import defaultdict
 from pathlib import Path
@@ -22,7 +22,7 @@ def figure(file,items,title):
         x=110+700*i/4;y=450-330*i/4
         s+=[f'<path d="M{x} 120V450M110 {y}H810" stroke="#dce4de" fill="none"/>',f'<text x="{x}" y="480" text-anchor="middle">{lo[0]+(hi[0]-lo[0])*i/4:.4g}</text>',f'<text x="95" y="{y+4}" text-anchor="end">{lo[1]+(hi[1]-lo[1])*i/4:.4g}</text>']
     for i,(name,rows) in enumerate(items):
-        color=colors[i%len(colors)];s.append(f'<text x="{50+i*210}" y="78" fill="{color}">{html.escape(name)} ({len(distinct_vectors(rows))}vectors)</text>')
+        color=colors[i%len(colors)];s.append(f'<text x="{50+(i%3)*275}" y="{72+(i//3)*22}" fill="{color}">{html.escape(name)} ({len(distinct_vectors(rows))}vectors)</text>')
         for r in rows:
             x,y=xy(r['objectives']);s.append(f'<circle cx="{x}" cy="{y}" r="{5+i}" fill="{"none" if name=="exact" else color}" fill-opacity=".65" stroke="{color}"/>')
     s+=['<text x="410" y="525">Modeled operating cost (EUR)</text>','<text transform="translate(24,350) rotate(-90)">Partial historical involvement</text>','<text x="45" y="565">Saved finite-domain vectors; no interpolation. Nodal and unknown contributions remain separate.</text></g></svg>']
@@ -31,16 +31,22 @@ def figure(file,items,title):
 def main():
     out=OUT/'analysis';out.mkdir(exist_ok=True);groups=defaultdict(list);exact={};sources={}
     for f in sorted(OUT.glob('N*/COMPLETE.json')):
-        r=read(f);spec=read(f.parent/'TASK.json');front=read(f.parent/'front.json');sources[str(f.relative_to(PROJECT))]=sha(f)
+        r=read(f)
+        if r.get('kind')=='diagnostics':continue
+        spec=read(f.parent/'TASK.json');front=read(f.parent/'front.json');sources[str(f.relative_to(PROJECT))]=sha(f)
         row=dict(result=r,spec=spec,front=front,root=f.parent)
         if r['variant']=='exact':exact[r['size'],r['area'],r['mode']]=row
         else:groups[r['size'],r['area'],r['mode'],spec['iterations'],spec['plan_limit'],tuple(spec['seeds'])].append(row)
+    references=defaultdict(list)
+    for key,items in groups.items():
+        for item in items:
+            for row in item['front']:references[key[:5]]=archive_add(references[key[:5]],row)
     records=[]
     for key,items in groups.items():
         union=[]
         for item in items:
             for row in item['front']:union=archive_add(union,row)
-        exact_item=exact.get(key[:3]);reference=union;refname='nondominated union of matched retained pilot portfolios'
+        exact_item=exact.get(key[:3]);reference=references[key[:5]];refname='nondominated union of matched retained pilot portfolios across seeds (empirical reference)'
         if exact_item:
             assert exact_item['result']['input_identity']['catalogue_sha256']==items[0]['result']['input_identity']['catalogue_sha256']
             reference=exact_item['front'];refname='complete exact reference within acquired path domain'
@@ -51,7 +57,11 @@ def main():
         figure(out/(name+'.svg'),plotitems,name+' / observed2024-2025')
         for item in items:
             r=item['result'];meta=r['input_identity'];points=[x['objectives'] for x in item['front']]
-            jobs=[read(f) for f in item['root'].glob('job-*.json') if not f.name.endswith('PARTIAL.json') and read(f).get('complete')]
+            jobs=[]
+            for f in item['root'].glob('job-*.json'):
+                if f.name.endswith('PARTIAL.json'):continue
+                j=read(f)
+                if j.get('complete'):jobs.append(j)
             eps=defaultdict(bool)
             for job in jobs:
                 e=job['job']['epsilon']
@@ -78,3 +88,4 @@ def main():
       '', 'Allocated search ceilings, seed and native stopping rules match within each comparison group; realized unique plans may differ. DP guide-duration screens use optimistic minimum OD travel times; native sequence screens remain heuristic. All fixed-plan combinations enter the existing feasible Pareto observer; path/label counters are distinct from complete-plan counters.']
     (out/'SUMMARY.md').write_text('\n'.join(lines)+'\n',encoding='utf-8');print(out,len(records),'search rows',len(exact),'exact cases')
 if __name__=='__main__':main()
+

@@ -7,6 +7,11 @@ class PlanBudgetExceeded(EvaluationLimit):pass
 
 class PlanBudget:
     def _init_budget(self,limit):self.plan_limit=limit;self.budget_plans=set()
+    def score(self,matrix,routes):
+        self.stats['native_score_requests']+=1
+        if Counter(i for r in routes for i in r)!=Counter(range(1,self.n+1)):
+            self.stats['partial_guide_requests']+=1
+        return super().score(matrix,routes)
     def _count_plan(self,routes):
         self.stats['evaluation_requests']+=1
         plan=tuple(sorted(tuple(r) for r in routes if r))
