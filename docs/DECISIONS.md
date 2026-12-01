@@ -1459,3 +1459,12 @@ Future100/20DP campaign config is gated, four preferences prepared without delet
 old paths. Reusable same-portfolio reporting and Explorer H dimensions distinguish
 count-model from planar KDE units. No manuscript, rates/, old results or N50
 checkpoints modified. Details and recoverable state:docs/parallel-work/.
+
+## New-indicator pilot authorization and blocked delivery — 1 December2026
+Status: CONDITIONAL PILOT AUTHORIZED; SCIENTIFIC/ARTIFACT GATES UNRESOLVED.
+Researcher fixes optimization seeds101/202/303/404/505, pilot101,100ILS iterations
+and patience20, preserving frozen instance-generation seeds and all prior campaigns.
+At main b1bb63e, production imputation is not delivered, D1–D3 remain recorded
+pending, and no combined corridor/nodal objective is implemented. No scientific
+choice was inferred, missing rate replaced, statistical source edited or experiment
+started. See docs/new-indicator-pilot/ and configs/new-indicator-pilot-request.json.

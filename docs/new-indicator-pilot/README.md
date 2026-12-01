@@ -1,0 +1,45 @@
+# New-indicator pilot: blocked before execution
+
+## Researcher authorization preserved
+N8 smoke test, nine exact N8 neighbourhood–mode references and paired heuristics,
+then nine bounded N20 cases if N8 succeeds. Optimization seeds101,202,303,404,505;
+initial pilot101;100maximum ILS iterations, patience20. No N50. Frozen instance
+generation seeds, customer demand, previous results and campaign seeds unchanged.
+The request JSON is not executable and must not be passed to the legacy runner.
+
+## Verified delivery at main b1bb63e
+Corridor SPF/EB, intersection SPF/EB and quick statistical validation are merged.
+`rates/run_spf.py:rate_bundle` explicitly emits mean:null/kind:unknown for excluded
+corridors, not imputed rates. Its report still says imputation is pending.
+No outputs/rates directory is present locally; consequently no production bundle
+coverage audit can be performed. No model was rerun to manufacture a final delivery.
+
+`rates/run_junctions.py:report` explicitly says scientific adoption is pending
+D1–D3, combined_objective is not implemented, and corridor/intersection rates
+are not summed. docs/parallel-work/INTEGRATION.md still records the three gates.
+The new remote mario/ramas-cruces branch at83a92b5 corrects branch counting but
+is not merged; it is not an imputation delivery or a formal gate resolution.
+
+## Integration boundary
+`src/arc_routing/rate_integration.py:build_dp` imports required corridor rates only;
+nodal evaluation is a separate full-tour diagnostic. Its module explicitly says
+nodal terms are not part of scalar DP pruning. `acquisition_weights` accepts an
+optional predictor but supplies none; the provisional unsupported guard is not
+an imputed historical coefficient. Existing missing/null-rate failures must remain.
+
+The latest researcher instruction authorizes the conditional experimental stages;
+it does not specify the still-missing imputation policy, corridor/nodal aggregation
+or origin-visit treatment. These cannot be inferred from RateBundle status validated.
+No acquired graph, rate, source algorithm, old checkpoint or Explorer was changed.
+
+## Minimal unblock
+1. Provide/merge final corridor and intersection rate artifacts, with imputation
+   provenance, support and period; explain exclusions that must remain unknown.
+2. Record D1–D3, especially the scalar historical objective and origin/visit policy.
+3. Wire the approved objective through acquisition, evaluation and DP, then execute
+   the authorized staged pilot with checkpointing and original operational rules.
+
+No smoke, exact or N20 job was launched. Hence there are no new objective values,
+fronts, computational times or campaign readiness claims to report. Hashes and
+the exact resume location are in CHECKPOINT.json. Prior Explorer work remains on
+santiago/explorer-method-comparison, PR11, without merging it into main.
