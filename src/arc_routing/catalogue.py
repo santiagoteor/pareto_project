@@ -19,7 +19,8 @@ def anchor(path,incoming,metres=3.):
   if d>0.1:
    lon,lat,_=g.fwd(*origin,bearing,min(metres,d*.45));return [lon,lat]
  raise ValueError('No nonzero terminal segment')
-def acquire(instance,mode,hosts,context,fields,cache,rule,baseline,neighborhood=None):
+def acquire(instance,mode,hosts,context,fields,cache,rule,baseline,neighborhood=None,*,support_policy="legacy"):
+ if support_policy not in ("legacy","final_rates"):raise ValueError("Unknown support eligibility policy")
  coords=[(instance['depot']['lon'],instance['depot']['lat'])]+[(c['Longitude'],c['Latitude']) for c in instance['clients']]
  snaps=[];http=hits=0
  # Reuse frozen service coordinates, not a new nearest-road selection.
@@ -53,8 +54,9 @@ def acquire(instance,mode,hosts,context,fields,cache,rule,baseline,neighborhood=
      paths[pid]['preferences'].append(pref)
     else:
      support_key=key({'physical':pid,'annotation_distances':[l['annotation']['distance'] for l in r['legs']],'mapping':context._arc_transfer_identity,'eligible_fields':sorted(set.intersection(*(set(v) for v in fields.values())))})
+     if support_policy=='final_rates':support_key=key({'physical_support':support_key,'eligibility':'delivered final rates'})
      support_file=cache.parent/'spatial'/(support_key+'.json')
-     support=read(support_file) if support_file.exists() else evaluate_path(context,body,mode,fields)
+     support=read(support_file) if support_file.exists() else evaluate_path(context,body,mode,fields,delivered_support=support_policy=="final_rates")
      if not support_file.exists():save(support_file,support)
      body_key=key({'physical_geometry':pid,'mode':mode,'distance':r['distance'],'duration':r['duration'],'annotation_durations':[l['annotation']['duration'] for l in r['legs']]})
      body_file=cache.parent/'paths'/(body_key+'.json')

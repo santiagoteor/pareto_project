@@ -1,0 +1,207 @@
+"""Staged, resumable combined-indicator pilot. No fitting or benchmark generation.
+
+Preflight never contacts OSRM. Run only after final statistical delivery; old
+campaigns are read solely for frozen instance bytes, never old fronts or seeds.
+"""
+import argparse,contextlib,copy,datetime,json,time,shutil
+from pathlib import Path
+from bootstrap import PROJECT,CODE,activate
+activate()
+from src.arc_routing.common import read,save,sha,key,load_rules,peak_rss
+from src.arc_routing.combined_pipeline import merge_rate_bundles,compile_catalogue,CombinedGuideOracle
+from src.arc_routing.combined_history import CombinedFixedPlanDP,evaluate_combined
+from src.arc_routing.dp_search import DPOracle
+from src.arc_routing.path_exact import held_karp
+from src.arc_routing.search import solve_native
+from src.arc_routing.spatial import load_context,transfer
+from src.arc_routing.osrm import dataset
+from src.arc_routing.catalogue import acquire
+from experiments.path_dp_study import archive_add,validate_rows
+from extension_projection import distinct_vectors
+from framework import nondominated
+
+def vector_recovery_count(exact,rows):
+    return sum(any(max(abs(a-b) for a,b in zip(v,q['objectives']))<=1e-9 for q in rows) for v in distinct_vectors(nondominated(exact)))
+
+def preflight(cfg):
+    missing=[];bundles={};invalid=[];groups=None
+    group_file=cfg.get("intersection_groups")
+    if group_file:
+        if (PROJECT/group_file).is_file():groups=read(PROJECT/group_file)
+        else:missing.append(dict(mode="all",component="intersection_groups",path=group_file))
+    for mode,components in cfg['rates'].items():
+        for component,name in components.items():
+            if not (PROJECT/name).is_file():missing.append(dict(mode=mode,component=component,path=name))
+        if all((PROJECT/name).is_file() for name in components.values()):
+            try:bundles[mode]=merge_rate_bundles(read(PROJECT/components['corridors']),read(PROJECT/components['intersections']),mode=mode,years=cfg['years'],intersection_groups=groups)
+            except ValueError as e:invalid.append(dict(mode=mode,error=str(e)))
+    reasons=[]
+    if missing:reasons.append('Missing delivered rate artifacts')
+    if invalid:reasons.append('Invalid delivered rate artifacts')
+    if not cfg.get('statistical_delivery_confirmed'):reasons.append('Final statistical delivery/assignment compatibility not yet confirmed')
+    return dict(ready=not reasons,reasons=reasons,missing=missing,available_modes=list(bundles),invalid=invalid,new_experiments=0),bundles
+
+def frozen_instance(size,area,mode):
+    root=PROJECT/'outputs/arc/definitive/20261128T125420Z'
+    if size==20 and area=='B08' and mode=='driving':root=PROJECT/'outputs/arc/continuity-20261130/N20'
+    file=root/f'N{size}/{area}/instance.json'
+    return read(file),file
+
+def prepare(cfg,out,size,area,mode,bundle):
+    case=out/f'N{size}/{area}/{mode}';case.mkdir(parents=True,exist_ok=True)
+    instance,file=frozen_instance(size,area,mode)
+    manifest=case/'INSTANCE.json'
+    if manifest.exists() and sha(file)!=read(manifest)['sha256']:raise ValueError('Frozen benchmark changed')
+    save(manifest,dict(source=str(file),sha256=sha(file),generation_seed='preserved from original benchmark; optimization seed is separate'))
+    local_instance=case/'instance.json'
+    if local_instance.exists() and sha(local_instance)!=sha(file):raise ValueError('Local frozen benchmark bytes changed')
+    if not local_instance.exists():shutil.copyfile(file,local_instance)
+    context=load_context();_,_,rules,costfn=load_rules();rule=rules[mode]
+    cached=case/'catalogue-raw.json';start=time.perf_counter()
+    if cached.exists():cat=read(cached)
+    else:
+        tr,trmeta=transfer(context,PROJECT/'cache/arc/combined-transfer',delivered_support=True)
+        hosts={};datasets={}
+        for preference in cfg['acquisition_preferences']:
+            name=preference['name'];settings=dict(cfg,unknown_guard_seconds_per_km=preference['guard'])
+            hosts[name],datasets[name]=dataset(mode,name,preference['alpha'],{},tr,settings,rule,rate_bundle=bundle,historical_objective='combined')
+        fields={'combined_corridor_component':{u:r['mean'] for u,r in bundle.payload.get('corridors',{}).items() if r['mean'] is not None}}
+        cat=acquire(instance,mode,hosts,context,fields,PROJECT/'cache/arc/combined-requests',rule,cfg['profiles'][mode],neighborhood=area,support_policy="final_rates")
+        save(case/'datasets.json',datasets);save(case/'transfer.json',trmeta);save(cached,cat)
+    cat,index,partition,report=compile_catalogue(cat,context,bundle)
+    save(case/'SUPPORT.json',report);save(case/'partition.json',partition);save(case/'catalogue.json',cat)
+    if report['missing_od_pairs']:raise ValueError('No fully supported candidate path for OD pairs '+str(report['missing_od_pairs']))
+    save(case/'PREPARED.json',dict(complete=True,preprocessing_seconds=time.perf_counter()-start,paths=len(cat['paths']),distinct_paths_per_od={str((r['u'],r['v'])):len(r['paths']) for r in cat['pairs']},instance_sha256=sha(file),catalogue_sha256=sha(case/'catalogue.json')))
+    return case,cat,instance,rule,costfn,index,partition
+
+def certify(rows,cat,instance,rule,bundle,costfn,index,partition):
+    rates=bundle.corridor_rates({u for p in cat['paths'].values() for u in p['unit_lengths_m']})
+    def historical(row):
+        c=evaluate_combined(bundle,cat,[t['path_ids'] for t in row['tours']],visit_index=index,exclude_origin=False,partition=partition)
+        if not c['historical_objective_complete']:raise ValueError('Incomplete historical objective cannot be certified')
+        row.update(historical_components=c,historical_evaluation_complete=True,
+            historical_evaluation_scope='Complete computation on delivered statistical support; not complete safety or individual probability',
+            historical_objective_is_partial=False,full_route_historical_index=c['combined_objective'],
+            unknown_m=c['unsupported_m'],intersection_m=c['intersection_supported_m'],combined_spatial_coverage=c['combined_spatial_coverage'])
+        return c['combined_objective']
+    return validate_rows(rows,cat,instance,rule,rates,costfn,historical_evaluator=historical)
+
+def annotate(row):
+    row.update(historical_objective_kind='approved_combined_corridor_intersection',historical_units='assigned-event-equivalents/year',
+        historical_linear=sum(t['historical_linear'] for t in row['tours']),historical_nodal=sum(t['historical_nodal'] for t in row['tours']))
+    return row
+
+def compute(cfg,prepared,bundle,*,smoke=False):
+    case,cat,instance,rule,costfn,index,partition=prepared
+    def engine():return CombinedFixedPlanDP(bundle,cat,instance,rule,visit_index=index,exclude_origin=False,partition=partition,require_complete_visits=True,**cfg['search_limits'])
+    rates=bundle.corridor_rates({u for p in cat['paths'].values() for u in p['unit_lengths_m']})
+    # Shared prospective guide scales derived only from acquired coefficients,
+    # never from old optimization results. They are not feasibility bounds.
+    guide=engine();n=len(instance['clients']);cscale=max(1.,2*n*max(p['travel_cost_eur'] for p in cat['paths'].values())+n*rule.service_min/60*rule.labor_per_hour)
+    path_bound=max(guide.history[pid]+sum((len(summary.interior)+(1 if summary.whole is not None else 2))*guide.visits.rates[uid] for uid,summary in index.paths[pid][1].items()) for pid in cat['paths'])
+    hscale=max(1.,2*n*path_bound)
+    def job(variant,alpha,epsilon=None):
+        name=key(dict(variant=variant,alpha=alpha,epsilon=epsilon,seed=cfg['pilot_seed']))[:16];file=case/'jobs'/(name+'.json')
+        if file.exists() and read(file).get('complete'):return read(file)
+        e=engine();cls=DPOracle if variant=='dp' else CombinedGuideOracle
+        oracle=cls(cat,instance,rule,rates,alpha,epsilon,cscale,hscale,engine=e)
+        start=time.perf_counter()
+        attempt=case/'attempts'/(name+'-'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%f')+'.json')
+        observations=0
+        def partial(error=None):
+            save(attempt,dict(complete=False,certified=False,variant=variant,alpha=alpha,epsilon=epsilon,optimization_seed=cfg['pilot_seed'],stats=dict(oracle.stats),front=oracle.discovery_front,history=oracle.profile_history,error=error))
+        def observe(row):
+            nonlocal observations
+            observations+=1
+            if observations%50==0:partial()
+        oracle.observer=observe
+        try:
+            with (case/'native.log').open('a',encoding='utf-8') as log,contextlib.redirect_stdout(log):
+                solve_native(oracle,cfg['pilot_seed'],cfg['iterations'],cfg['patience'])
+        except BaseException as error:
+            partial(repr(error));raise
+        front=[]
+        for row in oracle.discovery_front:front=archive_add(front,annotate(row))
+        if not front:raise ValueError('No complete feasible combined-indicator solution retained')
+        checked=certify(front,cat,instance,rule,bundle,costfn,index,partition)
+        result=dict(complete=True,variant=variant,method='weighted_sum' if epsilon is None else 'epsilon_constraint',alpha=alpha,epsilon=epsilon,
+            epsilon_target_met=None if epsilon is None else any(r['objectives'][1]<=epsilon+1e-8 for r in front),optimization_seed=cfg['pilot_seed'],iterations=cfg['iterations'],patience=cfg['patience'],seconds=time.perf_counter()-start,
+            stats=dict(oracle.stats),engine_stats=dict(e.stats),history=oracle.profile_history,front=front,validation=checked,scales=[cscale,hscale],peak_rss_bytes=peak_rss())
+        save(file,result);save(case/'PROGRESS.json',dict(last_job=name,completed_jobs=len(list((case/'jobs').glob('*.json')))))
+        return result
+    first=job('dp',0.)
+    if smoke:return dict(complete=True,smoke=True,seconds=first['seconds'],solutions=len(first['front']))
+    exact=[];exact_file=case/'exact.json'
+    if n==8:
+        if exact_file.exists():exact=read(exact_file)['front']
+        else:
+            e=CombinedFixedPlanDP(bundle,cat,instance,rule,visit_index=index,exclude_origin=False,partition=partition,require_complete_visits=True,**cfg['exact_limits'])
+            start=time.perf_counter()
+            try:labels=held_karp(e)
+            except BaseException as error:
+                save(case/'EXACT_INCOMPLETE.json',dict(complete=False,error=repr(error),stats=dict(e.stats),seconds=time.perf_counter()-start,optimality_claim=False));raise
+            assembly=DPOracle(cat,instance,rule,rates,.5,engine=e)
+            exact=[annotate(assembly.assemble([t.order for t in label.parts],[e.tour_row(t) for t in label.parts])) for label in labels]
+            if not exact:raise ValueError('No complete exact reference; no global infeasibility claim')
+            checked=certify(exact,cat,instance,rule,bundle,costfn,index,partition)
+            save(exact_file,dict(complete=True,front=exact,seconds=time.perf_counter()-start,stats=dict(e.stats),validation=checked,
+                scope='Exact objective vectors within acquired fully supported directed paths and operational continuations; not entire road network'))
+    case_identity=dict(size=n,area=case.parent.name,mode=case.name)
+    variants=['baseline','dp'] if case_identity in cfg.get('dp_adoption_cases',[]) else ['dp']
+    records=[job(v,a) for v in variants for a in cfg['weights']]
+    common=nondominated(exact or [r for record in records for r in record['front']]);lo=min(r['objectives'][1] for r in common);hi=max(r['objectives'][1] for r in common)
+    targets=[lo] if hi-lo<=1e-9 else sorted({lo+q*(hi-lo) for q in cfg['epsilon_fractions']})
+    for v in variants:
+        for target in targets:
+            for alpha in cfg['epsilon_guides']:records.append(job(v,alpha,target))
+    front=[]
+    for record in records:
+        for row in record['front']:front=archive_add(front,row)
+    if exact and any(not any(all(a<=b+1e-9 for a,b in zip(q['objectives'],r['objectives'])) for q in exact) for record in records for r in record['front']):raise ValueError('Heuristic feasible vector contradicts exact acquired-domain reference')
+    save(case/'front.json',front)
+    for v in variants:
+        for method in ['weighted_sum','epsilon_constraint']:
+            mf=[]
+            for record in records:
+                if record['variant']==v and record['method']==method:
+                    for row in record['front']:mf=archive_add(mf,row)
+            save(case/'method-fronts'/(v+'-'+method+'.json'),mf)
+    count=lambda rows:len(distinct_vectors(nondominated(rows)))
+    recover=lambda rows:vector_recovery_count(exact,rows)
+    result=dict(complete=True,solutions=len(front),vectors=count(front),exact_vectors=count(exact) if exact else None,
+        methods={v:{m:dict(executed=v in variants,nondominated_vectors=count([r for x in records if x['variant']==v and x['method']==m for r in x['front']]) if v in variants else None,exact_vectors_recovered=recover([r for x in records if x['variant']==v and x['method']==m for r in x['front']]) if exact and v in variants else None) for m in ['weighted_sum','epsilon_constraint']} for v in ['baseline','dp']},
+        optimization_seconds=sum(x['seconds'] for x in records),optimization_seed=cfg['pilot_seed'],peak_rss_bytes=peak_rss(),new_objective='combined',old_campaign_results_imported=False)
+    save(case/'COMPLETE.json',result);return result
+
+def main():
+    ap=argparse.ArgumentParser();ap.add_argument('--config',type=Path,default=PROJECT/'configs/combined-rates-pilot.json');ap.add_argument('--stage',choices=['preflight','smoke','n8','n20'],default='preflight');ap.add_argument('--run-id');a=ap.parse_args();cfg=read(a.config)
+    receipt,bundles=preflight(cfg)
+    if a.stage=='preflight':print(json.dumps(receipt,indent=2));return 0 if receipt['ready'] else 2
+    if not cfg.get('statistical_delivery_confirmed') or not bundles:print(json.dumps(receipt,indent=2));return 2
+    run_id=a.run_id or datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+    if not run_id or Path(run_id).name!=run_id or run_id in ('.','..'):raise ValueError('Run ID must be a single directory name')
+    out=PROJECT/cfg['output_root']/run_id;out.mkdir(parents=True,exist_ok=True);print(str(out.resolve()),flush=True)
+    from portable_runtime import file_lock
+    with file_lock(out/'RUN.lock',native=True):return execute(cfg,a,out,bundles)
+
+def execute(cfg,a,out,bundles):
+    sources={str(f.relative_to(CODE)):sha(f) for f in [Path(__file__),*sorted((CODE/'src/arc_routing').glob('*.py'))]}
+    identity=key(dict(config=cfg,sources=sources,rates={m:{k:sha(PROJECT/n) for k,n in components.items()} for m,components in cfg['rates'].items()},intersection_groups=sha(PROJECT/cfg['intersection_groups']) if cfg.get('intersection_groups') else None))
+    if (out/'RUN.json').exists() and read(out/'RUN.json')['identity']!=identity:raise ValueError('Resume configuration/source/rate identity changed; preserve old run')
+    save(out/'RUN.json',dict(identity=identity,config=cfg,sources=sources,seed_policy='frozen instance generation separate from optimization'))
+    tasks=[(8,'B10',next(mode for mode in cfg['modes'] if mode in bundles))] if a.stage=='smoke' else [(8 if a.stage=='n8' else 20,area,mode) for area in cfg['neighborhoods'] for mode in cfg['modes']]
+    if a.stage!='smoke' and not (out/'SMOKE.json').exists():raise ValueError('Successful initial smoke stage required before N8/N20')
+    errors=[]
+    for size,area,mode in tasks:
+        case=out/f'N{size}/{area}/{mode}'
+        if a.stage!='smoke' and (case/'COMPLETE.json').exists():continue
+        try:
+            if mode not in bundles:raise ValueError('Final statistical delivery unavailable for '+mode)
+            if size==20 and not (out/f'N8/{area}/{mode}/COMPLETE.json').exists():raise ValueError('Matching N8 validation must succeed before this N20 pilot')
+            prepared=prepare(cfg,out,size,area,mode,bundles[mode]);result=compute(cfg,prepared,bundles[mode],smoke=a.stage=='smoke')
+            if a.stage=='smoke':save(out/'SMOKE.json',result)
+        except Exception as e:
+            save(case/'BLOCKED.json',dict(error=str(e),complete=False));errors.append(dict(size=size,area=area,mode=mode,error=str(e)))
+        save(out/'PROGRESS.json',dict(stage=a.stage,blocked=errors,completed_cases=[str(f.relative_to(out)) for f in out.glob('N*/*/*/COMPLETE.json')]))
+    print(json.dumps(dict(output=str(out),blocked=errors)));return 2 if errors else 0
+if __name__=='__main__':raise SystemExit(main())

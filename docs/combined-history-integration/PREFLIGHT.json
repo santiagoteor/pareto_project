@@ -1,0 +1,47 @@
+{
+  "ready": false,
+  "reasons": [
+    "Missing delivered rate artifacts",
+    "Final statistical delivery/assignment compatibility not yet confirmed"
+  ],
+  "missing": [
+    {
+      "mode": "all",
+      "component": "intersection_groups",
+      "path": "outputs/rates/cruces_fisicos.json"
+    },
+    {
+      "mode": "driving",
+      "component": "corridors",
+      "path": "outputs/rates/rate_bundle_corredores_motorised.json"
+    },
+    {
+      "mode": "driving",
+      "component": "intersections",
+      "path": "outputs/rates/rate_bundle_cruces_motorised.json"
+    },
+    {
+      "mode": "cycling",
+      "component": "corridors",
+      "path": "outputs/rates/rate_bundle_corredores_cycling.json"
+    },
+    {
+      "mode": "cycling",
+      "component": "intersections",
+      "path": "outputs/rates/rate_bundle_cruces_cycling.json"
+    },
+    {
+      "mode": "walking",
+      "component": "corridors",
+      "path": "outputs/rates/rate_bundle_corredores_pedestrian.json"
+    },
+    {
+      "mode": "walking",
+      "component": "intersections",
+      "path": "outputs/rates/rate_bundle_cruces_pedestrian.json"
+    }
+  ],
+  "available_modes": [],
+  "invalid": [],
+  "new_experiments": 0
+}

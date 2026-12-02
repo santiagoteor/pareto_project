@@ -33,7 +33,7 @@ def model_fields(models,periods,modes):
      provenance[label]={'source':'existing population/counts function; no fitting','years':years}
     else:exclusions.append({'field':label,'reason':'No unique sealed admissible compatible fit found; no new statistical fitting authorized by this pilot'})
  return fields,exclusions,provenance
-def transfer(context,cache):
+def transfer(context,cache,*,delivered_support=False):
  from spatial import M
  from pyproj import Transformer
  reverse=Transformer.from_crs(25831,4326,always_xy=True).transform
@@ -41,6 +41,7 @@ def transfer(context,cache):
  binding={str(p.name):sha(p) for p in support.iterdir() if p.is_file() and p.suffix in ('.json','.geojson')}
  binding['adapter_sha256']=sha(Path(__file__))
  binding['method_options']=context.options
+ if delivered_support:binding['support_eligibility']='delivered statistical rates, not legacy denominator flag'
  binding['mapper']=sha(PROJECT/'src/spatial/spatial.py');binding['context']=sha(PROJECT/'src/spatial/context_history.py')
  identity=key(binding);dest=cache/(identity+'.json')
  if dest.exists():return read(dest),{'cache_hit':True,'file':str(dest),'sha256':sha(dest)}
@@ -50,19 +51,20 @@ def transfer(context,cache):
   if distance<=1e-5:continue
   body={'waypoints':[{'location':a},{'location':b}]}
   ledger=context.ev.interval_ledger(body,0,0,1,u,v,distance,'transfer',0)
-  fractions=defaultdict(float);intersections=0.;unknown=0.
+  fractions=defaultdict(float);node_fractions=defaultdict(float);intersections=0.;unknown=0.
   for piece in ledger:
    c=context.classify(piece)
-   if c['kind']=='corridor' and context.units[c['unit']]['denominator_valid']:
+   if c['kind']=='corridor' and (delivered_support or context.units[c['unit']]['denominator_valid']):
     fractions[c['unit']]+=piece['osrm_m']/distance
-   elif c['kind']=='intersection':intersections+=piece['osrm_m']/distance
+   elif c['kind']=='intersection':
+    intersections+=piece['osrm_m']/distance;node_fractions[c['unit']]+=piece['osrm_m']/distance
    else:unknown+=piece['osrm_m']/distance
   coordkey=','.join(f'{q:.7f}' for q in (*a,*b));nodekey=u+'|'+v
   collisions[coordkey].add(nodekey)
-  rows[nodekey]={'u':u,'v':v,'coordinate_key':coordkey,'fractions':dict(fractions),'intersection_fraction':intersections,'unknown_fraction':unknown,'physical_sources':[s['id'] for s in context.ev.edges[(u,v)]],'literal_levels':[{k:s['tags'].get(k) for k in ('layer','level','bridge','tunnel')} for s in context.ev.edges[(u,v)]]}
+  rows[nodekey]={'u':u,'v':v,'coordinate_key':coordkey,'fractions':dict(fractions),'intersection_fraction':intersections,'intersection_fractions':dict(node_fractions),'distance_m':distance,'unknown_fraction':unknown,'physical_sources':[s['id'] for s in context.ev.edges[(u,v)]],'literal_levels':[{k:s['tags'].get(k) for k in ('layer','level','bridge','tunnel')} for s in context.ev.edges[(u,v)]]}
  result={'identity':identity,'binding':binding,'edges':rows,'ambiguous_coordinate_keys':[k for k,v in collisions.items() if len(v)>1]}
  save(dest,result);return result,{'cache_hit':False,'file':str(dest),'sha256':sha(dest)}
-def evaluate_path(context,body,mode,rates):
+def evaluate_path(context,body,mode,rates,*,delivered_support=False):
  # Mapper is run exactly once per distinct acquisition path, never inside search.
  ledger=context.ev.geometry_ledger(body,key(body));units=defaultdict(float)
  unknown=invalid=intersection=confirmed=contextual=0.
@@ -70,7 +72,7 @@ def evaluate_path(context,body,mode,rates):
   c=context.classify(p);d=p['osrm_m']
   if c['kind']=='corridor':
    u=c['unit']
-   if context.units[u]['denominator_valid'] and all(u in f for f in rates.values()):units[u]+=d
+   if (delivered_support or context.units[u]['denominator_valid']) and all(u in f and f[u] is not None for f in rates.values()):units[u]+=d
    else:invalid+=d
    if c.get('additional') or any(e.get('status')=='context_accepted' for e in p['evidence']):contextual+=d
    else:confirmed+=d

@@ -7,7 +7,7 @@ HERE = Path(__file__).resolve().parent
 # Authoritative hand-maintained runtime. Both main and development pages load
 # this same player through ui-boot.js; never reconstruct it from older exports.
 SHARED_RUNTIME = ('route-explorer.js','route-explorer.css','ui-boot.js',
-                  'route-data.js','content.js','app.js')
+                  'route-data.js','combined-data.js','content.js','app.js')
 
 def copy_shared_runtime(out):
     out=Path(out)

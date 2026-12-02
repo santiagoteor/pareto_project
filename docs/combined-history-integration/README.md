@@ -1,105 +1,207 @@
-# Additive corridor/intersection objective: routing-side development
+# Approved combined historical objective: integration and pilot handover
 
-2 December2026. Branch santiago/combined-history-integration, based on main
-b1bb63e. Opt-in implementation tested with synthetic rates only; no campaign,
-statistical fit, imputation, assignment change or PR12 merge.
+Updated2December2026 on santiago/combined-history-integration, PR14. Supersedes
+the pending-method status of the earlier PR14 snapshot; that commit and all its
+evidence remain preserved. Scientific approvals are recorded ONLY in docs/DECISIONS.md.
+Mario owns rates/; no statistical model, imputation or unreviewed statistical PR
+has been edited/merged. Existing campaign data, configurations and seeds are intact.
 
-## Existing validated components reused
-PathVisitIndex/Episode and visit_counts are unchanged. The earlier27-tour,
-five-discrepancy validation remains preserved; it was not rerun or overwritten.
-RateBundle missing/null handling, operational rules, native GLIMS customer-order
-neighborhoods, epsilon selection and acquired-domain exact partitioning are reused.
+## Approved scientific rules and implemented behavior
+H = sum(corridor km × annual corridor rate) + sum(visits × annual node rate).
+Unit: assigned-event-equivalents/year. Linear and nodal contributions are exported
+separately. There is no relative scientific weight between these components;
+optimization still has only economic cost and H, not an exposure/severity objective.
 
-## Added implementation
-src/arc_routing/combined_history.py provides CombinedFixedPlanDP and independent
-evaluate_combined: H=sum(km*annual corridor rate)+sum(visits*annual node rate).
-Linear and nodal contributions are exported separately, with accepted/pending
-visits and unsupported distance. H has assigned-event-equivalents/year, not an
-individual crash probability. Required missing or null coefficients raise.
+The opt-in circulation visit policy counts positive circulation, including initial
+origin episodes and entered destination episodes. Stationary membership adds none.
+Consecutive OD paths retain boundary state; verified exit/reentry adds a visit;
+unknown gaps do not establish exits. Each independent tour resets state. Public
+combined RateBundle/build_dp APIs apply this policy with exclude_origin=False.
+Legacy Episode/visit policy and corridor-only APIs remain available for old results.
 
-The caller MUST explicitly supply exclude_origin as a boolean. Neither choice
-becomes an approved scientific default. A path partition receipt must reproduce
-the existing corridor lengths from nonoverlapping arclength intervals; receipts
-require source and assignment-policy provenance. This catches overlapping
-corridor/intersection travel support; it does not certify statistical event
-allocation. Mario must confirm compatibility with his event-mass assignment.
-The pre-existing spatial.evaluate_path classifier already treats each ledger
-piece as corridor, intersection or unresolved. No such geometry/rule was changed.
+CombinedFixedPlanDP compares resources only within equal continuation states.
+The acquired-domain exact solver uses the same boundary-aware hooks. Empty closed
+states identical to the shared outside state are dropped; unfinished evidence is
+not dropped. Strict tour closure rejects unresolved visits, retaining rejection
+statistics. An exact label guard raises rather than reporting a truncated optimum.
+Full-tour certification remains separate from the streaming increments used by DP.
 
-DP finalizes an episode only after a verified exit or the tour end. Consecutive
-paths retain the actual Episode entry/exit/gate facts. Genuine reentries repeat
-cost; an OD boundary does not create an extra visit. A pending gap is not an exit.
-Each independent tour resets its origin state. No new fleet/shift coupling.
+CombinedGuideOracle reuses the native guided/substitution baseline; the existing
+substitution loop now offers a certification hook to replace its provisional guide
+increment with the composed H. DPOracle uses the same isolated-path guide values
+and actual combined DP evaluation. No new customer-sequence algorithm is introduced.
 
-Continuation identity includes the last physical path AND the complete open-episode
-state (including a default for intersections first encountered later). Dominance
-uses C,H,duration only within identical states. Future visit classifications and
-increments are therefore identical for pruned continuations. At completed tours,
-states are closed before partition-level dominance. Held-Karp uses these same
-hooks; its exactness remains within the acquired directed multigraph and certified
-operational continuations, not the complete road network or all tied geometries.
-The conservative uncompressed state may increase label counts; existing explicit
-limits still abort rather than returning a truncated exact front. No production
-N8/N20 performance claim is made from the small synthetic enumeration.
+## Spatial partition and uncertainty
+The unchanged U2/context classifier supplies corridor/intersection membership.
+Disjoint interval receipts must reproduce corridor lengths; intersection metres
+are neither corridor charges nor automatically unsupported travel. Candidate-only
+intersection intervals with exactly one unit stay PROVISIONAL until the unchanged
+ordered-gate composer resolves the full tour. Open OD ends are not rejected before
+that composition. Multiple candidates and unsupported geometry remain unresolved.
 
-DPOracle accepts this engine without replacing native sequence neighborhoods.
-Its opt-in output identifies the combined objective and separate components.
-Legacy corridor-only evaluation remains the default and prior outputs are intact.
+prepare/compile_catalogue preserves the raw acquired catalogue and explicitly
+records unusable alternatives, distances and missing OD pairs. A supported route
+may use other available physical paths; an affected scenario is isolated if no
+certifiable alternative exists. Pending visits and unsupported distance prevent
+complete historical certification. Required optimization/evaluation rates always raise. Acquisition alone can retain explicit missing-rate fractions under its positive guard; coefficients remain null and those paths still need strict final certification.
+No rate or installation identity is inferred from proximity. No unknown is zero.
+The spatial partition is not a statistical proof: Mario's final event-assignment
+and denominator compatibility must still be confirmed in his delivery.
 
-## Acquisition: explicit remaining integration boundary
-acquisition_path_scores evaluates already acquired paths with the same composer,
-units and rates; these are isolated-path preferences, not exact full-tour scores.
-An unfinished visit crossing an OD boundary prevents adding isolated-path scores.
-Similarly, the accepted visit semantics are not automatically additive on OSRM
-CSV segment weights. No proximity-based entry toll or branch splitting was invented.
-osrm.dataset(historical_objective='combined') now fails BEFORE external I/O rather
-than silently creating corridor-only weights under a combined label. Existing
-corridor acquisition and its provisional unsupported guard remain unchanged.
-Production combined OSRM acquisition still needs an agreed lossless entry/state
-mapping (or an explicitly approved preference approximation); neither is assumed.
-This is a genuine open integration dependency, not a completed OSRM implementation.
+## Approved approximate OSRM acquisition
+For each intersection J, L_J is the summed length of UNIQUE physical intersection
+support in the existing transfer. Reverse edges share L_J; physical source and
+literal level signatures remain distinct. The preference density is rate_J/L_J.
+Corridor rate densities and these node densities are combined on disjoint fractions.
+A simple traversal of a subset of J support pays at most one annual J rate, rather
+than a full rate for every edge. Repeated edges can repeat preference charges;
+this intentionally approximate quantity is NOT the final episode-based objective.
 
-## PR12 cartographic evidence
-The existing local U2/OSM snapshot reproduces1724included/109excluded units
-under segment-end counting;38included units have area=yes branches.
-Our explicit fitted-to-fitted Euclidean15m query finds479units in329unique pairs,
-not the266units stated in the PR prose. Source hashes and selection are saved;
-compare Mario's generated cruces_revisar.md before treating the sets as identical.
-No assertion of an error in his model or duplication of every nearby unit follows.
+One common positive median density normalizes a modal bundle across all four
+preferences. Existing Lua uses distance × normalized density with its previous
+60-second conversion and600s/km unsupported impedance. These are acquisition
+parameters, never statistical imputation, travel duration or operating cost.
+alpha0retains purely economic acquisition;0.5/0.75/0.9are preserved. Stock access,
+turn logic and duration assertions are unchanged. Strict transfer identities,
+profile/PBF/rate/source hashes create separate cached datasets; original GLIMS
+containers and old datasets are not modified. No dataset has yet been rebuilt.
 
-[Open focused maps](index.html):12deterministically selected cards, prioritized
-by area=yes, number of nearby units and unit ID, without crash counts. CSV covers
-all495flagged units;PAIRS.json preserves node IDs, shared ways, distance and literal
-level signatures. The maps preserve distinct installations and contain no
-automatic merge/exclusion. Existing municipal/OSM geometry only, no field survey.
+Limitations: support-rich/complex intersections can have weaker preference density;
+individual traversals generally pay a fraction of a node rate; repeated edges and
+origin/OD boundaries do not reproduce full-tour visits in these weights. Unknown
+geometry still uses an explicit guard. All acquired paths and tours must therefore
+be evaluated independently with approved circulation semantics. Meaningful path
+diversity has been demonstrated ONLY in a labelled two-path synthetic fixture;
+actual OSRM diversity remains an empirical pilot check after rate delivery.
 
-Concrete checks: node240949599/J-99c83d2bec4a3c36 and node240950216/
-J-c8257935d915091c link Plaça de Santa Maria's area way22417155 twice as segment
-ends, alongside separate pedestrian links. Node1400723038/J-2a0706432e310946
-similarly includes area way126334641 at Pla de la Boqueria/La Rambla. These records
-explain why polygon-boundary ends are not automatically physical traffic arms.
-They require a branch-definition decision, not an automatic routing correction.
+## Statistical delivery and current preflight
+Latest fetched main is b1bb63e. outputs/rates is absent. The six corridor/intersection bundles and cruces_fisicos.json are missing.
+Late fetch revealed unreviewed mario/corredores-final at5693f48 (corrected length,
+free elasticity and imputation) and mario/ramas-cruces atfae5d37 (area exclusions
+and physical groups). These were inspected only for contracts, not merged or run.
+No statistical model was executed here.
+The final delivery confirmation in configs/combined-rates-pilot.json is FALSE;
+it must be set only after checking Mario's actual rates/support/assignment delivery.
+This is a material dependency, not a renewed request to approve H or origin visits.
 
-## Focused validation and reproduction
+Production rate dimensions, source, group, period and coefficient-kind provenance
+are checked when merging bundles. A malformed/missing modal delivery is isolated;
+independent confirmed modes may proceed. Complete scientific support is checked
+against the actual acquired domain before any solution is certified.
+
+## Staged, resumable commands (PowerShell, project root)
 ```
-python -B -m unittest tests.test_combined_history tests.test_intersection_visits tests.test_path_dp tests.test_path_exact tests.test_rate_integration tests.test_rate_interface
-python -B -m scripts.inspect_intersection_branches
+.\.venv\Scripts\python.exe -B -m experiments.combined_rates_pilot --stage preflight
 ```
-The first command passed37tests (8new combined-objective tests) in0.744s as reported by unittest; this is synthetic/legacy regression, not a campaign. New tests
-compare streamed visits against the unchanged composer over128partitions and
-both explicit origin policies; repeated/uncertain/boundary episodes; strict null
-rates; overlapping partition rejection; same-last-path/different-open-state trade-offs;
-fixed-plan DP and exhaustive tiny orders/paths/partitions; exact solver; oracle
-provenance and rejection of unsupported combined OSRM activation before Docker.
-The second command only regenerates these inspection artifacts from saved geometry.
-The map HTML was opened in Chrome:12SVGcards, no horizontal overflow.
+Current expected outcome: blocked, six rate artifacts plus the physical-group map; no OSRM or optimization.
+AFTER the final files/compatibility are verified and the configuration confirmed:
+```
+.\.venv\Scripts\python.exe -B -m experiments.combined_rates_pilot --stage smoke --run-id combined-pilot-20261202
+.\.venv\Scripts\python.exe -B -m experiments.combined_rates_pilot --stage n8 --run-id combined-pilot-20261202
+.\.venv\Scripts\python.exe -B -m experiments.combined_rates_pilot --stage n20 --run-id combined-pilot-20261202
+```
+Repeat the SAME command/run-id to resume; completed job JSONs and complete cases
+are reused without rerunning. RUN.json guards source/config/rate identities.
+SMOKE.json must exist before N8; matching N8validation must pass before each N20.
+Interrupted incomplete jobs may restart deterministically; completed ones do not.
+No old optimization result/checkpoint is injected. Frozen benchmark instance bytes
+are copied with original hashes and generation seeds, independently of optimization.
 
-## Still required before experimental activation
-1. Reviewed branch definition and reconciliation of the PR12inspection population.
-2. Mario's final rate/imputation artifacts and statistical admissibility (D3).
-3. Explicit D2 origin policy, event-assignment/partition compatibility and treatment
-   of pending visits; proposed additive units alone do not settle these.
-4. Combined OSRM acquisition mapping and new-field D1 comparison before adoption.
-No definitive/N50campaign, acquisition rebuild or optimization experiment started.
-The authorized seeds101/202/303/404/505, pilot101,100iterations/patience20 and
-frozen instance-generation seeds remain as recorded in PR13; not reinterpreted here.
+Only pilot optimization seed101is active; authorized future seeds are101,202,303,
+404,505. Both methods have identical instances, paths, economics, constraints,
+corresponding seeds,100maximum ILS iterations and patience20. Existing five weights
+and three epsilon fractions/two guides are preserved; their different job counts
+are recorded, not represented as an equal-total-effort competition. Only the predeclared N8/B10/drivingcase runs the focused baseline-versus-DP
+adoption comparison. The other N8cases and all N20cases use DP, avoiding an
+unnecessary algorithm competition. In the paired case, baseline and DP use the same targets; epsilon misses are not infeasibility certificates.
+Guide scales are shared prospective acquired-coefficient bounds, not old optima.
+N8exact vectors define its common epsilon range; N20uses the common new weighted
+endpoint range. Exact solutions are not injected into heuristic archives.
+No N50 or definitive five-seed campaign is authorized or enabled.
+
+Results go only to outputs/arc/combined-pilot/<run-id>/N<size>/<area>/<mode>/:
+raw/usable catalogues, partition/support diagnostics, source/rate/config identity,
+instance hashes, datasets/preprocessing time, per-job seconds, peak RSS, native
+histories, front.json, method-fronts/, exact.json, PROGRESS/COMPLETE/BLOCKED.json.
+Reported heuristic vectors must be consistent with the acquired-domain exact
+reference. Cost and operational certification reuses the original validator with
+an explicit historical-evaluator callback; its legacy default is unchanged.
+
+## PR12 exceptions: bounded review, not a new cartographic project
+Physical approaches are approved. Proximity does not authorize merging units,
+and area=yes contours are not automatically physical arms. Existing inspection
+reproduces1724included/109excluded units and38area cases (38/1724=2.20%).
+The discrepancy is RESOLVED directly from the same PAIRS.json:329pairs,
+266distinct first-column IDs and479distinct IDs across BOTH columns. The earlier
+266count was an asymmetric endpoint count, not a different spatial population.
+Mario's updated junction_review.py documents this, independently confirmed here.
+The alternative-population checks230/323/479/525remain historical exploration;
+no further audit or researcher decision is required to settle this count.
+
+[Existing12maps](index.html), CASES.csv, PAIRS.json and input hashes remain intact.
+Area examples include Plaça de Santa Maria and Pla de la Boqueria/La Rambla,
+where polygon ends can masquerade as arms. Mario retains ownership of statistical
+branch covariates/refits. Isolated cases do not block unrelated routing development.
+Their actual optimization impact is NOT inferred from the2.20%unit fraction.
+New-path, travelled-distance, feasible-solution and Pareto denominators do not yet
+exist; SUPPORT.json and per-tour rejection stats will record them during the pilot.
+
+## Validation and Research Explorer
+59 focused tests include real native GLIMS search on a labelled tiny synthetic
+instance with the approved101/100/20settings, completed-job resumption without
+rerunning it, full scalarization/reporting, streaming composition, exact independent
+tiny enumeration, origin/destination circulation, zero movement, missing rates and
+partition conservation. TEST_RECORD.json records the final exact test count/time.
+The prior27-tour evidence remains unchanged and is reused, not re-audited/refitted.
+
+```
+python -B -m unittest tests.test_combined_pilot tests.test_approved_combined tests.test_combined_history tests.test_intersection_visits tests.test_path_dp tests.test_path_exact tests.test_rate_integration tests.test_rate_interface tests.test_explorer_generation
+python -B -m scripts.export_combined_explorer
+python -B research-explorer/build.py --reuse-data
+python -B -m scripts.check_combined_explorer
+```
+Explorer now explains the approved H, components, visits and acquisition proxy.
+The combined-data loader consumes only real completed job/exact archives and
+retains actual method provenance. New fronts/instances/geometries have separate
+keys; old data.json/route-data.js remain unchanged. Current combined-case count
+is ZERO. The original figures retain their original partial H; the combined
+selector explicitly reports unavailable results. Individual tours and repeated
+playback pass at1366×768and1920×1080; player core functions are unchanged.
+The previous shared method-plot improvements remain preserved on PR11; no pending
+PR was merged solely for this update. No real pilot performance/front is claimed.
+
+## Delivered physical-intersection contract (prepared, not a statistical adoption)
+The updated statistical branch preserves each Jidentifier but copies its physical
+Pgroup rate to all members. Summing those copies would duplicate H. The routing
+consumer therefore requires the explicit delivered cruces_fisicos.json mapping;
+it never extracts identity from prose, groups by distance, averages inconsistent
+rates, or modifies the statistical mapping. Equal copied rates become ONE canonical
+Pcoefficient, while original Jrecords/provenance remain preserved. A circulation
+index composes membership over the delivered group's existing nodes and evidence.
+One continuous episode through two Jmembers charges Ponce; a genuine departure
+and reentry can charge again. Literal-level mixing and mismatched rate/index
+identities fail explicitly. This behavior is covered by a synthetic two-member test.
+
+Final per-kilometre rates, including supplied predicted/imputed records, determine
+statistical eligibility in the opt-in acquisition/evaluation path. The old U2
+reference denominator flag cannot veto a supplied valid rate; it remains unchanged
+for legacy campaigns. No missing rate becomes eligible and no denominator or
+imputation is estimated by routing. Mario still must confirm the corrected
+longitud_km/partition/event-assignment compatibility in the actual delivery.
+
+A native run lock prevents duplicate writers; incomplete attempts are checkpointed
+separately and can restart, while completed jobs are immutable resume boundaries.
+Exact failures retain stats without an optimality claim. Both methods use actual
+archived provenance; numerical reporting retains existing1e-9dominance/equality.
+
+### Proportionate missing-rate acquisition
+Combined OSRM acquisition explicitly enables guarded missing support only with
+its positive600s/kmguard. Unknown statistical fractions are recorded separately,
+not given zero rates or interpolated. The helper is strict by default; optional
+prediction is restricted to delivered geometric-support density, not invented
+annual node rates. Final evaluation, DP, exact certification and portfolio-front
+construction still refuse required missing/null coefficients. Thus an isolated
+unestimable unit need not prevent all profile preprocessing; affected candidate
+paths/tours are identified before scientific comparison. The opt-in circulation
+policy also ignores explicitly rejected membership evidence, rather than inventing
+phantom visits. Legacy visit semantics remain unchanged.

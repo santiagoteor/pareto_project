@@ -1,3 +1,14 @@
+# Current integration handover — 2 December2026
+
+Read root RESEARCH_CHARTER.md, AGENTS.md and latest docs/DECISIONS.md first.
+PR14 now continues under explicit additive-H, circulation-origin/destination and
+approximate OSRM approvals. New runner/config and checkpoint are documented in
+docs/combined-history-integration/. Six production rate files are still absent;
+no new Barcelona campaign is running. Do not rerun or resume old N50. Mario owns
+rates/ and the PR12statistical corrections; no unreviewed statistical merge made.
+Use the preserved101pilot/100ILS/patience20configuration only after actual delivery.
+Old handovers below are historical and their pending-D2language is superseded.
+
 # Shared validated reference — 1 December2026
 
 The researcher explicitly authorizes consolidation of tested development into **main**. Technical validation does not imply final scientific approval. Read AGENTS.md, RESEARCH_CHARTER.md, docs/DECISIONS.md and this latest section first. Older sections remain historical evidence.

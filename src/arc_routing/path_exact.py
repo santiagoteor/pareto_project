@@ -24,7 +24,8 @@ def held_karp(engine):
                     for a in labels:
                         duration=a.duration+p['duration_s']/60
                         if duration<=engine.rule.maximum_duration_min+1e-8:
-                            engine.insert(closed,engine.finish_label(engine.extend_label(a,pid,duration,a.order)))
+                            finished=engine.finish_label(engine.extend_label(a,pid,duration,a.order))
+                            if finished is not None:engine.insert(closed,finished)
             for next_stop in range(1,n+1):
                 bit=1<<(next_stop-1)
                 if mask&bit or loads[mask|bit]>engine.rule.capacity:continue

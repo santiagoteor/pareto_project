@@ -5,48 +5,54 @@ Only labels with identical open episode facts have equivalent future nodal cost.
 """
 from dataclasses import replace
 from math import isfinite
-from .intersection_visits import Episode,visit_counts
+from .intersection_visits import Episode,CirculationEpisode,visit_counts
 from .path_dp import FixedPlanDP
 from .rate_integration import require_dimensions,NODE_UNITS,evaluate_components
 
 def freeze(e):
     return (e.origin,e.inside,e.unknown,e.pending,e.entry,e.exit,e.first_pair,e.last_pair,
-            tuple((k,tuple(v)) for k,v in sorted(e.waiting.items())),e.position)
+            tuple((k,tuple(v)) for k,v in sorted(e.waiting.items())),e.position,getattr(e,"motion",None))
 
 def thaw(s):
-    e=Episode();(e.origin,e.inside,e.unknown,e.pending,e.entry,e.exit,e.first_pair,e.last_pair,w,e.position)=s
+    e=Episode() if s[-1] is None else CirculationEpisode();(e.origin,e.inside,e.unknown,e.pending,e.entry,e.exit,e.first_pair,e.last_pair,w,e.position,motion)=s
+    if motion is not None:e.motion=motion
     e.waiting={k:list(v) for k,v in w};return e
 
 class VisitCost:
     def __init__(self,index,rates,*,exclude_origin):
         if not isinstance(exclude_origin,bool):raise ValueError('Explicit origin visit policy required')
-        self.index=index;self.rates=rates;self.exclude_origin=exclude_origin
+        self.index=index;self.rates=rates;self.exclude_origin=exclude_origin;self.episode_type=getattr(index,"episode_type",Episode)
         required={u for _,ss in index.paths.values() for u in ss}
         for u in required:
             value=rates.get(u)
             if value is None or not isfinite(value) or value<0:raise ValueError('Missing/null/invalid intersection rate: '+u)
         self.cache={}
-    def initial(self):return (freeze(Episode(origin=True)),())
+    def initial(self):return (freeze(self.episode_type(origin=True)),(),())
     def amount(self,uid,event):
         return self.rates[uid] if event and event['accepted'] and not(self.exclude_origin and event['origin_inside']) else 0.
     def feed(self,s,summary,uid=None):
-        e=thaw(s);value=0.
+        e=thaw(s);value=0.;pending=[]
         if summary.whole is not None:e.feed(summary.whole)
         else:
             e.feed(summary.head)
             if uid is not None:
-                value+=self.amount(uid,e.finish())
-                value+=sum(self.amount(uid,v) for v in summary.interior)
-            e=Episode();e.feed(summary.tail)
-        return freeze(e),value
+                events=[e.finish(),*summary.interior]
+                value+=sum(self.amount(uid,v) for v in events)
+                pending.extend(uid for v in events if v and not v['accepted'])
+            e=self.episode_type();e.feed(summary.tail)
+        return freeze(e),value,tuple(pending)
     def step(self,state,pid):
         key=(state,pid)
         if key in self.cache:return self.cache[key]
-        default,old=state;old=dict(old);ds,ss=self.index.paths[pid];new={};value=0.
+        default,old,closed_pending=state;old=dict(old);ds,ss=self.index.paths[pid];new={};value=0.;pending=list(closed_pending)
         for uid in sorted(old.keys()|ss.keys()):
-            new[uid],cost=self.feed(old.get(uid,default),ss.get(uid,ds),uid);value+=cost
-        default,_=self.feed(default,ds)
-        result=((default,tuple(new.items())),value);self.cache[key]=result;return result
+            new[uid],cost,missing=self.feed(old.get(uid,default),ss.get(uid,ds),uid);value+=cost;pending.extend(missing)
+        default,_,_=self.feed(default,ds)
+        # A closed unit identical to the common outside state has no future information.
+        new={u:s for u,s in new.items() if s!=default}
+        result=((default,tuple(new.items()),tuple(pending)),value);self.cache[key]=result;return result
+    def pending(self,state):
+        return state[2]+tuple(u for u,s in state[1] if (v:=thaw(s).finish(destination=True)) and not v["accepted"])
     def finish(self,state):
         return sum(self.amount(u,thaw(s).finish(destination=True)) for u,s in state[1])
 
@@ -77,6 +83,7 @@ def require_partition(catalogue,receipt):
 def evaluate_combined(bundle,catalogue,tours,*,visit_index,exclude_origin,partition):
     require_dimensions(bundle);require_partition(catalogue,partition)
     if bundle.payload.get('intersection_units')!=NODE_UNITS:raise ValueError('Explicit annual intersection units required')
+    if bundle.payload.get('intersection_aliases') and getattr(visit_index,'intersection_aliases',None)!=bundle.payload['intersection_aliases']:raise ValueError('Physical-group rate/visit identity mismatch')
     # Validate all referenced intersection rates, including unresolved episodes.
     cost=VisitCost(visit_index,bundle.intersection_rates(),exclude_origin=exclude_origin)
     paths=[catalogue['paths'][pid] for tour in tours for pid in tour]
@@ -86,6 +93,11 @@ def evaluate_combined(bundle,catalogue,tours,*,visit_index,exclude_origin,partit
         c=visit_counts(visit_index.evaluate(tour),exclude_origin=exclude_origin)
         for u,n in c['accepted'].items():counts[u]=counts.get(u,0)+n;node+=n*cost.rates[u]
         for u,n in c['pending'].items():pending[u]=pending.get(u,0)+n
+    intersection_m=sum(r['end_m']-r['start_m'] for tour in tours for pid in tour for r in partition['paths'][pid] if r['type']=='intersection')
+    result['intersection_supported_m']=intersection_m
+    result['unsupported_m']=max(0.,result['travel_m']-result['supported_m']-intersection_m)
+    result['combined_spatial_coverage']=(result['supported_m']+intersection_m)/result['travel_m'] if result['travel_m'] else None
+    result['historical_objective_complete']=not pending and result['unsupported_m']<=1e-6
     result.update(nodal_partial=node,accepted_visits=counts,pending_visits=pending,
         combined_objective=result['linear_partial']+node,combined_units=NODE_UNITS,
         scope='experimental additive supported indicator; pending visits and unsupported distance remain separate',
@@ -93,19 +105,23 @@ def evaluate_combined(bundle,catalogue,tours,*,visit_index,exclude_origin,partit
     return result
 
 class CombinedFixedPlanDP(FixedPlanDP):
-    def __init__(self,bundle,catalogue,instance,rule,*,visit_index,exclude_origin,partition,**kw):
+    def __init__(self,bundle,catalogue,instance,rule,*,visit_index,exclude_origin,partition,require_complete_visits=False,**kw):
         require_dimensions(bundle);require_partition(catalogue,partition)
         if bundle.payload.get('intersection_units')!=NODE_UNITS:raise ValueError('Explicit annual intersection units required')
+        if bundle.payload.get('intersection_aliases') and getattr(visit_index,'intersection_aliases',None)!=bundle.payload['intersection_aliases']:raise ValueError('Physical-group rate/visit identity mismatch')
         if set(catalogue['paths'])-set(visit_index.paths):raise ValueError('Missing path visit summary')
         self.visits=VisitCost(visit_index,bundle.intersection_rates(),exclude_origin=exclude_origin)
-        self.bundle=bundle;self.visit_index=visit_index;self.partition=partition
+        self.bundle=bundle;self.visit_index=visit_index;self.partition=partition;self.require_complete_visits=require_complete_visits
         super().__init__(catalogue,instance,rule,bundle.corridor_rates({u for p in catalogue['paths'].values() for u in p['unit_lengths_m']}),**kw)
     def initial_label(self,cost,duration,order=()):
         return replace(super().initial_label(cost,duration,order),boundary=self.visits.initial())
     def extend_label(self,old,pid,duration,order,extra_cost=0.):
         state,delta=self.visits.step(old.boundary,pid)
         return replace(super().extend_label(old,pid,duration,order,extra_cost),history=old.history+self.history[pid]+delta,boundary=state)
-    def finish_label(self,label):return replace(label,history=label.history+self.visits.finish(label.boundary),boundary=None)
+    def finish_label(self,label):
+        if self.require_complete_visits and self.visits.pending(label.boundary):
+            self.stats['unresolved_visit_tour_rejections']+=1;return None
+        return replace(label,history=label.history+self.visits.finish(label.boundary),boundary=None)
     def continuation_key(self,pid,label):return (pid,label.boundary)
     def insert(self,bucket,label):
         # Also protects the last layer, where all paths are aggregated.

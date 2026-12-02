@@ -1472,3 +1472,39 @@ Boundary-sensitive full-tour visits cannot silently become OSRM segment tolls;
 combined OSRM dataset requests fail until an agreed mapping exists. No rates/,
 old campaign, configuration or scientific result changed. See
 docs/combined-history-integration/README.md and its review evidence.
+
+## Researcher approvals: additive H and bounded integration — 2 December2026
+Status: APPROVED METHODOLOGY; PRODUCTION DELIVERY AND EMPIRICAL VALIDATION PENDING.
+Explicit researcher instruction supersedes PR14's earlier undecided D2/acquisition
+status. Adopt H_corridor+H_intersections, annual assigned-event-equivalent units,
+no extra component weights/objectives, and separate component outputs. Count one
+continuous circulation episode, including actual initial/destination circulation;
+stationary membership adds none; genuine exit/reentry repeats; independent tours
+reset state; uncertain gaps do not prove exits. Keep boundary-safe dominance.
+Approximate combined OSRM acquisition is approved:0/0.5/0.75/0.9preferences,
+economic option preserved; acquisition is not full-tour certification. Technical
+choice distributes each annual node rate over unique physical support with shared
+reverse-direction normalization; retains guard/provenance and physical durations.
+Physical-approach counting is approved; no proximity merges or automatic area-arm
+interpretation. Statistical exceptions remain Mario's responsibility. Missing/null
+rates never become zero, and unresolved material objectives are not certified.
+Authorize conditional smoke,9N8exact/paired comparisons then bounded9N20pilot,
+seed101,100iterations/patience20; future seeds101/202/303/404/505. Preserve frozen
+instances and their generation seeds. D1new-field comparison remains empirical;
+D3final rates/imputation/assignment compatibility are still not delivered locally.
+No N50/full-five-seed campaign. Current preflight finds six missing artifacts;
+no scientific experiment or statistical fit was launched. Implementation and
+checkpoint:docs/combined-history-integration/;config:configs/combined-rates-pilot.json.
+
+### Same-session delivery update and count reconciliation
+PAIRS.json proves329pairs,266distinct first-column JIDs and479IDs in either
+column: the reported discrepancy is resolved, not a scientific ambiguity. New
+unmerged statistical refs fae5d37and5693f48introduce physical-group rate copies
+and corrected length/imputation; they were NOT merged or executed. Consumer
+support requires delivered J-to-Pmapping, charges one continuous physical-group
+visit once, rejects inconsistent copied rates/levels, and retains Jprovenance.
+Opt-in final-rate eligibility does not reuse an obsolete denominator veto or
+create missing coefficients. Six rate artifacts plus the group map remain absent.
+The focused DP-adoption comparison is predeclared N8/B10/drivingonly; other N8
+and N20cases use DP. All stages remain gated by actual final delivery; no old
+scientific result or numerical objective was changed.

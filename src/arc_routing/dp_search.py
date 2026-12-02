@@ -29,6 +29,9 @@ class DPOracle(PlanBudget,Oracle):
     def __init__(self,*args,engine=None,plan_limit=None,**kw):
         super().__init__(*args,**kw);self._init_budget(plan_limit)
         self.engine=engine or FixedPlanDP(self.cat,self.instance,self.rule,self.rates)
+        if hasattr(self.engine,'visits'):
+            from .combined_pipeline import apply_combined_guides
+            apply_combined_guides(self,self.engine)
         # Native guide-duration screening uses a genuine lower bound, never a
         # longer arbitrary selected path that could reject a DP-feasible order.
         for pair,pids in self.alternatives.items():self.times[pair]=min(self.cat['paths'][pid]['duration_s']/60 for pid in pids)

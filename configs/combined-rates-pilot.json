@@ -1,0 +1,123 @@
+{
+  "profiles": {
+    "driving": "http://127.0.0.1:5010",
+    "cycling": "http://127.0.0.1:5011",
+    "walking": "http://127.0.0.1:5012"
+  },
+  "glims_root": "../../GLIMS",
+  "osrm_threads": 2,
+  "acquisition_preferences": [
+    {
+      "name": "economic_priority",
+      "alpha": 0,
+      "guard": 600,
+      "selector": "delivered_combined_rates"
+    },
+    {
+      "name": "balanced",
+      "alpha": 0.5,
+      "guard": 600,
+      "selector": "delivered_combined_rates"
+    },
+    {
+      "name": "weight_075",
+      "alpha": 0.75,
+      "guard": 600,
+      "selector": "delivered_combined_rates"
+    },
+    {
+      "name": "historical_priority",
+      "alpha": 0.9,
+      "guard": 600,
+      "selector": "delivered_combined_rates"
+    }
+  ],
+  "execution": {
+    "workers": 1,
+    "reason": "Sequential, shared preprocessing and bounded memory; no CPU/memory reservation barrier",
+    "wait_only_critical_pressure": true
+  },
+  "schema": "vehicles-combined-pilot-1",
+  "sizes": [
+    8,
+    20
+  ],
+  "neighborhoods": [
+    "B10",
+    "B04",
+    "B08"
+  ],
+  "modes": [
+    "driving",
+    "cycling",
+    "walking"
+  ],
+  "years": [
+    2024,
+    2025
+  ],
+  "optimization_seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "pilot_seed": 101,
+  "iterations": 100,
+  "patience": 20,
+  "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "epsilon_fractions": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "epsilon_guides": [
+    0.25,
+    0.75
+  ],
+  "instance_generation": "reuse frozen benchmark bytes and original generation seeds; no regeneration",
+  "unknown_guard_seconds_per_km": 600,
+  "visit_policy": "circulation",
+  "exclude_origin": false,
+  "statistical_delivery_confirmed": false,
+  "rates": {
+    "driving": {
+      "corridors": "outputs/rates/rate_bundle_corredores_motorised.json",
+      "intersections": "outputs/rates/rate_bundle_cruces_motorised.json"
+    },
+    "cycling": {
+      "corridors": "outputs/rates/rate_bundle_corredores_cycling.json",
+      "intersections": "outputs/rates/rate_bundle_cruces_cycling.json"
+    },
+    "walking": {
+      "corridors": "outputs/rates/rate_bundle_corredores_pedestrian.json",
+      "intersections": "outputs/rates/rate_bundle_cruces_pedestrian.json"
+    }
+  },
+  "output_root": "outputs/arc/combined-pilot",
+  "exact_limits": {
+    "max_labels": 400000,
+    "max_generated": 20000000
+  },
+  "search_limits": {
+    "max_labels": 200000,
+    "max_generated": 10000000
+  },
+  "n50_authorized": false,
+  "full_five_seed_campaign_authorized": false,
+  "dp_adoption_cases": [
+    {
+      "size": 8,
+      "area": "B10",
+      "mode": "driving"
+    }
+  ],
+  "intersection_groups": "outputs/rates/cruces_fisicos.json"
+}

@@ -102,7 +102,9 @@ class FixedPlanDP:
             if sum(map(len,states.values()))>self.max_labels:raise LabelLimit('Layer guard reached; evaluation uncompleted')
         result=[]
         for labels in states.values():
-            for label in labels:self.insert(result,self.finish_label(label))
+            for label in labels:
+                finished=self.finish_label(label)
+                if finished is not None:self.insert(result,finished)
         self.tour_cache[order]=result;return result
     def plan_front(self,plan):
         self.check();plan=tuple(sorted(tuple(r) for r in plan if r));self.stats['plan_requests']+=1

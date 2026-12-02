@@ -1,27 +1,71 @@
 {
-  "status": "validated_opt_in_development_pending_review_and_production_dependencies",
+  "status": "approved_integration_verified_pending_reviewed_statistical_artifacts",
   "new_campaigns": 0,
   "new_fits": 0,
   "pr12_merged": false,
   "branch": "santiago/combined-history-integration",
-  "next_action": "review PR12 evidence and origin/assignment/acquisition contracts with final statistical delivery",
+  "next_action": "Obtain final production rates/support-assignment confirmation, preflight, smoke, N8, then matched N20. Reuse run-id to resume.",
   "files": {
-    "src/arc_routing/combined_history.py": "fe31e27b5841e3893317fe55f0eb144b687382a24ce0b03cd9a067d0294bcba9",
-    "src/arc_routing/path_dp.py": "b05e1088ae25b00bee271b3ff936b29da243178d4e461eb621f09257385cf7e8",
-    "src/arc_routing/path_exact.py": "eff69d81eaff21cc14f9fc0bebe6f999b199997622522e43d5a8a5455711d1a5",
-    "src/arc_routing/dp_search.py": "862615a9831d6bf1b0e30516faf9a27875fc087bc0c4c7c9188ddf68e399df1a",
-    "src/arc_routing/osrm.py": "aef92d28a7f3cf5d4aa51b4340eb71afc77a7d9a92edd58ee09d6ab4775af4dc",
-    "src/arc_routing/intersection_visits.py": "f4e5080ca08864a446339ec3aaf599fe9d736cf85f8249091c4413dfe9a5b4f3",
-    "tests/test_combined_history.py": "8b86995c1d60127db6271a8fe434db2e3d1769e053e0036ecd51a59b31048133",
-    "scripts/inspect_intersection_branches.py": "433ddc77aa51f3c022b4a8b7df67d1da7da68cfde9422919e6e1ed328d3d5721"
+    "configs/combined-rates-pilot.json": "14e88a750c7158aeeb58a20702f11e5d69fa2187fb86255d63305b59ff86940f",
+    "experiments/combined_rates_pilot.py": "945909b0f693fb751df22ddaa31d666e2c1b0fd5063935baf0f6e388e002b651",
+    "scripts/check_combined_explorer.py": "a28b20947e865838f94b0e294b99a7b4d7be2c480fece773c3830762c7365e57",
+    "scripts/export_combined_explorer.py": "63a37c72fe3dcfa3c2237578fd0e5fa6171a8acc0b55a6e599a76b2e3975a2bb",
+    "scripts/inspect_intersection_branches.py": "433ddc77aa51f3c022b4a8b7df67d1da7da68cfde9422919e6e1ed328d3d5721",
+    "src/arc_routing/combined_history.py": "073f5253c7ca9a3c6ef2486f849280c9faec170e7d839002eba0fdc78b15229a",
+    "src/arc_routing/combined_pipeline.py": "627e59bd9522424bf919e4101f90415cf94a889be9277667dfb33eba1fb635e1",
+    "src/arc_routing/dp_search.py": "da9582c8ad7f964085715d4d1010199273735706a5858e0946f66390040b02c8",
+    "src/arc_routing/intersection_visits.py": "7787e28de23cbe7a59d451cc508b74b4935aaa0efed351b62e0eae3cb369ff56",
+    "src/arc_routing/osrm.py": "61c21ea24a7198c71d15fc2007233c1fcda74805badb491ae4bbd8819f2b0734",
+    "src/arc_routing/path_dp.py": "f4bb36b4497719da140d24c498dd29d4a66a7dc0f6c7ec97fe320c5b23a3c93d",
+    "src/arc_routing/path_exact.py": "24788de733804f9f4e398a6d24f0ef43201ec7c82c06495608832acc3a40b291",
+    "src/arc_routing/rate_integration.py": "915bfa3280d5204c625e5da1b290d77d6e41cbf7ff9ac01ed9b641a5f1d08429",
+    "src/arc_routing/rate_interface.py": "a6a80a4e2af79d11f5c357c24e919dfb6fb102f8f9de44518e3907c0637fa7e8",
+    "src/arc_routing/search.py": "654b8ae51c99f34018373ac1474480df540f0dc9f50311966d255aad73088f0a",
+    "src/arc_routing/spatial.py": "971225d125ef5d83580d7e65657d5b0cebc912c50007dc9d06d899c9717354a9",
+    "tests/test_approved_combined.py": "740da6d3cb8c6782f721110c9f1e10c8a13d3b16d17e393221efe547f665560a",
+    "tests/test_combined_history.py": "99da69f876b805c07bb5d412a2b67725c28f47daee2d689fa41e11560291b434",
+    "tests/test_combined_pilot.py": "6b5e63c3e8e4183e71ae093faa48c6b22a152244567be243ce718acfc8482500",
+    "src/arc_routing/catalogue.py": "6ff1513b7e0fb81c089e2d4d4d93f037e1d8a9c87c8f893fb522d18bb0408917",
+    "experiments/path_dp_study.py": "069c61f68d3b81fd7b0ef58a2171421f2d18e0fa626e7d6139bfe9352fedd0dd"
   },
   "preserved_reference": "outputs/development/intersection-visits-v1/VALIDATION.json",
   "preserved_reference_sha256": "6171cb96490828cac77a5717924870a74514b634c1ab24693f5952c50760ea2f",
   "tests": {
-    "passed": 37,
-    "new_combined_tests": 8,
-    "unittest_seconds_reported": 0.744,
-    "campaigns_launched": 0,
-    "fixture_scope": "synthetic tiny acquired multigraph enumeration; no real N8 campaign"
-  }
+    "passed": 59,
+    "unittest_seconds_reported": 1.308,
+    "scope": "focused synthetic/legacy regression; native tiny search, full scalarizations and no-repeat resume; not Barcelona pilot performance"
+  },
+  "config": "configs/combined-rates-pilot.json",
+  "preflight": "docs/combined-history-integration/PREFLIGHT.json",
+  "methodological_decisions": "docs/DECISIONS.md",
+  "approved_optimization_seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "pilot_seed": 101,
+  "no_n50": true,
+  "earlier_pr14_snapshot": "e25960d",
+  "population_checks": {
+    "pairs": 329,
+    "distinct_first_column": 266,
+    "distinct_either_column": 479,
+    "resolved": true,
+    "explanation": "Asymmetric first-column counting, independently verified against original PAIRS.json"
+  },
+  "preserved_original_explorer_assets": {
+    "data.json": "3dbabe66f23df621b2142021c829f3957e245ae35bffc93ad1658f23d99f5fd2",
+    "route-data.js": "1f2d095f3cdff8e1417a3347371a221c57dcbdaadf950422b40a546b633a68b9"
+  },
+  "unmerged_statistical_refs": {
+    "mario/ramas-cruces": "fae5d37",
+    "mario/corredores-final": "5693f48"
+  },
+  "pending": [
+    "Reviewed final corridor/intersection rate artifacts and physical-group map",
+    "Statistical denominator, event-allocation and group compatibility confirmation",
+    "Real OSRM path diversity, N8 exact/heuristic evidence and bounded N20 performance after delivery"
+  ]
 }

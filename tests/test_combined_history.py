@@ -46,7 +46,7 @@ class CombinedTests(unittest.TestCase):
                 v=VisitCost(idx,{'J':3.},exclude_origin=exclude);s=v.initial();value=0
                 for i in range(len(parts)):s,d=v.step(s,i);value+=d
                 self.assertEqual(value+v.finish(s),3*visit_counts(idx.evaluate(range(len(parts))),exclude_origin=exclude)['accepted'].get('J',0))
-    def brute(self,cat,rule,idx,receipt,plan):
+    def brute(self,cat,rule,idx,receipt,plan,exclude_origin=True):
         options={ (r['u'],r['v']):r['paths'] for r in cat['pairs']};routes=[]
         for order in plan:
             if len(order)>rule.capacity:return []
@@ -55,7 +55,7 @@ class CombinedTests(unittest.TestCase):
                 if not all(continuation_valid(cat,s,a,b) for s,a,b in zip(order,ids,ids[1:])):continue
                 duration=rule.preparation_min+rule.service_min*len(order)+sum(cat['paths'][pid]['duration_s']/60 for pid in ids)
                 if duration>rule.maximum_duration_min+1e-8:continue
-                h=evaluate_combined(bundle(),cat,[ids],visit_index=idx,exclude_origin=True,partition=receipt)['combined_objective']
+                h=evaluate_combined(bundle(),cat,[ids],visit_index=idx,exclude_origin=exclude_origin,partition=receipt)['combined_objective']
                 cost=sum(cat['paths'][pid]['travel_cost_eur'] for pid in ids)+rule.service_min/60*rule.labor_per_hour*len(order)
                 valid.append((cost,h,duration))
             routes.append(valid)
@@ -109,7 +109,7 @@ class CombinedTests(unittest.TestCase):
         from unittest.mock import patch
         from src.arc_routing.osrm import dataset
         with patch('src.arc_routing.osrm.docker',side_effect=AssertionError('No external IO')):
-            with self.assertRaises(NotImplementedError):
+            with self.assertRaises(ValueError):
                 dataset('cycling','fixture',.5,{}, {},{},None,historical_objective='combined')
     def test_oracle_and_acquisition_preserve_paths_costs(self):
         cat,inst,rule,idx,receipt=fixture();snapshot=copy.deepcopy(cat)

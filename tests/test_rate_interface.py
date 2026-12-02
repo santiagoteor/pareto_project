@@ -8,7 +8,7 @@ class RateTests(unittest.TestCase):
         b=self.parse();self.assertEqual(b.corridor_rates(['a']),{'a':0.});self.assertEqual(b.intersection_rates(),{'j':2.})
         for required in [['b'],['missing']]:
             with self.assertRaises(ValueError):b.corridor_rates(required)
-        with self.assertRaises(NotImplementedError):b.combined_objective()
+        with self.assertRaises(TypeError):b.combined_objective()  # Explicit geometry/visit contract required.
     def test_mode_period_status_and_fixture_admission(self):
         for mode,years in [('walking',[2024,2025]),('cycling',[2023,2024,2025])]:
             with self.assertRaises(ValueError):RateBundle.parse(self.payload,mode=mode,years=years,allow_test_fixture=True)

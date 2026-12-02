@@ -98,6 +98,7 @@ class Oracle:
       joins=all(continuation_valid(self.cat,stop,a,b) for stop,a,b in zip(t['order'],t['path_ids'],t['path_ids'][1:]))
       t['continuations_valid']=joins
       t['feasible']=t['load']<=self.rule.capacity and t['duration_min']<=self.rule.maximum_duration_min+1e-8 and joins
+      if hasattr(self,'certify_tour'):t=self.certify_tour(t)
       rr[ti]=t
       # Require complete operational feasibility, not merely shared endpoints.
       if not all(r['feasible'] for r in rr):continue
