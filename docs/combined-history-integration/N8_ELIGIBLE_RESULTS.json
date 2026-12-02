@@ -1,0 +1,639 @@
+{
+  "complete_cases": 3,
+  "blocked_cases": 6,
+  "optimization_jobs": 40,
+  "validated_solution_receipts": 149,
+  "all_original_instances_preserved": true,
+  "all_instances_common_across_modes": true,
+  "no_unknown_zero": true,
+  "no_n20": true,
+  "no_n50": true,
+  "eligibility_audit": [
+    {
+      "area": "B10",
+      "original_kept": 7,
+      "replaced": 1,
+      "tested": 9,
+      "excluded": 1,
+      "instance_sha256": "47c2543cbf32cf5925c0a2266f3153201850ea9a0bac1acf1f928d5cdddbb50e"
+    },
+    {
+      "area": "B04",
+      "original_kept": 6,
+      "replaced": 2,
+      "tested": 14,
+      "excluded": 6,
+      "instance_sha256": "e470f118346ac6d2b4d32403ec8adf8f4c4b159379e8d078ac781a0e6ea12380"
+    },
+    {
+      "area": "B08",
+      "original_kept": 6,
+      "replaced": 2,
+      "tested": 10,
+      "excluded": 2,
+      "instance_sha256": "901b4cf0761bf8e551469bc199aaf07db215e29fc1adf4703cd65f5adcf779a3"
+    }
+  ],
+  "cases": [
+    {
+      "area": "B10",
+      "mode": "driving",
+      "customers": 8,
+      "packages": 60,
+      "seed": 101,
+      "instance_sha256": "47c2543cbf32cf5925c0a2266f3153201850ea9a0bac1acf1f928d5cdddbb50e",
+      "case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-v2\\N8\\B10\\driving",
+      "status": "complete",
+      "exact_vectors": 5,
+      "heuristic_vectors": 4,
+      "optimization_seconds": 146.0575688999961,
+      "exact_seconds": 5.437501399999746,
+      "methods": {
+        "baseline": {
+          "weighted_sum": {
+            "executed": true,
+            "nondominated_vectors": 4,
+            "exact_vectors_recovered": 4
+          },
+          "epsilon_constraint": {
+            "executed": true,
+            "nondominated_vectors": 4,
+            "exact_vectors_recovered": 4
+          }
+        },
+        "dp": {
+          "weighted_sum": {
+            "executed": true,
+            "nondominated_vectors": 4,
+            "exact_vectors_recovered": 4
+          },
+          "epsilon_constraint": {
+            "executed": true,
+            "nondominated_vectors": 4,
+            "exact_vectors_recovered": 4
+          }
+        }
+      }
+    },
+    {
+      "area": "B10",
+      "mode": "cycling",
+      "customers": 8,
+      "packages": 60,
+      "seed": 101,
+      "instance_sha256": "47c2543cbf32cf5925c0a2266f3153201850ea9a0bac1acf1f928d5cdddbb50e",
+      "case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-v2\\N8\\B10\\cycling",
+      "status": "blocked_after_bounded_recovery",
+      "reason": "Bounded alternative acquisition still lacks supported depot connections",
+      "missing_depot": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "recovery_requests": 64,
+      "recovery_case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-recovery-v1\\N8\\B10\\cycling"
+    },
+    {
+      "area": "B10",
+      "mode": "walking",
+      "customers": 8,
+      "packages": 60,
+      "seed": 101,
+      "instance_sha256": "47c2543cbf32cf5925c0a2266f3153201850ea9a0bac1acf1f928d5cdddbb50e",
+      "case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-v2\\N8\\B10\\walking",
+      "status": "blocked_after_bounded_recovery",
+      "reason": "Bounded alternative acquisition still lacks supported depot connections",
+      "missing_depot": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "recovery_requests": 64,
+      "recovery_case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-recovery-v1\\N8\\B10\\walking"
+    },
+    {
+      "area": "B04",
+      "mode": "driving",
+      "customers": 8,
+      "packages": 60,
+      "seed": 101,
+      "instance_sha256": "e470f118346ac6d2b4d32403ec8adf8f4c4b159379e8d078ac781a0e6ea12380",
+      "case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-v2\\N8\\B04\\driving",
+      "status": "complete",
+      "exact_vectors": 3,
+      "heuristic_vectors": 3,
+      "optimization_seconds": 65.592536199998,
+      "exact_seconds": 4.7723958999995375,
+      "methods": {
+        "baseline": {
+          "weighted_sum": {
+            "executed": false,
+            "nondominated_vectors": null,
+            "exact_vectors_recovered": null
+          },
+          "epsilon_constraint": {
+            "executed": false,
+            "nondominated_vectors": null,
+            "exact_vectors_recovered": null
+          }
+        },
+        "dp": {
+          "weighted_sum": {
+            "executed": true,
+            "nondominated_vectors": 3,
+            "exact_vectors_recovered": 3
+          },
+          "epsilon_constraint": {
+            "executed": true,
+            "nondominated_vectors": 3,
+            "exact_vectors_recovered": 3
+          }
+        }
+      }
+    },
+    {
+      "area": "B04",
+      "mode": "cycling",
+      "customers": 8,
+      "packages": 60,
+      "seed": 101,
+      "instance_sha256": "e470f118346ac6d2b4d32403ec8adf8f4c4b159379e8d078ac781a0e6ea12380",
+      "case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-v2\\N8\\B04\\cycling",
+      "status": "blocked_after_bounded_recovery",
+      "reason": "Bounded alternative acquisition still lacks supported depot connections",
+      "missing_depot": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "recovery_requests": 64,
+      "recovery_case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-recovery-v1\\N8\\B04\\cycling"
+    },
+    {
+      "area": "B04",
+      "mode": "walking",
+      "customers": 8,
+      "packages": 60,
+      "seed": 101,
+      "instance_sha256": "e470f118346ac6d2b4d32403ec8adf8f4c4b159379e8d078ac781a0e6ea12380",
+      "case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-v2\\N8\\B04\\walking",
+      "status": "blocked_after_bounded_recovery",
+      "reason": "Bounded alternative acquisition still lacks supported depot connections",
+      "missing_depot": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "recovery_requests": 64,
+      "recovery_case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-recovery-v1\\N8\\B04\\walking"
+    },
+    {
+      "area": "B08",
+      "mode": "driving",
+      "customers": 8,
+      "packages": 60,
+      "seed": 101,
+      "instance_sha256": "901b4cf0761bf8e551469bc199aaf07db215e29fc1adf4703cd65f5adcf779a3",
+      "case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-v2\\N8\\B08\\driving",
+      "status": "complete",
+      "exact_vectors": 1,
+      "heuristic_vectors": 1,
+      "optimization_seconds": 18.637326999993093,
+      "exact_seconds": 1.82759630000146,
+      "methods": {
+        "baseline": {
+          "weighted_sum": {
+            "executed": false,
+            "nondominated_vectors": null,
+            "exact_vectors_recovered": null
+          },
+          "epsilon_constraint": {
+            "executed": false,
+            "nondominated_vectors": null,
+            "exact_vectors_recovered": null
+          }
+        },
+        "dp": {
+          "weighted_sum": {
+            "executed": true,
+            "nondominated_vectors": 1,
+            "exact_vectors_recovered": 1
+          },
+          "epsilon_constraint": {
+            "executed": true,
+            "nondominated_vectors": 1,
+            "exact_vectors_recovered": 1
+          }
+        }
+      }
+    },
+    {
+      "area": "B08",
+      "mode": "cycling",
+      "customers": 8,
+      "packages": 60,
+      "seed": 101,
+      "instance_sha256": "901b4cf0761bf8e551469bc199aaf07db215e29fc1adf4703cd65f5adcf779a3",
+      "case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-v2\\N8\\B08\\cycling",
+      "status": "blocked_after_bounded_recovery",
+      "reason": "Bounded alternative acquisition still lacks supported depot connections",
+      "missing_depot": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "recovery_requests": 64,
+      "recovery_case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-recovery-v1\\N8\\B08\\cycling"
+    },
+    {
+      "area": "B08",
+      "mode": "walking",
+      "customers": 8,
+      "packages": 60,
+      "seed": 101,
+      "instance_sha256": "901b4cf0761bf8e551469bc199aaf07db215e29fc1adf4703cd65f5adcf779a3",
+      "case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-v2\\N8\\B08\\walking",
+      "status": "blocked_after_bounded_recovery",
+      "reason": "Bounded alternative acquisition still lacks supported depot connections",
+      "missing_depot": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "recovery_requests": 64,
+      "recovery_case": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-recovery-v1\\N8\\B08\\walking"
+    }
+  ],
+  "limitations": [
+    "Eligibility conditioned on supported independent driving service after failed joint-mode selection; same final instance tested in all modes",
+    "OSRM profile witnesses are not legal or loaded-cargo-bike certification",
+    "Native ILS logged inf-minus-inf guide warnings for sparse absent arcs; retained solutions certified, search not claimed exhaustive; exact acquired-domain references separate",
+    "Case preparation seconds exclude shared OSRM dataset preprocessing and customer selection; optimization/exact times are individually measured"
+  ]
+}

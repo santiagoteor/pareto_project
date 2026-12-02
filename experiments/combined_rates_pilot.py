@@ -61,10 +61,15 @@ def prepared_catalogue(original,spec):
 
 def prepare(cfg,out,size,area,mode,bundle):
     case=out/f'N{size}/{area}/{mode}';case.mkdir(parents=True,exist_ok=True)
-    instance,file=frozen_instance(size,area,mode)
+    spec=cfg.get('versioned_instances',{}).get(f'N{size}/{area}')
+    if spec:
+        file=PROJECT/spec['path']
+        if sha(file)!=spec['sha256']:raise ValueError('Versioned benchmark changed')
+        instance=read(file)
+    else:instance,file=frozen_instance(size,area,mode)
     manifest=case/'INSTANCE_PROVENANCE.json'
     if manifest.exists() and sha(file)!=read(manifest)['sha256']:raise ValueError('Frozen benchmark changed')
-    save(manifest,dict(source=str(file),sha256=sha(file),generation_seed='preserved from original benchmark; optimization seed is separate'))
+    save(manifest,dict(source=str(file),sha256=sha(file),generation_seed=('deterministic reserve order documented in '+str(file.parent/'SELECTION_RULE.json')+'; optimization seed is separate') if spec else 'preserved from original benchmark; optimization seed is separate'))
     local_instance=case/'instance.json'
     if local_instance.exists() and sha(local_instance)!=sha(file):raise ValueError('Local frozen benchmark bytes changed')
     if not local_instance.exists():shutil.copyfile(file,local_instance)
@@ -87,7 +92,11 @@ def prepare(cfg,out,size,area,mode,bundle):
         save(case/'CATALOGUE_SOURCE.json',override)
     cat,index,partition,report=compile_catalogue(cat,context,bundle)
     save(case/'SUPPORT.json',report);save(case/'partition.json',partition);save(case/'catalogue.json',cat)
-    if report['missing_od_pairs']:raise ValueError('No fully supported candidate path for OD pairs '+str(report['missing_od_pairs']))
+    if report['missing_od_pairs'] and not cfg.get('allow_sparse_supported_domain'):raise ValueError('No fully supported candidate path for OD pairs '+str(report['missing_od_pairs']))
+    if cfg.get('allow_sparse_supported_domain'):
+        eligibility=CombinedFixedPlanDP(bundle,cat,instance,rule,visit_index=index,exclude_origin=False,partition=partition,require_complete_visits=True,**cfg['search_limits'])
+        missing=[i for i in range(1,len(instance['clients'])+1) if not eligibility.fixed_tour((i,))]
+        if missing:raise ValueError('No certified independent service tour for customers '+str(missing))
     save(case/'PREPARED.json',dict(complete=True,preprocessing_seconds=time.perf_counter()-start,paths=len(cat['paths']),distinct_paths_per_od={str((r['u'],r['v'])):len(r['paths']) for r in cat['pairs']},instance_sha256=sha(file),catalogue_sha256=sha(case/'catalogue.json')))
     return case,cat,instance,rule,costfn,index,partition
 

@@ -40,7 +40,11 @@ class Oracle:
  def one_route(self,r):
   k=tuple(r)
   if k not in self.route_cache:
-   chain=[0,*r,0];legs=[self.cat['paths'][self.chosen[u,v][0]] for u,v in zip(chain,chain[1:])]
+   chain=[0,*r,0]
+   if any((u,v) not in self.chosen for u,v in zip(chain,chain[1:])):
+    self.route_cache[k]=dict(order=list(r),path_ids=[],cost_eur=float('inf'),historical_partial=float('inf'),duration_min=float('inf'),load=sum(float(self.instance['clients'][i-1]['Demand']) for i in r),feasible=False,continuations_valid=False,unsupported_arc=True)
+    return self.route_cache[k]
+   legs=[self.cat['paths'][self.chosen[u,v][0]] for u,v in zip(chain,chain[1:])]
    c=sum(self.chosen[u,v][1] for u,v in zip(chain,chain[1:]));h=sum(self.chosen[u,v][2] for u,v in zip(chain,chain[1:]));duration=self.rule.preparation_min+self.rule.service_min*len(r)+sum(p['duration_s'] for p in legs)/60
    load=sum(float(self.instance['clients'][i-1]['Demand']) for i in r)
    joins=[continuation_valid(self.cat,stop,a['id'],b['id']) for stop,a,b in zip(r,legs,legs[1:])]
@@ -114,7 +118,7 @@ class Oracle:
   if plan not in self.cache:
    self.stats['distinct_plans']+=1
    row=self.assemble(plan,[self.one_route(r) for r in plan]);self.record(row)
-   if self.path_substitution and len(flat)==self.n:row=self.substitute(row)
+   if self.path_substitution and len(flat)==self.n and not any(t.get('unsupported_arc') for t in row['tours']):row=self.substitute(row)
    self.cache[plan]=row
   else:self.stats['solution_cache_hits']+=1
   row=self.cache[plan]

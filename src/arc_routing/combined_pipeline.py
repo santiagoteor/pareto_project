@@ -136,6 +136,7 @@ class CombinedGuideOracle(BudgetedBaseline):
         super().__init__(*args,**kwargs);self.engine=engine;apply_combined_guides(self,engine)
     def certify_tour(self,tour):
         row=dict(tour)
+        if row.get('unsupported_arc'):return row
         from .intersection_visits import visit_counts
         counts=visit_counts(self.engine.visit_index.evaluate(row['path_ids']),exclude_origin=self.engine.visits.exclude_origin)
         linear=sum(self.engine.history[pid] for pid in row['path_ids'])

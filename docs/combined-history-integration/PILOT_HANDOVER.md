@@ -1,3 +1,19 @@
+# Latest: actual N8 results saved; 3complete /6blocked
+
+Read RESEARCH_CHARTER.md, AGENTS.md, DEC-070/TEC-070 and N8_ELIGIBLE_RESULTS.md first. All three driving N8cases have exact and heuristic results; B10baseline/DP comparison complete. Seed101,100iterations/patience20. Same8customers/60parcels per common versioned area instance. Original benchmarks/r4 unchanged. Six cycling/walking cases still lack supported hub connections after bounded alternatives. No N20/N50 launched. No pilot Python processes remain.
+
+Main outputs: outputs/arc/combined-pilot/combined-pilot-20261202-eligible-v2 (r6). Supplement: .../combined-pilot-20261202-eligible-recovery-v1 (r8). See N8_ELIGIBLE_RESULTS.md for exact commands, caveats, audits and files. Source-aware receipts: FINAL_VALIDATION.json and CASE_INDEX.json. Existing infinites in native sparse-arc reversal guides generated warnings; do not overstate heuristic adequacy, although all emitted solutions and exact references passed replay. No scientific replacement/imputation policy authorized.
+
+## Historical handovers (preserved; current status above supersedes PIDs)
+
+# Latest: authorized N8 eligibility pilot running (DEC-070)
+
+Run-id `combined-pilot-20261202-eligible-v1`, frozen runtime `research/runtime-snapshots/combined-pilot-20261202-r5`. Original blocked r4 and all prior instances preserved. Actual controller PID22484 (launcher29788); check DRIVER.json, not stale PIDs. Logs and per-customer audit under `outputs/arc/combined-pilot/combined-pilot-20261202-eligible-v1/`. Do not launch a duplicate. Resume ONLY after this controller has exited, using the same E: root/environment and `-m experiments.combined_eligible_pilot` from r5. Existing accepted customers, raw route queries and COMPLETE/job checkpoints are reused. No N20/N50 launched by this controller.
+
+Three service-point contract tests pass. N8 eligibility requires common multimodal support; exact and heuristic engines use identical final acquired domains. Full historical/operational certification remains strict. See DEC-070 and each area's audit/{SELECTION_RULE,CANDIDATES,ACCEPTED}.json. No favorable historical-rate/cost/outcome selection.
+
+## Earlier records (preserved; superseded by current status)
+
 # Current pilot handover — r4 blocked, 2 December 2026
 
 Read RESEARCH_CHARTER.md, AGENTS.md, docs/DECISIONS.md and REPAIR_V4.md first.

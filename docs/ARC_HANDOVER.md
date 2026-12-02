@@ -1,3 +1,7 @@
+# Current N8 pilot — actual results, 2 December2026
+
+Read docs/combined-history-integration/N8_ELIGIBLE_RESULTS.md and PILOT_HANDOVER.md. Three driving cases complete; six cycling/walking blocked after bounded recovery. No active pilot processes, no N20/N50. Preserve source-specific results and consult DEC-070/TEC-070 before continuation. Earlier statuses below are historical.
+
 # Latest combined-H pilot status — 2 December 2026
 
 Read docs/combined-history-integration/PILOT_HANDOVER.md and REPAIR_V4.md. Frozen r4 preflight passed; smoke blocked on eight outgoing client1 OD pairs; controller exited, no N8/N20 jobs. No automatic restart or unsupported-rate fallback. Prior campaign handovers below are historical and do not authorize their resumption.

@@ -24,7 +24,10 @@ def acquire(instance,mode,hosts,context,fields,cache,rule,baseline,neighborhood=
  coords=[(instance['depot']['lon'],instance['depot']['lat'])]+[(c['Longitude'],c['Latitude']) for c in instance['clients']]
  snaps=[];http=hits=0
  # Reuse frozen service coordinates, not a new nearest-road selection.
- if len(instance['clients'])==8:
+ if instance.get('service_points',{}).get(mode):
+  snaps=instance['service_points'][mode]
+  if len(snaps)!=len(coords) or any(math.dist(s['postal'],c)>1e-10 for s,c in zip(snaps,coords)):raise ValueError('Versioned service points do not match instance')
+ elif len(instance['clients'])==8:
   import csv
   source=DATA/'outputs/harmonized-generation/full/service_points.csv'
   rows={r['point_id']:r for r in csv.DictReader(source.open(encoding='utf-8-sig')) if r['scenario_id']==instance['scenario_id'] and r['mode']==mode}
