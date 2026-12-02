@@ -2,9 +2,13 @@
   "cohorts": {
     "8/B10": "47c2543cbf32cf5925c0a2266f3153201850ea9a0bac1acf1f928d5cdddbb50e",
     "8/B04": "e470f118346ac6d2b4d32403ec8adf8f4c4b159379e8d078ac781a0e6ea12380",
-    "8/B08": "901b4cf0761bf8e551469bc199aaf07db215e29fc1adf4703cd65f5adcf779a3"
+    "8/B08": "901b4cf0761bf8e551469bc199aaf07db215e29fc1adf4703cd65f5adcf779a3",
+    "20/B10": "56826b8912864439bc24a10e8c84c9c4b55be0706ad051a004b3a4538d2d2064",
+    "20/B04": "4614d305f6bf2887e6120f6064cb443f5f8f4e9b71776ddb98339aeb12d27d72",
+    "20/B08": "f5bd11872b45a464d866ee811a892a6b62401a6eddca57b5a2e05b0ff5f23857"
   },
   "preferred_runs": [
+    "overnight-20261203-n20",
     "overnight-20261202-r10",
     "combined-pilot-20261202-access-v1",
     "combined-pilot-20261202-eligible-v2"

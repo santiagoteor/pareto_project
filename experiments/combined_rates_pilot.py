@@ -90,6 +90,26 @@ def prepare(cfg,out,size,area,mode,bundle,*,context_override=None):
     if override:
         cat=prepared_catalogue(cat,override)
         save(case/'CATALOGUE_SOURCE.json',override)
+    reference=cfg.get('continuation_reference_catalogues',{}).get(f'N{size}/{area}/{mode}')
+    if reference and (PROJECT/reference).exists():
+        old=read(PROJECT/reference);certs=dict(cat.get('path_transitions',{}));added=0
+        signatures={};witnesses={}
+        def signature(paths,pid,source):
+            cache_key=(source,pid)
+            if cache_key not in signatures:
+                path=paths[pid];body=path.get('body') or read(Path(path['body_file']));leg=body['routes'][0]['legs'][0]
+                signatures[cache_key]=key(dict(nodes=leg['annotation']['nodes'],distances=leg['annotation']['distance'],durations=leg['annotation']['duration'],distance=leg['distance'],duration=leg['duration'],step_geometry=[c for st in leg['steps'] for c in st['geometry']['coordinates']]))
+            return signatures[cache_key]
+        for k,r in old.get('path_transitions',{}).items():
+            ids=[r.get('incoming'),r.get('outgoing')]
+            if not r.get('valid') or r.get('kind')!='exact_full_path_pair' or any(pid not in cat['paths'] for pid in ids):continue
+            if any(abs(cat['paths'][pid]['distance_m']-old['paths'][pid]['distance_m'])>.11 or abs(cat['paths'][pid]['duration_s']-old['paths'][pid]['duration_s'])>.11 for pid in ids):continue
+            if cat['snaps'][r['stop']]['location']!=old['snaps'][r['stop']]['location']:continue
+            witness=Path(r['witness'])
+            if str(witness) not in witnesses:witnesses[str(witness)]=witness.is_file() and sha(witness)==r['witness_sha256']
+            if not witnesses[str(witness)] or any(signature(cat['paths'],pid,'current')!=signature(old['paths'],pid,'original') for pid in ids):continue
+            certs[k]=r;added+=1
+        cat['path_transitions']=certs;save(case/'CONTINUATION_REUSE.json',dict(source=reference,sha256=sha(PROJECT/reference),compatible_pairs=added,no_paths_or_costs_changed=True))
     if hasattr(context,'bind'):context.bind(cat)
     cat,index,partition,report=compile_catalogue(cat,context,bundle)
     if context_override is not None:
@@ -108,7 +128,10 @@ def prepare(cfg,out,size,area,mode,bundle,*,context_override=None):
 def certify(rows,cat,instance,rule,bundle,costfn,index,partition):
     rates=bundle.corridor_rates({u for p in cat['paths'].values() for u in p['unit_lengths_m']})
     def historical(row):
-        c=evaluate_combined(bundle,cat,[t['path_ids'] for t in row['tours']],visit_index=index,exclude_origin=False,partition=partition)
+        used={pid for t in row['tours'] for pid in t['path_ids']}
+        local_cat=dict(cat,paths={pid:cat['paths'][pid] for pid in used})
+        local_partition=dict(partition,paths={pid:partition['paths'][pid] for pid in used})
+        c=evaluate_combined(bundle,local_cat,[t['path_ids'] for t in row['tours']],visit_index=index,exclude_origin=False,partition=local_partition)
         if not c['historical_objective_complete']:raise ValueError('Incomplete historical objective cannot be certified')
         occurrences=[cat['paths'][pid] for tour in row['tours'] for pid in tour['path_ids']]
         approximate=[r for path in occurrences for r in path.get('approved_approximation_pieces',[])]

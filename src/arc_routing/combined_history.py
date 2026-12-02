@@ -84,19 +84,20 @@ def require_partition(catalogue,receipt):
     for pid,path in catalogue['paths'].items():
         intervals=receipt.get('paths',{}).get(pid)
         if intervals is None:raise ValueError('Missing partition evidence for '+pid)
-        measured={}
+        measured={};path_distance=support_distance(path)
         for r in intervals:
             a,b=r['start_m'],r['end_m']
-            if not all(isfinite(x) for x in (a,b)) or not 0<=a<=b<=support_distance(path)+1e-6:raise ValueError('Invalid support interval')
+            if not all(isfinite(x) for x in (a,b)) or not 0<=a<=b<=path_distance+1e-6:raise ValueError('Invalid support interval')
             if r['type'] not in ('corridor','intersection'):raise ValueError('Unknown partition type')
             if r['type']=='intersection':
                 owners=r.get('units',[r.get('unit')])
                 if not owners or len(set(owners))!=len(owners) or any(not isinstance(u,str) or not u for u in owners):raise ValueError('Explicit unique intersection identities required')
             if r['type']=='corridor':measured[r['unit']]=measured.get(r['unit'],0.)+b-a
-        for i,r in enumerate(intervals):
-            for other in intervals[i+1:]:
-                if min(r['end_m'],other['end_m'])-max(r['start_m'],other['start_m'])>1e-6:
-                    raise ValueError('Overlapping corridor/intersection support; assignment decision required')
+        furthest=-float('inf')
+        for r in sorted(intervals,key=lambda r:(r['start_m'],r['end_m'])):
+            if min(furthest,r['end_m'])-r['start_m']>1e-6:
+                raise ValueError('Overlapping corridor/intersection support; assignment decision required')
+            furthest=max(furthest,r['end_m'])
         if set(measured)!=set(path['unit_lengths_m']) or any(abs(v-path['unit_lengths_m'][u])>1e-6 for u,v in measured.items()):
             raise ValueError('Partition evidence does not reproduce existing corridor lengths')
 

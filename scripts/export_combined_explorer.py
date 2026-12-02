@@ -23,13 +23,18 @@ def main():
     r=tracked(f)
     if not r.get('complete') or not r.get('validation',{}).get('complete_deliveries') or not r['validation'].get('capacity_duration_continuity'):continue
     groups.setdefault(r['variant']+'/'+r['method'],[]).extend(r['front']);jobs.append({k:r.get(k) for k in ['variant','method','optimization_seed','iterations','patience','seconds']})
+   partial=folder/'PARTIAL_CERTIFIED.json';partial_valid=False
+   if partial.exists():
+    p=tracked(partial);v=p.get('validation',{});partial_valid=p.get('certified') and v.get('complete_deliveries') and v.get('capacity_duration_continuity')
+    if partial_valid:
+     groups.setdefault(p['variant']+'/'+p['method'],[]).extend(p['front']);jobs.append(dict(variant=p['variant'],method=p['method'],optimization_seed=p['optimization_seed'],complete=False,scope=p['scope']))
    groups['dp/union']=[r for k,rs in list(groups.items()) if k in ('dp/weighted_sum','dp/epsilon_constraint') for r in rs]
    exact=folder/'exact.json';exact_valid=False
    if exact.exists():
     e=tracked(exact);exact_valid=e.get('complete') and e.get('validation',{}).get('complete_deliveries') and e['validation'].get('capacity_duration_continuity')
     if exact_valid:groups['exact']=e['front']
    complete=folder/'COMPLETE.json';done=complete.exists() and tracked(complete).get('complete');blocked=folder/'BLOCKED.json'
-   case=dict(key=ik,run=run.name,size=size,area=area,mode=mode,instance_sha256=ih,complete=bool(done),exact_validated=bool(exact_valid),jobs=jobs,status='validated_pilot' if done else 'exact_validated_heuristics_incomplete' if exact_valid else 'blocked' if blocked.exists() else 'incomplete',summary=tracked(complete) if done else None,block_reason=tracked(blocked).get('error') if blocked.exists() else None)
+   case=dict(key=ik,run=run.name,size=size,area=area,mode=mode,instance_sha256=ih,complete=bool(done),exact_validated=bool(exact_valid),jobs=jobs,status='validated_pilot' if done else 'exact_validated_heuristics_incomplete' if exact_valid else 'validated_partial_budget' if partial_valid else 'blocked' if blocked.exists() else 'incomplete',summary=tracked(complete) if done else None,block_reason=tracked(blocked).get('error') if blocked.exists() else None)
    payload['cases'].append(case)
    for kind,rows in groups.items():
     points=[];unique={}
@@ -62,7 +67,7 @@ def main():
    cohort=selection['cohorts'].get(str(size)+'/'+area)
    for mode in ['driving','cycling','walking']:
     key=f'{size}|{area}|{mode}';candidates=[c for c in payload['cases'] if (c['size'],c['area'],c['mode'])==(size,area,mode) and c['instance_sha256']==cohort];candidates.sort(key=lambda c:(preferences.index(c['run']),not c['complete'],not c['exact_validated']))
-    chosen=next((c for c in candidates if c['complete'] or c['exact_validated']),candidates[0] if candidates else None);payload['current_cases'][key]=chosen or dict(size=size,area=area,mode=mode,status='pending',instance_sha256=cohort)
+    chosen=next((c for c in candidates if c['complete'] or c['exact_validated'] or c['status']=='validated_partial_budget'),candidates[0] if candidates else None);payload['current_cases'][key]=chosen or dict(size=size,area=area,mode=mode,status='pending',instance_sha256=cohort)
  dest=CODE/'research-explorer/combined-data.js';temp=dest.with_suffix('.js.tmp');packed=base64.b64encode(gzip.compress(json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode('utf-8'),mtime=0)).decode('ascii')
  source="window.combinedArchiveReady=(async()=>{const bytes=Uint8Array.from(atob('"+packed+"'),c=>c.charCodeAt(0));window.COMBINED_ARCHIVE=JSON.parse(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text());return window.COMBINED_ARCHIVE;})();\n"
  temp.write_text(source,encoding='utf-8');temp.replace(dest)

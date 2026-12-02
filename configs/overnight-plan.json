@@ -1,0 +1,63 @@
+{
+  "n8_sources": {
+    "8|B10|driving": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-v2\\N8\\B10\\driving",
+    "8|B10|cycling": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-access-v1\\N8\\B10\\cycling",
+    "8|B10|walking": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-access-v1\\N8\\B10\\walking",
+    "8|B04|driving": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-v2\\N8\\B04\\driving",
+    "8|B04|cycling": "outputs\\arc\\combined-pilot\\overnight-20261202-r10\\N8\\B04\\cycling",
+    "8|B04|walking": "outputs\\arc\\combined-pilot\\overnight-20261202-r10\\N8\\B04\\walking",
+    "8|B08|driving": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-eligible-v2\\N8\\B08\\driving",
+    "8|B08|cycling": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-access-v1\\N8\\B08\\cycling",
+    "8|B08|walking": "outputs\\arc\\combined-pilot\\combined-pilot-20261202-access-v1\\N8\\B08\\walking"
+  },
+  "n20_run": "overnight-20261203-n20",
+  "runtime": "research/runtime-snapshots/combined-pilot-20261202-r11",
+  "deadline_start": "2026-12-03T06:00:00+01:00",
+  "deadline_stop": "2026-12-03T06:30:00+01:00",
+  "workers_max": 2,
+  "case_optimization_seconds": 900,
+  "job_seconds": 240,
+  "queue": [
+    {
+      "area": "B10",
+      "mode": "walking"
+    },
+    {
+      "area": "B04",
+      "mode": "walking"
+    },
+    {
+      "area": "B08",
+      "mode": "walking"
+    },
+    {
+      "area": "B10",
+      "mode": "cycling"
+    },
+    {
+      "area": "B04",
+      "mode": "cycling"
+    },
+    {
+      "area": "B08",
+      "mode": "cycling"
+    },
+    {
+      "area": "B10",
+      "mode": "driving"
+    },
+    {
+      "area": "B04",
+      "mode": "driving"
+    },
+    {
+      "area": "B08",
+      "mode": "driving"
+    }
+  ],
+  "n20_instances": {
+    "B10": "outputs\\arc\\definitive\\20261128T125420Z\\N20\\B10\\instance.json",
+    "B04": "outputs\\arc\\definitive\\20261128T125420Z\\N20\\B04\\instance.json",
+    "B08": "outputs\\arc\\definitive\\20261128T125420Z\\N20\\B08\\instance.json"
+  }
+}

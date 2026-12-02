@@ -137,5 +137,8 @@
   },
   "execution_start_cutoff": "2026-12-03T06:00:00+01:00",
   "execution_stop_deadline": "2026-12-03T06:25:00+01:00",
-  "visit_correction": "verified_partial_lineage_return, positive reversed subinterval, no membership-count condition; strict continuation retained"
+  "visit_correction": "verified_partial_lineage_return, positive reversed subinterval, no membership-count condition; strict continuation retained",
+  "continuation_reference_catalogues": {
+    "N20/B08/driving": "outputs/arc/continuity-20261130/N20/N20/B08/driving/catalogue.json"
+  }
 }

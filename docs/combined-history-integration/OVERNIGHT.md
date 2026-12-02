@@ -10,3 +10,13 @@ Actual recovery: no scientific Pythonworker alive; r9allfrozenhashes match, so n
 - Runtime-r9resumed only unfinishedB10walking jobs, retainingfiveold jobs/exact. Worker2112under independent06:00legacycutoff; r10worker9652under06:30watchdog. Guard18644self-test passed on disposablechild, PIDcreationchecked, no uncontrolled restart.
 - Firstwebsiteexport/browserQA passed. Mainshowsvalidatedpilots, exactsourceautomatically, actual method overlays, routes/tours/playback/budget/CSV. Historicalarchivepreserved. Newcombinedpayload~0.6MBgzip. No website data manually invented.
 - PR16and14merges explicitly approved inchat, but GitHubintegration mergeAPIreturns403; do not bypass protections. ExistingPRs remain open. Publish validatednightwork on santiago/overnight-20261202; no mainforcepush.
+
+
+## Current checkpoint ? all nine N8 validated
+N8_GATE.json is ready. Exact vectors by B10/B04/B08: driving5/3/1; cycling45/11/48; walking64/16/14. Weighted recovery206/207, epsilon189/207 (sums of separate cases). B04cycling and walking are corrected r10; other preserved domains have zero compatible newly admitted returns. B10cycling and walking finished in original r9 without customer replacement. Fifteen focused tests and one actual faster-certificate replay pass.
+
+Conditional N20 controller launcher19104/worker11580; deadline guard18644. Inspect outputs/overnight-20261202/CONTROLLER.json, DEADLINE_REGISTRY.json and logs/*.log for current child PIDs. Do not start a duplicate controller. r11 case outputs: outputs/arc/combined-pilot/overnight-20261203-n20/N20. Every case retains common original20/150 instance; bounded search may save PARTIAL_CERTIFIED rather than claim completion. One early N20/B10walking acquisition rejected OSRM annotation/route distance mismatch; this is isolated, not bypassed. All N8 outputs remain complete.
+
+Local website: E:/UPV/Proyectos/Vehicles/pareto_project/research-explorer/index.html. Historical archive: archivo-experimental.html. Canonical exporter plus build --reuse-data preserve old archives and player. Newest browser checks pass1366x768/mobile390x844, method overlays, playback twice, individual tours, budget, CSV and missingN50. No public hosting created.
+
+PR16 and PR14 remain open/mergeable. Researcher explicitly approves both merges, dependencies checked (PR16 is ancestor ofPR14). GitHub app returns403 for merge and PRcreation. Branch santiago/overnight-20261202 is pushed; no bypass of reviews/protection. .editorconfig is preexisting and unstaged. Do not touch Mario's rates/statistical branch.
