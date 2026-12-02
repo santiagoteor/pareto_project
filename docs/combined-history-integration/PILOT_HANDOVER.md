@@ -1,3 +1,9 @@
+# Latest: DEC-071 approved access approximation N8 running
+
+Read RESEARCH_CHARTER.md, AGENTS.md and DEC-071 first. Controller21580(launcher19828), frozen runtime combined-pilot-20261202-r9, output run-id combined-pilot-20261202-access-v1. No new OSRM queries/customers. Existing movement, costs/times unchanged;50mcontextual proxy, mode-specific rates. Portal-to-snap displacement remains explicit rather than an invented physical line. Three prior driving cases preserved. B08cycling completed48exact vectors,48recovered by each DPmethod (651.28s heuristics,88.84s exact). Final read-only reporter launcher22300waits for21580; logs summary-native.*. Per-case jobs/exact/COMPLETE and ACCESS_APPROXIMATION records are saved independently. Check DRIVER.json/logs; never duplicate a live driver. Resume after exit from r9 using -m experiments.combined_access_pilot with PARETO_PROJECT_ROOT and PYTHONPATH as in earlier commands. No N20/N50. Cargo-bike stairs without ramps are genuine potential blockers; do not override.
+
+## Earlier records (preserved)
+
 # Latest: actual N8 results saved; 3complete /6blocked
 
 Read RESEARCH_CHARTER.md, AGENTS.md, DEC-070/TEC-070 and N8_ELIGIBLE_RESULTS.md first. All three driving N8cases have exact and heuristic results; B10baseline/DP comparison complete. Seed101,100iterations/patience20. Same8customers/60parcels per common versioned area instance. Original benchmarks/r4 unchanged. Six cycling/walking cases still lack supported hub connections after bounded alternatives. No N20/N50 launched. No pilot Python processes remain.
@@ -131,3 +137,5 @@ the legacy callers. prepare now binds the actual transfer identity before acquir
 One focused regression passes. Attempt02and immutable-r2are preserved; active
 runtime is-r3. All prepared OSRM datasets/caches are reused, no scientific change.
 Use DRIVER.json/LAUNCH.json for current PIDs; earlier fixed PIDs are historical.
+
+Audit-only canonical correction after r9freeze: nodal projection offset now records actual footprint distance. r9 uses0placeholder for that diagnostic field; NODE_OFFSET_FIELD_NOTICE.json explains it. H, assignments, travelled metres and results unaffected; do not edit the frozen runtime.

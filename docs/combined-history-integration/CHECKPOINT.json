@@ -1,20 +1,20 @@
 {
-  "status": "n8_three_completed_six_blocked_after_bounded_recovery",
+  "status": "approved_access_approximation_n8_running",
   "new_campaigns": 1,
   "new_fits": 0,
   "pr12_merged": true,
   "branch": "santiago/combined-history-integration",
-  "next_action": "Read N8_ELIGIBLE_RESULTS.md. Preserve3completed cases; six blocked fixed-hub connections require justified support, no silent fallback. N20 not admitted.",
+  "next_action": "Monitor existing r9 controller; no duplicate, no new routes/customers. Preserve three driving cases; six new cases use DEC071approximation. No N20/N50.",
   "files": {
     "configs/combined-rates-pilot.json": "e8e5a719ca692043dae2dfaceb9ccc6dbb2df4f2709916707914f3be964c488b",
-    "experiments/combined_rates_pilot.py": "c160d76dbccd0f6e80ff4da82304504f88d81ff8bb06d3c544c17bc876abb589",
+    "experiments/combined_rates_pilot.py": "b8b6cad809e7196e52498e2ad879dedafea7b6f5b53a2defdb36165213b118a8",
     "scripts/check_combined_explorer.py": "1174f37a54ccbd40216ded810fd8ce44a6ee5d8c439d400c57aba195e2f1daac",
     "scripts/export_combined_explorer.py": "63a37c72fe3dcfa3c2237578fd0e5fa6171a8acc0b55a6e599a76b2e3975a2bb",
     "scripts/inspect_intersection_branches.py": "433ddc77aa51f3c022b4a8b7df67d1da7da68cfde9422919e6e1ed328d3d5721",
     "src/arc_routing/combined_history.py": "6c4406ad4c9dbbb5d2a1cc4c28ec84bdf5d29a5bde006a9baa9c6c1b2fa098f4",
-    "src/arc_routing/combined_pipeline.py": "87588348dd5532e782bcb3d71893727cfdaa251592b2064b0fa945c93670ebb8",
+    "src/arc_routing/combined_pipeline.py": "8a61cd91c6baa0ad5f0efac89c1205525fe04680cd55be4bc303362ca1e47c49",
     "src/arc_routing/dp_search.py": "da9582c8ad7f964085715d4d1010199273735706a5858e0946f66390040b02c8",
-    "src/arc_routing/intersection_visits.py": "7787e28de23cbe7a59d451cc508b74b4935aaa0efed351b62e0eae3cb369ff56",
+    "src/arc_routing/intersection_visits.py": "9c031b16e2759bc60c888bed2818f5110fa4610405328af20b0ea82b589dce40",
     "src/arc_routing/osrm.py": "61c21ea24a7198c71d15fc2007233c1fcda74805badb491ae4bbd8819f2b0734",
     "src/arc_routing/path_dp.py": "f4bb36b4497719da140d24c498dd29d4a66a7dc0f6c7ec97fe320c5b23a3c93d",
     "src/arc_routing/path_exact.py": "24788de733804f9f4e398a6d24f0ef43201ec7c82c06495608832acc3a40b291",
@@ -29,7 +29,10 @@
     "experiments/path_dp_study.py": "069c61f68d3b81fd7b0ef58a2171421f2d18e0fa626e7d6139bfe9352fedd0dd",
     "experiments/combined_eligible_pilot.py": "d51460db645273c7da4464f4c43397bf7e017cc838ff7bebfe97983e5a600696",
     "experiments/combined_eligible_recovery.py": "8e8e642468eab774b4c20947b1d0b4fa68090a39208d51375d9ea4a02f983107",
-    "configs/combined-rates-pilot-eligible.json": "40ade494f307e84a492c0558999924bd965904a5b808dd893b4949fbbc2959b1"
+    "configs/combined-rates-pilot-eligible.json": "40ade494f307e84a492c0558999924bd965904a5b808dd893b4949fbbc2959b1",
+    "src/arc_routing/access_approximation.py": "dbd47292bd2a69f049994769f7cbe16b79897abfaee3577c1451d7d6c7a07154",
+    "experiments/combined_access_pilot.py": "13b0cd0b3aeb41a7cc835b54868fd54307525d32cce0adfd2aae488d39980a73",
+    "configs/combined-rates-access-pilot.json": "87f2075eeca49eebd66af24831925081d1638dd2f7c779a0b22591f1686183d6"
   },
   "preserved_reference": "outputs/development/intersection-visits-v1/VALIDATION.json",
   "preserved_reference_sha256": "6171cb96490828cac77a5717924870a74514b634c1ab24693f5952c50760ea2f",
@@ -76,15 +79,15 @@
     "mario/ramas-cruces": "fae5d37",
     "mario/corredores-final": "5693f48"
   },
-  "run_id": "combined-pilot-20261202-eligible-v2",
-  "runtime": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\research\\runtime-snapshots\\combined-pilot-20261202-r6",
+  "run_id": "combined-pilot-20261202-access-v1",
+  "runtime": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\research\\runtime-snapshots\\combined-pilot-20261202-r9",
   "driver_status": "outputs/arc/combined-pilot/combined-pilot-20261202-eligible-v1/DRIVER.json",
   "launch": "outputs\\arc\\combined-pilot\\combined-pilot-20261202\\LAUNCH.json",
   "delivery_evidence": "docs/combined-history-integration/DELIVERY_COMPATIBILITY.json",
-  "controller_pid": null,
+  "controller_pid": 21580,
   "worker_launcher_pid": null,
   "stage": "smoke",
-  "updated_utc": "2026-12-02T16:30:15.425281+00:00",
+  "updated_utc": "2026-12-02T16:59:57.220892+00:00",
   "repair_evidence": "docs/combined-history-integration/REPAIR_V4.md",
   "completed_optimization_jobs": 40,
   "previous_tests": {
@@ -109,5 +112,10 @@
     "actual_completed_jobs": 40,
     "actual_solution_validation_receipts": 149,
     "receipt": "outputs/arc/combined-pilot/combined-pilot-20261202-eligible-v2/FINAL_VALIDATION.json"
-  }
+  },
+  "previous_n8_result": "docs/combined-history-integration/N8_ELIGIBLE_RESULTS.md",
+  "access_completed_cases": 1,
+  "access_pending_cases": 5,
+  "final_reporter_launcher_pid": 22300,
+  "driving_compatibility": "outputs/arc/combined-pilot/combined-pilot-20261202-access-v1/DRIVING_COMPATIBILITY.json"
 }

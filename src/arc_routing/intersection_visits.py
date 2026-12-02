@@ -104,6 +104,10 @@ class PathVisitIndex:
     def fact(self,p,unit):
         evidence=next((e for e in p['evidence'] if e['unit']==unit['id'] and (self.visit_policy=='legacy' or e['status']!='rejected')),None)
         if evidence is None:return Fact(False,True,positive=p['osrm_m']>1e-8) if p['state'] in UNKNOWN else None
+        if p.get('approved_spatial_approximation'):
+            # Approved bounded spatial projection supplies episode entry/exit
+            # witnesses, not new OSM connectivity. Composition remains unchanged.
+            return Fact(True,False,('approved_spatial_entry',unit['id']),('approved_spatial_exit',unit['id']),positive=p['osrm_m']>1e-8)
         u,v=p['u'],p['v'];length=self.edges.setdefault((u,v),dist(self.ev.coords[u],self.ev.coords[v]))
         a,b=p['edge_start_m'],p['edge_end_m'];low=max(0.,min(length,min(a,b)));high=max(0.,min(length,max(a,b)))
         # Equivalent endpoint tests on the existing straight directed edge;

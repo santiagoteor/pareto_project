@@ -59,7 +59,7 @@ def prepared_catalogue(original,spec):
             raise ValueError('Prepared path archive changed an original physical path')
     return candidate
 
-def prepare(cfg,out,size,area,mode,bundle):
+def prepare(cfg,out,size,area,mode,bundle,*,context_override=None):
     case=out/f'N{size}/{area}/{mode}';case.mkdir(parents=True,exist_ok=True)
     spec=cfg.get('versioned_instances',{}).get(f'N{size}/{area}')
     if spec:
@@ -73,7 +73,7 @@ def prepare(cfg,out,size,area,mode,bundle):
     local_instance=case/'instance.json'
     if local_instance.exists() and sha(local_instance)!=sha(file):raise ValueError('Local frozen benchmark bytes changed')
     if not local_instance.exists():shutil.copyfile(file,local_instance)
-    context=load_context();_,_,rules,costfn=load_rules();rule=rules[mode]
+    context=context_override if context_override is not None else load_context();_,_,rules,costfn=load_rules();rule=rules[mode]
     cached=case/'catalogue-raw.json';start=time.perf_counter()
     if cached.exists():cat=read(cached)
     else:
@@ -90,7 +90,12 @@ def prepare(cfg,out,size,area,mode,bundle):
     if override:
         cat=prepared_catalogue(cat,override)
         save(case/'CATALOGUE_SOURCE.json',override)
+    if hasattr(context,'bind'):context.bind(cat)
     cat,index,partition,report=compile_catalogue(cat,context,bundle)
+    if context_override is not None:
+        for pid,path in cat['paths'].items():
+            path['approved_approximation_pieces']=[r for r in report['verified_lineage_recoveries'] if r['path_id']==pid and r['rule'].startswith('approved_')]
+        save(case/'ACCESS_APPROXIMATION.json',dict(policy='researcher-approved bounded adjacent-street/physical-intersection approximation',maximum_snap_m=context.tolerance,short_fragment_m=context.short,physical_distance_added_m=0,physical_time_added_s=0,original_hub=instance['depot'],existing_service_snap=cat['snaps'][0],postal_snap_is_geocoding_displacement_not_a_new_physical_edge=True,proofs=list(context.approximations.values())))
     save(case/'SUPPORT.json',report);save(case/'partition.json',partition);save(case/'catalogue.json',cat)
     if report['missing_od_pairs'] and not cfg.get('allow_sparse_supported_domain'):raise ValueError('No fully supported candidate path for OD pairs '+str(report['missing_od_pairs']))
     if cfg.get('allow_sparse_supported_domain'):
@@ -105,8 +110,15 @@ def certify(rows,cat,instance,rule,bundle,costfn,index,partition):
     def historical(row):
         c=evaluate_combined(bundle,cat,[t['path_ids'] for t in row['tours']],visit_index=index,exclude_origin=False,partition=partition)
         if not c['historical_objective_complete']:raise ValueError('Incomplete historical objective cannot be certified')
+        occurrences=[cat['paths'][pid] for tour in row['tours'] for pid in tour['path_ids']]
+        approximate=[r for path in occurrences for r in path.get('approved_approximation_pieces',[])]
+        if approximate:
+            linear=[r for r in approximate if r['proof']['kind']=='corridor']
+            node_units={u for r in approximate if r['proof']['kind']=='intersection' for u in (r['proof'].get('units') or [r['proof']['unit']])}
+            row['spatial_approximation']=dict(approximated_corridor_m=sum(r['metres'] for r in linear),approximated_intersection_m=sum(r['metres'] for r in approximate if r['proof']['kind']=='intersection'),linear_approximate_H=sum(r['metres']/1000*bundle.payload['corridors'][r['unit']]['mean'] for r in linear),nodal_approximation_H_upper_bound=sum(n*bundle.payload['intersections'][u]['mean'] for u,n in c['accepted_visits'].items() if u in node_units),nodal_bound_definition='Visits to any physical unit touched by approximated membership; includes mixed direct/approximated episodes',physical_distance_added_m=0,physical_time_added_s=0,scope='Approved spatial approximation on actual archived modal paths; not direct geometric identity or door-to-door certification')
+            row['historical_evaluation_scope']='Complete under explicitly approved bounded spatial approximation; direct and approximated contributions separate'
         row.update(historical_components=c,historical_evaluation_complete=True,
-            historical_evaluation_scope='Complete computation on delivered statistical support; not complete safety or individual probability',
+            historical_evaluation_scope=('Complete under approved spatial approximation; direct and approximated contributions separate' if approximate else 'Complete computation on delivered statistical support; not complete safety or individual probability'),
             historical_objective_is_partial=False,full_route_historical_index=c['combined_objective'],
             unknown_m=c['unsupported_m'],intersection_m=c['intersection_supported_m'],combined_spatial_coverage=c['combined_spatial_coverage'])
         return c['combined_objective']

@@ -66,7 +66,7 @@ def compile_catalogue(cat,context,bundle):
                 m=piece['osrm_m'];a=delivered_classification(context,piece,aliases,allow_proven_intersection_union=True)
                 resolved_piece=piece
                 if 'resolved_evidence' in a:
-                    resolved_piece=dict(piece,evidence=a['resolved_evidence'],state='accepted',unit=None if a.get('units') else a['resolved_evidence'][0]['unit'])
+                    resolved_piece=dict(piece,evidence=a['resolved_evidence'],state='accepted',approved_spatial_approximation=a.get('approved_approximation',False),unit=None if a.get('units') else a['resolved_evidence'][0]['unit'])
                     local_recoveries.append(dict(path_id=pid,metres=m,unit=a['unit'],rule=a['rule'],proof=a['provenance'],interval=piece.get('interval'),edge_start_m=piece.get('edge_start_m'),edge_end_m=piece.get('edge_end_m')))
                 resolved_ledger.append(resolved_piece)
                 if a['kind']=='unknown' and a.get('rule')=='pending_intersection_or_boundary':
