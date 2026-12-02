@@ -1,5 +1,5 @@
 {
-  "status": "production_delivery_compatible_authorized_pilot_running",
+  "status": "minimal_transfer_identity_fix_resumed_running",
   "new_campaigns": 1,
   "new_fits": 0,
   "pr12_merged": true,
@@ -7,7 +7,7 @@
   "next_action": "Monitor existing frozen-runtime driver; it runs smoke then N8 then N20 with all existing stage gates. Do not duplicate processes. If blocked inspect BLOCKED.json and logs; same run-id resumes completed jobs without repetition.",
   "files": {
     "configs/combined-rates-pilot.json": "e8e5a719ca692043dae2dfaceb9ccc6dbb2df4f2709916707914f3be964c488b",
-    "experiments/combined_rates_pilot.py": "1188d36ecfc301a3db543832bc6a5ea9f46faad2f15299ff8f7aa7adc964a64f",
+    "experiments/combined_rates_pilot.py": "83ab9d7d122f6ed222ae4b1e466176ea53b0d3237f6a46c9415fba63a16c8e4f",
     "scripts/check_combined_explorer.py": "1174f37a54ccbd40216ded810fd8ce44a6ee5d8c439d400c57aba195e2f1daac",
     "scripts/export_combined_explorer.py": "63a37c72fe3dcfa3c2237578fd0e5fa6171a8acc0b55a6e599a76b2e3975a2bb",
     "scripts/inspect_intersection_branches.py": "433ddc77aa51f3c022b4a8b7df67d1da7da68cfde9422919e6e1ed328d3d5721",
@@ -77,17 +77,11 @@
     "mario/corredores-final": "5693f48"
   },
   "run_id": "combined-pilot-20261202",
-  "runtime": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\research\\runtime-snapshots\\combined-pilot-20261202-r2",
+  "runtime": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\research\\runtime-snapshots\\combined-pilot-20261202-r3",
   "driver_status": "outputs\\arc\\combined-pilot\\combined-pilot-20261202\\DRIVER.json",
   "launch": "outputs\\arc\\combined-pilot\\combined-pilot-20261202\\LAUNCH.json",
   "delivery_evidence": "docs/combined-history-integration/DELIVERY_COMPATIBILITY.json",
-  "controller_pid": 30308,
-  "worker_launcher_pid": 30504,
-  "stage": "smoke",
-  "actual_worker_pid": 30520,
-  "last_health_check": {
-    "worker_cpu_seconds": 171.203125,
-    "worker_rss_bytes": 641961984,
-    "scope": "smoke preprocessing running; no optimization completion claimed"
-  }
+  "controller_pid": 27524,
+  "worker_launcher_pid": 28760,
+  "stage": "smoke"
 }
