@@ -1462,7 +1462,9 @@ checkpoints modified. Details and recoverable state:docs/parallel-work/.
 
 ## New-indicator pilot authorization and blocked delivery — 1 December2026
 Status: CONDITIONAL PILOT AUTHORIZED; SCIENTIFIC/ARTIFACT GATES UNRESOLVED.
-Researcher fixes optimization seeds101/202/303/404/505, pilot101,100ILS iterations
+Update 2 December 2026: the corridor/intersection rate and imputation gate is resolved by PR #12 and PR #15;
+D1-D3 and the combined objective remain to be recorded and wired.
+Researcher fixes optimization seeds 42/101/202/307/509, pilot 101,100ILS iterations
 and patience20, preserving frozen instance-generation seeds and all prior campaigns.
 At main b1bb63e, production imputation is not delivered, D1–D3 remain recorded
 pending, and no combined corridor/nodal objective is implemented. No scientific
