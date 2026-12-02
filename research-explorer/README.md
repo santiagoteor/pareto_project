@@ -171,3 +171,10 @@ are covered by the focused browser check.
 See docs/explorer-method-comparison/README.md for exact generation commands,
 SPF source/validation limits and reporting/ for real archive tables plus an empty
 definitive template. Local entry point remains index.html; no service is needed.
+
+## Recovered method views and combined archive
+
+See [Explorer recovery handover](../docs/explorer-recovery/HANDOVER.md).
+The shared PR11 plot and exact references coexist with PR14 combined archives.
+Use `python -B scripts/check_explorer_recovery.py` for focused offline UI checks.
+No old partial-index result is converted into the combined indicator.
