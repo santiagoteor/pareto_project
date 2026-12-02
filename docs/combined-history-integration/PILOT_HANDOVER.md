@@ -63,7 +63,7 @@ minutes without a new checkpoint. Check actual process CPU, not launcher CPU.
 ## Resume only after the existing controller has stopped
 ```powershell
 $P = 'E:\UPV\Proyectos\Vehicles\pareto_project'
-$R = "$P\research\runtime-snapshots\combined-pilot-20261202-r2"
+$R = "$P\research\runtime-snapshots\combined-pilot-20261202-r3"
 $env:PARETO_PROJECT_ROOT = $P
 $env:PYTHONPATH = $R
 $env:PYTHONDONTWRITEBYTECODE = '1'
@@ -85,3 +85,10 @@ PR14 remains open; final review requested from Mario. No reviews were recorded
 at delivery inspection. The researcher explicitly authorized this staged pilot;
 no PR merge was performed. Final empirical readiness is conditional on actual
 smoke/N8 certifications, not on synthetic tests or this delivery receipt.
+
+## Minimal acquisition identity repair
+The blocked smoke lacked context._arc_transfer_identity, normally assigned by
+the legacy callers. prepare now binds the actual transfer identity before acquire.
+One focused regression passes. Attempt02and immutable-r2are preserved; active
+runtime is-r3. All prepared OSRM datasets/caches are reused, no scientific change.
+Use DRIVER.json/LAUNCH.json for current PIDs; earlier fixed PIDs are historical.

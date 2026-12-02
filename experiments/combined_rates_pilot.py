@@ -61,6 +61,7 @@ def prepare(cfg,out,size,area,mode,bundle):
     if cached.exists():cat=read(cached)
     else:
         tr,trmeta=transfer(context,PROJECT/'cache/arc/combined-transfer',delivered_support=True)
+        context._arc_transfer_identity=tr['identity']
         hosts={};datasets={}
         for preference in cfg['acquisition_preferences']:
             name=preference['name'];settings=dict(cfg,unknown_guard_seconds_per_km=preference['guard'])

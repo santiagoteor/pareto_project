@@ -97,6 +97,19 @@ class CombinedPilotTests(unittest.TestCase):
             self.assertEqual(instance.read_bytes(),raw);self.assertEqual(source.read_bytes(),raw)
             self.assertEqual(json.loads(manifest.read_text())['sha256'],hashlib.sha256(raw).hexdigest())
 
+    def test_prepare_binds_actual_transfer_identity_before_acquisition(self):
+        from experiments.combined_rates_pilot import prepare
+        from types import SimpleNamespace
+        context=SimpleNamespace();cat={'paths':{},'pairs':[]}
+        def acquire(*args,**kwargs):
+            self.assertEqual(args[3]._arc_transfer_identity,'actual-delivered-transfer')
+            return cat
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);source=root/'frozen.json';source.write_text('{"clients": []}')
+            cfg={'acquisition_preferences':[{'name':'economic_priority','alpha':0,'guard':600}],'profiles':{'cycling':'unused'}}
+            with patch('experiments.combined_rates_pilot.frozen_instance',return_value=({'clients':[]},source)), patch('experiments.combined_rates_pilot.load_context',return_value=context), patch('experiments.combined_rates_pilot.load_rules',return_value=({},None,{'cycling':object()},None)), patch('experiments.combined_rates_pilot.transfer',return_value=({'identity':'actual-delivered-transfer'},{})), patch('experiments.combined_rates_pilot.dataset',return_value=('unused',{})), patch('experiments.combined_rates_pilot.acquire',side_effect=acquire), patch('experiments.combined_rates_pilot.compile_catalogue',return_value=(cat,None,{}, {'missing_od_pairs':[]})):
+                prepare(cfg,root,8,'B10','cycling',bundle())
+
     def test_preflight_has_no_external_io_or_rate_fallback(self):
         cfg=json.loads((CODE/'configs/combined-rates-pilot.json').read_text(encoding='utf-8'))
         cfg.pop('intersection_groups',None)
