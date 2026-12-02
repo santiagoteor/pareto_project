@@ -1,7 +1,10 @@
 """Negative binomial (NB2) safety performance functions for corridors.
 
-log mu = log(reference_km * years) + b0 + road-type dummies (reference: local)
+log mu = log(years) + b0 + bL log(longitud_km) + road-type dummies (reference: local)
          + oneway + carril_bici
+
+bL is estimated, not fixed at 1. The fixed-offset form (log mu = log(longitud_km * years) + ...)
+is PROPORTIONAL_VARIABLES, kept as a sensitivity analysis.
 
 The speed limit (limite_30) is left out of the model; it can be added back for a
 sensitivity analysis with variables=SENSITIVITY_VARIABLES.
@@ -21,9 +24,12 @@ import statsmodels.api as sm
 
 DUMMIES = ('principal', 'conexion', 'calmada')
 BINARIES = ('oneway', 'carril_bici')
-# Intersection models use the same code with their own variables (rates/junctions.py).
-VARIABLES = DUMMIES + BINARIES
+LENGTH = 'longitud_km'
+LENGTH_TERM = 'log_longitud'
+PROPORTIONAL_VARIABLES = DUMMIES + BINARIES
+VARIABLES = PROPORTIONAL_VARIABLES + (LENGTH_TERM,)
 SENSITIVITY_VARIABLES = VARIABLES + ('limite_30',)
+LENGTH_ONLY = (LENGTH_TERM,)
 ROAD_TYPES = DUMMIES + ('local',)
 # Order in which variables are removed if a model does not converge.
 REMOVAL_ORDER = ('limite_30', 'carril_bici', 'oneway', 'semaforo', 'ramas_4mas', 'calmada', 'conexion', 'principal')
@@ -31,6 +37,10 @@ DEFAULT_MODELS = Path(__file__).resolve().parents[1] / 'outputs' / 'rates' / 'sp
 
 
 def design_value(features, variable):
+    if variable == LENGTH_TERM:
+        if not features[LENGTH] > 0:
+            raise ValueError(LENGTH + ' must be positive')
+        return math.log(features[LENGTH])
     if variable in DUMMIES:
         return float(features['tipo_via'] == variable)
     value = features[variable]
@@ -53,24 +63,25 @@ class SPFModel:
     log_likelihood: float = None
 
     def rate(self, features):
-        """Expected accidents per reference km and year."""
+        """Expected accidents per km and year: mu / (longitud_km x years)."""
         if features['tipo_via'] not in ROAD_TYPES:
             raise ValueError('No SPF for road type: ' + str(features['tipo_via']))
         eta = self.coefficients['const']['beta']
         for variable in self.variables:
             eta += self.coefficients[variable]['beta'] * design_value(features, variable)
-        return math.exp(eta)
+        # With the length term, exp(eta) is accidents per corridor and year.
+        return math.exp(eta) / features[LENGTH] if LENGTH_TERM in self.variables else math.exp(eta)
 
     def predict_mu(self, features):
         """Expected accidents over the period for one stretch.
 
-        features: tipo_via, oneway, carril_bici, reference_km (plus limite_30 for a
+        features: tipo_via, oneway, carril_bici, longitud_km (plus limite_30 for a
         sensitivity model that includes it) and, optionally, years (default: the number of years used in the fit).
         """
-        km = features['reference_km']
+        km = features[LENGTH]
         years = features.get('years', self.years)
         if km is None or not math.isfinite(km) or km < 0 or years <= 0:
-            raise ValueError('reference_km must be non-negative and years positive')
+            raise ValueError('longitud_km must be non-negative and years positive')
         return km * years * self.rate(features)
 
 
@@ -78,6 +89,9 @@ def _usable_variables(rows, y, group, decisions, candidates, noun):
     """Drop dummies and indicators that cannot be estimated in this model."""
     variables = []
     for variable in candidates:
+        if variable == LENGTH_TERM:
+            variables.append(variable)
+            continue
         column = np.array([design_value(r, variable) for r in rows])
         if column.sum() == 0:
             reason = f'ningún {noun} con valor 1'
@@ -123,7 +137,8 @@ def _try_fit(y, x, offset):
 def fit_spf(rows, counts, group, years, variables=VARIABLES, exposure=None, noun='corredor'):
     """rows: feature dicts with tipo_via; counts: mass per row over the period.
 
-    exposure: one positive value per row; by default reference_km x years (corridors).
+    exposure: one positive value per row; by default years if the model has the length term,
+    else longitud_km x years (corridors).
     """
     y = np.asarray([float(c) for c in counts])
     if len(rows) != len(y) or not len(rows) or y.sum() <= 0 or (y < 0).any():
@@ -131,7 +146,8 @@ def fit_spf(rows, counts, group, years, variables=VARIABLES, exposure=None, noun
     if any(r['tipo_via'] not in ROAD_TYPES for r in rows):
         raise ValueError('Rows of other road types must be excluded before fitting')
     if exposure is None:
-        exposure = [r['reference_km'] * years for r in rows]
+        # The length term carries the length; otherwise the length is a fixed offset.
+        exposure = [years] * len(rows) if LENGTH_TERM in variables else [r[LENGTH] * years for r in rows]
     offset = np.log(exposure)
     decisions = []
     variables = _usable_variables(rows, y, group, decisions, variables, noun)
@@ -140,9 +156,10 @@ def fit_spf(rows, counts, group, years, variables=VARIABLES, exposure=None, noun
         result = None
         if np.linalg.matrix_rank(x) == x.shape[1]:
             result = _try_fit(y, x, offset)
-        if result is not None or not variables:
+        removable = [v for v in REMOVAL_ORDER if v in variables]
+        if result is not None or not removable:
             break
-        removed = next(v for v in REMOVAL_ORDER if v in variables)
+        removed = removable[0]
         variables.remove(removed)
         decisions.append(f'{group}: se quita {removed} (el ajuste no converge o la matriz es singular)')
     if result is None:
@@ -160,23 +177,13 @@ def fit_spf(rows, counts, group, years, variables=VARIABLES, exposure=None, noun
                     decisions, float(result.llf))
 
 
-def offset_check(rows, counts, years, variables):
-    """Same model with log(reference_km) as a free covariate and offset log(years).
-
-    Returns beta of log length with its HC0 95 % interval, or None if it does not converge.
-    """
-    y = np.asarray([float(c) for c in counts])
-    x = np.column_stack([np.ones(len(rows))] + [[design_value(r, v) for r in rows] for v in variables]
-                        + [np.log([r['reference_km'] for r in rows])])
-    if np.linalg.matrix_rank(x) != x.shape[1]:
+def length_elasticity(model):
+    """beta of log(longitud_km) with its HC0 95 % interval, or None if the model has no length term."""
+    if not model.converged or LENGTH_TERM not in model.coefficients:
         return None
-    result = _try_fit(y, x, np.full(len(rows), math.log(years)))
-    if result is None:
-        return None
-    beta, se = float(result.params[-2]), float(result.bse[-2])
-    low, high = beta - 1.959963984540054 * se, beta + 1.959963984540054 * se
-    return dict(beta=beta, se=se, low=low, high=high, contains_one=bool(low <= 1 <= high),
-                k=float(result.params[-1]), log_likelihood=float(result.llf))
+    c = model.coefficients[LENGTH_TERM]
+    low, high = c['beta'] - 1.959963984540054 * c['se'], c['beta'] + 1.959963984540054 * c['se']
+    return dict(beta=c['beta'], se=c['se'], low=low, high=high, contains_one=bool(low <= 1 <= high))
 
 
 def save_models(models, path):
