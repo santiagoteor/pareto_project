@@ -11,11 +11,11 @@ from .rate_integration import require_dimensions,NODE_UNITS,evaluate_components
 
 def freeze(e):
     return (e.origin,e.inside,e.unknown,e.pending,e.entry,e.exit,e.first_pair,e.last_pair,
-            tuple((k,tuple(v)) for k,v in sorted(e.waiting.items())),e.position,getattr(e,"motion",None))
+            tuple((k,tuple(v)) for k,v in sorted(e.waiting.items())),e.position,getattr(e,"partial_arms",None),getattr(e,"motion",None))
 
 def thaw(s):
-    e=Episode() if s[-1] is None else CirculationEpisode();(e.origin,e.inside,e.unknown,e.pending,e.entry,e.exit,e.first_pair,e.last_pair,w,e.position,motion)=s
-    if motion is not None:e.motion=motion
+    e=Episode() if s[-1] is None else CirculationEpisode();(e.origin,e.inside,e.unknown,e.pending,e.entry,e.exit,e.first_pair,e.last_pair,w,e.position,partial_arms,motion)=s
+    if motion is not None:e.motion=motion;e.partial_arms=partial_arms
     e.waiting={k:list(v) for k,v in w};return e
 
 class VisitCost:

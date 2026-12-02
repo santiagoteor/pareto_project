@@ -19,6 +19,7 @@ class Fact:
     gate_entry:tuple|None=None
     gate_exit:tuple|None=None
     positive:bool=True
+    partial_arm:tuple|None=None
 
 class Episode:
     """One open episode: entry/exit and unmatched gates across zero-distance gaps."""
@@ -58,14 +59,25 @@ class Episode:
 class CirculationEpisode(Episode):
     """Approved circulation rule; legacy Episode stays unchanged for old evidence."""
     def __init__(self,origin=False):
-        super().__init__(origin);self.motion=False
+        super().__init__(origin);self.motion=False;self.partial_arms=()
     def feed(self,facts):
         facts=tuple(facts)
         self.motion|=any(f.inside and f.positive for f in facts)
+        for f in facts:
+            if f.positive:
+                if self.partial_arms is not None:
+                    self.partial_arms=(*self.partial_arms,f.partial_arm) if f.partial_arm is not None and len(self.partial_arms)<2 else None
         super().feed(facts)
     def finish(self,destination=False):
         if not self.motion:return None  # Stationary membership is not a visit.
         event=super().finish(destination)
+        if (event and not event['accepted'] and not self.origin and not destination
+                and not self.unknown and not self.pending and self.partial_arms
+                and len(self.partial_arms)==2):
+            a,b=self.partial_arms
+            # Same original edge, opposite directions, identical traversed subinterval.
+            if a[:3]==(b[0],b[2],b[1]) and abs(a[3]-b[4])<=1e-6 and abs(a[4]-b[3])<=1e-6:
+                event.update(type='return_same_arm',accepted=True,resolution='verified_partial_lineage_return',pending_reason=None)
         if event and destination and not self.origin and self.entry is None:
             event.update(type='pending',accepted=False,resolution='pending',pending_reason='destination_without_verified_entry')
         return event
@@ -119,7 +131,12 @@ class PathVisitIndex:
                       and tuple(segment['tags'].get(k) for k in ('layer','level','bridge','tunnel'))==tuple(unit['signature']))
         gin=(v,u) if eligible and v in unit['nodes'] and abs(b-length)<=.2 else None
         gout=(u,v) if eligible and u in unit['nodes'] and a<=.2 else None
-        return Fact(True,evidence['status'] not in ('lineage','context_accepted'),entry,exit,gin,gout,p['osrm_m']>1e-8)
+        partial=None
+        if (self.visit_policy=='circulation' and eligible and p['state']=='accepted'
+                and evidence['status']=='lineage' and entry is None and exit is None
+                and gin is None and gout is None and 0<a<b<length and p['osrm_m']>1e-8):
+            partial=(p['segment'],u,v,a,b) if u<v else (p['segment'],u,v,length-a,length-b)
+        return Fact(True,evidence['status'] not in ('lineage','context_accepted'),entry,exit,gin,gout,p['osrm_m']>1e-8,partial)
     def add(self,key,ledger):
         if key in self.paths:raise ValueError('Path already compiled; use an explicit profile/provenance key')
         units={e['unit'] for p in ledger for e in p['evidence'] if self.ev.units[e['unit']]['type']=='intersection' and (self.visit_policy=='legacy' or e['status']!='rejected')}

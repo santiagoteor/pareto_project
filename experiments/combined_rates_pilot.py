@@ -131,7 +131,12 @@ def annotate(row):
 
 def compute(cfg,prepared,bundle,*,smoke=False):
     case,cat,instance,rule,costfn,index,partition=prepared
-    def engine():return CombinedFixedPlanDP(bundle,cat,instance,rule,visit_index=index,exclude_origin=False,partition=partition,require_complete_visits=True,**cfg['search_limits'])
+    from src.arc_routing.path_dp import DeadlineReached
+    launch_limit=datetime.datetime.fromisoformat(cfg['execution_start_cutoff']).timestamp() if cfg.get('execution_start_cutoff') else float('inf')
+    stop_limit=datetime.datetime.fromisoformat(cfg['execution_stop_deadline']).timestamp() if cfg.get('execution_stop_deadline') else float('inf')
+    def start_gate():
+        if time.time()>=launch_limit:raise DeadlineReached('No new experimental job after local06:00 deadline')
+    def engine():return CombinedFixedPlanDP(bundle,cat,instance,rule,visit_index=index,exclude_origin=False,partition=partition,require_complete_visits=True,deadline=stop_limit,**cfg['search_limits'])
     rates=bundle.corridor_rates({u for p in cat['paths'].values() for u in p['unit_lengths_m']})
     # Shared prospective guide scales derived only from acquired coefficients,
     # never from old optimization results. They are not feasibility bounds.
@@ -141,7 +146,10 @@ def compute(cfg,prepared,bundle,*,smoke=False):
     def job(variant,alpha,epsilon=None):
         name=key(dict(variant=variant,alpha=alpha,epsilon=epsilon,seed=cfg['pilot_seed']))[:16];file=case/'jobs'/(name+'.json')
         if file.exists() and read(file).get('complete'):return read(file)
-        e=engine();cls=DPOracle if variant=='dp' else CombinedGuideOracle
+        start_gate()
+        e=engine()
+        if cfg.get('maximum_job_seconds'):e.deadline=min(stop_limit,time.time()+cfg['maximum_job_seconds'])
+        cls=DPOracle if variant=='dp' else CombinedGuideOracle
         oracle=cls(cat,instance,rule,rates,alpha,epsilon,cscale,hscale,engine=e)
         start=time.perf_counter()
         attempt=case/'attempts'/(name+'-'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%f')+'.json')
@@ -149,6 +157,7 @@ def compute(cfg,prepared,bundle,*,smoke=False):
         def partial(error=None):
             save(attempt,dict(complete=False,certified=False,variant=variant,alpha=alpha,epsilon=epsilon,optimization_seed=cfg['pilot_seed'],stats=dict(oracle.stats),front=oracle.discovery_front,history=oracle.profile_history,error=error))
         def observe(row):
+            e.check()
             nonlocal observations
             observations+=1
             if observations%50==0:partial()
@@ -173,7 +182,8 @@ def compute(cfg,prepared,bundle,*,smoke=False):
     if n==8:
         if exact_file.exists():exact=read(exact_file)['front']
         else:
-            e=CombinedFixedPlanDP(bundle,cat,instance,rule,visit_index=index,exclude_origin=False,partition=partition,require_complete_visits=True,**cfg['exact_limits'])
+            start_gate()
+            e=CombinedFixedPlanDP(bundle,cat,instance,rule,visit_index=index,exclude_origin=False,partition=partition,require_complete_visits=True,deadline=stop_limit,**cfg['exact_limits'])
             start=time.perf_counter()
             try:labels=held_karp(e)
             except BaseException as error:
