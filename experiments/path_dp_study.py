@@ -49,7 +49,7 @@ def load_case(size,area,mode):
       path_count_distribution=dict(__import__('collections').Counter(len(p['paths']) for p in cat['pairs'])))
     return cat,instance,rule,rates,costfn,scales,meta
 
-def validate_rows(rows,cat,instance,rule,rates,costfn):
+def validate_rows(rows,cat,instance,rule,rates,costfn,*,historical_evaluator=None):
     from collections import Counter
     from src.arc_routing.catalogue import continuation_valid
     max_cost=max_h=0.
@@ -67,6 +67,7 @@ def validate_rows(rows,cat,instance,rule,rates,costfn):
             km=sum(p['distance_m'] for p in paths)/1000
             _,_,money=costfn(distance_km=km,total_duration_min=dur,route_count=1,route_start_time_per_route_min=rule.preparation_min,cost_per_km=rule.cost_per_km,labor_cost_per_hour=rule.labor_per_hour)
             c+=money;h+=sum(l/1000*rates[u] for p in paths for u,l in p['unit_lengths_m'].items());duration_total+=dur;distance+=km*1000
+        if historical_evaluator is not None:h=historical_evaluator(row)
         max_cost=max(max_cost,abs(c-row['objectives'][0]));max_h=max(max_h,abs(h-row['objectives'][1]))
         assert abs(duration_total-row['duration_min'])<1e-7 and abs(distance-row['distance_m'])<1e-6
     assert max_cost<1e-8 and max_h<1e-8

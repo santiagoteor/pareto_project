@@ -1,8 +1,21 @@
+# Current integration status — 2 December 2026
+
+D2 is resolved; the boundary-aware combined objective and approved approximate
+OSRM acquisition are implemented on PR14. PR11/12/13/15 are merged into main.
+Prospective seeds101/202/303/404/505 supersede the earlier prepared list; only
+pilot101is authorized now, with100iterations/patience20. Frozen instances,
+instance-generation seeds and historical campaigns remain unchanged.
+See configs/combined-rates-pilot.json and docs/combined-history-integration/.
+Final artifacts and denominator/event-assignment/support compatibility must be
+confirmed before the staged smoke/N8/D1/N20 pilot. No experiments run in this merge.
+The remainder below preserves earlier delivery snapshots; its pending-D2 and
+unmerged-PR statements are historical, not current.
+
 # New-indicator pilot: blocked before execution
 
 ## Researcher authorization preserved
 N8 smoke test, nine exact N8 neighbourhood–mode references and paired heuristics,
-then nine bounded N20 cases if N8 succeeds. Optimization seeds 42, 101, 202, 307, 509
+then nine bounded N20 cases if N8 succeeds. Optimization seeds 101, 202, 303, 404, 505
 (those of configs/parallel-rates-prepared.json); initial pilot 101;100maximum ILS iterations, patience20. No N50. Frozen instance
 generation seeds, customer demand, previous results and campaign seeds unchanged.
 The request JSON is not executable and must not be passed to the legacy runner.

@@ -11,15 +11,19 @@ def docker(args,log=None):
   with log.open('a',encoding='utf-8') as f:f.write(r.stdout+r.stderr)
  if r.returncode:raise RuntimeError('Docker failed: '+' '.join(args)+'\n'+r.stderr[-2000:])
  return r.stdout.strip()
-def dataset(mode,pref,alpha,rates,transfer,settings,rule,*,rate_bundle=None,predictor=None,allow_synthetic=False):
+def dataset(mode,pref,alpha,rates,transfer,settings,rule,*,rate_bundle=None,predictor=None,allow_synthetic=False,historical_objective='corridor'):
+ if historical_objective not in ('corridor','combined'):raise ValueError('Unknown acquisition objective')
+ if historical_objective=='combined' and rate_bundle is None:raise ValueError('Combined acquisition requires explicit delivered corridor/intersection rates')
  bundle_weights=None
  if rate_bundle is not None:
   from .rate_interface import GROUP
   if rate_bundle.payload['group']!=GROUP[mode]:raise ValueError('RateBundle modal group does not match OSRM profile')
   if rate_bundle.payload['status']=='synthetic_test' and not allow_synthetic:
    raise ValueError('Synthetic RateBundle cannot build a scientific OSRM dataset')
-  from .rate_integration import acquisition_weights
-  bundle_weights=acquisition_weights(rate_bundle,transfer,predictor=predictor)
+  from .rate_integration import acquisition_weights,combined_acquisition_weights
+  weight_fn=combined_acquisition_weights if historical_objective=="combined" else acquisition_weights
+  if historical_objective=='combined' and settings.get('unknown_guard_seconds_per_km',0)<=0:raise ValueError('Explicit positive acquisition guard required')
+  bundle_weights=weight_fn(rate_bundle,transfer,predictor=predictor,**({'allow_guarded_missing':True} if historical_objective=='combined' else {}))
  elif predictor is not None:raise ValueError('SPF callback requires an explicit RateBundle')
  image=docker(['inspect','osrm-barcelona-'+mode,'--format','{{.Image}}'])
  base=docker(['exec','osrm-barcelona-'+mode,'cat','/opt/'+NAMES[mode]+'.lua'])
@@ -27,6 +31,7 @@ def dataset(mode,pref,alpha,rates,transfer,settings,rule,*,rate_bundle=None,pred
  pbf=glims_root(settings)/'data/osrm/barcelona.osm.pbf'
  binding={'generator_sha256':sha(Path(__file__)),'image':image,'profile_sha':key(base),'pbf_sha':sha(pbf),'mode':mode,'alpha':alpha,'rates':key(rates),'transfer':transfer['identity'],'rule':rule.__dict__,'unknown_guard_seconds_per_km':settings['unknown_guard_seconds_per_km']}
  if bundle_weights is not None:binding['rate_bundle_weights']=key(bundle_weights)
+ if historical_objective=='combined':binding['acquisition_objective']='approximate_combined_density';binding['final_objective']='boundary_aware_circulation_visits'
  identity=key(binding)[:18]
  # Reuse the separately validated car adapter's compiled input, not its solutions.
  if mode=='driving':

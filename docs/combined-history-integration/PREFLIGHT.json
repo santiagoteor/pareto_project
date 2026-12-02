@@ -1,0 +1,12 @@
+{
+  "ready": true,
+  "reasons": [],
+  "missing": [],
+  "available_modes": [
+    "driving",
+    "cycling",
+    "walking"
+  ],
+  "invalid": [],
+  "new_experiments": 0
+}

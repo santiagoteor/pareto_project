@@ -8,13 +8,14 @@ def held_karp(engine):
     full=(1<<n)-1;loads=[0.]*(full+1)
     for mask in range(1,full+1):
         bit=mask&-mask;loads[mask]=loads[mask^bit]+engine.load[bit.bit_length()]
-    states={0:{(0,None):[Label(0.,0.,engine.rule.preparation_min)]}}
+    states={0:{(0,None):[engine.initial_label(0.,engine.rule.preparation_min)]}}
     tours={};visited_states=0
     for mask in range(full+1):
         engine.check();current=states.pop(mask,{})
         if not current:continue
         closed=[]
-        for (last,incoming),labels in current.items():
+        for (last,state_key),labels in current.items():
+            incoming=labels[0].paths[-1] if labels[0].paths else None
             visited_states+=1
             if mask:
                 for pid in engine.options.get((last,0),()):
@@ -23,18 +24,20 @@ def held_karp(engine):
                     for a in labels:
                         duration=a.duration+p['duration_s']/60
                         if duration<=engine.rule.maximum_duration_min+1e-8:
-                            engine.insert(closed,Label(a.cost+p['travel_cost_eur'],a.history+engine.history[pid],duration,a.paths+(pid,),a.order))
+                            finished=engine.finish_label(engine.extend_label(a,pid,duration,a.order))
+                            if finished is not None:engine.insert(closed,finished)
             for next_stop in range(1,n+1):
                 bit=1<<(next_stop-1)
                 if mask&bit or loads[mask|bit]>engine.rule.capacity:continue
                 for pid in engine.options.get((last,next_stop),()):
                     if incoming is not None and not engine.compatible(last,incoming,pid):continue
-                    p=engine.cat['paths'][pid];destination=states.setdefault(mask|bit,{}).setdefault((next_stop,pid),[])
+                    p=engine.cat['paths'][pid]
                     for a in labels:
                         duration=a.duration+engine.rule.service_min+p['duration_s']/60
                         if duration>engine.rule.maximum_duration_min+1e-8:continue
-                        engine.insert(destination,Label(a.cost+p['travel_cost_eur']+engine.rule.service_min/60*engine.rule.labor_per_hour,
-                            a.history+engine.history[pid],duration,a.paths+(pid,),a.order+(next_stop,)))
+                        label=engine.extend_label(a,pid,duration,a.order+(next_stop,),engine.rule.service_min/60*engine.rule.labor_per_hour)
+                        destination=states.setdefault(mask|bit,{}).setdefault((next_stop,engine.continuation_key(pid,label)),[])
+                        engine.insert(destination,label)
         if closed:tours[mask]=objective_front(closed)
         active=sum(len(v) for layer in states.values() for v in layer.values())
         engine.stats['maximum_active_exact_labels']=max(engine.stats['maximum_active_exact_labels'],active)

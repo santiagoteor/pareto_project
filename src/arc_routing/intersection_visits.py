@@ -55,6 +55,21 @@ class Episode:
         return dict(type=typ,accepted=typ!='pending',origin_inside=self.origin,destination_inside=destination,
                     resolution=resolution,pending_reason=reason)
 
+class CirculationEpisode(Episode):
+    """Approved circulation rule; legacy Episode stays unchanged for old evidence."""
+    def __init__(self,origin=False):
+        super().__init__(origin);self.motion=False
+    def feed(self,facts):
+        facts=tuple(facts)
+        self.motion|=any(f.inside and f.positive for f in facts)
+        super().feed(facts)
+    def finish(self,destination=False):
+        if not self.motion:return None  # Stationary membership is not a visit.
+        event=super().finish(destination)
+        if event and destination and not self.origin and self.entry is None:
+            event.update(type='pending',accepted=False,resolution='pending',pending_reason='destination_without_verified_entry')
+        return event
+
 @dataclass(frozen=True,slots=True)
 class BoundarySummary:
     whole:tuple|None  # None means that a verified outside piece separates ends.
@@ -62,14 +77,14 @@ class BoundarySummary:
     tail:tuple=()
     interior:tuple=()
 
-def compress(facts):
+def compress(facts,episode_type=Episode):
     """None is an outside separator. Keep raw facts only at open path ends."""
     outside=[i for i,f in enumerate(facts) if f is None]
     if not outside:return BoundarySummary(whole=tuple(facts))
     first,last=outside[0],outside[-1];interior=[];run=[]
     for f in facts[first+1:last+1]:
         if f is None:
-            state=Episode();state.feed(run);event=state.finish()
+            state=episode_type();state.feed(run);event=state.finish()
             if event:interior.append(event)
             run=[]
         else:run.append(f)
@@ -81,12 +96,18 @@ class PathVisitIndex:
     Keys must include profile/provenance when shared across modal catalogues.
     Precomputation reads existing directed OSM nodes and literal level tags only.
     """
-    def __init__(self,evaluator):
+    def __init__(self,evaluator,*,visit_policy="legacy"):
+        if visit_policy not in ("legacy","circulation"):raise ValueError("Unknown visit policy")
+        self.visit_policy=visit_policy;self.episode_type=CirculationEpisode if visit_policy=="circulation" else Episode
         if not evaluator.visit_options.get('ordered_gate_passages'):raise ValueError('This composer requires the existing ordered-gate visit contract')
         self.ev=evaluator;self.paths={};self.edges={};self.pieces=0;self.boundary_facts=0
     def fact(self,p,unit):
-        evidence=next((e for e in p['evidence'] if e['unit']==unit['id']),None)
+        evidence=next((e for e in p['evidence'] if e['unit']==unit['id'] and (self.visit_policy=='legacy' or e['status']!='rejected')),None)
         if evidence is None:return Fact(False,True,positive=p['osrm_m']>1e-8) if p['state'] in UNKNOWN else None
+        if p.get('approved_spatial_approximation'):
+            # Approved bounded spatial projection supplies episode entry/exit
+            # witnesses, not new OSM connectivity. Composition remains unchanged.
+            return Fact(True,False,('approved_spatial_entry',unit['id']),('approved_spatial_exit',unit['id']),positive=p['osrm_m']>1e-8)
         u,v=p['u'],p['v'];length=self.edges.setdefault((u,v),dist(self.ev.coords[u],self.ev.coords[v]))
         a,b=p['edge_start_m'],p['edge_end_m'];low=max(0.,min(length,min(a,b)));high=max(0.,min(length,max(a,b)))
         # Equivalent endpoint tests on the existing straight directed edge;
@@ -101,22 +122,22 @@ class PathVisitIndex:
         return Fact(True,evidence['status'] not in ('lineage','context_accepted'),entry,exit,gin,gout,p['osrm_m']>1e-8)
     def add(self,key,ledger):
         if key in self.paths:raise ValueError('Path already compiled; use an explicit profile/provenance key')
-        units={e['unit'] for p in ledger for e in p['evidence'] if self.ev.units[e['unit']]['type']=='intersection'}
-        default=compress([Fact(False,True,positive=p['osrm_m']>1e-8) if p['state'] in UNKNOWN else None for p in ledger])
-        summaries={uid:compress([self.fact(p,self.ev.units[uid]) for p in ledger]) for uid in units}
+        units={e['unit'] for p in ledger for e in p['evidence'] if self.ev.units[e['unit']]['type']=='intersection' and (self.visit_policy=='legacy' or e['status']!='rejected')}
+        default=compress([Fact(False,True,positive=p['osrm_m']>1e-8) if p['state'] in UNKNOWN else None for p in ledger],self.episode_type)
+        summaries={uid:compress([self.fact(p,self.ev.units[uid]) for p in ledger],self.episode_type) for uid in units}
         self.paths[key]=(default,summaries);self.pieces+=len(ledger)
         self.boundary_facts+=sum(len(s.whole) if s.whole is not None else len(s.head)+len(s.tail) for s in [default,*summaries.values()])
     def evaluate(self,keys):
         paths=[self.paths[k] for k in keys];units=set().union(*(s.keys() for _,s in paths));visits=[]
         for uid in sorted(units):
-            state=Episode(origin=True);events=[]
+            state=self.episode_type(origin=True);events=[]
             for default,summaries in paths:
                 summary=summaries.get(uid,default)
                 if summary.whole is not None:state.feed(summary.whole);continue
                 state.feed(summary.head);event=state.finish()
                 if event:events.append(event)
                 events.extend(summary.interior)
-                state=Episode();state.feed(summary.tail)
+                state=self.episode_type();state.feed(summary.tail)
             event=state.finish(destination=True)
             if event:events.append(event)
             for number,event in enumerate(events,1):visits.append(dict(event,unit=uid,episode=number,reentry=number>1))

@@ -1,0 +1,24 @@
+{
+  "archive_sha256": "08510a3ec1c84b8b9dff170a75eed69e43831fd5d56292a9ea80d5bf0b737fae",
+  "sources_match": true,
+  "event_assignment_replayed": true,
+  "estimated_legacy_flag_false_corridors": 147,
+  "corrected_exclusions_unknown": 23,
+  "excluded_event_mass": 0,
+  "physical_J": 1833,
+  "physical_P": 1496,
+  "literal_levels_consistent": true,
+  "overlap_correction_m": 383.13639046423157,
+  "statistical_delivery_confirmed": true,
+  "scope": "source hashes, exact event-count replay, corrected geometric denominators and physical-map/routing-source identity; every acquired path/tour remains independently subject to strict support and visit certification",
+  "integration_tests": {
+    "run": 58,
+    "passed": 53,
+    "skipped": 5,
+    "errors": 0,
+    "statsmodels": "0.15.0"
+  },
+  "production_fits": 0,
+  "raw_evidence": "outputs/rates/delivery/",
+  "strict_path_and_full_tour_certification_still_required": true
+}

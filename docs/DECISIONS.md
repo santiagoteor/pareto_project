@@ -1463,10 +1463,150 @@ checkpoints modified. Details and recoverable state:docs/parallel-work/.
 ## New-indicator pilot authorization and blocked delivery — 1 December2026
 Status: CONDITIONAL PILOT AUTHORIZED; SCIENTIFIC/ARTIFACT GATES UNRESOLVED.
 Update 2 December 2026: the corridor/intersection rate and imputation gate is resolved by PR #12 and PR #15;
-D1-D3 and the combined objective remain to be recorded and wired.
-Researcher fixes optimization seeds 42/101/202/307/509, pilot 101,100ILS iterations
+This is the historical PR13 snapshot; D2 and combined implementation are resolved in the following integration record.
+Earlier prospective snapshot fixed optimization seeds 42/101/202/307/509 (superseded below), pilot 101,100ILS iterations
 and patience20, preserving frozen instance-generation seeds and all prior campaigns.
 At main b1bb63e, production imputation is not delivered, D1–D3 remain recorded
 pending, and no combined corridor/nodal objective is implemented. No scientific
 choice was inferred, missing rate replaced, statistical source edited or experiment
 started. See docs/new-indicator-pilot/ and configs/new-indicator-pilot-request.json.
+
+## Additive objective routing integration — 2 December2026
+Status: SYNTHETIC DEVELOPMENT; SCIENTIFIC ACTIVATION AND OSRM MAPPING PENDING.
+Researcher proposes additive corridor-distance and intersection-visit H. Opt-in
+evaluation/DP/exact hooks retain complete boundary state for valid pruning and
+require an explicit origin policy, strict rates and interval partition evidence.
+No global D2policy, imputation or production objective activation was inferred.
+PR12cartographic inspection reproduces1724/109and38area cases, but the explicit
+nearby query yields479units/329pairs versus266reported: reconcile source list.
+Boundary-sensitive full-tour visits cannot silently become OSRM segment tolls;
+combined OSRM dataset requests fail until an agreed mapping exists. No rates/,
+old campaign, configuration or scientific result changed. See
+docs/combined-history-integration/README.md and its review evidence.
+
+## D2 resolved — 2 December 2026
+Status: APPROVED METHODOLOGY; PRODUCTION DELIVERY AND EMPIRICAL VALIDATION PENDING.
+Explicit researcher instruction supersedes PR14's earlier undecided D2/acquisition
+status. Adopt H_corridor+H_intersections, annual assigned-event-equivalent units,
+no extra component weights/objectives, and separate component outputs. Count one
+continuous circulation episode, including actual initial/destination circulation;
+stationary membership adds none; genuine exit/reentry repeats; independent tours
+reset state; uncertain gaps do not prove exits. Keep boundary-safe dominance.
+Approximate combined OSRM acquisition is approved:0/0.5/0.75/0.9preferences,
+economic option preserved; acquisition is not full-tour certification. Technical
+choice distributes each annual node rate over unique physical support with shared
+reverse-direction normalization; retains guard/provenance and physical durations.
+Physical-approach counting is approved; no proximity merges or automatic area-arm
+interpretation. Statistical exceptions remain Mario's responsibility. Missing/null
+rates never become zero, and unresolved material objectives are not certified.
+Authorize conditional smoke,9N8exact/paired comparisons then bounded9N20pilot,
+seed101,100iterations/patience20; future seeds101/202/303/404/505. Preserve frozen
+instances and their generation seeds. D1new-field comparison remains empirical;
+D3final rates/imputation/assignment compatibility are still not delivered locally.
+No N50/full-five-seed campaign. Current preflight finds six missing artifacts;
+no scientific experiment or statistical fit was launched. Implementation and
+checkpoint:docs/combined-history-integration/;config:configs/combined-rates-pilot.json.
+
+### Same-session delivery update and count reconciliation
+PAIRS.json proves329pairs,266distinct first-column JIDs and479IDs in either
+column: the reported discrepancy is resolved, not a scientific ambiguity. New
+unmerged statistical refs fae5d37and5693f48introduce physical-group rate copies
+and corrected length/imputation; they were NOT merged or executed. Consumer
+support requires delivered J-to-Pmapping, charges one continuous physical-group
+visit once, rejects inconsistent copied rates/levels, and retains Jprovenance.
+Opt-in final-rate eligibility does not reuse an obsolete denominator veto or
+create missing coefficients. Six rate artifacts plus the group map remain absent.
+The focused DP-adoption comparison is predeclared N8/B10/drivingonly; other N8
+and N20cases use DP. All stages remain gated by actual final delivery; no old
+scientific result or numerical objective was changed.
+
+
+### Integration closure — 2 December 2026
+Latest main b4fba0b merges PR11/12/13/15. Statistical sources are retained verbatim
+from main: area exclusions, physical grouping, corrected corridor lengths, free
+SPF length elasticity, EB and explicit predicted/unknown policy. No statistical
+fit was executed. Earlier missing/unmerged wording above records its original
+snapshot, not current PR status.
+D2 is resolved by the researcher. Unique-support OSRM node-rate distribution,
+reverse normalization, literal levels, guard, alpha0/0.5/0.75/0.9 and definitive
+episode composition remain unchanged. The existing stationary regression is reused.
+Prospective seeds are101/202/303/404/505; pilot101,100iterations/patience20. The
+prepared PR13 request and parallel configuration now agree; frozen historical
+seeds and benchmark-generation seeds are untouched. Full five-seed/N50 execution
+is not authorized. Final artifact availability and denominator/event-assignment/
+routing-support compatibility still gate the pilot; statistical code delivery
+is not equivalent to that compatibility confirmation.
+PR11's four Pareto views, exact references and working route player coexist with
+PR14's separate combined loader through the focused PR16 restoration. No prior
+partial-index archive is converted to combined H. No campaign was launched.
+
+### Production delivery admitted for the authorized staged pilot — 2 December 2026
+Researcher supplied rates.zip; all59files and original ZIP preserved under
+outputs/rates/. Root six bundles selected; sensitivity variants preserved only.
+Delivered units/segments/relations/axes/events hashes match routing sources.
+Existing cascade event weights reproduce both delivered count tables exactly
+(to numerical CSV precision). Corrected geometric overlap and denominator
+arithmetic verified without fits.147fitted legacy-denominator-invalid corridors
+are admitted by delivered rates, not blanket-rejected;23overlap exclusions retain
+unknown rates, zero assigned event mass and strict lookup rejection. Physical
+1833J→1496P identities match existing units and literal levels; copied rates are
+canonicalized by existing loader. This is input/support compatibility, not a
+claim every new path is supported: strict acquired-path partition and full-tour
+visit certification still apply and may block cases. Delivery confirmation is
+now true with hashed receipt.53of58statistical/combined integration tests pass;
+5prepared-resource-path skips, no errors. statsmodels0.15.0and only missing
+dependencies installed; no existing dependency upgraded, no production refit.
+Authorized frozen-runtime sequence uses run-id combined-pilot-20261202, seed101,
+100ILS/patience20; smoke gates N8, matching successful N8 gates each N20.
+No N50, full-five-seed campaign, historical rerun or website edit.
+
+Technical execution amendment: the first smoke failed before any acquisition or
+optimization because Windows case-folds INSTANCE.json and instance.json into
+one file. Renamed only the provenance file to INSTANCE_PROVENANCE.json; the
+original benchmark SHA is unchanged. The one focused regression passes. Failed
+RUN identity, logs and immutable runtime are retained in integration-attempt-01
+and CONTROLLED_AMENDMENT.json. The same run-id now uses a separate -r2 frozen
+runtime, with unchanged scientific parameters and strict source identity.
+
+
+## TEC-069 — Approved numerical/lineage repair and blocked r4 smoke (2 December 2026)
+
+Researcher explicitly authorized corrections to combined_history.py, combined_pipeline.py and spatial.py and validation on the same89paths. Implemented annotated-arclength accounting, unique directed/level-consistent OSM lineage precedence, final-partition corridor lengths, and separately preserved genuine physical-intersection owners. Missing rates and unsupported geometry remain strict failures; no statistical or economic change. See combined-history-integration/REPAIR_V4.md for auditable evidence and caveats.
+
+Measured original89 admission12→68; bounded authorized acquisition produced121paths/76admitted, leaving8outgoing OD pairs fromclient1 unsupported. Same89max partition residual8.863e-9m; geometry/cost/duration unchanged.54focused tests plus1additional prepared-archive test passed in separate runs;17closed one-customer walks validated, not full eight-customer plans. All26via candidates passed local turn witnesses.
+
+Frozen r4 preflight passed; smoke stopped correctly. No N8/N20 optimization executed. Optimistic support reachability exists but ignores access/turns; neither global infeasibility nor legal routes established. Anonymous connector ownership remains unresolved and is NOT approved by this technical correction. Additional spatial policy/rate imputation is not adopted. Root rates, original89archive, previous runtimes/results, seeds101/202/303/404/505, pilot101/100ILS/patience20 and frozen benchmarks remain unchanged. No website edits, fits, N50 or five-seed campaign. Next scientific adoption requires review; never bypass the smoke gate.
+
+
+## DEC-070 — Controlled synthetic-customer eligibility amendment (approved 2 December 2026)
+
+Researcher explicitly authorizes deterministic reserve replacement or documented regeneration to obtain actual N8 pilot results, superseding frozen-customer preservation only for NEW versioned instances. Original benchmarks, r4 and earlier results remain immutable. Every N8 instance retains8customers/60parcels, same demand slots, hub, neighborhood and one common instance across driving/cycling/walking and exact/heuristic methods. No selection by rate magnitude, cost or optimization outcomes. Eligibility concerns support availability and physical/operational feasibility; unknown rates are never zero. Preserve exclusions, reserve order, source hashes and snaps. Independent blocked configurations must not halt the whole N8 pilot. Seed101,100iterations/patience20; N20 only after N8 gates; no N50.
+
+Implementation: experiments/combined_eligible_pilot.py; configs/combined-rates-pilot-eligible.json. Original candidates first, then at most64reserves ordered SHA256(N8-eligibility-20261202|area|address_id). Reserve source is the existing official-address eligible pool. Acceptance requires at least one fully supported acquired path for every directed pair with depot/previous accepted customers in each mode; additional unsupported paths individually retained as rejection evidence and excluded from optimization. Full-tour continuation and historical certification remain mandatory. Demand values retained by acceptance slot, total60. Source and result identity are separate from combined-pilot-20261202; runtime-r5 and run-id combined-pilot-20261202-eligible-v1. Three focused service-contract tests pass, no OSRM requests in tests. Production preflight passes. Actual pilot is running; no completion claim until COMPLETE.json.
+
+
+### TEC-070 — Independent configuration gate and sparse supported arcs
+
+The initial common-mode selector (immutable r5/eligible-v1) admitted0of47+tested B10customers, primarily because cycling lacked certified depot connections, blocking even supported driving configurations. Stopped that new selector before ANY optimization; all12prepared datasets and all completed candidate audits preserved. No older campaign/process stopped. In r6/eligible-v2 the common instance is selected original-first/deterministic reserves by certified independent service under driving, without rate magnitudes/costs/outcomes. All modes consume that SAME8customer/60parcel instance and independently undergo the same full support/continuation/capacity/duration tests; unsupported modes remain blocked rather than preventing driving. This preserves identical instances but introduces explicit driving-conditioned eligibility; it does not demonstrate multimodal accessibility.
+
+Missing OD alternatives are absent arcs, not invented edges or Hzero. Optional sparse-domain preparation requires a certified independent tour for every customer. Native-search evaluation rejects a plan containing an absent arc as infeasible; infinite internal sentinel is never an emitted objective/front. Combined certification does not recast that sentinel as zero. Exact Held–Karp and fixed-order DP already support absent arcs through existing option lookup. No search budget, seed, statistical rate or economic function change. Five focused service/missing-arc tests pass. R5 remains immutable; r6 source hashes recorded separately. Early B10driving jobs and acquired-domain exact reference now exist; final case/method conclusions await COMPLETE.json.
+
+Eligibility selection remains a synthetic supported-domain construction, not representative accident/cost sampling. Joint-mode failed attempts are evidence, not permission to change spatial rules or move the hub. Method-specific exact and heuristic comparisons remain within identical instances and acquired domains.
+
+
+### N8 execution outcome — DEC-070/TEC-070 (2 December 2026)
+
+Actual3driving cases completed, all seed101/100maximum iterations/patience20: exact vectors B10=5,B04=3,B08=1; DP weighted/epsilon recover4/5,3/3,1/1respectively. B10baseline also4/5for both methods.40sealed jobs;149validation receipts across jobs/exact, not unique solutions. All original benchmark hashes conserved; final same-mode/common instances have8customers/60parcels. Replacements B10=1,B04=2,B08=2. See combined-history-integration/N8_ELIGIBLE_RESULTS.md/JSON and main outputs eligible-v2.
+
+Returned to six blocked modes with at most64existing-profile alternative queries each. Still no supported depot/customer pairs; B04has supported internal paths, insufficient hub access. All six explicitly blocked, no invented result; N20/N50 not launched. No global infeasibility claim. Both drivers exited. Warn that native GLIMS sparse-arc reversal guidance emitted inf-minus-inf warnings; certificates remain valid, heuristic exhaustiveness/advantage not claimed. A future numerical guide amendment must be isolated. No rates, GLIMS, old results, charter, website or scientific objective changed. N8matrix remains incomplete; fixed-hub support is the remaining integration dependency.
+
+
+## DEC-071 — Approved practical access/street snapping (2 December2026)
+
+Researcher explicitly authorizes short microhub access connectors, bounded spatial snapping/adjacent supported streets and auxiliary driving geometry, mode-specific existing SPF–EB rates for approximated accesses, unchanged OSRM physical speeds/durations and no double counting. No further customer replacement or OSRM alternatives; no N20/N50. Preserve066a7adand all three completed driving cases.
+
+Implemented as an opt-in AccessContext, separate from strict classification: maximum contextual projection50m; short cross-street/access fragment50m. Long parallel installations need bounded/aligned street context. Existing OSM modal traversals supply physical movement; no straight projection line is inserted into the routing network. Levels remain in proof; short mapped underground access/passage can reference the adjacent street's modal rate as an explicit proxy, not a level equivalence or changed statistical coefficient. Explicit no/private access and cargo-bike stairs without bicycle ramp remain excluded. Unknown source rates remain null; an adjacent supported reference rate is marked approximated, never written back to Mario's bundles. Physical intersection groups remain distinct. Approximate membership supplies entry/exit facts to the SAME episode/boundary composer, so fragments do not become visits and exit/reentry remains separate. Three focused visit regressions pass.
+
+This implementation reuses the already approved snapped service points and preserves each original hub coordinate/geocoding displacement. Access fragments are existing archived OSRM movement, not an additional postal-to-snap straight path; hence extra physical distance/time/cost=0 and no speed extrapolation is needed. It does NOT certify door-to-door access across an unrecorded building or barrier. The postal displacement remains explicit. Any genuinely new physical access link would require accessibility evidence and modal local speed; none is silently invented here.
+
+Runtime-r9/run-id combined-pilot-20261202-access-v1 independently executes the six remaining N8cases using r6identical8customer/60parcel instances and existing r8path pools. Seed101,100iterations/patience20; exact and heuristic methods use identical per-case domain. Records separate approximated corridor/intersection metres, exact linear H contribution and a conservatively labelled nodal approximation upper bound for mixed episodes. Three driving cases remain unchanged; compatibility checked by replay, not optimization rerun. No claim of individual accident probability or exact road-network identity. Results pending COMPLETE.json.

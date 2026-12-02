@@ -29,6 +29,9 @@ class DPOracle(PlanBudget,Oracle):
     def __init__(self,*args,engine=None,plan_limit=None,**kw):
         super().__init__(*args,**kw);self._init_budget(plan_limit)
         self.engine=engine or FixedPlanDP(self.cat,self.instance,self.rule,self.rates)
+        if hasattr(self.engine,'visits'):
+            from .combined_pipeline import apply_combined_guides
+            apply_combined_guides(self,self.engine)
         # Native guide-duration screening uses a genuine lower bound, never a
         # longer arbitrary selected path that could reject a DP-feasible order.
         for pair,pids in self.alternatives.items():self.times[pair]=min(self.cat['paths'][pid]['duration_s']/60 for pid in pids)
@@ -41,7 +44,12 @@ class DPOracle(PlanBudget,Oracle):
         chosen=self.engine.select(labels,self.alpha,self.epsilon,self.cscale,self.hscale)
         result=None
         for label in labels:
-            row=self.assemble(plan,[self.engine.tour_row(t) for t in label.parts]);self.record(row)
+            row=self.assemble(plan,[self.engine.tour_row(t) for t in label.parts])
+            if all('historical_combined' in t for t in row['tours']):
+                row.update(historical_objective_kind='experimental_combined_supported_corridor_plus_intersections',
+                    historical_units='assigned-events/year',historical_linear=sum(t['historical_linear'] for t in row['tours']),
+                    historical_nodal=sum(t['historical_nodal'] for t in row['tours']))
+            self.record(row)
             if label is chosen:result=row
         if result is None:
             result=self.assemble(plan,[self.one_route(r) for r in plan]);result['feasible']=False

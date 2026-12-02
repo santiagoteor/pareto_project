@@ -39,5 +39,8 @@ class RateBundle:
     def predicted_components(self):
         """Export separately for validation; never silently add them to H."""
         return dict(self.payload.get('predicted_path_contributions',{}))
-    def combined_objective(self,*args,**kwargs):
-        raise NotImplementedError('No approved corridor/intersection/imputation aggregation is registered')
+    def combined_objective(self,catalogue,tours,*,visit_index,partition):
+        from .combined_history import evaluate_combined
+        if getattr(visit_index,'visit_policy',None)!='circulation':
+            raise ValueError('Approved circulation visit policy required')
+        return evaluate_combined(self,catalogue,tours,visit_index=visit_index,exclude_origin=False,partition=partition)

@@ -1,3 +1,71 @@
+# Current N8 pilot — actual results, 2 December2026
+
+Read docs/combined-history-integration/N8_ELIGIBLE_RESULTS.md and PILOT_HANDOVER.md. Three driving cases complete; six cycling/walking blocked after bounded recovery. No active pilot processes, no N20/N50. Preserve source-specific results and consult DEC-070/TEC-070 before continuation. Earlier statuses below are historical.
+
+# Latest combined-H pilot status — 2 December 2026
+
+Read docs/combined-history-integration/PILOT_HANDOVER.md and REPAIR_V4.md. Frozen r4 preflight passed; smoke blocked on eight outgoing client1 OD pairs; controller exited, no N8/N20 jobs. No automatic restart or unsupported-rate fallback. Prior campaign handovers below are historical and do not authorize their resumption.
+
+# Combined-H production pilot started — 2 December 2026
+
+Read RESEARCH_CHARTER.md, AGENTS.md, docs/DECISIONS.md and
+**docs/combined-history-integration/PILOT_HANDOVER.md** before any action.
+Production delivery is now admitted with source/count/denominator/group evidence;
+old missing-delivery statements below are historical. Run-id combined-pilot-20261202
+is executing from immutable research/runtime-snapshots/combined-pilot-20261202-r3.
+Do not duplicate the controller or edit that runtime. Check DRIVER.json for live
+stage/PIDs and logs; all scientific path/tour gates remain strict. Initial Windows
+filename collision was fixed and its zero-result attempt preserved. No original
+benchmark changed. Actual smoke/N8/N20 findings remain pending; no N50 authorized.
+The handover contains exact monitor/resume commands and all output locations.
+No website edit, production refit or prior experiment rerun in this task.
+
+# PR14 integration closure — 2 December 2026
+
+Read RESEARCH_CHARTER.md, AGENTS.md and «D2 resolved — 2 December 2026» in
+docs/DECISIONS.md. Latest main b4fba0b (PR11/12/13/15) is integrated on
+santiago/combined-history-integration; manual conflicts resolved, no main merge.
+Mario's rates/ source remains byte-for-byte main; only a routing-API exception
+assertion in test_rates_junctions was updated for the now-implemented explicit API.
+Unique-support OSRM approximation, reverse normalization, literal levels, guard,
+alpha0/0.5/0.75/0.9 and episode-based final H remain approved and unchanged.
+Prospective configs agree on101/202/303/404/505; pilot101/100iterations/patience20.
+Historical seeds, demands, checkpoints and campaigns are untouched.
+
+66focused regressions pass. Full suite:117entries,111passed,2isolated-runtime
+skips,4module-import errors due to missing statsmodels in this .venv; no assertion
+failures. No production statistical fit, experiment or OSRM build.
+Browser checks pass: four method views, exact N8 overlay, witnesses, fixed axes,
+zoom/reset, SVG/PNG, tours and repeated playback,1366×768and1920×1080.
+PR16's tested Explorer restoration is included without mixing historical partial
+and combined archives. Local URL:
+file:///E:/UPV/Proyectos/Vehicles/pareto_project/research-explorer/index.html
+
+Material dependency: seven outputs/rates artifacts remain absent (six bundles
+and cruces_fisicos.json); statistical_delivery_confirmed remains FALSE. Mario
+should provide final artifacts and evidence that longitud_km (axis excluding10m
+intersection circles), event assignment, physical P groups/literal levels and
+routing ledger partition are compatible. Source delivery is merged, compatibility
+is NOT yet established. No imputation, zero fallback or denominator veto restored.
+The full statistical regression modules need an environment with statsmodels;
+no dependency installed or model refitted here. See MERGE_VALIDATION.json and
+CHECKPOINT.json in docs/combined-history-integration/.
+
+After final review/delivery: preflight → smoke → nine exact N8/method comparisons
+→ focal D1 N8/B10/driving → conditional nine N20. No N50/full-five-seed campaign.
+Prior handovers below are preserved snapshots, not current PR/seed status.
+
+# Current integration handover — 2 December2026
+
+Read root RESEARCH_CHARTER.md, AGENTS.md and latest docs/DECISIONS.md first.
+PR14 now continues under explicit additive-H, circulation-origin/destination and
+approximate OSRM approvals. New runner/config and checkpoint are documented in
+docs/combined-history-integration/. Six production rate files are still absent;
+no new Barcelona campaign is running. Do not rerun or resume old N50. Mario owns
+rates/ and the PR12statistical corrections; no unreviewed statistical merge made.
+Use the preserved101pilot/100ILS/patience20configuration only after actual delivery.
+Old handovers below are historical and their pending-D2language is superseded.
+
 # Shared validated reference — 1 December2026
 
 The researcher explicitly authorizes consolidation of tested development into **main**. Technical validation does not imply final scientific approval. Read AGENTS.md, RESEARCH_CHARTER.md, docs/DECISIONS.md and this latest section first. Older sections remain historical evidence.

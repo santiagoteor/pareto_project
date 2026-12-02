@@ -18,3 +18,12 @@ Mario/Claude own mario/indice-spf, rates/ and manuscript. Do not edit their work
 Small reviewed PRs; no automatic main merge. Source collaborator documents remain
 local unless separately authorized. D1-D3 gate the definitive campaign; synthetic
 RateBundles are integration fixtures only. Do not resume the old N50 campaign.
+
+## Researcher approvals, 2 December2026
+The additive corridor/intersection H, actual origin/destination circulation visits,
+and approximate combined OSRM acquisition are now explicitly approved; see the
+latest docs/DECISIONS.md entry and docs/combined-history-integration/README.md.
+This supersedes earlier pending-method wording, without adopting missing statistical
+outputs. Keep rates/ and unreviewed statistical branches unchanged. Real pilots
+still require final rate delivery/assignment compatibility and strict certification.
+No full N50/five-seed campaign; preserve frozen instances and prior experiments.
