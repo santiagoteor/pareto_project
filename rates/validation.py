@@ -27,7 +27,7 @@ from shapely.geometry import shape  # noqa: E402
 from rates.counts import GROUPS, YEARS, corridor_counts as unit_counts, load_weights  # noqa: E402
 from rates.eb import empirical_bayes  # noqa: E402
 from rates.features import corridor_features  # noqa: E402
-from rates.junctions import VARIABLES as JUNCTION_VARIABLES, junction_features, load_segments, projector  # noqa: E402
+from rates.junctions import VARIABLES as JUNCTION_VARIABLES, group_counts, load_segments, physical_junctions, projector  # noqa: E402
 from rates.run_spf import CASCADE_WEIGHTS, DATA, OUT, read, table, write_csv  # noqa: E402
 from rates.spf import VARIABLES as CORRIDOR_VARIABLES, fit_spf  # noqa: E402
 
@@ -207,11 +207,14 @@ def load_datasets(data_dir=DATA, cascade=CASCADE_WEIGHTS):
     missing = [r['unit'] for r in corridors if r['unit'] not in centroid]
     if missing:
         raise ValueError('Fitted corridors without geometry: ' + ', '.join(missing[:5]))
-    junctions = [r for r in junction_features(units, load_segments(segment_features)) if not r['exclusion']]
+    # Intersections are validated as physical intersections: accidents summed over their J- units.
+    _, physical = physical_junctions(units, load_segments(segment_features))
+    junction_counts = group_counts(counts, physical)
+    junctions = [g for g in physical if not g['exclusion']]
     return source, [
         Dataset('corredor', corridors, [r['reference_km'] for r in corridors],
                 [centroid[r['unit']] for r in corridors], counts, CORRIDOR_VARIABLES),
-        Dataset('cruce', junctions, [1.0] * len(junctions), [(r['x'], r['y']) for r in junctions], counts,
+        Dataset('cruce', junctions, [1.0] * len(junctions), [(r['x'], r['y']) for r in junctions], junction_counts,
                 JUNCTION_VARIABLES),
     ]
 
@@ -347,7 +350,7 @@ def report(source, datasets, result, verdict):
     parts += ['', '## Qué no comprueba', '',
               '- No compara rutas ni frentes de Pareto: no dice cuánto cambiarían las soluciones al sustituir el H parcial.',
               '- Un solo par de años (2024 → 2025); 2023 aplazado.',
-              '- No incluye los corredores de longitud cero ni los cruces con 2 ramas o menos.',
+              '- No incluye los corredores de longitud cero ni los cruces físicos con 2 ramas o menos.',
               '- No valida la asignación en cascada: ambos años usan la misma regla.']
     return '\n'.join(parts) + '\n'
 
