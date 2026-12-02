@@ -1,0 +1,35 @@
+{
+  "status": "blocked_before_smoke_test",
+  "main_commit": "b1bb63e7850408d89862aa29fa816a208b047a21",
+  "branch": "santiago/new-indicator-pilot",
+  "new_experiments": 0,
+  "pending_unmerged_statistical_branch": null,
+  "required_rates_directory_exists": false,
+  "config": "configs/new-indicator-pilot-request.json",
+  "next_action": "Record D1-D3 (D2 in PR #14) and integrate the approved objective on this branch; then smoke test before the nine N8 references. Do not execute legacy arc_campaign with this request.",
+  "source_sha256": {
+    "rates/run_spf.py": "11826e45aa8e255662b48e391e6542e1ccbe6500a52c70572d584ebfe7d8e40a",
+    "rates/run_junctions.py": "1a6f13a1c7e3bbe779eb3c9852eb5cd1961f3778b58f6645abdaf61240b542db",
+    "rates/validation.py": "9c575478cd5911c8b812fa3947c25121b22c999d0c11f7eba1e36eedb3f742b1",
+    "src/arc_routing/rate_integration.py": "c9bd809e0d2f9c022e044e804c07316d58d0e146b5e77a93d85ccc2839ff60f8",
+    "docs/parallel-work/INTEGRATION.md": "679cb772c3c2e6d0b354573e4bdd25b7951587eae7d12ce8bd56cba3461efcb6",
+    "configs/parallel-rates-prepared.json": "01130eec53c5a6cafb9bbd887a69f904ba31b8ceae24f2a3447392b21e96ee7b"
+  },
+  "optimization_seeds": [
+    42,
+    101,
+    202,
+    307,
+    509
+  ],
+  "pilot_optimization_seeds": [
+    101
+  ],
+  "resolved_gates": [
+    {
+      "gate": "delivered production corridor/intersection bundles and imputation policy",
+      "resolved_by": "PR #12 (44a7f1d, physical intersections) and PR #15 (1dbbd52, corridor length, free length elasticity and imputation)",
+      "note": "Bundles are status validated and need outputs/rates generated locally with rates/run_spf.py, rates/run_junctions.py and rates/validation.py (outputs/ is not in git). The imputation rule is implemented; no corridor outside the fit has length > 0, so the 675 corridors outside it stay unknown."
+    }
+  ]
+}

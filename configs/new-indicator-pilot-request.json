@@ -1,0 +1,58 @@
+{
+  "schema": "vehicles-new-indicator-pilot-request-1",
+  "status": "blocked_not_executable",
+  "reference_prepared_configuration": "configs/parallel-rates-prepared.json",
+  "sizes": [
+    8,
+    20
+  ],
+  "neighborhoods": [
+    "B10",
+    "B04",
+    "B08"
+  ],
+  "modes": [
+    "driving",
+    "cycling",
+    "walking"
+  ],
+  "optimization_seeds": [
+    42,
+    101,
+    202,
+    307,
+    509
+  ],
+  "pilot_optimization_seeds": [
+    101
+  ],
+  "search": {
+    "iterations": 100,
+    "patience": 20,
+    "method_pairing": "identical frozen instance, demand, constraints, path pool and corresponding optimization seed"
+  },
+  "instance_generation": {
+    "action": "reuse frozen benchmark instances without regeneration",
+    "seed_policy": "original instance-generation seeds remain unchanged; never replace with optimization seeds"
+  },
+  "stages": [
+    "one N8 smoke test",
+    "nine N8 exact references and paired heuristics",
+    "nine bounded N20 seed101 cases after N8 success"
+  ],
+  "n50_authorized": false,
+  "historical_results_reuse": "evidence only; no optimization results or checkpoints imported",
+  "required_before_execution": [
+    "formal D1/D2/D3 resolution and scalar objective definition",
+    "RateBundle-aware acquisition/search orchestration and boundary-state objective integration"
+  ],
+  "execution_command": null,
+  "reason": "This is a preserved researcher request, not a runnable legacy-campaign configuration.",
+  "resolved_before_execution": [
+    {
+      "gate": "delivered production corridor/intersection bundles and imputation policy",
+      "resolved_by": "PR #12 (44a7f1d, physical intersections) and PR #15 (1dbbd52, corridor length, free length elasticity and imputation)",
+      "note": "Bundles are status validated and need outputs/rates generated locally with rates/run_spf.py, rates/run_junctions.py and rates/validation.py (outputs/ is not in git). The imputation rule is implemented; no corridor outside the fit has length > 0, so the 675 corridors outside it stay unknown."
+    }
+  ]
+}
