@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "width": 1366,
+      "height": 768,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "errors": []
+    },
+    {
+      "archive": true,
+      "passed": true
+    }
+  ],
+  "new_experiments": 0
+}

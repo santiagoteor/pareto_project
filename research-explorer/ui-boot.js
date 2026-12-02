@@ -1,5 +1,5 @@
 /* Local files only; no server or fetch API. Wait for native decompression. */
-Promise.all([window.routeArchiveReady,window.methodArchiveReady||Promise.resolve()]).then(async()=>{
+Promise.all([window.routeArchiveReady,window.methodArchiveReady||Promise.resolve(),window.combinedArchiveReady||Promise.resolve()]).then(async()=>{
   const A=window.VEHICLES_ARCHIVE,M=window.METHOD_ARCHIVE;
   const C=window.COMBINED_ARCHIVE;
   window.VEHICLES_VIEW_ARCHIVE={...A,fronts:[...A.fronts,...(M?.route_fronts||[]),...(C?.fronts||[])],paths:{...A.paths,...(M?.paths||{}),...(C?.paths||{})},instances:{...A.instances,...(C?.instances||{})}};
