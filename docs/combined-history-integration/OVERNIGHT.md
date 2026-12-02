@@ -20,3 +20,31 @@ Conditional N20 controller launcher19104/worker11580; deadline guard18644. Inspe
 Local website: E:/UPV/Proyectos/Vehicles/pareto_project/research-explorer/index.html. Historical archive: archivo-experimental.html. Canonical exporter plus build --reuse-data preserve old archives and player. Newest browser checks pass1366x768/mobile390x844, method overlays, playback twice, individual tours, budget, CSV and missingN50. No public hosting created.
 
 PR16 and PR14 remain open/mergeable. Researcher explicitly approves both merges, dependencies checked (PR16 is ancestor ofPR14). GitHub app returns403 for merge and PRcreation. Branch santiago/overnight-20261202 is pushed; no bypass of reviews/protection. .editorconfig is preexisting and unstaged. Do not touch Mario's rates/statistical branch.
+
+
+## Unattended continuation and exact commands
+Working root: `E:\UPV\Proyectos\Vehicles\pareto_project`.
+Controller actual PID11580 (launcher19104), guard18644, finalizer16076 (launcher25148). These are a timestamped observation, not permanent PID identities. Current child PIDs and creation times: `outputs/overnight-20261202/DEADLINE_REGISTRY.json`. Never start another controller while these are alive. Finalizer waits for the recorded controller creation identity, then exports certified results, rebuilds the website, runs focused browser checks and commits/pushes only its explicit generated-file list if the branch and clean staging conditions still hold. Failures are retained as FINALIZATION_ERROR.json; no main merge is attempted.
+
+Monitor from PowerShell:
+```powershell
+Set-Location 'E:\UPV\Proyectos\Vehicles\pareto_project'
+Get-Content outputs/overnight-20261202/CONTROLLER.json
+Get-Content outputs/overnight-20261202/DEADLINE_GUARD.json
+Get-Content outputs/overnight-20261202/logs/controller.stdout.log -Tail 20
+Get-Content outputs/overnight-20261202/MATRIX.csv
+Get-Content outputs/overnight-20261202/FINALIZER.json
+```
+Only if the controller and all its children have actually exited, and before the authorized06:00launch cutoff, resume with:
+```powershell
+.\.venv\Scripts\python.exe -B -m scripts.overnight_controller
+```
+The native controller/case locks and active-PID check prevent a second scientific execution. It skips completed/certified-partial cases and preserves explicitly failed attempts; it does not pretend their blockers are resolved. Existing worker identities prohibit accidental source/config/rate/instance changes. Past the cutoff, do not disable the deadlines: a new bounded authorization/amendment is needed for additional work.
+
+Re-export only (no experiments):
+```powershell
+.\.venv\Scripts\python.exe -B -m scripts.overnight_report
+.\.venv\Scripts\python.exe -B -m scripts.export_combined_explorer
+.\.venv\Scripts\python.exe -B research-explorer/build.py --reuse-data
+```
+Read RESEARCH_CHARTER.md, AGENTS.md, this handover and the actual controller/finalizer receipts first on recovery. N8 exact/heuristic objective consistency independently passes all4370archived heuristic rows at1e-8 tolerance. Pending N20 support/certificate failures are not proofs that real-world delivery is impossible, and do not authorize unknown-rate imputation or customer replacement. Production/five-seed/N50 remains unapproved.
