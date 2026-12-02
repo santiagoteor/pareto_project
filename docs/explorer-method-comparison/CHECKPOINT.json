@@ -1,0 +1,16 @@
+{
+  "status": "complete_pending_PR_review",
+  "branch": "santiago/explorer-method-comparison",
+  "scientific_executions": 0,
+  "website": "research-explorer/index.html",
+  "validation": "docs/explorer-method-comparison/VALIDATION.json",
+  "pending_scientific_work": [
+    "Scientific adoption D1-D3 and route/Pareto comparison",
+    "Length offset diagnostics for motorised/cycling",
+    "Intersection branch semantics and predicted excluded units",
+    "Unknown-support transfer and linear/nodal aggregation",
+    "Definitive experiment execution and actual future result rows"
+  ],
+  "latest_synced_main": "b1bb63e",
+  "pull_request": "https://github.com/santiagoteor/pareto_project/pull/11"
+}

@@ -1,0 +1,38 @@
+{
+  "status": "combined_integration_on_PR14_pending_artifacts_and_support_compatibility",
+  "main_commit": "b1bb63e7850408d89862aa29fa816a208b047a21",
+  "branch": "santiago/new-indicator-pilot",
+  "new_experiments": 0,
+  "pending_unmerged_statistical_branch": null,
+  "required_rates_directory_exists": false,
+  "config": "configs/new-indicator-pilot-request.json",
+  "next_action": "Review PR14 integration; deliver final files and confirm statistical/spatial compatibility; follow combined-rates-pilot stages. D2 resolved, no campaign launched.",
+  "source_sha256": {
+    "rates/run_spf.py": "0b84ac07cb9f156db5243f95e8e25a0560b772e8d78978bc76ff274f2adbbee2",
+    "rates/run_junctions.py": "1fcb45edc2c200804ef1a55062b795410dc77f60d6cb2ae3ee3dd72064fe3678",
+    "rates/validation.py": "e6a58ea42508d99e4cfe9596a64a3b0f8191c4a9952c5000091cc61d46d08e60",
+    "src/arc_routing/rate_integration.py": "915bfa3280d5204c625e5da1b290d77d6e41cbf7ff9ac01ed9b641a5f1d08429",
+    "docs/parallel-work/INTEGRATION.md": "0343b3037140e93288b1da130df6f7047c204069239b013ac140036855293963",
+    "configs/parallel-rates-prepared.json": "bae957e5c12dcc0458c67b9d72c82e7611499ffdbec4d33e548edde9794def55"
+  },
+  "optimization_seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "pilot_optimization_seeds": [
+    101
+  ],
+  "resolved_gates": [
+    {
+      "gate": "delivered production corridor/intersection bundles and imputation policy",
+      "resolved_by": "PR #12 (44a7f1d, physical intersections) and PR #15 (1dbbd52, corridor length, free length elasticity and imputation)",
+      "note": "Bundles are status validated and need outputs/rates generated locally with rates/run_spf.py, rates/run_junctions.py and rates/validation.py (outputs/ is not in git). The imputation rule is implemented; no corridor outside the fit has length > 0, so the 675 corridors outside it stay unknown."
+    }
+  ],
+  "current_integration_branch": "santiago/combined-history-integration",
+  "historical_main_snapshot": "b1bb63e7850408d89862aa29fa816a208b047a21",
+  "integrated_main": "b4fba0b"
+}

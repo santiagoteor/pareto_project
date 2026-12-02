@@ -1,14 +1,14 @@
 {
-  "status": "approved_integration_verified_pending_reviewed_statistical_artifacts",
+  "status": "main_integrated_conflicts_resolved_regression_verified_pending_artifacts_and_review",
   "new_campaigns": 0,
   "new_fits": 0,
-  "pr12_merged": false,
+  "pr12_merged": true,
   "branch": "santiago/combined-history-integration",
-  "next_action": "Obtain final production rates/support-assignment confirmation, preflight, smoke, N8, then matched N20. Reuse run-id to resume.",
+  "next_action": "Review PR14; Mario supplies seven final artifacts and confirms denominator/event allocation/routing support compatibility; then approved staged pilot, not launched here.",
   "files": {
     "configs/combined-rates-pilot.json": "14e88a750c7158aeeb58a20702f11e5d69fa2187fb86255d63305b59ff86940f",
     "experiments/combined_rates_pilot.py": "945909b0f693fb751df22ddaa31d666e2c1b0fd5063935baf0f6e388e002b651",
-    "scripts/check_combined_explorer.py": "a28b20947e865838f94b0e294b99a7b4d7be2c480fece773c3830762c7365e57",
+    "scripts/check_combined_explorer.py": "1174f37a54ccbd40216ded810fd8ce44a6ee5d8c439d400c57aba195e2f1daac",
     "scripts/export_combined_explorer.py": "63a37c72fe3dcfa3c2237578fd0e5fa6171a8acc0b55a6e599a76b2e3975a2bb",
     "scripts/inspect_intersection_branches.py": "433ddc77aa51f3c022b4a8b7df67d1da7da68cfde9422919e6e1ed328d3d5721",
     "src/arc_routing/combined_history.py": "073f5253c7ca9a3c6ef2486f849280c9faec170e7d839002eba0fdc78b15229a",
@@ -31,9 +31,12 @@
   "preserved_reference": "outputs/development/intersection-visits-v1/VALIDATION.json",
   "preserved_reference_sha256": "6171cb96490828cac77a5717924870a74514b634c1ab24693f5952c50760ea2f",
   "tests": {
-    "passed": 59,
-    "unittest_seconds_reported": 1.308,
-    "scope": "focused synthetic/legacy regression; native tiny search, full scalarizations and no-repeat resume; not Barcelona pilot performance"
+    "focused_passed": 66,
+    "full_run": 117,
+    "full_passed": 111,
+    "full_import_errors_missing_statsmodels": 4,
+    "full_skipped": 2,
+    "scope": "synthetic/regression; not real Barcelona pilot"
   },
   "config": "configs/combined-rates-pilot.json",
   "preflight": "docs/combined-history-integration/PREFLIGHT.json",
@@ -47,7 +50,7 @@
   ],
   "pilot_seed": 101,
   "no_n50": true,
-  "earlier_pr14_snapshot": "e25960d",
+  "earlier_pr14_snapshot": "749b6df",
   "population_checks": {
     "pairs": 329,
     "distinct_first_column": 266,
@@ -59,13 +62,18 @@
     "data.json": "3dbabe66f23df621b2142021c829f3957e245ae35bffc93ad1658f23d99f5fd2",
     "route-data.js": "1f2d095f3cdff8e1417a3347371a221c57dcbdaadf950422b40a546b633a68b9"
   },
-  "unmerged_statistical_refs": {
-    "mario/ramas-cruces": "fae5d37",
-    "mario/corredores-final": "5693f48"
-  },
   "pending": [
     "Reviewed final corridor/intersection rate artifacts and physical-group map",
     "Statistical denominator, event-allocation and group compatibility confirmation",
     "Real OSRM path diversity, N8 exact/heuristic evidence and bounded N20 performance after delivery"
-  ]
+  ],
+  "pr15_merged": true,
+  "integrated_main": "b4fba0b",
+  "explorer_restoration": "f55498a from PR16",
+  "merge_validation": "docs/combined-history-integration/MERGE_VALIDATION.json",
+  "statistical_delivery_confirmed": false,
+  "historically_unmerged_statistical_refs": {
+    "mario/ramas-cruces": "fae5d37",
+    "mario/corredores-final": "5693f48"
+  }
 }

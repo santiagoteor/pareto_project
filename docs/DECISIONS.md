@@ -1460,6 +1460,17 @@ old paths. Reusable same-portfolio reporting and Explorer H dimensions distingui
 count-model from planar KDE units. No manuscript, rates/, old results or N50
 checkpoints modified. Details and recoverable state:docs/parallel-work/.
 
+## New-indicator pilot authorization and blocked delivery — 1 December2026
+Status: CONDITIONAL PILOT AUTHORIZED; SCIENTIFIC/ARTIFACT GATES UNRESOLVED.
+Update 2 December 2026: the corridor/intersection rate and imputation gate is resolved by PR #12 and PR #15;
+This is the historical PR13 snapshot; D2 and combined implementation are resolved in the following integration record.
+Earlier prospective snapshot fixed optimization seeds 42/101/202/307/509 (superseded below), pilot 101,100ILS iterations
+and patience20, preserving frozen instance-generation seeds and all prior campaigns.
+At main b1bb63e, production imputation is not delivered, D1–D3 remain recorded
+pending, and no combined corridor/nodal objective is implemented. No scientific
+choice was inferred, missing rate replaced, statistical source edited or experiment
+started. See docs/new-indicator-pilot/ and configs/new-indicator-pilot-request.json.
+
 ## Additive objective routing integration — 2 December2026
 Status: SYNTHETIC DEVELOPMENT; SCIENTIFIC ACTIVATION AND OSRM MAPPING PENDING.
 Researcher proposes additive corridor-distance and intersection-visit H. Opt-in
@@ -1473,7 +1484,7 @@ combined OSRM dataset requests fail until an agreed mapping exists. No rates/,
 old campaign, configuration or scientific result changed. See
 docs/combined-history-integration/README.md and its review evidence.
 
-## Researcher approvals: additive H and bounded integration — 2 December2026
+## D2 resolved — 2 December 2026
 Status: APPROVED METHODOLOGY; PRODUCTION DELIVERY AND EMPIRICAL VALIDATION PENDING.
 Explicit researcher instruction supersedes PR14's earlier undecided D2/acquisition
 status. Adopt H_corridor+H_intersections, annual assigned-event-equivalent units,
@@ -1508,3 +1519,23 @@ create missing coefficients. Six rate artifacts plus the group map remain absent
 The focused DP-adoption comparison is predeclared N8/B10/drivingonly; other N8
 and N20cases use DP. All stages remain gated by actual final delivery; no old
 scientific result or numerical objective was changed.
+
+
+### Integration closure — 2 December 2026
+Latest main b4fba0b merges PR11/12/13/15. Statistical sources are retained verbatim
+from main: area exclusions, physical grouping, corrected corridor lengths, free
+SPF length elasticity, EB and explicit predicted/unknown policy. No statistical
+fit was executed. Earlier missing/unmerged wording above records its original
+snapshot, not current PR status.
+D2 is resolved by the researcher. Unique-support OSRM node-rate distribution,
+reverse normalization, literal levels, guard, alpha0/0.5/0.75/0.9 and definitive
+episode composition remain unchanged. The existing stationary regression is reused.
+Prospective seeds are101/202/303/404/505; pilot101,100iterations/patience20. The
+prepared PR13 request and parallel configuration now agree; frozen historical
+seeds and benchmark-generation seeds are untouched. Full five-seed/N50 execution
+is not authorized. Final artifact availability and denominator/event-assignment/
+routing-support compatibility still gate the pilot; statistical code delivery
+is not equivalent to that compatibility confirmation.
+PR11's four Pareto views, exact references and working route player coexist with
+PR14's separate combined loader through the focused PR16 restoration. No prior
+partial-index archive is converted to combined H. No campaign was launched.

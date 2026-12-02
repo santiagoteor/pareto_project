@@ -1,0 +1,91 @@
+{
+  "schema": "vehicles-spf-presentation-1",
+  "sources": [
+    "https://github.com/santiagoteor/pareto_project/pull/5",
+    "https://github.com/santiagoteor/pareto_project/pull/6",
+    "https://github.com/santiagoteor/pareto_project/pull/8",
+    "https://github.com/santiagoteor/pareto_project/pull/9",
+    "https://github.com/santiagoteor/pareto_project/pull/10"
+  ],
+  "source_files": {
+    "rates/spf.py": "84cba8081876e44fd394361a614d8a017e0b8fbfcf34522f762772f0496610b1",
+    "rates/features.py": "3dc96880e1a02edcafbbb31b7d43539fc500e7a9e02511af771f417ae5a3e672",
+    "rates/counts.py": "14620ffbc142d9f98d6bbc9782a9f88b21f8e44c6347f1a18fb9d56714f5919c",
+    "rates/run_spf.py": "11826e45aa8e255662b48e391e6542e1ccbe6500a52c70572d584ebfe7d8e40a",
+    "rates/eb.py": "4d14efa03507248c68c140dee29b2330e79126256ee0cbe5c66222739eb0c3ff",
+    "rates/junctions.py": "de9ddad0060a3580cbb448729f922f15bbe7089aab2b04cf9632b0705c69a9bb",
+    "rates/run_junctions.py": "1a6f13a1c7e3bbe779eb3c9852eb5cd1961f3778b58f6645abdaf61240b542db",
+    "rates/validation.py": "9c575478cd5911c8b812fa3947c25121b22c999d0c11f7eba1e36eedb3f742b1"
+  },
+  "model": "NB2; log mean=log(reference_km*years)+linear predictor; HC0 robust/quasi-likelihood for fractional counts",
+  "default_covariates": [
+    "road type (local reference)",
+    "oneway",
+    "cycle infrastructure from relations only"
+  ],
+  "speed_limit": "excluded from default; implemented sensitivity option",
+  "reported_results": {
+    "corridors": 3364,
+    "fitted": 2709,
+    "unknown": 655,
+    "excluded_zero_km": 652,
+    "excluded_no_lineage": 3,
+    "k": {
+      "motorised": 0.74,
+      "cycling": 0.56,
+      "pedestrian": 0.017
+    },
+    "converged_groups": 3,
+    "rank_correlation": {
+      "motorised": 0.998,
+      "cycling": 0.974
+    },
+    "top_decile_overlap_pct": {
+      "motorised": 100,
+      "cycling": 98
+    },
+    "median_absolute_rate_change_pct": {
+      "motorised": 1.2,
+      "cycling": 2.4
+    },
+    "empirical_bayes": {
+      "formula": "w=1/(1+k*mu); N_EB=w*mu+(1-w)*N",
+      "mean_spf_weight": [
+        0.79,
+        0.96,
+        0.998
+      ]
+    },
+    "intersections": {
+      "units": 1833,
+      "fitted": 1018,
+      "predicted_without_eb": 815,
+      "units_of_rate": "assigned events/year",
+      "k": [
+        2.38,
+        1.01,
+        1.08
+      ]
+    },
+    "quick_validation": {
+      "spf_beats_null": "12/12 on held-out NB log-likelihood and MAE",
+      "eb_beats_raw_count": "6/6 temporal log-likelihood; raw count lower MAE in 6/6",
+      "total_observed_predicted": [
+        0.94,
+        1.01
+      ]
+    }
+  },
+  "local_outputs_present": false,
+  "verification": "Implementation read and merged-result descriptions consulted. Numerical fits not reproduced; no local fit-output validation asserted.",
+  "pending": [
+    "Scientific adoption D1-D3 and route/Pareto comparison",
+    "Length offset diagnostics for motorised/cycling",
+    "Intersection branch semantics and predicted excluded units",
+    "Unknown-support transfer and linear/nodal aggregation",
+    "Definitive experiment execution and actual future result rows"
+  ],
+  "new_fits": 0,
+  "technical_bundle_status": "validated format/admission label, not scientific adoption",
+  "merged_reference": "b1bb63e"
+}

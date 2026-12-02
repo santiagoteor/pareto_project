@@ -75,11 +75,11 @@ diversity has been demonstrated ONLY in a labelled two-path synthetic fixture;
 actual OSRM diversity remains an empirical pilot check after rate delivery.
 
 ## Statistical delivery and current preflight
-Latest fetched main is b1bb63e. outputs/rates is absent. The six corridor/intersection bundles and cruces_fisicos.json are missing.
-Late fetch revealed unreviewed mario/corredores-final at5693f48 (corrected length,
-free elasticity and imputation) and mario/ramas-cruces atfae5d37 (area exclusions
-and physical groups). These were inspected only for contracts, not merged or run.
-No statistical model was executed here.
+Latest integrated main is b4fba0b, including merged PR11/12/13/15. Mario's
+statistical implementations are preserved verbatim, not refitted. This local
+checkout still has no outputs/rates production bundles or physical-group file.
+Corrected denominator/event allocation/routing support compatibility remains
+required evidence; merging model code does not establish that compatibility.
 The final delivery confirmation in configs/combined-rates-pilot.json is FALSE;
 it must be set only after checking Mario's actual rates/support/assignment delivery.
 This is a material dependency, not a renewed request to approve H or origin visits.
@@ -205,3 +205,12 @@ unestimable unit need not prevent all profile preprocessing; affected candidate
 paths/tours are identified before scientific comparison. The opt-in circulation
 policy also ignores explicitly rejected membership evidence, rather than inventing
 phantom visits. Legacy visit semantics remain unchanged.
+
+## Focused merge closure
+D2 entry: «D2 resolved — 2 December 2026» in docs/DECISIONS.md.
+PR11 shared Pareto renderer and exact references coexist with PR14 combined
+archives; templates, route adapters and animation are preserved from the tested
+PR16 recovery. Use scripts/check_explorer_recovery.py for the combined UI check.
+Local URL: file:///E:/UPV/Proyectos/Vehicles/pareto_project/research-explorer/index.html
+Prepared configs agree on101/202/303/404/505 (pilot101); no past seed changed.
+No campaign, OSRM rebuild or production model fit was performed in this merge.

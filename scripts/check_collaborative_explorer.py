@@ -59,12 +59,12 @@ def main():
         c.call('Page.navigate',url=(root/'development/index.html').as_uri());wait('window.developmentReady===true')
         assert c.evaluate("document.querySelectorAll('#legend input').length>=2"),'Independent series controls missing'
         assert c.evaluate("[...document.querySelectorAll('#plot [data-group]')].every(e=>[...document.querySelectorAll('#plot [data-group=\"'+e.dataset.group+'\"]')].every(x=>x.getAttribute('cx')===e.getAttribute('cx')&&x.getAttribute('cy')===e.getAttribute('cy')))")
-        c.evaluate("document.querySelector('#plot circle').dispatchEvent(new Event('click'));document.querySelector('#detail button').click()")
+        c.evaluate("document.querySelector('#plot [data-pareto-point]').dispatchEvent(new Event('click'));document.querySelector('#detail button').click()")
         assert c.evaluate("document.getElementById('route-details').open && document.getElementById('development-routes').point"),'Plot-to-route selection'
         for _ in range(10):
             if not c.evaluate("document.querySelector('#legend input:checked')!==null"):break
             c.evaluate("document.querySelector('#legend input:checked').click()")
-        assert c.evaluate("document.querySelectorAll('#plot circle').length===0"),'Series cannot be hidden independently'
+        assert c.evaluate("document.querySelectorAll('#plot [data-pareto-point]').length===0"),'Series cannot be hidden independently'
         assert not c.evaluate('document.documentElement.scrollWidth>innerWidth+1'),'Development overflow'
         result=dict(passed=True,screens=screens,fullscreen_verified=fullscreen,native_fullscreen=native_fullscreen,series_visibility=True,coincident_coordinates_unchanged=True,plot_to_physical_route=True,scientific_experiments=0)
     finally:

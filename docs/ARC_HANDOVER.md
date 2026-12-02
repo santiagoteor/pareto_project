@@ -1,3 +1,38 @@
+# PR14 integration closure — 2 December 2026
+
+Read RESEARCH_CHARTER.md, AGENTS.md and «D2 resolved — 2 December 2026» in
+docs/DECISIONS.md. Latest main b4fba0b (PR11/12/13/15) is integrated on
+santiago/combined-history-integration; manual conflicts resolved, no main merge.
+Mario's rates/ source remains byte-for-byte main; only a routing-API exception
+assertion in test_rates_junctions was updated for the now-implemented explicit API.
+Unique-support OSRM approximation, reverse normalization, literal levels, guard,
+alpha0/0.5/0.75/0.9 and episode-based final H remain approved and unchanged.
+Prospective configs agree on101/202/303/404/505; pilot101/100iterations/patience20.
+Historical seeds, demands, checkpoints and campaigns are untouched.
+
+66focused regressions pass. Full suite:117entries,111passed,2isolated-runtime
+skips,4module-import errors due to missing statsmodels in this .venv; no assertion
+failures. No production statistical fit, experiment or OSRM build.
+Browser checks pass: four method views, exact N8 overlay, witnesses, fixed axes,
+zoom/reset, SVG/PNG, tours and repeated playback,1366×768and1920×1080.
+PR16's tested Explorer restoration is included without mixing historical partial
+and combined archives. Local URL:
+file:///E:/UPV/Proyectos/Vehicles/pareto_project/research-explorer/index.html
+
+Material dependency: seven outputs/rates artifacts remain absent (six bundles
+and cruces_fisicos.json); statistical_delivery_confirmed remains FALSE. Mario
+should provide final artifacts and evidence that longitud_km (axis excluding10m
+intersection circles), event assignment, physical P groups/literal levels and
+routing ledger partition are compatible. Source delivery is merged, compatibility
+is NOT yet established. No imputation, zero fallback or denominator veto restored.
+The full statistical regression modules need an environment with statsmodels;
+no dependency installed or model refitted here. See MERGE_VALIDATION.json and
+CHECKPOINT.json in docs/combined-history-integration/.
+
+After final review/delivery: preflight → smoke → nine exact N8/method comparisons
+→ focal D1 N8/B10/driving → conditional nine N20. No N50/full-five-seed campaign.
+Prior handovers below are preserved snapshots, not current PR/seed status.
+
 # Current integration handover — 2 December2026
 
 Read root RESEARCH_CHARTER.md, AGENTS.md and latest docs/DECISIONS.md first.

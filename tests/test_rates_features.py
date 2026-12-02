@@ -22,8 +22,8 @@ TAGS = {
 
 
 class FeatureTests(unittest.TestCase):
-    def one(self, relations, **kwargs):
-        return corridor_features([unit('c', **kwargs)], TAGS, relations)[0]
+    def one(self, relations, overlap=None, **kwargs):
+        return corridor_features([unit('c', **kwargs)], TAGS, relations, overlap)[0]
 
     def test_groups(self):
         self.assertEqual([road_group(h) for h in ('trunk_link', 'tertiary_link', 'service', 'pedestrian', 'footway')],
@@ -55,6 +55,21 @@ class FeatureTests(unittest.TestCase):
         self.assertEqual(self.one([rel('foot', 'c', 10)])['exclusion'], 'tipo_de_via_otro')
         self.assertEqual(self.one([])['exclusion'], 'sin_segmentos_lineage')
         self.assertEqual(corridor_features([unit('j', kind='intersection')], TAGS, []), [])
+
+    def test_length_without_the_metres_inside_an_intersection_circle(self):
+        row = self.one([rel('home', 'c', 10)], overlap={'c': 20.0}, km=0.1)
+        self.assertAlmostEqual(row['longitud_km'], 0.08)
+        self.assertEqual((row['solape_cruce_m'], row['reference_km'], row['exclusion']), (20.0, 0.1, None))
+        self.assertAlmostEqual(self.one([rel('home', 'c', 10)], km=0.1)['longitud_km'], 0.1)
+
+    def test_corridor_left_without_length_is_excluded_with_that_reason(self):
+        row = self.one([rel('home', 'c', 10)], overlap={'c': 100.0}, km=0.1)
+        self.assertEqual((row['exclusion'], row['reference_km']), ('longitud_solapada_con_cruce', 0.1))
+        self.assertLessEqual(row['longitud_km'], 1e-9)
+        # Zero reference length keeps its own reason; the overlap check comes after it.
+        self.assertEqual(self.one([], overlap={'c': 5.0}, km=0)['exclusion'], 'reference_km_nulo_o_cero')
+        # No lineage segments and no length left: the overlap reason comes first.
+        self.assertEqual(self.one([], overlap={'c': 100.0}, km=0.1)['exclusion'], 'longitud_solapada_con_cruce')
 
 
 if __name__ == '__main__':

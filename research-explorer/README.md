@@ -1,6 +1,6 @@
 # Vehicles · Research Explorer
 
-Private, offline research companion in Spanish. **Open `index.html` directly in a browser.** No server, framework, npm, CDN, account, API key or network access is required for the experience. Optional source links/DOIs require access when clicked. This folder is intended for the existing private pareto_project repository; it is not a public deployment.
+Offline scientific methodology and results presentation in Spanish. **Open `index.html` directly in a browser.** No server, framework, npm, CDN, account, API key or network access is required for the experience. Optional source links/DOIs require access when clicked. This folder is a local website within the research repository; no separate hosting deployment is required.
 
 ## What is real, what is illustrative
 
@@ -8,8 +8,8 @@ Private, offline research companion in Spanish. **Open `index.html` directly in 
 - All nine N8 neighborhood–mode maps retain actual saved OSRM vertices, official boundaries and postal/snapped points. Twenty-one representative labels come from the article export; the two remaining driving views select saved common-front endpoint/midpoint vectors and recover their existing physical payloads. These are display selections, not new routes, evaluations or publication results. Labels may coincide.
 - N50 is **checkpoint status at export**, not a live process monitor or final evidence. No unsealed result is promoted into the manuscript. A stored old failure in the queued stationary supplement is distinguished from the active parent.
 - Learning sliders use clearly labeled **didactic examples**, not fitted Barcelona parameters. They perform small browser arithmetic only. They never call the scientific engine.
-- All31 Mario topics are a Spanish guide to the suppliedPDF plus the independent assessment; proposals remain under review. Implemented conventions are distinguished from proposals. A PDF conclusion does not authorize a methodological change.
-- The full English manuscript, charter, decisions, gap, handover and review are read-only embedded exports. Authoritative scientific/editorial files remain in their original locations. This site is not an alternative charter or bibliography.
+- The31methodological topics provide a Spanish scientific explanation of the documented alternatives and evidence; proposals remain under review. Implemented conventions are distinguished from proposals. A PDF conclusion does not authorize a methodological change.
+- The full English manuscript is preserved. The scientific interface shows an excerpt of the authoritative charter, literature positioning and presentation summaries of methodological criteria. Internal handovers, collaborator reviews and detailed decision history remain in repository documentation and the preserved source archive; they are not presented as scientific results. This site is not an alternative charter or bibliography.
 
 ## Files and editing with Claude
 
@@ -138,3 +138,43 @@ replacing stale exported players. Do not copy a player back from an old export.
 Generation regressions: `python -B -m unittest tests.test_explorer_generation`.
 Focused browser regression: `python -B -m scripts.check_route_playback --visibility-only`.
 Evidence: `docs/parallel-work/evidence/MANUAL_PLAYER_PRESERVATION.json`.
+
+## Scientific presentation boundary
+
+Visible navigation, methodological topics, status descriptions and comparison
+labels use neutral Spanish. Coordination, personal attribution of proposals,
+PRs, branches, commits and task assignments are not scientific-interface content.
+Their history remains in docs/parallel-work/, the decision records, archived
+source documents and Git. Bibliographic authors and the original manuscript's
+authorship are preserved. Source metadata remain available for reproducibility.
+
+Editable presentation sources: template.html, content.js, app.js, route-explorer.js
+(labels only), development-template.html and development-view.js. No duplicated
+player or new scientific evaluator was added. The existing player logic is unchanged.
+Use `python -B research-explorer/build.py --reuse-data` for the main page and
+`python -B -m scripts.export_path_dp_explorer --reuse-data` for the comparison page.
+Both reuse saved evidence. Do not refresh scientific results for editorial edits.
+Focused browser check: `python -B -m scripts.check_scientific_presentation`.
+The existing plot-link regression reads the solution ID from an internal DOM
+attribute rather than a visible identifier; the actual archived binding is intact.
+
+## Archived method comparison and scientific figures
+
+The main plot's Conjunto selector preserves consolidated common portfolios and
+offers preliminary DP archives with four method views. Method provenance is
+explicitly unavailable for the full historical common pool. Do not assign methods
+using objective values or OSRM acquisition weights. The comparison page also uses
+the shared ScientificParetoPlot renderer. All coincident witnesses remain linked
+to their archived physical geometry; fixed axes and standalone SVG/PNG export
+are covered by the focused browser check.
+
+See docs/explorer-method-comparison/README.md for exact generation commands,
+SPF source/validation limits and reporting/ for real archive tables plus an empty
+definitive template. Local entry point remains index.html; no service is needed.
+
+## Recovered method views and combined archive
+
+See [Explorer recovery handover](../docs/explorer-recovery/HANDOVER.md).
+The shared PR11 plot and exact references coexist with PR14 combined archives.
+Use `python -B scripts/check_explorer_recovery.py` for focused offline UI checks.
+No old partial-index result is converted into the combined indicator.

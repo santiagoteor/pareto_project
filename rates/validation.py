@@ -27,9 +27,12 @@ from shapely.geometry import shape  # noqa: E402
 from rates.counts import GROUPS, YEARS, corridor_counts as unit_counts, load_weights  # noqa: E402
 from rates.eb import empirical_bayes  # noqa: E402
 from rates.features import corridor_features  # noqa: E402
-from rates.junctions import VARIABLES as JUNCTION_VARIABLES, junction_features, load_segments, projector  # noqa: E402
+from rates.junctions import VARIABLES as JUNCTION_VARIABLES, group_counts, load_segments, physical_junctions, projector  # noqa: E402
 from rates.run_spf import CASCADE_WEIGHTS, DATA, OUT, read, table, write_csv  # noqa: E402
-from rates.spf import VARIABLES as CORRIDOR_VARIABLES, fit_spf  # noqa: E402
+from rates.final_report import write_final_report  # noqa: E402
+from rates.lengths import load_overlaps  # noqa: E402
+from rates.spf import LENGTH_ONLY, LENGTH_TERM, PROPORTIONAL_VARIABLES, fit_spf  # noqa: E402
+from rates.spf import VARIABLES as CORRIDOR_VARIABLES  # noqa: E402
 
 BLOCK_M = 500.0
 FOLDS = 5
@@ -93,8 +96,10 @@ def deciles(mu, observed, parts=10):
 class Dataset:
     """Fitted units of one kind: features, yearly exposure, positions and counts by group and year."""
 
-    def __init__(self, kind, rows, exposure, points, counts, variables):
+    def __init__(self, kind, rows, exposure, points, counts, variables, alternatives=None):
         self.kind, self.rows, self.variables, self.points = kind, rows, variables, points
+        # Extra models to compare with the main one: {name: variables}.
+        self.alternatives = alternatives or {}
         self.exposure = np.asarray(exposure, float)  # per year
         self.counts = counts
 
@@ -104,8 +109,10 @@ class Dataset:
 
     def fit(self, group, y, years, variables, index=None):
         index = range(len(self.rows)) if index is None else index
+        # With the length term the length is in the model; otherwise it is a fixed offset.
+        exposure = [years] * len(index) if LENGTH_TERM in variables else [years * self.exposure[i] for i in index]
         return fit_spf([self.rows[i] for i in index], [y[i] for i in index], group, years, variables,
-                       exposure=[years * self.exposure[i] for i in index], noun=self.kind)
+                       exposure=exposure, noun=self.kind)
 
     def rates(self, model, index=None):
         index = range(len(self.rows)) if index is None else index
@@ -120,7 +127,8 @@ def temporal(data, group):
         return None, f'accidentes insuficientes ({y0.sum():.1f} en {first}, {y1.sum():.1f} en {second})'
     spf = data.fit(group, y0, 1, data.variables)
     null = data.fit(group, y0, 1, ())
-    if not (spf.converged and null.converged):
+    alts = {name: data.fit(group, y0, 1, variables) for name, variables in data.alternatives.items()}
+    if not (spf.converged and null.converged and all(m.converged for m in alts.values())):
         return None, 'el ajuste de 2024 no converge'
     rate = data.rates(spf)
     mu = rate * data.exposure
@@ -129,6 +137,8 @@ def temporal(data, group):
     predictions = {'SPF 2024': (mu, spf.k), 'nulo': (mu_null, null.k), 'EB 2024': (eb, spf.k),
                    'conteo 2024': (np.maximum(y0, FLOORS[0]), spf.k),
                    f'conteo 2024 (suelo {FLOORS[1]})': (np.maximum(y0, FLOORS[1]), spf.k)}
+    for name, m in alts.items():
+        predictions[f'{name} 2024'] = (data.rates(m) * data.exposure, m.k)
     # The error of the raw count needs no floor.
     errors = {name: y0 if name.startswith('conteo') else m for name, (m, _) in predictions.items()}
     scores = {name: nb_loglik(y1, m, k) for name, (m, k) in predictions.items()}
@@ -136,11 +146,12 @@ def temporal(data, group):
                     loglik_media=float(scores[name].mean()), mae=mean_absolute_error(y1, errors[name]),
                     total_predicho=float(errors[name].sum())) for name in predictions]
     pairs = [('SPF 2024', 'nulo'), ('EB 2024', 'conteo 2024'), ('EB 2024', f'conteo 2024 (suelo {FLOORS[1]})'),
-             ('EB 2024', 'SPF 2024')]
+             ('EB 2024', 'SPF 2024')] + [('SPF 2024', f'{name} 2024') for name in alts]
     comparisons = [dict(prueba='temporal', a=a, b=b, **compare(scores[a], scores[b]),
                         mae_a=mean_absolute_error(y1, errors[a]), mae_b=mean_absolute_error(y1, errors[b]))
                    for a, b in pairs]
     notes = [dict(prueba='temporal (ajuste 2024)', nota=d) for d in spf.decisions]
+    notes += [dict(prueba=f'temporal ({name}, ajuste 2024)', nota=d) for name, m in alts.items() for d in m.decisions]
     return dict(metrics=metrics, comparisons=comparisons, notes=notes), None
 
 
@@ -152,13 +163,19 @@ def spatial(data, group, folds):
     folds = np.asarray(folds)
     n = len(y)
     mu, mu_null, ll, ll_null = (np.zeros(n) for _ in range(4))
+    alt_mu = {name: np.zeros(n) for name in data.alternatives}
+    alt_ll = {name: np.zeros(n) for name in data.alternatives}
     detail, notes = [], []
     for fold in range(FOLDS):
         test, train = np.flatnonzero(folds == fold), np.flatnonzero(folds != fold)
         spf = data.fit(group, y, len(YEARS), data.variables, train)
         null = data.fit(group, y, len(YEARS), (), train)
-        if not (spf.converged and null.converged):
+        alts = {name: data.fit(group, y, len(YEARS), variables, train) for name, variables in data.alternatives.items()}
+        if not (spf.converged and null.converged and all(m.converged for m in alts.values())):
             return None, f'el ajuste sin el pliegue {fold + 1} no converge'
+        for name, m in alts.items():
+            alt_mu[name][test] = data.rates(m, test) * data.exposure[test] * len(YEARS)
+            alt_ll[name][test] = nb_loglik(y[test], alt_mu[name][test], m.k)
         notes += [dict(prueba=f'espacial (sin pliegue {fold + 1})', nota=d) for d in spf.decisions]
         mu[test] = data.rates(spf, test) * data.exposure[test] * len(YEARS)
         mu_null[test] = data.rates(null, test) * data.exposure[test] * len(YEARS)
@@ -169,19 +186,35 @@ def spatial(data, group, folds):
                            variables=' '.join(spf.variables)))
     metrics = [dict(prueba='espacial', modelo=name, unidades=n, accidentes=float(y.sum()),
                     loglik_media=float(score.mean()), mae=mean_absolute_error(y, m), total_predicho=float(m.sum()))
-               for name, m, score in (('SPF', mu, ll), ('nulo', mu_null, ll_null))]
+               for name, m, score in [('SPF', mu, ll), ('nulo', mu_null, ll_null)]
+               + [(name, alt_mu[name], alt_ll[name]) for name in alt_mu]]
     comparisons = [dict(prueba='espacial', a='SPF', b='nulo', **compare(ll, ll_null),
                         mae_a=mean_absolute_error(y, mu), mae_b=mean_absolute_error(y, mu_null))]
+    comparisons += [dict(prueba='espacial', a='SPF', b=name, **compare(ll, alt_ll[name]),
+                         mae_a=mean_absolute_error(y, mu), mae_b=mean_absolute_error(y, alt_mu[name])) for name in alt_mu]
     return dict(metrics=metrics, comparisons=comparisons, folds=detail, notes=notes), None
 
 
-def calibration(data, group):
+def calibration(data, group, variables=None):
     y = data.y(group, YEARS)
-    model = data.fit(group, y, len(YEARS), data.variables)
+    model = data.fit(group, y, len(YEARS), data.variables if variables is None else variables)
     if y.sum() < MIN_EVENTS or not model.converged:
         return None, 'sin ajuste completo'
     mu = data.rates(model) * data.exposure * len(YEARS)
     return deciles(mu, y), None
+
+
+def calibration_by_length(data, group, variables, model_name, parts=5):
+    """Observed and predicted totals by quintile of length (1 = the shortest corridors)."""
+    y = data.y(group, YEARS)
+    model = data.fit(group, y, len(YEARS), variables)
+    if y.sum() < MIN_EVENTS or not model.converged:
+        return []
+    mu = data.rates(model) * data.exposure * len(YEARS)
+    order = np.argsort(data.exposure, kind='stable')
+    return [dict(modelo=model_name, quintil=i + 1, unidades=len(g), longitud_media_m=float(data.exposure[g].mean() * 1000),
+                 predicho=float(mu[g].sum()), observado=float(y[g].sum()))
+            for i, g in enumerate(np.array_split(order, parts))]
 
 
 def load_datasets(data_dir=DATA, cascade=CASCADE_WEIGHTS):
@@ -197,7 +230,8 @@ def load_datasets(data_dir=DATA, cascade=CASCADE_WEIGHTS):
 
     corridors = [r for r in corridor_features(units, {f['properties']['id']: f['properties']['tags']
                                                       for f in segment_features},
-                                              read(support / 'relations.json')) if not r['exclusion']]
+                                              read(support / 'relations.json'), load_overlaps(support, read))
+                 if not r['exclusion']]
     project = projector()
     centroid = {}
     for feature in unit_features:
@@ -207,17 +241,22 @@ def load_datasets(data_dir=DATA, cascade=CASCADE_WEIGHTS):
     missing = [r['unit'] for r in corridors if r['unit'] not in centroid]
     if missing:
         raise ValueError('Fitted corridors without geometry: ' + ', '.join(missing[:5]))
-    junctions = [r for r in junction_features(units, load_segments(segment_features)) if not r['exclusion']]
+    # Intersections are validated as physical intersections: accidents summed over their J- units.
+    _, physical = physical_junctions(units, load_segments(segment_features))
+    junction_counts = group_counts(counts, physical)
+    junctions = [g for g in physical if not g['exclusion']]
     return source, [
-        Dataset('corredor', corridors, [r['reference_km'] for r in corridors],
-                [centroid[r['unit']] for r in corridors], counts, CORRIDOR_VARIABLES),
-        Dataset('cruce', junctions, [1.0] * len(junctions), [(r['x'], r['y']) for r in junctions], counts,
+        Dataset('corredor', corridors, [r['longitud_km'] for r in corridors],
+                [centroid[r['unit']] for r in corridors], counts, CORRIDOR_VARIABLES,
+                {'SPF offset fijo': PROPORTIONAL_VARIABLES, 'solo longitud': LENGTH_ONLY}),
+        Dataset('cruce', junctions, [1.0] * len(junctions), [(r['x'], r['y']) for r in junctions], junction_counts,
                 JUNCTION_VARIABLES),
     ]
 
 
 def validate(datasets):
-    out = dict(metrics=[], comparisons=[], folds=[], calibration=[], skipped=[], notes=[])
+    out = dict(metrics=[], comparisons=[], folds=[], calibration=[], calibration_fixed=[], calibration_length=[],
+               skipped=[], notes=[])
     for data in datasets:
         folds = spatial_folds(data.points)
         for group in GROUPS:
@@ -234,6 +273,12 @@ def validate(datasets):
                 out['skipped'].append(dict(tag, prueba='calibración', motivo=reason))
             else:
                 out['calibration'] += [dict(tag, **row) for row in bins]
+            if 'SPF offset fijo' in data.alternatives:
+                fixed, _ = calibration(data, group, data.alternatives['SPF offset fijo'])
+                out['calibration_fixed'] += [dict(tag, **row) for row in fixed or []]
+                for name, variables in (('libre', data.variables), ('offset fijo', data.alternatives['SPF offset fijo'])):
+                    out['calibration_length'] += [dict(tag, **row) for row in
+                                                  calibration_by_length(data, group, variables, name)]
     return out
 
 
@@ -265,7 +310,13 @@ def conclusion(result):
 
     floor = f'conteo 2024 (suelo {FLOORS[1]})'
     summary = calibration_summary(result['calibration'])
+    versus = [c for c in comparisons if c['unidad'] == 'corredores' and 'offset fijo' in c['b']]
+    only = [c for c in comparisons if c['unidad'] == 'corredores' and c['b'].startswith('solo longitud')]
+    count = lambda rows, v: sum(c['veredicto'] == v for c in rows)
     return [
+        f'- Corredores, longitud libre frente a offset fijo: gana en {count(versus, "gana")}, no distinguible en '
+        f'{count(versus, "no distinguible")} y pierde en {count(versus, "pierde")} de {len(versus)} pruebas.',
+        f'- Corredores, SPF frente a un modelo solo con longitud: gana en {count(only, "gana")} de {len(only)} pruebas.',
         f'- SPF frente al modelo nulo (temporal y espacial): {tally("SPF", "nulo")}.',
         f'- EB frente al conteo bruto de 2024, con suelo {FLOORS[0]}: {tally("EB", "conteo 2024")}.',
         f'- EB frente al conteo bruto de 2024, con suelo {FLOORS[1]}: {tally("EB", floor)}.',
@@ -285,6 +336,7 @@ def reading(result):
     raw_mae = sum(c['mae_b'] < c['mae_a'] for c in raw if c['b'] == 'conteo 2024')
     summary = calibration_summary(result['calibration'])
     biased = [s for s in summary if s['unidad'] == 'corredores' and (s['maximo'] > 1.5 or s['minimo'] < 1 / 1.5)]
+    versus = [c for c in comparisons if c['unidad'] == 'corredores' and 'offset fijo' in c['b']]
     lines = [
         f'**Lectura.** El SPF supera al modelo nulo en {spf_wins} de {len(spf)} pruebas y el EB supera en '
         f'verosimilitud al conteo bruto en {raw_wins} de {len(raw)} comparaciones ({len(raw) // 2} pruebas temporales, '
@@ -297,11 +349,15 @@ def reading(result):
             'En corredores la calibración por deciles falla aunque el total cuadre ('
             + '; '.join(f"{s['grupo']}: observado/predicho entre {s['minimo']:.2f} y {s['maximo']:.2f}" for s in biased)
             + '). Los deciles bajos tienen pocos accidentes. La calibración es la del SPF; no se ha medido la del EB.')
+    if versus:
+        lines.append('Longitud de los corredores: la longitud libre frente al offset fijo gana en '
+                     f"{sum(c['veredicto'] == 'gana' for c in versus)} de {len(versus)} pruebas; detalle en "
+                     '`INFORME_CORREDORES_FINAL.md`.')
     if spf_wins == len(spf) and raw_wins == len(raw):
         lines.append(
             'Para D3: hay apoyo para usar SPF + EB como índice candidato en lugar de la historia bruta, pero estas '
             'pruebas solas no bastan para decidir la sustitución del H parcial: no comparan rutas, usan un solo par '
-            'de años' + (' y conviene revisar antes la forma de la exposición de corredores.' if biased else '.'))
+            'de años.')
     else:
         lines.append('Para D3: los resultados no son uniformes; no hay base suficiente para sustituir el H parcial.')
     return lines
@@ -347,7 +403,7 @@ def report(source, datasets, result, verdict):
     parts += ['', '## Qué no comprueba', '',
               '- No compara rutas ni frentes de Pareto: no dice cuánto cambiarían las soluciones al sustituir el H parcial.',
               '- Un solo par de años (2024 → 2025); 2023 aplazado.',
-              '- No incluye los corredores de longitud cero ni los cruces con 2 ramas o menos.',
+              '- No incluye los corredores de longitud cero ni los cruces físicos con 2 ramas o menos.',
               '- No valida la asignación en cascada: ambos años usan la misma regla.']
     return '\n'.join(parts) + '\n'
 
@@ -363,12 +419,14 @@ def main():
     folder = args.out / 'validacion'
     folder.mkdir(parents=True, exist_ok=True)
     for key, name in (('metrics', 'metricas'), ('comparisons', 'comparaciones'), ('folds', 'pliegues'),
-                      ('calibration', 'calibracion'), ('skipped', 'no_realizadas')):
+                      ('calibration', 'calibracion'), ('calibration_fixed', 'calibracion_offset_fijo'),
+                      ('calibration_length', 'calibracion_longitud'), ('skipped', 'no_realizadas')):
         if result[key]:
             write_csv(folder / (name + '.csv'), result[key])
         else:
             (folder / (name + '.csv')).unlink(missing_ok=True)
     verdict = conclusion(result)
+    write_final_report(args.out)
     (args.out / 'VALIDACION.md').write_text(report(source, datasets, result, verdict), encoding='utf-8')
     print('\n'.join(verdict))
     print('skipped:', result['skipped'])
