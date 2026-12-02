@@ -50,7 +50,7 @@ def frozen_instance(size,area,mode):
 def prepare(cfg,out,size,area,mode,bundle):
     case=out/f'N{size}/{area}/{mode}';case.mkdir(parents=True,exist_ok=True)
     instance,file=frozen_instance(size,area,mode)
-    manifest=case/'INSTANCE.json'
+    manifest=case/'INSTANCE_PROVENANCE.json'
     if manifest.exists() and sha(file)!=read(manifest)['sha256']:raise ValueError('Frozen benchmark changed')
     save(manifest,dict(source=str(file),sha256=sha(file),generation_seed='preserved from original benchmark; optimization seed is separate'))
     local_instance=case/'instance.json'

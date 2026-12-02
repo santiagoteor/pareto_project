@@ -86,7 +86,7 @@
   "unknown_guard_seconds_per_km": 600,
   "visit_policy": "circulation",
   "exclude_origin": false,
-  "statistical_delivery_confirmed": false,
+  "statistical_delivery_confirmed": true,
   "rates": {
     "driving": {
       "corridors": "outputs/rates/rate_bundle_corredores_motorised.json",
@@ -119,5 +119,12 @@
       "mode": "driving"
     }
   ],
-  "intersection_groups": "outputs/rates/cruces_fisicos.json"
+  "intersection_groups": "outputs/rates/cruces_fisicos.json",
+  "statistical_delivery_evidence": {
+    "archive_sha256": "08510a3ec1c84b8b9dff170a75eed69e43831fd5d56292a9ea80d5bf0b737fae",
+    "manifest": "outputs/rates/delivery/MANIFEST.json",
+    "compatibility": "outputs/rates/delivery/COMPATIBILITY.json",
+    "compatibility_sha256": "6decea78959bc3e29e750ff124042f03a154adf7b51e4de34fba8481a0a9804b",
+    "scope": "source hashes, exact event-count replay, corrected geometric denominators and physical-map/routing-source identity; every acquired path/tour remains independently subject to strict support and visit certification"
+  }
 }

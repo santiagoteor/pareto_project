@@ -1,13 +1,13 @@
 {
-  "status": "main_integrated_conflicts_resolved_regression_verified_pending_artifacts_and_review",
-  "new_campaigns": 0,
+  "status": "production_delivery_compatible_authorized_pilot_running",
+  "new_campaigns": 1,
   "new_fits": 0,
   "pr12_merged": true,
   "branch": "santiago/combined-history-integration",
-  "next_action": "Review PR14; Mario supplies seven final artifacts and confirms denominator/event allocation/routing support compatibility; then approved staged pilot, not launched here.",
+  "next_action": "Monitor existing frozen-runtime driver; it runs smoke then N8 then N20 with all existing stage gates. Do not duplicate processes. If blocked inspect BLOCKED.json and logs; same run-id resumes completed jobs without repetition.",
   "files": {
-    "configs/combined-rates-pilot.json": "14e88a750c7158aeeb58a20702f11e5d69fa2187fb86255d63305b59ff86940f",
-    "experiments/combined_rates_pilot.py": "945909b0f693fb751df22ddaa31d666e2c1b0fd5063935baf0f6e388e002b651",
+    "configs/combined-rates-pilot.json": "e8e5a719ca692043dae2dfaceb9ccc6dbb2df4f2709916707914f3be964c488b",
+    "experiments/combined_rates_pilot.py": "1188d36ecfc301a3db543832bc6a5ea9f46faad2f15299ff8f7aa7adc964a64f",
     "scripts/check_combined_explorer.py": "1174f37a54ccbd40216ded810fd8ce44a6ee5d8c439d400c57aba195e2f1daac",
     "scripts/export_combined_explorer.py": "63a37c72fe3dcfa3c2237578fd0e5fa6171a8acc0b55a6e599a76b2e3975a2bb",
     "scripts/inspect_intersection_branches.py": "433ddc77aa51f3c022b4a8b7df67d1da7da68cfde9422919e6e1ed328d3d5721",
@@ -24,7 +24,7 @@
     "src/arc_routing/spatial.py": "971225d125ef5d83580d7e65657d5b0cebc912c50007dc9d06d899c9717354a9",
     "tests/test_approved_combined.py": "740da6d3cb8c6782f721110c9f1e10c8a13d3b16d17e393221efe547f665560a",
     "tests/test_combined_history.py": "99da69f876b805c07bb5d412a2b67725c28f47daee2d689fa41e11560291b434",
-    "tests/test_combined_pilot.py": "6b5e63c3e8e4183e71ae093faa48c6b22a152244567be243ce718acfc8482500",
+    "tests/test_combined_pilot.py": "6464e5f4de7dd6e984181dec9e74937d4f12d7a39e22d89e207c272fb234f12c",
     "src/arc_routing/catalogue.py": "6ff1513b7e0fb81c089e2d4d4d93f037e1d8a9c87c8f893fb522d18bb0408917",
     "experiments/path_dp_study.py": "069c61f68d3b81fd7b0ef58a2171421f2d18e0fa626e7d6139bfe9352fedd0dd"
   },
@@ -63,17 +63,31 @@
     "route-data.js": "1f2d095f3cdff8e1417a3347371a221c57dcbdaadf950422b40a546b633a68b9"
   },
   "pending": [
-    "Reviewed final corridor/intersection rate artifacts and physical-group map",
-    "Statistical denominator, event-allocation and group compatibility confirmation",
-    "Real OSRM path diversity, N8 exact/heuristic evidence and bounded N20 performance after delivery"
+    "Actual acquired path/tour support and certification during smoke",
+    "N8 exact/heuristic/D1 evidence, then conditional N20; not yet completed",
+    "Mario final PR14 review (no automatic main merge)"
   ],
   "pr15_merged": true,
   "integrated_main": "b4fba0b",
   "explorer_restoration": "f55498a from PR16",
   "merge_validation": "docs/combined-history-integration/MERGE_VALIDATION.json",
-  "statistical_delivery_confirmed": false,
+  "statistical_delivery_confirmed": true,
   "historically_unmerged_statistical_refs": {
     "mario/ramas-cruces": "fae5d37",
     "mario/corredores-final": "5693f48"
+  },
+  "run_id": "combined-pilot-20261202",
+  "runtime": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\research\\runtime-snapshots\\combined-pilot-20261202-r2",
+  "driver_status": "outputs\\arc\\combined-pilot\\combined-pilot-20261202\\DRIVER.json",
+  "launch": "outputs\\arc\\combined-pilot\\combined-pilot-20261202\\LAUNCH.json",
+  "delivery_evidence": "docs/combined-history-integration/DELIVERY_COMPATIBILITY.json",
+  "controller_pid": 30308,
+  "worker_launcher_pid": 30504,
+  "stage": "smoke",
+  "actual_worker_pid": 30520,
+  "last_health_check": {
+    "worker_cpu_seconds": 171.203125,
+    "worker_rss_bytes": 641961984,
+    "scope": "smoke preprocessing running; no optimization completion claimed"
   }
 }

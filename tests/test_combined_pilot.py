@@ -84,6 +84,19 @@ class CombinedPilotTests(unittest.TestCase):
     def test_recovery_counts_vectors_not_rows(self):
         exact=[dict(objectives=[1.,2.]),dict(objectives=[1.,2.]),dict(objectives=[2.,1.])]
         self.assertEqual(vector_recovery_count(exact,[dict(objectives=[1.,2.])]),1)
+    def test_prepare_provenance_and_instance_names_do_not_collide_on_windows(self):
+        from experiments.combined_rates_pilot import prepare
+        import hashlib
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);source=root/'frozen.json';raw=b'{"clients": [], "frozen": true}';source.write_bytes(raw)
+            case=root/'N8/B10/cycling';case.mkdir(parents=True);(case/'catalogue-raw.json').write_text('{}')
+            with patch('experiments.combined_rates_pilot.frozen_instance',return_value=(json.loads(raw),source)), patch('experiments.combined_rates_pilot.load_context',return_value=object()), patch('experiments.combined_rates_pilot.load_rules',return_value=({},None,{'cycling':object()},None)), patch('experiments.combined_rates_pilot.compile_catalogue',return_value=({'paths':{},'pairs':[]},None,{}, {'missing_od_pairs':[]})):
+                prepare({},root,8,'B10','cycling',None)
+            manifest=case/'INSTANCE_PROVENANCE.json';instance=case/'instance.json'
+            self.assertNotEqual(manifest.name.casefold(),instance.name.casefold())
+            self.assertEqual(instance.read_bytes(),raw);self.assertEqual(source.read_bytes(),raw)
+            self.assertEqual(json.loads(manifest.read_text())['sha256'],hashlib.sha256(raw).hexdigest())
+
     def test_preflight_has_no_external_io_or_rate_fallback(self):
         cfg=json.loads((CODE/'configs/combined-rates-pilot.json').read_text(encoding='utf-8'))
         cfg.pop('intersection_groups',None)

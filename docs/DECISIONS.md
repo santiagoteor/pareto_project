@@ -1539,3 +1539,31 @@ is not equivalent to that compatibility confirmation.
 PR11's four Pareto views, exact references and working route player coexist with
 PR14's separate combined loader through the focused PR16 restoration. No prior
 partial-index archive is converted to combined H. No campaign was launched.
+
+### Production delivery admitted for the authorized staged pilot — 2 December 2026
+Researcher supplied rates.zip; all59files and original ZIP preserved under
+outputs/rates/. Root six bundles selected; sensitivity variants preserved only.
+Delivered units/segments/relations/axes/events hashes match routing sources.
+Existing cascade event weights reproduce both delivered count tables exactly
+(to numerical CSV precision). Corrected geometric overlap and denominator
+arithmetic verified without fits.147fitted legacy-denominator-invalid corridors
+are admitted by delivered rates, not blanket-rejected;23overlap exclusions retain
+unknown rates, zero assigned event mass and strict lookup rejection. Physical
+1833J→1496P identities match existing units and literal levels; copied rates are
+canonicalized by existing loader. This is input/support compatibility, not a
+claim every new path is supported: strict acquired-path partition and full-tour
+visit certification still apply and may block cases. Delivery confirmation is
+now true with hashed receipt.53of58statistical/combined integration tests pass;
+5prepared-resource-path skips, no errors. statsmodels0.15.0and only missing
+dependencies installed; no existing dependency upgraded, no production refit.
+Authorized frozen-runtime sequence uses run-id combined-pilot-20261202, seed101,
+100ILS/patience20; smoke gates N8, matching successful N8 gates each N20.
+No N50, full-five-seed campaign, historical rerun or website edit.
+
+Technical execution amendment: the first smoke failed before any acquisition or
+optimization because Windows case-folds INSTANCE.json and instance.json into
+one file. Renamed only the provenance file to INSTANCE_PROVENANCE.json; the
+original benchmark SHA is unchanged. The one focused regression passes. Failed
+RUN identity, logs and immutable runtime are retained in integration-attempt-01
+and CONTROLLED_AMENDMENT.json. The same run-id now uses a separate -r2 frozen
+runtime, with unchanged scientific parameters and strict source identity.

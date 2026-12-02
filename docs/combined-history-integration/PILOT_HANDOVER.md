@@ -1,0 +1,87 @@
+# Authorized combined-H pilot — 2 December 2026
+
+Run-id: `combined-pilot-20261202`. New pilot only; no N50/five-seed run.
+Seed101,100ILS iterations/patience20; prospective seeds101/202/303/404/505.
+Original benchmarks and historical results are unchanged. No website edits.
+
+## Delivery and admission
+Original rates.zip SHA256:
+`08510a3ec1c84b8b9dff170a75eed69e43831fd5d56292a9ea80d5bf0b737fae`.
+All59files + original ZIP + manifest preserved in outputs/rates/.
+Only root bundles selected. inputs.json's five hashes match routing sources.
+Cascade weights reproduce corridor/intersection count CSVs; no model refit.
+147estimated legacy-flag-false corridors admitted by delivered rates;
+23corrected exclusions have unknown coefficients and zero assigned event mass.
+Geometric overlap replay matches383.13639046423157m across59corridors.
+1833J map to1496P; literal signatures and source identity checked.
+Strict path partition, unknown-rate rejection and complete-tour visits still
+apply to every acquired path: input admission is not a route certificate.
+See DELIVERY_COMPATIBILITY.json and outputs/rates/delivery/COMPATIBILITY.json.
+
+statsmodels0.15.0 and only missing dependencies installed; no existing package
+upgraded. Integration tests:53pass,5prepared-path skips,0errors (58entries).
+Prepared statistical code uses resources/data, while this machine's validated
+routing data remain in research/experiment; hashes match. No data relocated.
+
+## Current execution and logs
+Authoritative status: outputs/arc/combined-pilot/combined-pilot-20261202/DRIVER.json.
+Controller actual PID30308, launcher30260; smoke worker launcher30504,
+actual Python worker30520 at the last check. PIDs may change between stages.
+DRIVER.json records the current child launcher. LAUNCH.json records log names.
+logs/{preflight,smoke,n8,n20}.log append across resumes.
+logs/driver-20261202T125454.{stdout,stderr}.log are current controller logs.
+RUNTIME_SOURCES.json preserves frozen sources and environment versions.
+Per-case: N8|N20/B10|B04|B08/driving|cycling|walking/:
+INSTANCE_PROVENANCE.json, instance.json, datasets.json, transfer.json,
+catalogue-raw.json, catalogue.json, SUPPORT.json, partition.json, PREPARED.json,
+jobs/, attempts/, exact.json, method-fronts/, front.json, COMPLETE.json or BLOCKED.json.
+Run-level RUN.json guards source/config/rate identity; PROGRESS.json and DRIVER.json
+record progress. No old optimization checkpoints imported.
+
+## Controlled initial technical correction
+The first smoke stopped before acquisition: Windows treated INSTANCE.json and
+instance.json as the same filename. Original benchmark bytes never changed.
+One-line fix uses INSTANCE_PROVENANCE.json; focused regression passes.
+First attempt/runtime retained in integration-attempt-01/ and the original
+runtime folder. CONTROLLED_AMENDMENT.json records why zero-result RUN identity
+was preserved and replaced. Active immutable runtime is the -r2 folder below.
+Do not patch that folder or reuse the earlier runtime.
+
+## Monitor (PowerShell)
+```powershell
+$P = 'E:\UPV\Proyectos\Vehicles\pareto_project'
+$O = "$P\outputs\arc\combined-pilot\combined-pilot-20261202"
+Get-Content "$O\DRIVER.json"
+Get-Content "$O\logs\smoke.log" -Tail 30
+Get-Content "$O\PROGRESS.json" -ErrorAction SilentlyContinue
+Get-ChildItem "$O\N*\*\*\COMPLETE.json" -ErrorAction SilentlyContinue
+```
+To follow a running stage: `Get-Content "$O\logs\smoke.log" -Tail 30 -Wait`.
+Use n8.log or n20.log when DRIVER.json advances. Initial preprocessing may take
+minutes without a new checkpoint. Check actual process CPU, not launcher CPU.
+
+## Resume only after the existing controller has stopped
+```powershell
+$P = 'E:\UPV\Proyectos\Vehicles\pareto_project'
+$R = "$P\research\runtime-snapshots\combined-pilot-20261202-r2"
+$env:PARETO_PROJECT_ROOT = $P
+$env:PYTHONPATH = $R
+$env:PYTHONDONTWRITEBYTECODE = '1'
+Set-Location $R
+& "$P\.venv\Scripts\python.exe" -B -u -m experiments.combined_pilot_stages
+```
+This uses the SAME run-id and frozen config. It skips completed smoke and sealed
+jobs/cases. Locks prevent simultaneous controllers/workers. A smoke failure stops
+all later stages. N8 blocked cells remain blocked; matching successful N8 is
+required independently before each N20. Unknown rates/support are never bypassed.
+For a single stage after inspection, from the same frozen directory/environment:
+```powershell
+& "$P\.venv\Scripts\python.exe" -B -u -m experiments.combined_rates_pilot --config "$R\configs\combined-rates-pilot.json" --stage n8 --run-id combined-pilot-20261202
+```
+No full campaign or extra seeds are authorized. Do not resume old N50.
+
+## Coordination
+PR14 remains open; final review requested from Mario. No reviews were recorded
+at delivery inspection. The researcher explicitly authorized this staged pilot;
+no PR merge was performed. Final empirical readiness is conditional on actual
+smoke/N8 certifications, not on synthetic tests or this delivery receipt.

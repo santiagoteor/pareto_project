@@ -1,3 +1,17 @@
+# Combined-H production pilot started — 2 December 2026
+
+Read RESEARCH_CHARTER.md, AGENTS.md, docs/DECISIONS.md and
+**docs/combined-history-integration/PILOT_HANDOVER.md** before any action.
+Production delivery is now admitted with source/count/denominator/group evidence;
+old missing-delivery statements below are historical. Run-id combined-pilot-20261202
+is executing from immutable research/runtime-snapshots/combined-pilot-20261202-r2.
+Do not duplicate the controller or edit that runtime. Check DRIVER.json for live
+stage/PIDs and logs; all scientific path/tour gates remain strict. Initial Windows
+filename collision was fixed and its zero-result attempt preserved. No original
+benchmark changed. Actual smoke/N8/N20 findings remain pending; no N50 authorized.
+The handover contains exact monitor/resume commands and all output locations.
+No website edit, production refit or prior experiment rerun in this task.
+
 # PR14 integration closure — 2 December 2026
 
 Read RESEARCH_CHARTER.md, AGENTS.md and «D2 resolved — 2 December 2026» in
