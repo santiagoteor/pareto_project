@@ -7,12 +7,13 @@ HERE = Path(__file__).resolve().parent
 # Authoritative hand-maintained runtime. Both main and development pages load
 # this same player through ui-boot.js; never reconstruct it from older exports.
 SHARED_RUNTIME = ('route-explorer.js','route-explorer.css','ui-boot.js',
-                  'route-data.js','content.js','app.js')
+                  'route-data.js','method-data.js','pareto-plot.js', 'exact-reference.js','pareto-plot.css','content.js','app.js')
 
 def copy_shared_runtime(out):
     out=Path(out)
     if out.resolve()==HERE.resolve():return  # Preserve local manual fixes byte-for-byte.
     for name in SHARED_RUNTIME:shutil.copy2(HERE/name,out/name)
+    if (HERE/'reporting').exists():shutil.copytree(HERE/'reporting',out/'reporting',dirs_exist_ok=True)
 
 def render_html(dataset,out):
     serialized=json.dumps(dataset,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')

@@ -1,5 +1,5 @@
 """Export sealed development evidence into the local Research Explorer."""
-import csv,json,datetime,shutil
+import argparse,csv,json,datetime,shutil,re
 from pathlib import Path
 from bootstrap import activate,PROJECT,CODE
 activate()
@@ -9,6 +9,16 @@ from framework import nondominated
 
 def main():
     target=CODE/'research-explorer/development';target.mkdir(exist_ok=True)
+    ap=argparse.ArgumentParser();ap.add_argument('--reuse-data',action='store_true');args=ap.parse_args()
+    if args.reuse_data:
+        original=(target/'index.html').read_text(encoding='utf-8')
+        match=re.search(r'<script id="evidence" type="application/json">(.*?)</script>',original,re.S)
+        if not match:raise ValueError('Existing scientific evidence payload not found')
+        payload=json.loads(match[1])
+        template=(CODE/'research-explorer/development-template.html').read_text(encoding='utf-8')
+        html=template.replace('/*__DEVELOPMENT__*/',json.dumps(payload,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
+        (target/'index.html').write_text(html,encoding='utf-8');print('Presentation rebuilt; existing evidence retained');return
+
     (target/'.gitignore').write_text('qa/profile-*/\n',encoding='utf-8')
     rows=list(csv.DictReader((OUT/'analysis/COMPARISONS.csv').open(encoding='utf-8-sig')));fronts={};sources={}
     for r in rows:

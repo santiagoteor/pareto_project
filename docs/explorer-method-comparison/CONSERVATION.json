@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "cases": 193,
+  "method_solution_associations": 16799,
+  "tolerance": 1e-09,
+  "original_global_fronts_preserved": true,
+  "all_route_bindings_present": true,
+  "new_experiments": 0
+}
