@@ -1,3 +1,26 @@
+# Current pilot handover — r4 blocked, 2 December 2026
+
+Read RESEARCH_CHARTER.md, AGENTS.md, docs/DECISIONS.md and REPAIR_V4.md first.
+Current status supersedes historical PIDs below: controller 29860 and its workers have exited; preflight passed, smoke stopped (exit 2) on the eight outgoing OD pairs from client 1. No N8/N20 optimization has started. Do not launch a duplicate controller or resume old N50.
+
+Runtime: `research/runtime-snapshots/combined-pilot-20261202-r4`; run-id `combined-pilot-20261202`. Logs: `outputs/arc/combined-pilot/combined-pilot-20261202/logs/smoke.log` and `driver-20261202T162135.{stdout,stderr}.log`. Status: DRIVER.json; checkpoints/archives remain under that run directory. Prior source/output identity is preserved in integration-attempt-03.
+
+The following exact command resumes the SAME frozen gates, but WILL reproduce the current smoke block until supported paths or a separately approved spatial correction are available. It is not a workaround:
+
+```powershell
+$P = 'E:\UPV\Proyectos\Vehicles\pareto_project'
+$R = "$P\research\runtime-snapshots\combined-pilot-20261202-r4"
+$env:PARETO_PROJECT_ROOT = $P
+$env:PYTHONPATH = $R
+$env:PYTHONDONTWRITEBYTECODE = '1'
+Set-Location $R
+& "$P\.venv\Scripts\python.exe" -B -u -m experiments.combined_pilot_stages
+```
+
+A new accepted correction requires a new frozen runtime/amendment; never modify r4. Original root configuration and previous experiments are unchanged. See REPAIR_V4.md for measured recoveries, unresolved anonymous connectors and the limits of optimistic reachability. Statistical delivery admission remains confirmed, but is not a complete-route certificate.
+
+## Previous handover (historical; current status above takes precedence)
+
 # Authorized combined-H pilot — 2 December 2026
 
 Run-id: `combined-pilot-20261202`. New pilot only; no N50/five-seed run.

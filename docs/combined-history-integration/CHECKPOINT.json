@@ -1,18 +1,18 @@
 {
-  "status": "minimal_transfer_identity_fix_resumed_running",
+  "status": "r4_smoke_blocked_unsupported_outgoing_client1",
   "new_campaigns": 1,
   "new_fits": 0,
   "pr12_merged": true,
   "branch": "santiago/combined-history-integration",
-  "next_action": "Monitor existing frozen-runtime driver; it runs smoke then N8 then N20 with all existing stage gates. Do not duplicate processes. If blocked inspect BLOCKED.json and logs; same run-id resumes completed jobs without repetition.",
+  "next_action": "Review REPAIR_V4.md; eight client1 outgoing OD pairs remain unsupported. Do not bypass smoke or edit r4; any approved correction needs a new frozen amendment.",
   "files": {
     "configs/combined-rates-pilot.json": "e8e5a719ca692043dae2dfaceb9ccc6dbb2df4f2709916707914f3be964c488b",
-    "experiments/combined_rates_pilot.py": "83ab9d7d122f6ed222ae4b1e466176ea53b0d3237f6a46c9415fba63a16c8e4f",
+    "experiments/combined_rates_pilot.py": "8444e2c2a49cee3eeb1525de94fde8758a0fcff06b62c4ced69499020056d26b",
     "scripts/check_combined_explorer.py": "1174f37a54ccbd40216ded810fd8ce44a6ee5d8c439d400c57aba195e2f1daac",
     "scripts/export_combined_explorer.py": "63a37c72fe3dcfa3c2237578fd0e5fa6171a8acc0b55a6e599a76b2e3975a2bb",
     "scripts/inspect_intersection_branches.py": "433ddc77aa51f3c022b4a8b7df67d1da7da68cfde9422919e6e1ed328d3d5721",
-    "src/arc_routing/combined_history.py": "073f5253c7ca9a3c6ef2486f849280c9faec170e7d839002eba0fdc78b15229a",
-    "src/arc_routing/combined_pipeline.py": "627e59bd9522424bf919e4101f90415cf94a889be9277667dfb33eba1fb635e1",
+    "src/arc_routing/combined_history.py": "6c4406ad4c9dbbb5d2a1cc4c28ec84bdf5d29a5bde006a9baa9c6c1b2fa098f4",
+    "src/arc_routing/combined_pipeline.py": "68f22e975926cec62b86a171d907d6532750316e9efcf85e3fcbda3de4c87a86",
     "src/arc_routing/dp_search.py": "da9582c8ad7f964085715d4d1010199273735706a5858e0946f66390040b02c8",
     "src/arc_routing/intersection_visits.py": "7787e28de23cbe7a59d451cc508b74b4935aaa0efed351b62e0eae3cb369ff56",
     "src/arc_routing/osrm.py": "61c21ea24a7198c71d15fc2007233c1fcda74805badb491ae4bbd8819f2b0734",
@@ -21,22 +21,19 @@
     "src/arc_routing/rate_integration.py": "915bfa3280d5204c625e5da1b290d77d6e41cbf7ff9ac01ed9b641a5f1d08429",
     "src/arc_routing/rate_interface.py": "a6a80a4e2af79d11f5c357c24e919dfb6fb102f8f9de44518e3907c0637fa7e8",
     "src/arc_routing/search.py": "654b8ae51c99f34018373ac1474480df540f0dc9f50311966d255aad73088f0a",
-    "src/arc_routing/spatial.py": "971225d125ef5d83580d7e65657d5b0cebc912c50007dc9d06d899c9717354a9",
+    "src/arc_routing/spatial.py": "58e36ae60bcf3e45697439778e2b42010bf1ad7d4cc758057be746f1f64eeebe",
     "tests/test_approved_combined.py": "740da6d3cb8c6782f721110c9f1e10c8a13d3b16d17e393221efe547f665560a",
     "tests/test_combined_history.py": "99da69f876b805c07bb5d412a2b67725c28f47daee2d689fa41e11560291b434",
-    "tests/test_combined_pilot.py": "6464e5f4de7dd6e984181dec9e74937d4f12d7a39e22d89e207c272fb234f12c",
+    "tests/test_combined_pilot.py": "0a3dd210f997d4ed28f3f40d38645d0a88e1cf8797336254bfcf4512964002dc",
     "src/arc_routing/catalogue.py": "6ff1513b7e0fb81c089e2d4d4d93f037e1d8a9c87c8f893fb522d18bb0408917",
     "experiments/path_dp_study.py": "069c61f68d3b81fd7b0ef58a2171421f2d18e0fa626e7d6139bfe9352fedd0dd"
   },
   "preserved_reference": "outputs/development/intersection-visits-v1/VALIDATION.json",
   "preserved_reference_sha256": "6171cb96490828cac77a5717924870a74514b634c1ab24693f5952c50760ea2f",
   "tests": {
-    "focused_passed": 66,
-    "full_run": 117,
-    "full_passed": 111,
-    "full_import_errors_missing_statsmodels": 4,
-    "full_skipped": 2,
-    "scope": "synthetic/regression; not real Barcelona pilot"
+    "focused_passed": 54,
+    "additional_archive_preservation_passed": 1,
+    "scope": "separate focused runs; no new scientific experiments"
   },
   "config": "configs/combined-rates-pilot.json",
   "preflight": "docs/combined-history-integration/PREFLIGHT.json",
@@ -63,9 +60,9 @@
     "route-data.js": "1f2d095f3cdff8e1417a3347371a221c57dcbdaadf950422b40a546b633a68b9"
   },
   "pending": [
-    "Actual acquired path/tour support and certification during smoke",
-    "N8 exact/heuristic/D1 evidence, then conditional N20; not yet completed",
-    "Mario final PR14 review (no automatic main merge)"
+    "Unowned anonymous connector support or justified additional acquisition",
+    "Successful full eight-customer smoke, N8 exact/heuristic/D1 then conditional N20",
+    "Researcher/PR review; no automatic main merge"
   ],
   "pr15_merged": true,
   "integrated_main": "b4fba0b",
@@ -77,11 +74,22 @@
     "mario/corredores-final": "5693f48"
   },
   "run_id": "combined-pilot-20261202",
-  "runtime": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\research\\runtime-snapshots\\combined-pilot-20261202-r3",
+  "runtime": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\research\\runtime-snapshots\\combined-pilot-20261202-r4",
   "driver_status": "outputs\\arc\\combined-pilot\\combined-pilot-20261202\\DRIVER.json",
   "launch": "outputs\\arc\\combined-pilot\\combined-pilot-20261202\\LAUNCH.json",
   "delivery_evidence": "docs/combined-history-integration/DELIVERY_COMPATIBILITY.json",
-  "controller_pid": 27524,
-  "worker_launcher_pid": 28760,
-  "stage": "smoke"
+  "controller_pid": null,
+  "worker_launcher_pid": null,
+  "stage": "smoke",
+  "updated_utc": "2026-12-02T15:30:13.205095+00:00",
+  "repair_evidence": "docs/combined-history-integration/REPAIR_V4.md",
+  "completed_optimization_jobs": 0,
+  "previous_tests": {
+    "focused_passed": 66,
+    "full_run": 117,
+    "full_passed": 111,
+    "full_import_errors_missing_statsmodels": 4,
+    "full_skipped": 2,
+    "scope": "synthetic/regression; not real Barcelona pilot"
+  }
 }

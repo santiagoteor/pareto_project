@@ -1567,3 +1567,12 @@ original benchmark SHA is unchanged. The one focused regression passes. Failed
 RUN identity, logs and immutable runtime are retained in integration-attempt-01
 and CONTROLLED_AMENDMENT.json. The same run-id now uses a separate -r2 frozen
 runtime, with unchanged scientific parameters and strict source identity.
+
+
+## TEC-069 — Approved numerical/lineage repair and blocked r4 smoke (2 December 2026)
+
+Researcher explicitly authorized corrections to combined_history.py, combined_pipeline.py and spatial.py and validation on the same89paths. Implemented annotated-arclength accounting, unique directed/level-consistent OSM lineage precedence, final-partition corridor lengths, and separately preserved genuine physical-intersection owners. Missing rates and unsupported geometry remain strict failures; no statistical or economic change. See combined-history-integration/REPAIR_V4.md for auditable evidence and caveats.
+
+Measured original89 admission12→68; bounded authorized acquisition produced121paths/76admitted, leaving8outgoing OD pairs fromclient1 unsupported. Same89max partition residual8.863e-9m; geometry/cost/duration unchanged.54focused tests plus1additional prepared-archive test passed in separate runs;17closed one-customer walks validated, not full eight-customer plans. All26via candidates passed local turn witnesses.
+
+Frozen r4 preflight passed; smoke stopped correctly. No N8/N20 optimization executed. Optimistic support reachability exists but ignores access/turns; neither global infeasibility nor legal routes established. Anonymous connector ownership remains unresolved and is NOT approved by this technical correction. Additional spatial policy/rate imputation is not adopted. Root rates, original89archive, previous runtimes/results, seeds101/202/303/404/505, pilot101/100ILS/patience20 and frozen benchmarks remain unchanged. No website edits, fits, N50 or five-seed campaign. Next scientific adoption requires review; never bypass the smoke gate.

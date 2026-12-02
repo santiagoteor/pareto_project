@@ -47,6 +47,18 @@ def frozen_instance(size,area,mode):
     file=root/f'N{size}/{area}/instance.json'
     return read(file),file
 
+def prepared_catalogue(original,spec):
+    """Import only hash-pinned acquired physical paths, never optimization results."""
+    file=PROJECT/spec['path']
+    if sha(file)!=spec['sha256']:raise ValueError('Prepared path archive changed')
+    candidate=read(file)
+    if candidate['snaps']!=original['snaps']:raise ValueError('Prepared path archive changed frozen service points')
+    for pid,path in original['paths'].items():
+        other=candidate['paths'].get(pid)
+        if other is None or any(other.get(k)!=path.get(k) for k in ['body','distance_m','duration_s','travel_cost_eur','origin','destination']):
+            raise ValueError('Prepared path archive changed an original physical path')
+    return candidate
+
 def prepare(cfg,out,size,area,mode,bundle):
     case=out/f'N{size}/{area}/{mode}';case.mkdir(parents=True,exist_ok=True)
     instance,file=frozen_instance(size,area,mode)
@@ -69,6 +81,10 @@ def prepare(cfg,out,size,area,mode,bundle):
         fields={'combined_corridor_component':{u:r['mean'] for u,r in bundle.payload.get('corridors',{}).items() if r['mean'] is not None}}
         cat=acquire(instance,mode,hosts,context,fields,PROJECT/'cache/arc/combined-requests',rule,cfg['profiles'][mode],neighborhood=area,support_policy="final_rates")
         save(case/'datasets.json',datasets);save(case/'transfer.json',trmeta);save(cached,cat)
+    override=cfg.get('prepared_catalogues',{}).get(f'N{size}/{area}/{mode}')
+    if override:
+        cat=prepared_catalogue(cat,override)
+        save(case/'CATALOGUE_SOURCE.json',override)
     cat,index,partition,report=compile_catalogue(cat,context,bundle)
     save(case/'SUPPORT.json',report);save(case/'partition.json',partition);save(case/'catalogue.json',cat)
     if report['missing_od_pairs']:raise ValueError('No fully supported candidate path for OD pairs '+str(report['missing_od_pairs']))

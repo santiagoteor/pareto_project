@@ -1,3 +1,7 @@
+# Latest combined-H pilot status — 2 December 2026
+
+Read docs/combined-history-integration/PILOT_HANDOVER.md and REPAIR_V4.md. Frozen r4 preflight passed; smoke blocked on eight outgoing client1 OD pairs; controller exited, no N8/N20 jobs. No automatic restart or unsupported-rate fallback. Prior campaign handovers below are historical and do not authorize their resumption.
+
 # Combined-H production pilot started — 2 December 2026
 
 Read RESEARCH_CHARTER.md, AGENTS.md, docs/DECISIONS.md and

@@ -4,7 +4,7 @@ No production activation, statistical fit, imputation or geometric reassignment.
 Only labels with identical open episode facts have equivalent future nodal cost.
 """
 from dataclasses import replace
-from math import isfinite
+from math import isfinite, fsum
 from .intersection_visits import Episode,CirculationEpisode,visit_counts
 from .path_dp import FixedPlanDP
 from .rate_integration import require_dimensions,NODE_UNITS,evaluate_components
@@ -56,6 +56,23 @@ class VisitCost:
     def finish(self,state):
         return sum(self.amount(u,thaw(s).finish(destination=True)) for u,s in state[1])
 
+def support_distance(path):
+    """Use OSRM annotation arclength for combined spatial accounting only."""
+    d=float(path['distance_m'])
+    if 'ledger' not in path or 'body' not in path:
+        return d  # legacy/synthetic partition fixtures
+    route=path['body']['routes'][0]
+    values=[float(v) for leg in route['legs'] for v in leg['annotation']['distance']]
+    pieces=[float(p['osrm_m']) for p in path['ledger']]
+    if any(not isfinite(v) or v<0 for v in values+pieces):
+        raise ValueError('Invalid annotation or ledger distance')
+    total=fsum(values)
+    if abs(total-fsum(pieces))>1e-6:
+        raise ValueError('Ledger does not reproduce OSRM annotations')
+    if abs(total-d)>0.050001 or abs(float(route['distance'])-d)>1e-6:
+        raise ValueError('OSRM route/annotation distance discrepancy exceeds decimetre rounding')
+    return total
+
 def require_partition(catalogue,receipt):
     """An explicit assignment-policy receipt is required; totals cannot prove disjointness.
 
@@ -70,8 +87,11 @@ def require_partition(catalogue,receipt):
         measured={}
         for r in intervals:
             a,b=r['start_m'],r['end_m']
-            if not all(isfinite(x) for x in (a,b)) or not 0<=a<=b<=path['distance_m']+1e-6:raise ValueError('Invalid support interval')
+            if not all(isfinite(x) for x in (a,b)) or not 0<=a<=b<=support_distance(path)+1e-6:raise ValueError('Invalid support interval')
             if r['type'] not in ('corridor','intersection'):raise ValueError('Unknown partition type')
+            if r['type']=='intersection':
+                owners=r.get('units',[r.get('unit')])
+                if not owners or len(set(owners))!=len(owners) or any(not isinstance(u,str) or not u for u in owners):raise ValueError('Explicit unique intersection identities required')
             if r['type']=='corridor':measured[r['unit']]=measured.get(r['unit'],0.)+b-a
         for i,r in enumerate(intervals):
             for other in intervals[i+1:]:
@@ -87,7 +107,8 @@ def evaluate_combined(bundle,catalogue,tours,*,visit_index,exclude_origin,partit
     # Validate all referenced intersection rates, including unresolved episodes.
     cost=VisitCost(visit_index,bundle.intersection_rates(),exclude_origin=exclude_origin)
     paths=[catalogue['paths'][pid] for tour in tours for pid in tour]
-    result=evaluate_components(bundle,paths)
+    result=evaluate_components(bundle,[dict(p,distance_m=support_distance(p)) for p in paths])
+    result['routing_travel_m']=sum(p['distance_m'] for p in paths)
     counts={};pending={};node=0.
     for tour in tours:
         c=visit_counts(visit_index.evaluate(tour),exclude_origin=exclude_origin)

@@ -7,6 +7,46 @@ def load_context():
  from context_history import CorridorContext
  cfg,methods,_,_=load_rules();hist=DATA/'outputs/harmonized-history'
  return CorridorContext(hist/'support',DATA/cfg['history_root'],methods['context_history'])
+def delivered_classification(context,p,intersection_aliases=None,*,allow_proven_intersection_union=False):
+ """Unique original physical lineage; legacy/context/proximity rules unchanged."""
+ original=context.classify(p)
+ if original['kind']!='unknown' or p.get('source_area') or p.get('segment') is None:return original
+ ev=context.ev;segment=getattr(ev,'segment_map',{}).get(p['segment'])
+ if segment is None:return original
+ sources={r['id'] for r in getattr(ev,'edges',{}).get((p['u'],p['v']),[])}
+ if sources!={p['segment']}:return original
+ sig=tuple(segment['tags'].get(k) for k in ('layer','level','bridge','tunnel'))
+ aliases=intersection_aliases or {};proofs=[]
+ for e in p['evidence']:
+  if e['status']!='lineage':continue
+  unit=context.units[e['unit']]
+  if tuple(unit['signature'])!=sig:continue
+  if unit['type']=='corridor':
+   if original.get('rule')=='pending_intersection_or_boundary':continue
+   if p['segment'] not in unit.get('reference_segments',[]) or unit.get('duplicate_axis'):continue
+   rule='unique_original_corridor_reference_lineage'
+  elif unit['type']=='intersection':
+   if not set(map(str,unit['nodes']))&set(map(str,segment['nodes'])):continue
+   rule='unique_incident_intersection_lineage'
+  else:continue
+  uid=aliases.get(e['unit'],e['unit']);proofs.append((unit['type'],uid,e['unit'],rule))
+ owners={(kind,uid) for kind,uid,_,_ in proofs}
+ if len(owners)!=1:
+  # Both incident physical intersections can be known without choosing either.
+  # Their footprint union has one travel length; visits retain separate gates.
+  if not allow_proven_intersection_union or len(owners)<2 or any(k!='intersection' for k,u in owners):return original
+  if any(e['status']!='rejected' and e['unit'] not in {u for k,o,u,r in proofs} for e in p['evidence']):return original
+  selected=[{'unit':u,'status':'lineage'} for k,owner,u,r in proofs]
+  return dict(kind='intersection',unit=None,units=sorted(u for k,u in owners),rule='proven_incident_intersection_union',resolved_evidence=selected,
+              provenance={'segment':p['segment'],'way':segment['way'],'literal_signature':list(sig),'original_units':[e['unit'] for e in selected],'original_rule':original.get('rule'),'visit_gate_required':True})
+ kind,uid,_,rule=proofs[0]
+ selected=[{'unit':u,'status':'lineage'} for k,owner,u,r in proofs]
+ return dict(kind=kind,unit=uid,rule=rule,resolved_evidence=selected,
+             provenance={'segment':p['segment'],'way':segment['way'],'literal_signature':list(sig),
+                         'original_units':[e['unit'] for e in selected],
+                         'discarded_geometric_candidates':[e for e in p['evidence'] if e not in selected],
+                         'original_rule':original.get('rule')})
+
 def model_fields(models,periods,modes):
  # Reuse only sealed fits. Missing/rejected models remain exclusions, never replacements.
  from experiments.run import sealed
@@ -53,7 +93,7 @@ def transfer(context,cache,*,delivered_support=False):
   ledger=context.ev.interval_ledger(body,0,0,1,u,v,distance,'transfer',0)
   fractions=defaultdict(float);node_fractions=defaultdict(float);intersections=0.;unknown=0.
   for piece in ledger:
-   c=context.classify(piece)
+   c=delivered_classification(context,piece) if delivered_support else context.classify(piece)
    if c['kind']=='corridor' and (delivered_support or context.units[c['unit']]['denominator_valid']):
     fractions[c['unit']]+=piece['osrm_m']/distance
    elif c['kind']=='intersection':
@@ -69,7 +109,7 @@ def evaluate_path(context,body,mode,rates,*,delivered_support=False):
  ledger=context.ev.geometry_ledger(body,key(body));units=defaultdict(float)
  unknown=invalid=intersection=confirmed=contextual=0.
  for p in ledger:
-  c=context.classify(p);d=p['osrm_m']
+  c=delivered_classification(context,p) if delivered_support else context.classify(p);d=p['osrm_m']
   if c['kind']=='corridor':
    u=c['unit']
    if (delivered_support or context.units[u]['denominator_valid']) and all(u in f and f[u] is not None for f in rates.values()):units[u]+=d
