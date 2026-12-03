@@ -90,5 +90,5 @@ test_certification_cache, test_path_dp, test_combined_history, test_combined_pil
 test_combined_repair and test_zero_od. Cover nontransitivity/order, exact ties,
 sub/equal/super-tolerance, repeated IDs, physical payloads, per-method/global
 streaming, atomic failure, strict BR acceptance, epsilon and independent tiny DP
-enumeration. Run with the existing tests directory on PYTHONPATH because historical
-fixtures also use unqualified test_arc_routing imports.
+enumeration. Run from the repository root with python -B -m unittest and the
+listed tests.* module names; no auxiliary PYTHONPATH is required.
