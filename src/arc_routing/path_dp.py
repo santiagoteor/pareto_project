@@ -8,7 +8,7 @@ concerns attainable objective vectors, not enumeration of every tied geometry.
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from math import isfinite
-from time import time
+from time import time,perf_counter
 from .catalogue import continuation_valid
 
 class EvaluationLimit(RuntimeError):pass
@@ -44,13 +44,37 @@ class FixedPlanDP:
     def __init__(self,catalogue,instance,rule,rates,*,deadline=None,max_labels=200000,max_generated=2000000):
         self.cat=catalogue;self.instance=instance;self.rule=rule;self.n=len(instance['clients'])
         self.deadline=deadline;self.max_labels=max_labels;self.max_generated=max_generated
-        self.stats=Counter();self.tour_cache={};self.plan_cache={};self.turn_cache={}
+        self.stats=Counter();self.tour_cache={};self.plan_cache={};self.turn_cache={};self.combination_cache={};self.tour_row_cache={}
         self.options={(p['u'],p['v']):tuple(p['paths']) for p in catalogue['pairs']}
         self.history={pid:sum(length/1000*rates[u] for u,length in p['unit_lengths_m'].items()) for pid,p in catalogue['paths'].items()}
         self.load={i+1:float(c['Demand']) for i,c in enumerate(instance['clients'])}
         for pid,p in catalogue['paths'].items():
             if not all(isfinite(x) and x>=0 for x in [p['travel_cost_eur'],p['duration_s'],self.history[pid]]):
                 raise ValueError('Path coefficients must be finite and nonnegative')
+    def begin_job(self,deadline,cache_label_budget=200000):
+        """Reuse only completed, scalarization-independent labels in this engine.
+
+        Reset per-job guards/counters; evict complete front entries between jobs if large.
+        No label truncation, cross-instance reuse or archive inheritance.
+        """
+        # Count shared front lists once; remove whole entries, never labels.
+        caches=(self.plan_cache,self.combination_cache,self.tour_cache)
+        refs=Counter(id(v) for cache in caches for v in cache.values())
+        sizes={id(v):len(v) for cache in caches for v in cache.values()}
+        retained=sum(sizes.values());before=retained;removed=0
+        for cache in caches:
+            for k in list(cache):
+                if retained<=cache_label_budget:break
+                v=cache.pop(k);identity=id(v);refs[identity]-=1;removed+=1
+                if not refs[identity]:retained-=sizes[identity]
+            if retained<=cache_label_budget:break
+        if removed:
+            # Materialized rows may retain labels from evicted fronts.
+            self.tour_row_cache.clear()
+        self.stats.clear();self.deadline=deadline
+        self.stats.update(cache_start_labels=retained,cache_before_labels=before,
+                          cache_start_tours=len(self.tour_cache),cache_start_plans=len(self.plan_cache),
+                          cache_evictions=int(bool(removed)),cache_entries_evicted=removed)
     def initial_label(self,cost,duration,order=()):
         return Label(cost,0.,duration,order=order)
     def extend_label(self,old,pid,duration,order,extra_cost=0.):
@@ -111,15 +135,34 @@ class FixedPlanDP:
         flat=[i for r in plan for i in r]
         if Counter(flat)!=Counter(range(1,self.n+1)):raise ValueError('Complete plan must serve every customer exactly once')
         if plan in self.plan_cache:self.stats['plan_cache_hits']+=1;return self.plan_cache[plan]
-        front=[Label(0.,0.,0.)]
+        front=[Label(0.,0.,0.)];prefix=()
         for order in plan:
-            routes=self.fixed_tour(order);next_front=[]
+            prefix=prefix+(order,)
+            if prefix in self.combination_cache:
+                front=self.combination_cache[prefix];self.stats['combination_cache_hits']+=1;continue
+            started=perf_counter();routes=self.fixed_tour(order)
+            self.stats['tour_dp_seconds']+=perf_counter()-started
+            started=perf_counter();next_front=[]
             for a in front:
                 for b in routes:
-                    self.insert(next_front,Label(a.cost+b.cost,a.history+b.history,a.duration+b.duration,a.paths+b.paths,parts=a.parts+(b,)))
-            front=next_front
+                    self.stats['labels_generated']+=1
+                    if self.stats['labels_generated']%256==0:self.check()
+                    if self.stats['labels_generated']>self.max_generated:raise LabelLimit('Generated-label guard reached; evaluation uncompleted, not truncated')
+                    next_front.append(Label(a.cost+b.cost,a.history+b.history,a.duration+b.duration,a.paths+b.paths,parts=a.parts+(b,)))
+                    if len(next_front)>=4096:next_front=objective_front(next_front)
+            # Every constituent tour already obeys its own duration limit.
+            # There is no fleet-wide sum-duration constraint. Exact C/H pruning
+            # here preserves every attainable nondominated F(S) objective vector.
+            front=objective_front(next_front)
+            if len(front)>self.max_labels:raise LabelLimit('Active-label guard reached; evaluation uncompleted, not truncated')
+            self.combination_cache[prefix]=front
+            self.stats['combination_seconds']+=perf_counter()-started
             if not front:break
         self.plan_cache[plan]=front;return front
+    def materialize_tour(self,label):
+        if label not in self.tour_row_cache:self.tour_row_cache[label]=self.tour_row(label)
+        else:self.stats['tour_materialization_cache_hits']+=1
+        return self.tour_row_cache[label]
     def tour_row(self,label):
         return dict(order=list(label.order),path_ids=list(label.paths),cost_eur=label.cost,historical_partial=label.history,
           duration_min=label.duration,load=sum(self.load[i] for i in label.order),feasible=True,continuations_valid=True)
