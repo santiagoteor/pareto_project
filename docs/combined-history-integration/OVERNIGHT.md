@@ -48,3 +48,7 @@ Re-export only (no experiments):
 .\.venv\Scripts\python.exe -B research-explorer/build.py --reuse-data
 ```
 Read RESEARCH_CHARTER.md, AGENTS.md, this handover and the actual controller/finalizer receipts first on recovery. N8 exact/heuristic objective consistency independently passes all4370archived heuristic rows at1e-8 tolerance. Pending N20 support/certificate failures are not proofs that real-world delivery is impossible, and do not authorize unknown-rate imputation or customer replacement. Production/five-seed/N50 remains unapproved.
+
+
+## First certified N20 result
+N20/B08/walking is complete:926retained physical solutions,46distinct nondominated vectors; weighted46vectors and epsilon44vectors (no exact reference). Optimization64.3004s, preprocessing230.6383s, peak RSS1.45GB. Cost range47.649?48.288EUR; H33.322334?36.101058annual event equivalents. These are pilot seed101 results, not a definitive multi-seed campaign. Browser validation additionally confirms this actual N20 instance has150parcels, actual route playback, both method provenances and no fictitious exact reference. N8 remains9/9complete. B10cycling also encounters the annotation/route-distance gate; it stays isolated rather than relaxing numerical/spatial acceptance. The controller continues its predeclared remaining cases.

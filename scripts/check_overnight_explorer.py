@@ -42,6 +42,15 @@ try:
   assert not c.evaluate('(window.__qaErrors||[]).length'),c.evaluate('window.__qaErrors')
   time.sleep(.2)
   (qa/f'main-{width}.png').write_bytes(base64.b64decode(c.call('Page.captureScreenshot',format='png')['data']));checks.append(dict(width=width,height=height,passed=True,errors=c.evaluate('window.__qaErrors')))
+ if c.evaluate("window.COMBINED_ARCHIVE.current_cases['20|B08|walking']?.complete"):
+  c.evaluate("document.querySelector('#plot-size').value='20';document.querySelector('#plot-area').value='B08';document.querySelector('#plot-mode').value='walking';renderPlot()")
+  wait("currentFront?.size===20&&document.querySelector('#main-route-viewer')?.point")
+  assert c.evaluate("currentFront.kind==='combined/dp/union'&&!caseFront('combined/exact')"),'N20 must not claim exact reference'
+  assert c.evaluate("window.COMBINED_ARCHIVE.instances[currentFront.instance_key].packages===150"),'N20 demand'
+  assert c.evaluate("mainChart.config.series.some(s=>s.id==='weighted_sum')&&mainChart.config.series.some(s=>s.id==='epsilon_constraint')"),'N20 method provenance'
+  c.evaluate("window.viewer=document.querySelector('#main-route-viewer');viewer.q('[data-action=restart]').click();viewer.q('[data-action=play]').click()")
+  time.sleep(.3);assert c.evaluate('viewer.progress>0'),'N20 actual route playback';c.evaluate('viewer.pause()')
+  assert not c.evaluate('(window.__qaErrors||[]).length'),c.evaluate('window.__qaErrors');checks.append(dict(N20_B08_walking=True,actual_routes=True,exact_not_claimed=True,passed=True))
  c.call('Page.navigate',url=(root/'archivo-experimental.html').as_uri()+'?qa=1');wait("document.querySelector('route-explorer')?.point")
  assert c.evaluate("!!document.querySelector('#plot-source')"),'historical archive filters'
  assert not c.evaluate('(window.__qaErrors||[]).length'),c.evaluate('window.__qaErrors');checks.append(dict(archive=True,passed=True))

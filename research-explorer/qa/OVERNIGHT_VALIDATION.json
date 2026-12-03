@@ -14,6 +14,12 @@
       "errors": []
     },
     {
+      "N20_B08_walking": true,
+      "actual_routes": true,
+      "exact_not_claimed": true,
+      "passed": true
+    },
+    {
       "archive": true,
       "passed": true
     }
