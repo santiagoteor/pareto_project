@@ -52,3 +52,8 @@ Read RESEARCH_CHARTER.md, AGENTS.md, this handover and the actual controller/fin
 
 ## First certified N20 result
 N20/B08/walking is complete:926retained physical solutions,46distinct nondominated vectors; weighted46vectors and epsilon44vectors (no exact reference). Optimization64.3004s, preprocessing230.6383s, peak RSS1.45GB. Cost range47.649?48.288EUR; H33.322334?36.101058annual event equivalents. These are pilot seed101 results, not a definitive multi-seed campaign. Browser validation additionally confirms this actual N20 instance has150parcels, actual route playback, both method provenances and no fictitious exact reference. N8 remains9/9complete. B10cycling also encounters the annotation/route-distance gate; it stays isolated rather than relaxing numerical/spatial acceptance. The controller continues its predeclared remaining cases.
+
+
+## Final automated consolidation
+2026-12-03T01:18:51.904227+01:00
+N8 complete: 9/9. N20 complete: 3/9; certified partial: 0. Remaining cases are explicitly blocked/incomplete in OVERNIGHT_RESULTS.json; no unknown rates were set to zero. See MATRIX.csv for source-qualified times, objective ranges and approximation contributions. Latest website rebuilt from certified artifacts and browser checks passed. No N50, statistical refit, manuscript rewrite or main merge.
