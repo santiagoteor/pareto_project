@@ -1625,3 +1625,38 @@ Source-qualified receipts: outputs/overnight-20261202/{N8_GATE,CERTIFIER_REPLAY,
 All nine N8 gates pass. N20 retains the original20client/150parcel common instances, seed101/100iterations/patience20; no replacement, N50 or five-seed campaign. Immutable r11 uses equivalent O(n log n) partition overlap validation, checks only actually traversed paths in each independent certificate, and reuses old full continuation witnesses only when entire archived path signatures and witness hashes match. No objective or feasibility relaxation. Conditional queue is predeclared in configs/overnight-plan.json, at most2workers, sequential when available memory is lower; preprocessing is locked. Per-job240s and per-case900s optimization bounds preserve partial discovery evidence. A partially certified portfolio remains incomplete, with actual method provenance; it is not a completed scalarization or final front.
 
 Independent Windows guard checks PID creation times. No new experimental jobs after06:00Europe/Madrid; cooperative stop06:25 and hard stop06:30; final reporting by07:00. Completed atomic receipts and periodic attempt histories survive. Deadline self-test passed. Configurations that cannot pass spatial/operational gates remain explicitly blocked rather than receiving zero rates. Research Explorer exports only replay-certified results in explicit same-instance cohorts; historical partial-index archives remain separate.
+
+
+## TEC-074 — Canonical controlled integration and exact-vector archive (4 December 2026)
+
+Researcher authorizes integrating verified approved runtime changes, preserving all
+historical source/result identities, and retaining experimental variants explicitly.
+Canonical root modules now include bounded physical-distance reconciliation, strict
+unresolved intersection ownership, invalid stationary-transfer rejection, completed
+DP prefix/front reuse, compact complete F(S) journals and profiling. Native GLIMS,
+statistical bundles, benchmarks and existing outputs are unchanged.
+
+The new archive groups only exactly equal C/H floats and preserves every physical
+witness, canonical incremental 1e-9 dominance, rejection/removal order and repeated-ID
+replacement. It does not substitute exhaustive or sorted dominance for a potentially
+nontransitive relation. Official compute consolidates via compact source locators
+and sequential full-payload export; ijson3.6.0 is declared. Legacy schemas are not
+silently reinterpreted. Epsilon exploration, own-bound admissibility, best admissible
+solution and per-method/global portfolios are distinct. BR-v2 acceptance remains
+strict and independent of discoveries; variants require explicit certified_search.
+The visit replay cache is optional, default disabled; prior A/B/C timings do not
+justify a general speedup claim. See docs/VALIDATED_INTEGRATION.md and tests.
+
+59 focused tests pass (2 original isolated-runtime skips), also in a git-only code
+copy with official dependencies and documented input resources. Existing C jobs
+are consolidated without optimization:8130 physical/372 exact numeric global
+vectors,12045/538 weighted and8130/372 epsilon. This is not a new optimum or a
+new experiment. Full independent C replay and full original-archive comparison
+are separate pending checks at this record's creation; no historical COMPLETE
+receipt is fabricated from stored-certificate recovery alone.
+
+A snapshot-only widening of intersection endpoint tolerance from0.2m to1–5m is
+not integrated. Scientific disposition or domain-equivalence evidence remains
+required before comparisons cross this difference. No new five-seed optimization,
+OSRM acquisition or N50 execution has been launched. Production adoption of BR
+variants is distinct from their technical implementation and controlled validation.

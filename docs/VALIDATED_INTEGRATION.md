@@ -44,7 +44,9 @@ Native GLIMS remains unchanged. Experimental certified_search must be enabled
 explicitly with certified_search=true. BR-G0 and BR-T0 use the archived BR-v2
 strict-improvement acceptance, identical candidate budgets and independent seeded
 random streams. Geometric beta is sampled uniformly in [0.05,0.25]; triangular
-rank sampling is the existing decreasing discrete distribution. These are retained
+rank sampling is the existing decreasing discrete distribution. Geometric draws
+that exceed the list use the archived uniform rank fallback; this is not described
+as a pure conditionally truncated geometric distribution. These are retained
 experimental variants, not a superiority claim or new default methodology.
 Pareto discoveries never replace the ILS acceptance test. Infeasible epsilon targets
 may retain operationally feasible exploration, but front contains only own-bound
