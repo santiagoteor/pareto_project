@@ -4,6 +4,7 @@ import math
 from .common import *
 from .osrm import request,route
 from .spatial import evaluate_path
+from .distance_reconciliation import RouteDistanceMismatch, distance_receipt
 def physical_id(body):
  r=body['routes'][0]
  return key({'geometry':r['geometry'],'nodes':[l['annotation']['nodes'] for l in r['legs']]})
@@ -51,6 +52,11 @@ def acquire(instance,mode,hosts,context,fields,cache,rule,baseline,neighborhood=
     body,hit=request(cache,host,'route',mode,[a['location'],b['location']],{'overview':'full','geometries':'geojson','annotations':'nodes,distance,duration,weight','steps':'true','continue_straight':'false','hints':hints[i]+';'+hints[j],'radiuses':'0.2;0.2'});http+=not hit;hits+=hit
     if any(math.dist(w['location'],s['location'])>2e-6 for w,s in zip(body['waypoints'],[a,b])):raise ValueError('Weighted profile changed service snap beyond established submeter contract')
     r=body['routes'][0];pid=physical_id(body)
+    try:
+     distance_receipt(r,math.fsum(float(v) for leg in r['legs'] for v in leg['annotation']['distance']))
+    except RouteDistanceMismatch as exc:
+     attempts.append({'preference':pref,'origin':i,'destination':j,'path_id':pid,'cache_hit':hit,'rejected':True,'reason':str(exc),'response_sha256':key(body)})
+     continue
     if pid in paths:
      duplicate_checks+=1
      if abs(paths[pid]['distance_m']-r['distance'])>.11 or abs(paths[pid]['duration_s']-r['duration'])>.11:raise ValueError('Same physical path acquired different distance/duration across weights')
@@ -95,6 +101,8 @@ def continuations(paths,snaps,mode,cache,baseline,existing=None):
 def continuation_valid(cat, stop, incoming, outgoing):
  """Legacy witness or an exact full-path-pair certificate; never a proximity rule."""
  a,b=cat['paths'][incoming],cat['paths'][outgoing]
+ for p in (a,b):
+  if p.get('stationary_transfer') and any(p[k]!=0 for k in ('distance_m','duration_s','travel_cost_eur')):return False
  if cat['transitions'].get(key([stop,terminal(a,True),terminal(b,False)]),{}).get('valid',False):return True
  cert=cat.get('path_transitions',{}).get(key([stop,incoming,outgoing]),{})
  return cert.get('valid',False) and cert.get('kind')=='exact_full_path_pair'

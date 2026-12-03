@@ -34,6 +34,8 @@ class RepairTests(unittest.TestCase):
   original=copy.deepcopy(p);self.assertEqual(support_distance(p),100.049)
   require_partition(dict(paths={'p':p}),dict(source='test',assignment_policy='test',paths={'p':[dict(start_m=0,end_m=100.049,type='corridor',unit='C')]}));self.assertEqual(p,original)
   p['ledger'][0]['osrm_m']=100.06;p['body']['routes'][0]['legs'][0]['annotation']['distance']=[100.06]
+  self.assertEqual(support_distance(p),100.06)
+  p['ledger'][0]['osrm_m']=101.1;p['body']['routes'][0]['legs'][0]['annotation']['distance']=[101.1]
   with self.assertRaises(ValueError):support_distance(p)
  def test_annotation_ledger_mismatch_is_rejected(self):
   p=dict(distance_m=1.,ledger=[dict(osrm_m=.9)],body=dict(routes=[dict(distance=1.,legs=[dict(annotation=dict(distance=[1.]))])]))

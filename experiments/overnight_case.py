@@ -10,7 +10,7 @@ from experiments.combined_rates_pilot import preflight,prepare,compute
 from portable_runtime import file_lock
 
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--size',type=int,default=8);ap.add_argument('--area',required=True);ap.add_argument('--mode',required=True);ap.add_argument('--run-id',default='overnight-20261202-r10');ap.add_argument('--instance',type=Path);ap.add_argument('--raw',type=Path);a=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('--size',type=int,default=8);ap.add_argument('--area',required=True);ap.add_argument('--mode',required=True);ap.add_argument('--run-id',default='overnight-20261202-r10');ap.add_argument('--instance',type=Path);ap.add_argument('--raw',type=Path);ap.add_argument('--prepare-only',action='store_true');a=ap.parse_args()
  cfg=read(CODE/'configs/overnight-combined.json');out=PROJECT/'outputs/arc/combined-pilot'/a.run_id;case=out/f'N{a.size}/{a.area}/{a.mode}';case.mkdir(parents=True,exist_ok=True)
  with file_lock(case/'WORKER.lock',native=True):
   save(case/'WORKER.json',dict(pid=os.getpid(),status='starting',runtime=str(CODE),started_utc=datetime.datetime.now(datetime.timezone.utc).isoformat()))
@@ -31,6 +31,8 @@ def main():
    base=load_context();ctx=AccessContext(base,bundles[a.mode],a.mode)
    with file_lock(PROJECT/'cache/arc/combined-preprocessing.lock',native=True):
     prepared=prepare(cfg,out,a.size,a.area,a.mode,bundles[a.mode],context_override=ctx)
+   if a.prepare_only:
+    save(case/'WORKER.json',dict(pid=os.getpid(),status='prepared_only',runtime=str(CODE)));return 0
    save(case/'WORKER.json',dict(pid=os.getpid(),status='optimizing',runtime=str(CODE)))
    compute_cfg=copy.deepcopy(cfg)
    if a.size==20:

@@ -56,7 +56,7 @@ class CombinedPilotTests(unittest.TestCase):
         from types import SimpleNamespace
         from src.arc_routing.spatial import evaluate_path
         context=SimpleNamespace(units={'C':dict(denominator_valid=False)},ev=SimpleNamespace(geometry_ledger=lambda *a:[dict(osrm_m=10.,evidence=[])]),classify=lambda p:dict(kind='corridor',unit='C'))
-        body=dict(routes=[dict(distance=10.)])
+        body=dict(routes=[dict(distance=10.,legs=[dict(annotation=dict(distance=[10.]))])])
         legacy=evaluate_path(context,body,'cycling',{'delivered':{'C':2.}})
         current=evaluate_path(context,body,'cycling',{'delivered':{'C':2.}},delivered_support=True)
         self.assertEqual(legacy['unit_lengths_m'],{});self.assertEqual(current['unit_lengths_m'],{'C':10.})

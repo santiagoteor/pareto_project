@@ -131,7 +131,12 @@ def combined_acquisition_weights(bundle,transfer,*,predictor=None,allow_guarded_
     aliases=bundle.payload.get('intersection_aliases',{});mapped=[]
     for raw in transfer['edges'].values():
         row=dict(raw);fractions=Counter()
-        for uid,fraction in raw.get('intersection_fractions',{}).items():fractions[aliases.get(uid,uid)]+=fraction
+        for uid,fraction in raw.get('intersection_fractions',{}).items():
+            owner=aliases.get(uid,uid)
+            # Unresolved footprint unions have no single physical identity.
+            # JSON cache roundtrips None as 'null'; preserve identical semantics.
+            if owner is None or owner=='null':owner='__unresolved_intersection_support__'
+            fractions[owner]+=fraction
         if 'intersection_fractions' in raw:row['intersection_fractions']=dict(fractions)
         mapped.append(row)
     bad=set(transfer['ambiguous_coordinate_keys']);rows=mapped
@@ -168,7 +173,7 @@ def combined_acquisition_weights(bundle,transfer,*,predictor=None,allow_guarded_
         h=sum(f*cr[u] for u,f in row['fractions'].items() if u in cr and f>0)
         for uid,fraction in row['intersection_fractions'].items():
             if fraction<=0:continue
-            r=bundle.payload.get('intersections',{}).get(uid)
+            r=None if uid=='__unresolved_intersection_support__' else bundle.payload.get('intersections',{}).get(uid)
             if not r or r['mean'] is None:
                 if not allow_guarded_missing:raise ValueError('No valid intersection coefficient for '+uid+'; no zero fallback')
                 if r is not None and r.get('kind')!='unknown':raise ValueError('Malformed null intersection rate: '+uid)

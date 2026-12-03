@@ -5,6 +5,7 @@ Only labels with identical open episode facts have equivalent future nodal cost.
 """
 from dataclasses import replace
 from math import isfinite, fsum
+from .distance_reconciliation import distance_receipt
 from .intersection_visits import Episode,CirculationEpisode,visit_counts
 from .path_dp import FixedPlanDP
 from .rate_integration import require_dimensions,NODE_UNITS,evaluate_components
@@ -69,9 +70,9 @@ def support_distance(path):
     total=fsum(values)
     if abs(total-fsum(pieces))>1e-6:
         raise ValueError('Ledger does not reproduce OSRM annotations')
-    if abs(total-d)>0.050001 or abs(float(route['distance'])-d)>1e-6:
-        raise ValueError('OSRM route/annotation distance discrepancy exceeds decimetre rounding')
-    return total
+    if not isfinite(d) or abs(float(route['distance'])-d)>1e-6:
+        raise ValueError('OSRM route distance differs from stored physical distance')
+    return distance_receipt(route,fsum(pieces))['annotation_m']
 
 def require_partition(catalogue,receipt):
     """An explicit assignment-policy receipt is required; totals cannot prove disjointness.

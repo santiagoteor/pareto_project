@@ -3,6 +3,7 @@ from collections import defaultdict
 import numpy as np
 from pyproj import Transformer,Geod
 from .common import *
+from .distance_reconciliation import distance_receipt
 def load_context():
  from context_history import CorridorContext
  cfg,methods,_,_=load_rules();hist=DATA/'outputs/harmonized-history'
@@ -119,5 +120,5 @@ def evaluate_path(context,body,mode,rates,*,delivered_support=False):
   elif c['kind']=='intersection':intersection+=d
   else:unknown+=d
  total=sum(p['osrm_m'] for p in ledger)
- if abs(total-body['routes'][0]['distance'])>max(.5,total*1e-5):raise ValueError('OSRM annotation/route distance mismatch')
- return {'unit_lengths_m':dict(units),'valid_linear_m':sum(units.values()),'invalid_denominator_m':invalid,'intersection_m':intersection,'unknown_m':unknown,'confirmed_m':confirmed,'contextual_m':contextual,'ledger':ledger}
+ receipt=distance_receipt(body['routes'][0],total)
+ return {'distance_reconciliation':receipt,'unit_lengths_m':dict(units),'valid_linear_m':sum(units.values()),'invalid_denominator_m':invalid,'intersection_m':intersection,'unknown_m':unknown,'confirmed_m':confirmed,'contextual_m':contextual,'ledger':ledger}
