@@ -40,3 +40,15 @@ class ControlledTests(unittest.TestCase):
   for seed in range(30):
    cat,inst,rule=two_paths(seed);plan=[[1],[2],[3,4]];e=FixedPlanDP(cat,inst,rule,{'C':2})
    self.assertEqual(vectors(brute(cat,inst,rule,{'C':2},plan)),vectors((x.cost,x.history) for x in e.plan_front(plan)))
+
+
+class RepeatedIdentityTests(unittest.TestCase):
+ def test_dp_record_preserves_original_physical_replacement(self):
+  import random
+  from src.arc_routing.search import Oracle
+  cat,inst,rule=two_paths();old=Oracle(cat,inst,rule,{'C':2},.5);new=DPOracle(cat,inst,rule,{'C':2},.5);rng=random.Random(437)
+  for i in range(600):
+   row=dict(id=str(rng.randrange(40)),objectives=[rng.randrange(8)+rng.choice([0,5e-10,2e-9]),rng.randrange(8)+rng.choice([0,5e-10,2e-9])],feasible=True)
+   old.record(row);new.record(row)
+   self.assertEqual(old.discovery_front,new.discovery_front)
+   self.assertEqual(sum(map(len,new._groups.values())),len(new.discovery_front))

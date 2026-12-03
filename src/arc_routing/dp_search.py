@@ -63,6 +63,12 @@ class DPOracle(PlanBudget,Oracle):
             if c<=old[0] and h<=old[1] and (c<old[0]-1e-9 or h<old[1]-1e-9):
                 for rid in self._groups.pop(old):self.evaluated.pop(rid,None)
                 changed=True
+        if row['id'] in self.evaluated:
+            previous=tuple(self.evaluated[row['id']]['objectives'])
+            if previous!=v:
+                self._groups[previous].discard(row['id'])
+                if not self._groups[previous]:self._groups.pop(previous)
+                changed=True
         self._groups.setdefault(v,set()).add(row['id']);self.evaluated.pop(row['id'],None);self.evaluated[row['id']]=row;self._front_dirty=True
         if changed:self._index_archive()
         if getattr(self,'observer',None):self.observer(row)
