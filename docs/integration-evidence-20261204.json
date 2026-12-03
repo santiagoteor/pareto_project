@@ -1,0 +1,179 @@
+{
+  "created_utc": "2026-12-03T23:50:31.842281+00:00",
+  "implementation_commit": "15226ec",
+  "new_optimization": false,
+  "runtime_source_integrity": {
+    "snapshot": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\research\\runtime-snapshots\\controlled-cache-v1",
+    "files": 134,
+    "mismatches": [],
+    "freeze_matches_identity": true
+  },
+  "independent_C_replay": {
+    "rows": 45425,
+    "seconds": 1643.6873440999989,
+    "peak_rss_bytes": 894672896,
+    "errors": {
+      "cost": 2.842170943040401e-14,
+      "H": 8.526512829121202e-14
+    },
+    "jobs": [
+      {
+        "job": "2ebd3d5f41364dac.json",
+        "rows": 9219,
+        "admissible": 0,
+        "sha256": "c17bd291aacbbb47e39decf5669f22450cda73c9c5d9819b4a46613a7051b0d3"
+      },
+      {
+        "job": "089fcbe7b75deafe.json",
+        "rows": 6046,
+        "admissible": 0,
+        "sha256": "2b2a5dcec503e959fcd6ac078e34d20c24439ac3845171771b6054229c460ddc"
+      },
+      {
+        "job": "ab0c982f41ba7dc0.json",
+        "rows": 1247,
+        "admissible": 0,
+        "sha256": "17bd42831c7f0e87e139478b4f2e429247c3768b9b65e95a338b76eb126fad39"
+      },
+      {
+        "job": "108e5528279adc69.json",
+        "rows": 2339,
+        "admissible": 0,
+        "sha256": "e618734cf3c5ba476b2bd8850597e8aef4e1893c1f191f3701dcb806ebe003b3"
+      },
+      {
+        "job": "13dde94b0927f78c.json",
+        "rows": 962,
+        "admissible": 0,
+        "sha256": "a14d6cbda6ea8ead794b24966e2935ccf4a94f1c19a8b919a1eb2e9202676a12"
+      },
+      {
+        "job": "17a8ff22935f42b3.json",
+        "rows": 5928,
+        "admissible": 3076,
+        "sha256": "2f77cdcec7c787dddd1e0414f1865c8ce8599de5b83d4d5268d3d1390e9135c6"
+      },
+      {
+        "job": "62a98a1264288f39.json",
+        "rows": 11577,
+        "admissible": 11577,
+        "sha256": "ad3c96ad80b829719161713f7fa9ba0b2fa5bd265dd2f54e7c1df7f1d5ed5c10"
+      },
+      {
+        "job": "13eb4be1d393ab7e.json",
+        "rows": 8107,
+        "admissible": 8107,
+        "sha256": "13b7888f8a9aa9084198e6cae5ded63d0d5b354a05eb744200f2b0807350009e"
+      }
+    ],
+    "fronts": {
+      "global": {
+        "equal": true,
+        "physical": 8130,
+        "exact_vectors": 372,
+        "missing": 0,
+        "extra": 0,
+        "sha256": "59a7456d42369493cff9e38d665bbec51ff46cd97324468cf81a3acad35d801e"
+      },
+      "weighted_sum": {
+        "equal": true,
+        "physical": 12045,
+        "exact_vectors": 538,
+        "missing": 0,
+        "extra": 0,
+        "sha256": "e4c85874ca50e233d780cab83e5f9e4613bb43880e60a38f489ac0cfc0d914fe"
+      },
+      "epsilon_constraint": {
+        "equal": true,
+        "physical": 8130,
+        "exact_vectors": 372,
+        "missing": 0,
+        "extra": 0,
+        "sha256": "59a7456d42369493cff9e38d665bbec51ff46cd97324468cf81a3acad35d801e"
+      }
+    }
+  },
+  "archive_comparison": {
+    "equal": true,
+    "rows": 45425,
+    "physical": 8130,
+    "exact_vectors": 372,
+    "original_seconds": 1189.7503832999992,
+    "grouped_seconds": 11.540793199999825,
+    "grouped_dominance_calls": 3001835,
+    "peak_rss_bytes": 119980032,
+    "payload": "Same ordered compact C references; excludes file IO, geometry replay and full serialization",
+    "source_order": [
+      "2ebd3d5f41364dac.json",
+      "089fcbe7b75deafe.json",
+      "ab0c982f41ba7dc0.json",
+      "108e5528279adc69.json",
+      "13dde94b0927f78c.json",
+      "17a8ff22935f42b3.json",
+      "62a98a1264288f39.json",
+      "13eb4be1d393ab7e.json"
+    ]
+  },
+  "full_streaming_consolidation": {
+    "seconds": 316.53692020000017,
+    "peak_rss_bytes": 95420416,
+    "fronts": {
+      "global": {
+        "physical": 8130,
+        "exact_vectors": 372,
+        "dominance_calls": 3001835
+      },
+      "weighted_sum": {
+        "physical": 12045,
+        "exact_vectors": 538,
+        "dominance_calls": 1222317
+      },
+      "epsilon_constraint": {
+        "physical": 8130,
+        "exact_vectors": 372,
+        "dominance_calls": 500152
+      }
+    },
+    "new_optimization": false
+  },
+  "endpoint_domains": {
+    "A": {
+      "paths": 499,
+      "different_path_summaries": 105,
+      "saved_historical_hash": "cc6285d9e07434421624c0ae61de6cbbe75d9f1930ffe341921ea2d5c7eea7e7",
+      "historical_hash_reproduced": true,
+      "canonical_hash": "e22cf126cd4a0a7d711c5b1f7ed76f6da5072a3494cf28154ef8dc53a950f696"
+    },
+    "B": {
+      "paths": 81,
+      "different_path_summaries": 0,
+      "saved_historical_hash": "1e99a6b74c38bead5d60d6cf9414b8fa025c5b456f28429ac8cf5f8f331c6b64",
+      "historical_hash_reproduced": true,
+      "canonical_hash": "1e99a6b74c38bead5d60d6cf9414b8fa025c5b456f28429ac8cf5f8f331c6b64"
+    },
+    "C": {
+      "paths": 613,
+      "different_path_summaries": 0,
+      "saved_historical_hash": "01e4a2125794f1dd16b3a813ab1943ad753dcb4aacc05d9d599d4e4716420f8c",
+      "historical_hash_reproduced": true,
+      "canonical_hash": "01e4a2125794f1dd16b3a813ab1943ad753dcb4aacc05d9d599d4e4716420f8c"
+    }
+  },
+  "regression": {
+    "tests": 60,
+    "skipped": 2,
+    "returncode": 0
+  },
+  "limitations": [
+    "Benchmark compact references excludes IO and certification and ran alongside read-only checks; not general ILS speedup",
+    "C gate validates recovered historical runtime, not production cache adoption or native completion",
+    "A endpoint summaries differ; numerical Pareto impact not established; no five-seed launch"
+  ],
+  "evidence_sha256": {
+    "FINAL_REGRESSION.json": "d75b38a330314700fbd73b9e90eb0e37286c3dad4e41950b6a629876a8f20086",
+    "ISOLATED_TESTS.json": "bb2e6527dbb11c0f3d0b03b814f4dfcddebbe53f9d6fe8e114b11d0986bcbe04",
+    "ARCHIVE_BENCHMARK.json": "278ac6fde732918c2d56663fe8dd971bcab76f5c3234b9d4ebe272dc3877c536",
+    "C-FORMAL-20261204.json": "d30ef9c4809991cd5eb3f30b9365013f29d941ae50b2ff5e51f748aa0e9f941d",
+    "ENDPOINT_DOMAIN_COMPARISON.json": "d68843da9c4d27a51fbd03b4a09a259cf476265941fbe4611c24c0af2608be08"
+  }
+}

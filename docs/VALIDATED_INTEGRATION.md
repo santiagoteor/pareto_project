@@ -92,3 +92,34 @@ sub/equal/super-tolerance, repeated IDs, physical payloads, per-method/global
 streaming, atomic failure, strict BR acceptance, epsilon and independent tiny DP
 enumeration. Run from the repository root with python -B -m unittest and the
 listed tests.* module names; no auxiliary PYTHONPATH is required.
+
+
+## Final evidence update
+
+60 focused regressions pass, with2original isolated-runtime skips. The additional
+repeated-ID test fixes stale discovery-index membership without changing the
+original conservative Oracle rule. Normal tests require no manual PYTHONPATH.
+The git-only isolation at adea2d8 passed59tests/2skips; later bookkeeping/import
+changes have focused regression receipts. See integration-evidence-20261204.json.
+
+C recovery gate is now technically passed: all45425physical rows independently
+replayed,8job hashes and134runtime hashes preserved, cost error2.84e-14/H8.53e-14.
+Recovered fronts retain8130physical/372exact numerical vectors globally,
+12045/538weighted and8130/372epsilon. Legacy exploration is not universally
+own-bound admissible:3076of5928strict-target rows qualify. No native historical
+COMPLETE.json was fabricated and the original campaign outputs remain intact.
+
+Full original-vs-grouped incremental replay of the same45425compact references
+is exactly equal, including row order. Measured wall times1189.750383s versus
+11.540793s; grouped dominance calls3001835. This excludes IO/certification, ran
+alongside read-only checks, and is not an ILS or general speedup claim. Full physical
+streaming consolidation took316.536920s with95.420416MBpeakRSS. Independent
+physical replay took1643.687344s with894.672896MBpeakRSS.
+
+The endpoint-policy discrepancy has a concrete domain effect:105of499path
+summaries differ in A,0of81in B and0of613in C. Historical hashes were exactly
+reproduced. These are summary differences, not demonstrated objective/front
+changes. B/C historical domains are equivalent under both rules; A must not be
+silently combined across definitions. A specific approval for widening0.2m to1?5m
+has not been located. Canonical0.2m remains; the five-seed comparison is deferred
+for scientific disposition of A. Previously completed seed101controls are preserved.

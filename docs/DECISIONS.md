@@ -1660,3 +1660,18 @@ not integrated. Scientific disposition or domain-equivalence evidence remains
 required before comparisons cross this difference. No new five-seed optimization,
 OSRM acquisition or N50 execution has been launched. Production adoption of BR
 variants is distinct from their technical implementation and controlled validation.
+
+
+### TEC-074 completion update
+
+The recovered C technical gate now passes after45425independent physical replays,
+all8job/134runtime hashes and full original incremental archive equivalence.
+The exact grouped archive retains8130physical witnesses/372exact C/H vectors;
+no historical native COMPLETE receipt was fabricated. New regression total60,
+2original skips. Quantitative source:integration-evidence-20261204.json.
+
+Focused endpoint-domain comparison reproduces historical input hashes and finds
+A105/499path summaries different, B0/81andC0/613under0.2m versus1?5m.
+This does not establish a numerical frontier change. No explicit approval of the
+snapshot-only wider rule was found; it remains excluded. Five-seed comparison
+was not launched pending disposition of A; no new scientific rule was adopted.
