@@ -19,6 +19,7 @@ resources/data/
 *.bak
 
 docs/articles/
+docs/others/
 *.pdf
 *.tex
 *.bib

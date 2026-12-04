@@ -226,7 +226,10 @@ def compute(cfg,prepared,bundle,*,smoke=False):
                     solve_native(oracle,cfg['pilot_seed'],cfg['iterations'],cfg['patience'])
         except BaseException as error:
             partial(repr(error));raise
+        search_seconds=time.perf_counter()-start
+        archive_started=time.perf_counter()
         front=ParetoArchive(annotate(row) for row in oracle.discovery_front).values()
+        archive_seconds=time.perf_counter()-archive_started
         if not front:raise ValueError('No complete feasible combined-indicator solution retained')
         cert_before=replay_index.stats.copy()
         cert_start=time.perf_counter();checked=certify(front,cat,instance,rule,bundle,costfn,replay_index,partition)
@@ -248,7 +251,10 @@ def compute(cfg,prepared,bundle,*,smoke=False):
         result['minimum_explored_h']=min(r['objectives'][1] for r in front)
         result['result_schema']='admissible-exploration-v1'
         result['front_rows']=len(admissible)
-        save(file,result);save(case/'PROGRESS.json',dict(last_job=name,completed_jobs=len(list((case/'jobs').glob('*.json')))))
+        write_started=time.perf_counter()
+        save(file,result)
+        save(case/'timings'/(name+'.json'),dict(search_seconds_including_DP=search_seconds,DP_seconds=oracle.stats['dp_seconds'],materialization_seconds=oracle.stats['materialization_seconds'],archive_seconds=archive_seconds,certification_seconds=oracle.stats['certification_seconds'],job_write_seconds=time.perf_counter()-write_started,DP_is_subset_of_search=True))
+        save(case/'PROGRESS.json',dict(last_job=name,completed_jobs=len(list((case/'jobs').glob('*.json')))))
         return dict({k:v for k,v in result.items() if k not in ('front','exploration_front','epsilon_best','history')},_job_file=str(file))
     first=job('dp',0.)
     if smoke:return dict(complete=True,smoke=True,seconds=first['seconds'],solutions=first['front_rows'])
@@ -285,10 +291,14 @@ def compute(cfg,prepared,bundle,*,smoke=False):
     targets=[lo] if hi-lo<=1e-9 else sorted({lo+q*(hi-lo) for q in cfg['epsilon_fractions']})
     for v in variants:
         for target,alpha in (cfg['fixed_epsilon_jobs'] if 'fixed_epsilon_jobs' in cfg else [(target,alpha) for target in targets for alpha in ([epsilon_guide(target,lo,hi)] if v=='dp' and cfg.get('certified_search',False) else cfg['epsilon_guides'])]):records.append(job(v,alpha,target))
+    consolidation_started=time.perf_counter();export_seconds=0.
+    def export(path,rows):
+        nonlocal export_seconds
+        started=time.perf_counter();write_array(path,rows);export_seconds+=time.perf_counter()-started
     front=references(records); exploration=references(records,'exploration_front.item')
     if exact and any(not any(all(a<=b+1e-9 for a,b in zip(q['objectives'],r['objectives'])) for q in exact) for record in records for r in iter_rows(record['_job_file'])):raise ValueError('Heuristic feasible vector contradicts exact acquired-domain reference')
-    write_array(case/'front.json',selected_rows(records,front))
-    write_array(case/'exploration_front.json',selected_rows(records,exploration,prefix='exploration_front.item'))
+    export(case/'front.json',selected_rows(records,front))
+    export(case/'exploration_front.json',selected_rows(records,exploration,prefix='exploration_front.item'))
     epsilon_best=[]
     for record in records:
         if record['epsilon'] is None:continue
@@ -300,16 +310,18 @@ def compute(cfg,prepared,bundle,*,smoke=False):
         for method in ['weighted_sum','epsilon_constraint']:
             rs=[r for r in records if r['variant']==v and r['method']==method]
             mf=references(rs);method_archives[v,method]=mf
-            write_array(case/'method-fronts'/(v+'-'+method+'.json'),selected_rows(rs,mf))
+            export(case/'method-fronts'/(v+'-'+method+'.json'),selected_rows(rs,mf))
             if method=='epsilon_constraint':
-                write_array(case/'method-fronts'/(v+'-epsilon_admissible_front.json'),selected_rows(rs,mf))
+                export(case/'method-fronts'/(v+'-epsilon_admissible_front.json'),selected_rows(rs,mf))
                 explored=references(rs,'exploration_front.item')
-                write_array(case/'method-fronts'/(v+'-epsilon_exploration_front.json'),selected_rows(rs,explored,prefix='exploration_front.item'))
+                export(case/'method-fronts'/(v+'-epsilon_exploration_front.json'),selected_rows(rs,explored,prefix='exploration_front.item'))
     count=lambda rows:len(distinct_vectors(numerical_front(rows)))
     recover=lambda rows:vector_recovery_count(exact,rows)
     result=dict(complete=True,solutions=len(front),vectors=count(front.values()),exact_vectors=count(exact) if exact else None,
         methods={v:{m:dict(executed=v in variants,nondominated_vectors=count(all_vectors([r for r in records if r['variant']==v and r['method']==m])) if v in variants else None,exact_vectors_recovered=recover(all_vectors([r for r in records if r['variant']==v and r['method']==m])) if exact and v in variants else None) for m in ['weighted_sum','epsilon_constraint']} for v in ['baseline','dp']},
         exploration_vectors=count(exploration.values()),epsilon_reporting='job-specific admissibility; global front uses weighted and admissible epsilon only',optimization_seconds=sum(x['seconds'] for x in records),optimization_seed=cfg['pilot_seed'],peak_rss_bytes=peak_rss(),new_objective='combined',old_campaign_results_imported=False)
+    result['consolidation_and_reporting_seconds']=time.perf_counter()-consolidation_started
+    result['front_export_seconds']=export_seconds
     save(case/'COMPLETE.json',result);return result
 
 def main():

@@ -108,7 +108,9 @@ class PathVisitIndex:
     Keys must include profile/provenance when shared across modal catalogues.
     Precomputation reads existing directed OSM nodes and literal level tags only.
     """
-    def __init__(self,evaluator,*,visit_policy="legacy"):
+    def __init__(self,evaluator,*,visit_policy="legacy",endpoint_rule="canonical"):
+        if endpoint_rule not in ("canonical","adaptive"):raise ValueError("Unknown endpoint rule")
+        self.endpoint_rule=endpoint_rule
         if visit_policy not in ("legacy","circulation"):raise ValueError("Unknown visit policy")
         self.visit_policy=visit_policy;self.episode_type=CirculationEpisode if visit_policy=="circulation" else Episode
         if not evaluator.visit_options.get('ordered_gate_passages'):raise ValueError('This composer requires the existing ordered-gate visit contract')
@@ -124,13 +126,14 @@ class PathVisitIndex:
         a,b=p['edge_start_m'],p['edge_end_m'];low=max(0.,min(length,min(a,b)));high=max(0.,min(length,max(a,b)))
         # Equivalent endpoint tests on the existing straight directed edge;
         # no new tolerance, buffer, snapping or level normalization.
-        entry=(v,u) if v in unit['nodes'] and length-high<=.2 else None
-        exit=(u,v) if u in unit['nodes'] and low<=.2 else None
+        tolerance=.2 if self.endpoint_rule=="canonical" else min(5.,max(1.,.01*length))
+        entry=(v,u) if v in unit['nodes'] and length-high<=tolerance else None
+        exit=(u,v) if u in unit['nodes'] and low<=tolerance else None
         segment=self.ev.segment_map.get(p.get('segment'))
         eligible=bool(segment and not p.get('source_area') and p['state'] not in UNKNOWN|{'zero_distance'}
                       and tuple(segment['tags'].get(k) for k in ('layer','level','bridge','tunnel'))==tuple(unit['signature']))
-        gin=(v,u) if eligible and v in unit['nodes'] and abs(b-length)<=.2 else None
-        gout=(u,v) if eligible and u in unit['nodes'] and a<=.2 else None
+        gin=(v,u) if eligible and v in unit['nodes'] and abs(b-length)<=tolerance else None
+        gout=(u,v) if eligible and u in unit['nodes'] and a<=tolerance else None
         partial=None
         if (self.visit_policy=='circulation' and eligible and p['state']=='accepted'
                 and evidence['status']=='lineage' and entry is None and exit is None
