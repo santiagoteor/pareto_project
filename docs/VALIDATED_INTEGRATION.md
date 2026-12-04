@@ -31,8 +31,9 @@ rejection-before-removal, repeated-ID replacement and the canonical framework
 predicate: all a_i <= b_i + 1e-9 and at least one a_i < b_i - 1e-9. This relation
 can be nontransitive; the incremental archive is not replaced by a sorted 2D front
 or exhaustive dominance. Exact (C,H) groups share dominance work but retain every
-physical ID and payload. No rounding is used for acceleration. Existing nine-decimal
-publication vector counts are reporting conventions, not this grouping rule.
+physical ID and payload. No rounding is used for acceleration. Canonical distinct_vectors uses greedy maximum-coordinate distance <=1e-9,
+retaining an original unrounded representative. Historical reports may use different
+count conventions; these are reporting choices, not this archive grouping rule.
 DPOracle.record retains its separate conservative non-worse predicate; tour DP
 continues comparing equivalent boundary states and enforcing per-tour duration.
 At complete-plan combination there is no fleet-wide sum-duration constraint, so
