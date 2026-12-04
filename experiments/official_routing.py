@@ -99,6 +99,11 @@ def run_prepared(cfg,out,seed,prepared,*,sources=None,stop_after_jobs=None):
             if journal is not None:
                 from src.arc_routing.path_dp import objective_front
                 seen=set();journal.parent.mkdir(parents=True,exist_ok=True)
+                if journal.exists():
+                    # No complete job manifest exists when this factory is called.
+                    # Preserve the partial attempt without mixing its F(S) rows
+                    # into the deterministic restarted search's journal.
+                    journal.rename(journal.with_name(journal.stem+f'.interrupted-{time.time_ns()}.jsonl'))
                 def keep(plan,labels,reused):
                     if plan in seen:return
                     seen.add(plan);t=time.perf_counter()

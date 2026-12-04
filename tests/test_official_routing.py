@@ -44,7 +44,12 @@ class OfficialTests(unittest.TestCase):
             out=Path(d);prepared=setup()
             partial=run_prepared(cfg,out,101,prepared,sources={'test':'fixed'},stop_after_jobs=1)
             self.assertFalse(partial['complete']);first=next((out/'jobs').glob('*.json'));raw=first.read_bytes();mtime=first.stat().st_mtime_ns
+            from src.arc_routing.common import key
+            pending=out/'plan-fronts'/('001-'+key(['weighted_sum',1.,None,101])[:12]+'.jsonl')
+            pending.write_text('unfinished evidence\n')
             report=run_prepared(cfg,out,101,prepared,sources={'test':'fixed'})
+            preserved=list(pending.parent.glob(pending.stem+'.interrupted-*.jsonl'))
+            self.assertEqual(len(preserved),1);self.assertEqual(preserved[0].read_text(),'unfinished evidence\n')
             self.assertTrue(report['complete']);self.assertEqual(report['jobs'],3);self.assertEqual(first.read_bytes(),raw);self.assertEqual(first.stat().st_mtime_ns,mtime)
             for f in (out/'jobs').glob('*.json'):
                 job=json.loads(f.read_text());self.assertEqual(job['summary']['cache_start_labels'],0)
