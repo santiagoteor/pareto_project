@@ -59,3 +59,12 @@ La API de GitHub rechaz? crear el PR con HTTP403, Resource not accessible by int
 https://github.com/santiagoteor/pareto_project/compare/main...santiago/final-integration-20261204
 
 La lista exacta de commits, main remoto y estado del push se registra en INTEGRATION.json. No se borran ramas ?nicas, de colaboradores o asociadas a worktrees/cambios locales. Las ramas reproducibles se mantienen hasta completar revisi?n/integraci?n. No hay autorizaci?n para campa?a definitiva, N50 ni comparaci?n aplicada A/B/C; esa es la siguiente decisi?n cient?fica, no una tarea lanzada por esta consolidaci?n.
+
+
+## Estado de entrega
+
+C?digo y documentaci?n publicados en origin/santiago/final-integration-20261204. Commits de implementaci?n18e6f69 y de documentaci?nfa15c59, m?s la correcci?n validada de preservaci?n de diarios interrumpidos identificada en INTEGRATION.json. La creaci?n del PR por la integraci?n sigue bloqueada por HTTP403; main remoto permanece b4fba0b. No se ha fusionado ni eliminado ninguna rama.
+
+Acci?n humana concreta: abrir https://github.com/santiagoteor/pareto_project/pull/new/santiago/final-integration-20261204, seleccionar base main, pegar PR_BODY.md, completar revisi?n/protecciones y fusionar normalmente. Confirmar despu?s que los commits de PR14/16 son ancestros de main y cerrar los PR redundantes solo si GitHub no los reconoce autom?ticamente. No usar force push ni bypass.
+
+Una regresi?n adicional conserva un diario de intento incompleto bajo nombre interrupted antes de reiniciar solo ese trabajo; los dos tests afectados pasan. No se han lanzado nuevas b?squedas cient?ficas. Los cambios locales del Explorer y .editorconfig permanecen sin stage ni commit.

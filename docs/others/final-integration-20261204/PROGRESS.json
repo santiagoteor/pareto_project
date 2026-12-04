@@ -11,11 +11,13 @@
     "Bounded B/C equivalence and repeated-request benchmark",
     "Portable prepared-input package",
     "A and B canonical CLI validate-only passed; C prepared replay passed",
-    "17 portable files ZIP-verified"
+    "17 portable files ZIP-verified",
+    "Code commits and initial documentation pushed to origin integration branch",
+    "Interrupted F(S) journals preserved separately; 2 affected regressions passed"
   ],
   "pending": [
-    "Authorized commit/push",
-    "PR/main creation blocked by GitHub integration HTTP403; human UI action needed"
+    "Human GitHub PR creation/review/main merge (app HTTP403)",
+    "Post-merge verification/own-branch cleanup only after allowed integration"
   ],
   "prohibited": [
     "rates changes",
@@ -24,5 +26,6 @@
     "website changes",
     "definitive campaign"
   ],
-  "updated_utc": "2026-12-04T15:52:39.488626+00:00"
+  "updated_utc": "2026-12-04T15:55:37.037559+00:00",
+  "scientific_processes_active": 0
 }
