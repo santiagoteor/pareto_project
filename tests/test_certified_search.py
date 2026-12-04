@@ -62,3 +62,42 @@ class StrictBRTests(unittest.TestCase):
             self.assertEqual(xs,[biased_index(b,20,triangular) for _ in range(500)])
             self.assertTrue(all(0<=i<20 for i in xs))
             self.assertLess(sum(xs)/len(xs),9.5)
+
+class ClosureRegressionTests(unittest.TestCase):
+    def counted(self):
+        o=FakeOracle();base=o.evaluate
+        def counted(plan):
+            o.stats['evaluation_requests']+=1
+            return base(plan)
+        o.evaluate=counted
+        return o
+    def test_H1_random_local_candidates_reach_evaluator(self):
+        legacy=self.counted();fixed=self.counted()
+        for o in (legacy,fixed):
+            o.n=8;o.engine.load={i:1 for i in range(1,9)};o.rule.capacity=4
+            o.arcscore={(i,j):1 for i in range(9) for j in range(9) if i!=j}
+            def evaluate(plan,o=o):
+                o.stats['evaluation_requests']+=1
+                assert sorted(i for r in plan for i in r)==list(range(1,9))
+                return dict(plan=plan,feasible=all(len(r)<=4 for r in plan),objectives=[len(plan),sum(len(r)**2 for r in plan)])
+            o.evaluate=evaluate
+        solve_certified(legacy,101,5,20,12,'BR-G0',preserve_local_diversity=False)
+        solve_certified(fixed,101,5,20,12,'BR-G0',preserve_local_diversity=True)
+        self.assertEqual(legacy.stats['local_random_candidates_evaluated'],0)
+        self.assertGreater(fixed.stats['local_random_candidates_evaluated'],0)
+        self.assertLessEqual(fixed.stats['local_candidates_evaluated'],5*8)
+    def test_common_initial_pool_is_selected_and_not_mutated(self):
+        import copy
+        for eps in (None,4):
+            o=self.counted();o.epsilon=eps;o.record=lambda row:None
+            pool=[dict(plan=[[1],[2],[3],[4]],feasible=True,objectives=[4,4]),dict(plan=[[1,3],[2,4]],feasible=True,objectives=[2,8])];before=copy.deepcopy(pool)
+            result=solve_certified(o,101,0,20,12,'BR-G0',initial_solutions=pool)
+            initial=min(pool,key=o.preference)
+            self.assertEqual(o.initial_incumbent['objectives'],initial['objectives']);self.assertEqual(pool,before)
+            self.assertLessEqual(o.preference(result),o.preference(initial))
+    def test_distinct_plan_budget_stops_cleanly(self):
+        o=self.counted();o.plan_limit=5;o.budget_plans=set();base=o.evaluate
+        def budgeted(plan):o.budget_plans.add(plan);return base(plan)
+        o.evaluate=budgeted
+        result=solve_certified(o,101,100,20,12,'BR-G0')
+        self.assertTrue(result['feasible']);self.assertLessEqual(len(o.budget_plans),5);self.assertEqual(o.stats['termination_plan_limit'],1)

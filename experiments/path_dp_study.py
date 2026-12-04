@@ -49,29 +49,7 @@ def load_case(size,area,mode):
       path_count_distribution=dict(__import__('collections').Counter(len(p['paths']) for p in cat['pairs'])))
     return cat,instance,rule,rates,costfn,scales,meta
 
-def validate_rows(rows,cat,instance,rule,rates,costfn,*,historical_evaluator=None):
-    from collections import Counter
-    from src.arc_routing.catalogue import continuation_valid
-    max_cost=max_h=0.
-    for row in rows:
-        assert Counter(i for r in row['plan'] for i in r)==Counter(range(1,len(instance['clients'])+1))
-        c=h=duration_total=distance=0.
-        for tour in row['tours']:
-            chain=[0,*tour['order'],0];paths=[cat['paths'][pid] for pid in tour['path_ids']]
-            assert len(paths)==len(chain)-1
-            assert all(p['origin']==u and p['destination']==v for p,u,v in zip(paths,chain,chain[1:]))
-            assert all(continuation_valid(cat,s,a,b) for s,a,b in zip(tour['order'],tour['path_ids'],tour['path_ids'][1:]))
-            load=sum(float(instance['clients'][i-1]['Demand']) for i in tour['order']);assert load<=rule.capacity
-            dur=rule.preparation_min+rule.service_min*len(tour['order'])+sum(p['duration_s'] for p in paths)/60
-            assert dur<=rule.maximum_duration_min+1e-8
-            km=sum(p['distance_m'] for p in paths)/1000
-            _,_,money=costfn(distance_km=km,total_duration_min=dur,route_count=1,route_start_time_per_route_min=rule.preparation_min,cost_per_km=rule.cost_per_km,labor_cost_per_hour=rule.labor_per_hour)
-            c+=money;h+=sum(l/1000*rates[u] for p in paths for u,l in p['unit_lengths_m'].items());duration_total+=dur;distance+=km*1000
-        if historical_evaluator is not None:h=historical_evaluator(row)
-        max_cost=max(max_cost,abs(c-row['objectives'][0]));max_h=max(max_h,abs(h-row['objectives'][1]))
-        assert abs(duration_total-row['duration_min'])<1e-7 and abs(distance-row['distance_m'])<1e-6
-    assert max_cost<1e-8 and max_h<1e-8
-    return dict(validated_solutions=len(rows),cost_error=max_cost,historical_error=max_h,complete_deliveries=True,capacity_duration_continuity=True,physical_paths_preserved=True)
+from src.arc_routing.certification import validate_rows
 
 def worker(specfile):
     spec=read(specfile);out=Path(spec['out']);out.mkdir(parents=True,exist_ok=True)

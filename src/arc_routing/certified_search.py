@@ -1,4 +1,4 @@
-"""Experimental DP-aware ILS; native GLIMS remains unchanged.
+"""DP-aware BR-CWS/ILS; approved BR-G0 and preserved comparison variants.
 Matrix scores rank proposals only. Complete DP determines acceptance.
 """
 import random
@@ -20,7 +20,7 @@ def biased_index(rng, n, triangular=False):
     return k if k<n else rng.randrange(n)
 
 
-def solve_certified(oracle, seed, iterations, patience, candidate_limit=12, strategy="V0"):
+def solve_certified(oracle, seed, iterations, patience, candidate_limit=12, strategy="V0", *, preserve_local_diversity=True, initial_solutions=None):
     if candidate_limit < 1:
         raise ValueError('Positive candidate limit required')
     rng = random.Random(seed)
@@ -50,7 +50,7 @@ def solve_certified(oracle, seed, iterations, patience, candidate_limit=12, stra
         oracle.guide_scales=[cs,hs]
     def screen(plan):
         return all(sum(engine.load[i] for i in r)<=oracle.rule.capacity for r in plan) and isfinite(guide(plan))
-    def candidates(plan, merges_only=False):
+    def candidates(plan, merges_only=False, local_limit=None):
         seen=set()
         def add(routes):
             engine.check();p=canonical(routes)
@@ -95,13 +95,27 @@ def solve_certified(oracle, seed, iterations, patience, candidate_limit=12, stra
         ranked=sorted(seen,key=lambda p:(guide(p),p))
         oracle.stats['screened_candidates']+=len(ranked)
         # Reserve a quarter of the budget for diverse proposals.
-        k=max(1,candidate_limit*3//4)
-        return ranked[:k]+rng.sample(ranked[k:],min(candidate_limit-k,len(ranked[k:])))
+        limit=candidate_limit if local_limit is None else local_limit
+        k=max(1,limit*3//4)
+        random_tail=rng.sample(ranked[k:],min(limit-k,len(ranked[k:])))
+        oracle._local_random_plans=set(random_tail)
+        return ranked[:k]+random_tail
     def evaluate(plan):
         engine.check()
+        limit=getattr(oracle,'plan_limit',None)
+        if limit is not None and plan not in oracle.budget_plans and len(oracle.budget_plans)>=limit:
+            oracle.stats['termination_plan_limit']=1
+            return None
         row=oracle.evaluate(plan)
         return row if row['feasible'] else None
-    current=evaluate(canonical((i,) for i in range(1,oracle.n+1)))
+    if initial_solutions:
+        for row in initial_solutions:
+            if not row['feasible']:raise ValueError('Infeasible common initial solution')
+            oracle.record(row)
+        current=min(initial_solutions,key=oracle.preference)
+        oracle.stats['common_initial_solutions']=len(initial_solutions)
+    else:
+        current=evaluate(canonical((i,) for i in range(1,oracle.n+1)))
     if current is None:raise ValueError('No certified singleton starting plan')
     oracle.stats['certified_initial_incumbent']+=1
     oracle.initial_incumbent=dict(plan=current['plan'],objectives=current['objectives'],epsilon_admissible=oracle.epsilon is None or current['objectives'][1]<=oracle.epsilon+1e-8)
@@ -159,7 +173,15 @@ def solve_certified(oracle, seed, iterations, patience, candidate_limit=12, stra
             budget=max(1,candidate_limit//3)
             options=proposals(canonical(current['plan']),percent,budget)
             base=min(options,key=oracle.preference) if options else current
-            local=[r for p in candidates(canonical(base['plan']))[:candidate_limit-budget] if (r:=evaluate(p)) is not None]
+            local=[]
+            selected=candidates(canonical(base['plan']),local_limit=candidate_limit-budget if preserve_local_diversity else None)[:candidate_limit-budget]
+            for p in selected:
+                before=oracle.stats.get('evaluation_requests',0)
+                r=evaluate(p)
+                if oracle.stats.get('evaluation_requests',0)>before:
+                    oracle.stats['local_candidates_evaluated']+=1
+                    oracle.stats['local_random_candidates_evaluated']+=int(p in getattr(oracle,'_local_random_plans',set()))
+                if r is not None:local.append(r)
             options.extend(local)
             if options:
                 trial=min(options,key=oracle.preference)
@@ -172,7 +194,7 @@ def solve_certified(oracle, seed, iterations, patience, candidate_limit=12, stra
                     full+=1
                     if full>=2:percent=0;full=0
             oracle.profile_history.append(dict(iteration=step+1,best_objectives=best['objectives'],current_objectives=current['objectives'],distinct_plans=oracle.stats['distinct_plans'],destruction_percentage=percent))
-            if stale>=patience:break
+            if stale>=patience or oracle.stats.get('termination_plan_limit',0):break
         oracle.stats['search_iterations']=step+1 if iterations else 0
         oracle.stats['termination_patience']=int(stale>=patience)
         oracle.final_incumbent=dict(plan=best['plan'],objectives=best['objectives'],epsilon_admissible=oracle.epsilon is None or best['objectives'][1]<=oracle.epsilon+1e-8)
