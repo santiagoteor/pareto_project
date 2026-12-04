@@ -160,7 +160,11 @@ def report(root,destination=None):
             best=target['best']['objectives'] if target['best'] is not None else None
             bound=target['epsilon'];optimum=min((v[0] for v in exact.get(name,[]) if v[1]<=bound+1e-8),default=None)
             epsilon.append(dict(case=name,strategy=data['strategy'],seed=data['seed'],epsilon=bound,found=best is not None,best_cost=best[0] if best else None,H=best[1] if best else None,exact_optimal_cost=optimum,absolute_gap=best[0]-optimum if best and optimum is not None else None,relative_gap=(best[0]-optimum)/optimum if best and optimum else None))
-        row['unique_plans']=data['unique_plans'];rows.append(row)
+        row['unique_plans']=data['unique_plans']
+        row['plan_evaluation_requests']=sum(m['stats'].get('requests',0) for m in jobmeta)
+        row['jobs_terminated_patience']=sum(m['stats'].get('termination_patience',0) for m in jobmeta)
+        row['jobs_terminated_iteration_limit']=sum(m['stats'].get('search_iterations',0)>=m['iterations'] and not m['stats'].get('termination_patience',0) for m in jobmeta)
+        rows.append(row)
     def csvwrite(file,values):
         if not values:return
         import io
@@ -174,15 +178,26 @@ def report(root,destination=None):
         for method in ['weighted_sum','epsilon_constraint']:
             for strategy in ['BR-G0','BR-T0']:
                 group=[r for r in rows if (r['case'],r['method'],r['strategy'])==(name,method,strategy)]
-                for metric in ['hypervolume','igd_plus','vectors','physical','minimum_cost','minimum_H','job_seconds','unique_plans','iterations','peak_rss_bytes']:
+                for metric in ['hypervolume','igd_plus','vectors','exact_numerical_vectors','physical','minimum_cost','minimum_H','exact_recovered','epsilon_targets_met','job_seconds','unique_plans','sum_job_distinct_plans','plan_evaluation_requests','iterations','jobs_terminated_patience','jobs_terminated_iteration_limit','peak_rss_bytes','preparation_seconds','search_seconds_including_DP','DP_seconds','materialization_seconds','archive_seconds','certification_seconds','job_write_seconds','consolidation_and_reporting_case_seconds','front_export_case_seconds']:
                     values=[r[metric] for r in group if r[metric] is not None]
                     if values:aggregates.append(dict(case=name,method=method,strategy=strategy,metric=metric,n=len(values),mean=statistics.mean(values),median=statistics.median(values),std=statistics.stdev(values) if len(values)>1 else None,minimum=min(values),maximum=max(values)))
             for seed in [101,202,303,404,505]:
                 group={r['strategy']:r for r in rows if (r['case'],r['method'],r['seed'])==(name,method,seed)}
                 if len(group)==2:
-                    for metric in ['hypervolume','igd_plus','job_seconds','unique_plans','vectors']:
+                    for metric in ['hypervolume','igd_plus','job_seconds','unique_plans','vectors','exact_recovered','epsilon_targets_met','plan_evaluation_requests']:
                         if all(group[v][metric] is not None for v in group):paired.append(dict(case=name,method=method,seed=seed,metric=metric,geometric=group['BR-G0'][metric],triangular=group['BR-T0'][metric],geometric_minus_triangular=group['BR-G0'][metric]-group['BR-T0'][metric]))
     csvwrite('AGGREGATES.csv',aggregates);csvwrite('PAIRED.csv',paired)
+    epsilon_aggregates=[]
+    for name in sorted(pooled):
+        for strategy in ['BR-G0','BR-T0']:
+            targets=sorted({r['epsilon'] for r in epsilon if r['case']==name and r['strategy']==strategy})
+            for target in targets:
+                group=[r for r in epsilon if (r['case'],r['strategy'],r['epsilon'])==(name,strategy,target)]
+                for metric in ['best_cost','H','absolute_gap','relative_gap']:
+                    values=[r[metric] for r in group if r[metric] is not None]
+                    epsilon_aggregates.append(dict(case=name,strategy=strategy,epsilon=target,metric=metric,total_seeds=len(group),admissible_found=sum(r['found'] for r in group),n=len(values),mean=statistics.mean(values) if values else None,median=statistics.median(values) if values else None,std=statistics.stdev(values) if len(values)>1 else None,minimum=min(values) if values else None,maximum=max(values) if values else None))
+    csvwrite('EPSILON_AGGREGATES.csv',epsilon_aggregates)
+
     pair_integrity=[]
     cases={(d['case'],d['strategy'],d['seed']):d['folder'] for d in datasets}
     for name in sorted(pooled):
