@@ -142,12 +142,17 @@ def report(root,destination=None):
             cell=dict(cell,folder=folder,jobs=[(Path(f),m) for f,m in cell['jobs']]);datasets.append(cell)
             pooled.setdefault(name,[]).extend(dict(objectives=v) for v in cell['vectors'])
         if (folder/'exact.json').exists():exact[name]=[r['objectives'] for r in read(folder/'exact.json')['front']]
-    rows=[];epsilon=[]
+    rows=[];epsilon=[];reference_cache={}
     for data in datasets:
-        name=data['case'];pool=nondominated([dict(objectives=list(v)) for v in sorted({tuple(r['objectives']) for r in pooled[name]})]);reference=exact.get(name,[r['objectives'] for r in pool]);vs=data['vectors']
-        all_values=[r['objectives'] for r in pooled[name]]+reference
-        low=[min(v[k] for v in all_values) for k in (0,1)];scale=[max(1e-12,max(v[k] for v in all_values)-low[k]) for k in (0,1)]
-        bounds[name]=dict(lower=low,range=scale,reference=[1.05,1.05],reference_kind='exact' if name in exact else 'empirical pooled completed controls',reference_vectors=len(reference),reference_is_distinct_exact_objective_set=True)
+        name=data['case'];vs=data['vectors']
+        if name not in reference_cache:
+            pool=nondominated([dict(objectives=list(v)) for v in sorted({tuple(r['objectives']) for r in pooled[name]})])
+            reference=exact.get(name,[r['objectives'] for r in pool])
+            all_values=[r['objectives'] for r in pooled[name]]+reference
+            low=[min(v[k] for v in all_values) for k in (0,1)];scale=[max(1e-12,max(v[k] for v in all_values)-low[k]) for k in (0,1)]
+            bounds[name]=dict(lower=low,range=scale,reference=[1.05,1.05],reference_kind='exact' if name in exact else 'empirical pooled completed controls',reference_vectors=len(reference),reference_is_distinct_exact_objective_set=True)
+            reference_cache[name]=(reference,low,scale)
+        reference,low,scale=reference_cache[name]
         normalized=[dict(objectives=[(v[k]-low[k])/scale[k] for k in (0,1)]) for v in vs]
         jobmeta=[m for f,m in data['jobs']];timing=data['timing']
         physical=data['physical']
