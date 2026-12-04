@@ -1675,3 +1675,36 @@ A105/499path summaries different, B0/81andC0/613under0.2m versus1?5m.
 This does not establish a numerical frontier change. No explicit approval of the
 snapshot-only wider rule was found; it remains excluded. Five-seed comparison
 was not launched pending disposition of A; no new scientific rule was adopted.
+
+
+## TEC-075 — Approved controlled BR-v2 comparison (4 December 2026)
+
+Researcher closes statistical development and authorizes BR-G0/BR-T0 only,
+seeds101/202/303/404/505,100iterations/patience20,candidate12,common case-specific
+weights/epsilon targets and identical constraints. No cross-method incumbents or
+archives. Deterministic complete DP reuse is permitted. No N50/acquisition/refit.
+Canonical0.2m preparation of A fails independent customer14service. The explicitly
+authorized physical-segment adaptive rule T(L)=min(5,max(1,.01L))m certifies A;
+this choice precedes new optimization and is not based on favorable objectives.
+B/C retain canonical0.2. Default remains canonical; rates/geometry/access/unknown
+semantics and physical times/costs are unchanged.19focused visit/DP tests pass.
+
+Official experiments.br_comparison consumes existing hash-pinned prepared inputs;
+uses the efficient archive and streaming compute,cache entries0,strict BR acceptance
+and explicit epsilon admissibility. Existing B exact reference is reused with
+identical index/data identity. New seed101runs are separate because active-source
+and cache conventions differ from older runs; all old experiments preserved.
+Per-job timing,case/method/seed metrics,common normalization,paired differences
+and exact epsilon-optimal cost/gaps are generated from certified outputs only.
+Source/parameters/gates are frozen under outputs/arc/br-comparison-20261204.
+
+First A/BR-G0/101completed8certified jobs. The first controller's other workers
+failed before optimization due inherited PYTHONPATH shadowing canonical src.spatial
+with research/experiment/src/spatial.py. Namespace isolation is fixed in official
+src/__init__.py and explicit child PYTHONPATH;22focused regressions pass,including
+an actual child import with legacy path contamination. Runtime r2 preserves the
+previous snapshot; all scientific arc modules and compute driver are byte-identical.
+The completed A101is retained; only failed/unstarted cases are resumed. No economic,
+statistical or search-budget amendment. Independent guard enforces07:00deadline
+and stops only genuine sustained critical memory (<512MiB for3samples),not estimates.
+See docs/BR_COMPARISON.md and frozen FREEZE-r2.json for reproducibility.
