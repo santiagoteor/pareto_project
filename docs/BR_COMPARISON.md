@@ -49,7 +49,8 @@ All20variant/seed/case combinations and160scalarizations are complete and certif
 Both variants share identical domain/configuration except distribution and identical
 scientific modules for every paired seed (10checks pass). A uses the approved
 adaptive fallback; B canonical0.2. Frozen analysis:outputs/arc/br-comparison-20261204/
-analysis/AB-complete;80input hashes in FREEZE.json. C is still executing and is not
+analysis/AB-validated (corrected report);80input hashes preserved in
+analysis/AB-complete/FREEZE.json. C is still executing and is not
 silently included in this completed A/B block.
 
 |Case/method|Mean normalized HV BR-G0|Mean normalized HV BR-T0|Reference|
@@ -84,3 +85,36 @@ incremental peaks. DP/materialization are included in search times. The independ
 final publisher produces canonical counts,numeric normalization bounds,exact epsilon
 gaps,all numeric aggregates and paired-domain receipts under analysis/validated-
 comparison after the controller closes. The running frozen reporter remains unchanged.
+
+
+### Reporting convention clarification
+
+Canonical vector counts are read from the certified COMPLETE.json metadata and
+use the existing greedy maximum-coordinate tolerance1e-9 distinct_vectors function,
+not decimal rounding. Exact numerical counts remain separate. The archive itself
+never uses this tolerance grouping for acceleration. Empirical IGD+reference sets
+are deduplicated by exact objectives so repeated attainment by different seeds or
+methods cannot weight a point multiple times. Earlier AB-complete remains archived;
+its duplicate-weighted empirical IGD+is superseded by AB-validated. Objective values,
+HV,exact B references,epsilon cost gaps and optimizer outputs are unchanged.
+
+The active frozen runtime r2continues unaffected. Current canonical reporting code
+is used only by the independent final publisher after the controller closes. Final
+source-checked analysis appears in analysis/validated-comparison. Raw root reports
+are live telemetry; use the validated analysis for scientific interpretation.
+
+Resume while the authorized window remains,ONLY after checking that no current
+controller or workers are alive:
+
+```powershell
+Set-Location 'E:/UPV/Proyectos/Vehicles/pareto_project/research/runtime-snapshots/br-comparison-20261204-r2'
+$env:PARETO_PROJECT_ROOT='E:/UPV/Proyectos/Vehicles/pareto_project'
+$env:PYTHONHASHSEED='101'
+& 'E:/UPV/Proyectos/Vehicles/pareto_project/.venv/Scripts/python.exe' -B -m experiments.br_comparison --stage coordinate --root 'E:/UPV/Proyectos/Vehicles/pareto_project/outputs/arc/br-comparison-20261204'
+```
+
+This skips sealed cases and scalarizations. Do not use changed root source to resume
+frozen jobs. After07:00a new authorized execution window and explicit deadline
+amendment are necessary. Check ACTIVE.json,STATUS.json,GUARD.json and the logs;
+old .errfiles retain the documented first import-failure attempt. Current results
+are identified by COMPLETE.json/IDENTITY.json,not stale error text.
