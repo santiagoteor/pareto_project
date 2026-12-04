@@ -118,3 +118,21 @@ frozen jobs. After07:00a new authorized execution window and explicit deadline
 amendment are necessary. Check ACTIVE.json,STATUS.json,GUARD.json and the logs;
 old .errfiles retain the documented first import-failure attempt. Current results
 are identified by COMPLETE.json/IDENTITY.json,not stale error text.
+
+
+## Initial mandatory matrix complete
+
+The frozen initial-ABC analysis contains22cases/176certified scalarizations:
+A/Bboth distributions×5seeds andCboth distributions×seed101.11paired-domain,
+configuration and scientific-source checks pass. Existing Bexact references were
+copied after equivalence checks,not recomputed. Source manifest88hashes and the
+Spanish assessment are in analysis/initial-ABC.
+
+C101qualifies the A/Brecommendation:triangular has higher normalizedHV
+(weighted1.047688vs1.008494;epsilon0.996998vs0.938140),lower empiricalIGD+,
+and reaches the same3/3epsilon targets. Its search is slower(276.767svs166.996s)
+but end-to-end faster(1466.151svs1874.699s),owing to different certification/
+serialization effort. N20has no exact reference. This single paired seed does not
+establish a general winner; further already-authorized Cseeds remain running.
+Keep G0provisionally preferred from complete A/B,but defer a unique definitive
+choice until those data are reviewed. No additional algorithm development is proposed.
