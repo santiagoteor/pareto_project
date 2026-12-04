@@ -1,0 +1,43 @@
+{
+  "case": "B",
+  "source_files": [
+    "outputs\\arc\\br-method-closure-20261204-r2\\B\\101\\h1_common\\2451965706c8add5.json",
+    "outputs\\arc\\br-method-closure-20261204-r2\\B\\101\\h1_common\\4aae16baf7bf9250.json",
+    "outputs\\arc\\br-method-closure-20261204-r2\\B\\101\\h1_common\\4e13e662e066acf7.json"
+  ],
+  "limit_per_file": 40,
+  "occurrences": 18,
+  "unique_certified": 6,
+  "old_seconds_replay_and_encoding": 0.13795109999773558,
+  "new_seconds_replay_storage_and_reference_encoding": 0.2737373000018124,
+  "legacy_json_bytes": 159267,
+  "new_reference_json_bytes": 4134,
+  "database_bytes": 65536,
+  "new_total_bytes": 69670,
+  "certificate_stats": {
+    "replay_seconds": 0.03458580000733491,
+    "new_certifications": 6,
+    "unique_row_bytes": 50181,
+    "total_seconds": 0.07063969999580877,
+    "certificate_hits": 12
+  },
+  "exact_full_row_equivalence": true,
+  "front_equivalence": true,
+  "epsilon_equivalence": [
+    {
+      "epsilon": 116.63825870314811,
+      "best_cost": 14.463183333333332
+    },
+    {
+      "epsilon": 120.78514341962918,
+      "best_cost": 14.463183333333332
+    },
+    {
+      "epsilon": 124.93202813611025,
+      "best_cost": 14.463183333333332
+    }
+  ],
+  "reopen_no_replay": true,
+  "peak_rss_bytes": 662781952,
+  "scope": "Bounded first 40 witnesses from three archived jobs; timing includes disk SQLite vs legacy JSON encoding only; not full C savings"
+}

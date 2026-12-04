@@ -1,3 +1,20 @@
+# Official consolidation ? 4 December2026
+
+Read RESEARCH_CHARTER.md, AGENTS.md, DEC-077 and docs/OFFICIAL_ROUTING.md.
+Controlled comparison is closed:11cases/264jobs. No campaigns are running or newly authorized.
+BR-G0/H1/common initialization is now researcher-adopted; independent methods and DP remain.
+Current integration status:docs/others/final-integration-20261204/PROGRESS.json.
+Old handovers below retain their original chronology and do not authorize resumption.
+
+# Controlled BR-G0 closure - 4 December2026
+
+Read docs/others/br-method-closure-20261204/HANDOVER.md and CURRENT_RUN.json.
+All11controlled cases/264jobs are complete and certified;no campaign processes remain.
+Latest read-only consolidation:docs/others/br-method-closure-20261204/INFORME_FINAL.md.
+Do not repeat closed cases,edit its sources,launch N50 or resume older campaigns.
+DEC-076 approves H1 repair and experimental common initialization;pool-generation
+amendment and independent cold-cache controls are documented. No commit/push/merge.
+
 # Current N8 pilot — actual results, 2 December2026
 
 Read docs/combined-history-integration/N8_ELIGIBLE_RESULTS.md and PILOT_HANDOVER.md. Three driving cases complete; six cycling/walking blocked after bounded recovery. No active pilot processes, no N20/N50. Preserve source-specific results and consult DEC-070/TEC-070 before continuation. Earlier statuses below are historical.

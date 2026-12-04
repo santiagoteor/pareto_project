@@ -1,0 +1,28 @@
+{
+  "branch": "santiago/final-integration-20261204",
+  "head": "745b1861b3aaa9ceee2472cfff185a7879dc2c87",
+  "status": " M configs/research-explorer-cases.json\n M docs/ARC_HANDOVER.md\n M docs/DECISIONS.md\n M research-explorer/COMBINED_SOURCE_MANIFEST.json\n M research-explorer/app.js\n M research-explorer/combined-data.js\n M research-explorer/index.html\n M research-explorer/style.css\n M research-explorer/template.html\n M src/arc_routing/certified_search.py\n M tests/test_certified_search.py\n?? .editorconfig\n?? experiments/br_method_closure.py\n",
+  "scope": "Canonical approved BR-G0/H1/common initialization; exact certificate reuse and normalized outputs; no scientific campaigns",
+  "completed": [
+    "Controlled contrast 11 cases/264 jobs closed",
+    "Canonical official runner, initialization and independent replay",
+    "Normalized certificate store and sequential consolidation",
+    "40 focused regressions passed",
+    "Bounded B/C equivalence and repeated-request benchmark",
+    "Portable prepared-input package",
+    "A and B canonical CLI validate-only passed; C prepared replay passed",
+    "17 portable files ZIP-verified"
+  ],
+  "pending": [
+    "Authorized commit/push",
+    "PR/main creation blocked by GitHub integration HTTP403; human UI action needed"
+  ],
+  "prohibited": [
+    "rates changes",
+    "spatial rules changes",
+    "GLIMS changes",
+    "website changes",
+    "definitive campaign"
+  ],
+  "updated_utc": "2026-12-04T15:52:39.488626+00:00"
+}

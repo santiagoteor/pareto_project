@@ -1,0 +1,13 @@
+{
+  "branch": "santiago/final-integration-20261204",
+  "main_before": "b4fba0b2087e8dd725a1766d1a7380da456c42f7",
+  "github_pr_create_error": "HTTP 403 Resource not accessible by integration",
+  "merge_performed": false,
+  "pending": "Commit and push validated branch; researcher must create/review/merge via normal UI",
+  "compare_url": "https://github.com/santiagoteor/pareto_project/compare/main...santiago/final-integration-20261204",
+  "open_prs": [
+    14,
+    16
+  ],
+  "website_local_changes_preserved_unstaged": true
+}

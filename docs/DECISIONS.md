@@ -1708,3 +1708,53 @@ The completed A101is retained; only failed/unstarted cases are resumed. No econo
 statistical or search-budget amendment. Independent guard enforces07:00deadline
 and stops only genuine sustained critical memory (<512MiB for3samples),not estimates.
 See docs/BR_COMPARISON.md and frozen FREEZE-r2.json for reproducibility.
+
+## DEC-076 / TEC-076 — Controlled algorithm closure (4 December2026)
+Researcher approves provisional BR-G0, unchanged statistical/spatial model, OSRM
+catalogues and complete biobjective DP; no Split/giant tours. Weighted sum and epsilon
+remain active independent optimizers. H1 is corrected equally in both: actual8local
+slots preserve6guided+2random rather than truncating9+3to8. No new operators or
+acceptance criterion. Optional common certified initial solutions are selected by each
+subproblem's own preference; no dynamic incumbent/discovery sharing.
+Controlled three-arm contrast isolates H1 then initialization, with fresh DP engines
+per job and equal2400distinct-plan method ceilings (480per five weights,800per three
+epsilon jobs),100maximum iterations/patience20/candidate12. Prospective BR-CWS
+pool uses three existing guides and12construction proposals each,no ILS,not old best
+plans. Charge pool generation/certification to both methods. Start A/B101; expand to
+remaining four authorized seeds A/B and C101 only after certified closure. No N50,
+adaptive guidance or definitive campaign. Technical choices and stage gates:
+docs/others/br-method-closure-20261204/PROTOCOL.md. Previous results/runtimes and
+statistical/GLIMS/Explorer work preserved. Scientific outcomes remain experimental.
+
+TEC-076 pool-generation amendment:the construction-only initial attempt retained
+only singleton plans in A101 and was excluded from controlled inference. Its outputs
+and frozen runtime remain intact. The r2 pool uses the same existing BR-CWS/ILS
+(up to100iterations/patience20) under the three guides as a bounded repair; no new
+operator,acceptance,statistical or spatial rule. Generation and certification are
+charged to both methods. At least two retained plans gates the new controlled run.
+A/B101closed certified; subsequent seeds proceed under the documented technical gate.
+See POOL_AMENDMENT.md and CURRENT_RUN.json in the scoped auxiliary directory.
+
+
+## DEC-077 / TEC-077 ? Official closure and exact certificate reuse (4 December2026)
+
+Researcher explicitly closes the comparison and adopts H1, geometric BR-G0,
+prospective certified cost/H/compromise initialization (validated three BR-CWS/ILS
+guides), full DP and independent active weighted/epsilon searches thereafter.
+No Split, NSGA-II, adaptive epsilon, new operators or cross-search discoveries.
+This supersedes provisional adoption wording in DEC-076; the historical contrast,
+all old rates/domains/results/runtime snapshots and its original budgets remain intact.
+
+Canonical entry: run.py official / experiments.official_routing; src owns initialization
+and independent certification. A case-local SQLite store reuses only identical physical
+solutions under complete input/rule/certifier/code identities; objective/resource mismatch
+fails. Up to64 novel rows are independently replayed and committed per batch.
+Search archives/DP engines are fresh per scalarization, apart from the approved common
+initial pool. Shared certificates cannot propose or seed novel plans. No certification
+is deferred to the joint final front, so dominated-job errors cannot disappear silently.
+
+The researcher authorizes normal commits/push/PR/main integration after checks,
+respecting review/protections (no force or bypass). No definitive/N50/applied A/B/C
+campaign is authorized. Evidence, real bounded benchmarks, caveats and integration
+status: docs/others/final-integration-20261204; official clean-clone instructions:
+docs/OFFICIAL_ROUTING.md. Statistical/spatial/GLIMS/website content is not modified.

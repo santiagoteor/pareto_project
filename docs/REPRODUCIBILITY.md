@@ -1,3 +1,7 @@
+# Procedimiento oficial actual
+
+La implementaci?n aprobada BR-G0/H1/inicializaci?n com?n/DP se documenta en [OFFICIAL_ROUTING.md](OFFICIAL_ROUTING.md). Entrada: `python -B run.py official --config configs/official-routing-B.json --run-id ID --seed 101`. Los comandos y descripciones siguientes se conservan como historia de arquitecturas anteriores; no sustituyen esa referencia. No se ha lanzado la campa?a definitiva.
+
 # Reproducibility and installation evidence
 
 ## Inputs and dependencies

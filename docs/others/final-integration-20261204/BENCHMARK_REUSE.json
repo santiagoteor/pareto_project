@@ -1,0 +1,21 @@
+{
+  "scope": "Predeclared repeated-request fixture: same first 40 real C witnesses requested three times, NOT three independent discovery claims",
+  "source": "outputs\\arc\\br-method-closure-20261204-r2\\C\\101\\h1_common\\2451965706c8add5.json",
+  "occurrences": 120,
+  "unique_physical_rows": 40,
+  "legacy_seconds_replay_and_atomic_write": 3.7382653999993636,
+  "normalized_seconds_replay_storage_and_atomic_write": 1.7527675999990606,
+  "old_replay_seconds": 3.2917894999955024,
+  "new_stats": {
+    "replay_seconds": 1.3878857999989123,
+    "new_certifications": 40,
+    "unique_row_bytes": 766834,
+    "total_seconds": 1.5878976000021794,
+    "certificate_hits": 80
+  },
+  "legacy_bytes": 3380880,
+  "normalized_bytes_including_database": 870828,
+  "exact_row_equivalence": true,
+  "peak_process_rss_bytes": 865370112,
+  "not_full_campaign_speedup": true
+}

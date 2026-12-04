@@ -1,3 +1,7 @@
+# Referencia oficial actual
+
+La implementaci?n aprobada BR-G0/H1/inicializaci?n com?n/DP se documenta en [OFFICIAL_ROUTING.md](docs/OFFICIAL_ROUTING.md). Entrada: `python -B run.py official --config configs/official-routing-B.json --run-id ID --seed 101`. Los comandos y descripciones siguientes se conservan como historia de arquitecturas anteriores; no sustituyen esa referencia. No se ha lanzado la campa?a definitiva.
+
 # pareto_project ? reproducible biobjective last-mile experiments
 
 ## Separate arc-based routing architecture ? validated pilot
