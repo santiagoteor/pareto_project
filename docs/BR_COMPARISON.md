@@ -41,3 +41,46 @@ DP/materialization are subsets of search time; case preparation/consolidation
 appear on each method row and must not be summed twice. Job serialization timed
 separately. Raw per-job profiles/history remain archived. Reporting caches only
 immutable sealed-input summaries, never optimizer solutions.
+
+
+## Completed A/B controls (preliminary algorithm evidence)
+
+All20variant/seed/case combinations and160scalarizations are complete and certified.
+Both variants share identical domain/configuration except distribution and identical
+scientific modules for every paired seed (10checks pass). A uses the approved
+adaptive fallback; B canonical0.2. Frozen analysis:outputs/arc/br-comparison-20261204/
+analysis/AB-complete;80input hashes in FREEZE.json. C is still executing and is not
+silently included in this completed A/B block.
+
+|Case/method|Mean normalized HV BR-G0|Mean normalized HV BR-T0|Reference|
+|---|---:|---:|---|
+|A weighted|0.794390|0.520859|Common empirical A cohort|
+|A epsilon|0.511235|0|Common empirical A cohort|
+|B weighted|1.007263|1.007062|Existing exact B acquired domain|
+|B epsilon|1.005156|1.004752|Existing exact B acquired domain|
+
+In B,weighted G0recovers5/5exact vectors in all5seeds; T0does so in4seeds
+(4/5in the remaining one). Epsilon G0recovers4/5in every seed; T0recovers3/5
+twice and4/5three times. Both variants reach all15Btargets. Maximum Brelative
+cost gaps against exact epsilon optima:0.351179%G0,0.737505%T0. See EPSILON.csv
+for each actual optimum and seed. Mean search times including DP:weighted B
+4.177sG0/6.672sT0;epsilon B1.637s/2.480s,excluding preparation/certification/write.
+These are observed timings,not algorithm superiority evidence.
+
+In A,G0reaches only3of15epsilon targets,T0none. Empty admissible portfolios have
+HV0(mathematically empty dominated volume),not historical H0; IGD+is undefined
+and omitted,with sample sizes explicit. This is a material independent-epsilon
+search limitation,not proof that the targets are infeasible. Weighted results and
+other searches are never transferred to repair those failures.
+
+Provisional recommendation from A/B:prefer BR-G0 as the operational candidate
+for further evaluation,because observed approximation quality is at least as good
+and search times lower in this limited design. Retain T0as the comparator until C
+is assessed. Do not claim statistically conclusive superiority or adopt a definitive
+campaign configuration automatically. Epsilon target attainment remains a limitation.
+
+Memory fields are process high-water RSS through each job,not method-isolated
+incremental peaks. DP/materialization are included in search times. The independent
+final publisher produces canonical counts,numeric normalization bounds,exact epsilon
+gaps,all numeric aggregates and paired-domain receipts under analysis/validated-
+comparison after the controller closes. The running frozen reporter remains unchanged.
