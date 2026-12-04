@@ -112,15 +112,16 @@ def worker(root,name,strategy,seed,deadline):
         return result
 
 # Reporting uses only retained certified output, never guides/acquisition weights.
-def report(root):
+def report(root,destination=None):
     import csv,statistics,math
     from framework import nondominated
     from statistical_campaign import hypervolume
     from evolution import igd_plus
-    root=Path(root);datasets=[];pooled={};exact={}
+    root=Path(root);destination=Path(destination) if destination else root;destination.mkdir(parents=True,exist_ok=True);datasets=[];pooled={};exact={};bounds={}
     for complete in sorted(root.glob('*/*/*/N*/*/*/COMPLETE.json')):
         folder=complete.parent;name=folder.parents[4].name;strategy=folder.parents[3].name;seed=int(folder.parents[2].name)
         cached=folder/'REPORT_INPUT.json'
+        if destination!=root and not cached.exists():continue
         if cached.exists():cells=read(cached)
         else:
             cells=[];jobcache=[(f,job_metadata(f)) for f in (folder/'jobs').glob('*.json')]
@@ -146,11 +147,13 @@ def report(root):
         name=data['case'];pool=nondominated(pooled[name]);reference=exact.get(name,[r['objectives'] for r in pool]);vs=data['vectors']
         all_values=[r['objectives'] for r in pooled[name]]+reference
         low=[min(v[k] for v in all_values) for k in (0,1)];scale=[max(1e-12,max(v[k] for v in all_values)-low[k]) for k in (0,1)]
+        bounds[name]=dict(lower=low,range=scale,reference=[1.05,1.05],reference_kind='exact' if name in exact else 'empirical pooled completed controls')
         normalized=[dict(objectives=[(v[k]-low[k])/scale[k] for k in (0,1)]) for v in vs]
         jobmeta=[m for f,m in data['jobs']];timing=data['timing']
         physical=data['physical']
         row={k:data[k] for k in ['case','strategy','seed','method']}
-        row.update(vectors=len(vs),physical=physical,hypervolume=hypervolume(normalized,[1.05,1.05]),igd_plus=igd_plus(vs,reference,scale),reference='exact acquired-domain' if name in exact else 'empirical pooled completed controls',minimum_cost=min((v[0] for v in vs),default=None),minimum_H=min((v[1] for v in vs),default=None),exact_recovered=sum(any(max(abs(a-b) for a,b in zip(v,q))<=1e-9 for q in vs) for v in reference) if name in exact else None,epsilon_targets_met=sum(m['epsilon_target_met'] is True for m in jobmeta),job_seconds=sum(m['seconds'] for m in jobmeta),iterations=sum(m['stats'].get('search_iterations',0) for m in jobmeta),sum_job_distinct_plans=sum(m['stats'].get('distinct_plans',0) for m in jobmeta),peak_rss_bytes=max((m.get('peak_rss_bytes',0) for m in jobmeta),default=0),preparation_seconds=read(data['folder']/'PREPARED.json')['preparation_seconds'])
+        from extension_projection import distinct_vectors
+        row.update(vectors=len(distinct_vectors([dict(objectives=v) for v in vs])),exact_numerical_vectors=len(vs),physical=physical,hypervolume=hypervolume(normalized,[1.05,1.05]),igd_plus=igd_plus(vs,reference,scale),reference='exact acquired-domain' if name in exact else 'empirical pooled completed controls',minimum_cost=min((v[0] for v in vs),default=None),minimum_H=min((v[1] for v in vs),default=None),exact_recovered=sum(any(max(abs(a-b) for a,b in zip(v,q))<=1e-9 for q in vs) for v in reference) if name in exact else None,epsilon_targets_met=sum(m['epsilon_target_met'] is True for m in jobmeta),job_seconds=sum(m['seconds'] for m in jobmeta),iterations=sum(m['stats'].get('search_iterations',0) for m in jobmeta),sum_job_distinct_plans=sum(m['stats'].get('distinct_plans',0) for m in jobmeta),peak_rss_bytes=max((m.get('peak_rss_bytes',0) for m in jobmeta),default=0),preparation_seconds=read(data['folder']/'PREPARED.json')['preparation_seconds'])
         for field in ['search_seconds_including_DP','DP_seconds','materialization_seconds','archive_seconds','certification_seconds','job_write_seconds']:row[field]=sum(t[field] for t in timing)
         complete=read(data['folder']/'COMPLETE.json');row['consolidation_and_reporting_case_seconds']=complete['consolidation_and_reporting_seconds'];row['front_export_case_seconds']=complete['front_export_seconds']
         for target in data['best_targets']:
@@ -162,7 +165,7 @@ def report(root):
         if not values:return
         import io
         stream=io.StringIO(newline='');w=csv.DictWriter(stream,fieldnames=list(values[0]));w.writeheader();w.writerows(values)
-        path=root/file;tmp=path.with_suffix('.tmp')
+        path=destination/file;tmp=path.with_suffix('.tmp')
         with tmp.open('w',encoding='utf-8',newline='') as output:output.write(stream.getvalue())
         tmp.replace(path)
     csvwrite('RESULTS.csv',rows);csvwrite('EPSILON.csv',epsilon)
@@ -180,8 +183,22 @@ def report(root):
                     for metric in ['hypervolume','igd_plus','job_seconds','unique_plans','vectors']:
                         if all(group[v][metric] is not None for v in group):paired.append(dict(case=name,method=method,seed=seed,metric=metric,geometric=group['BR-G0'][metric],triangular=group['BR-T0'][metric],geometric_minus_triangular=group['BR-G0'][metric]-group['BR-T0'][metric]))
     csvwrite('AGGREGATES.csv',aggregates);csvwrite('PAIRED.csv',paired)
-    save(root/'REPORT.json',dict(completed_method_cells=len(rows),completed_cases=len(datasets)//2,normalization='Shared case-wise min/range over all completed methods/variants/seeds and exact reference where available; provisional until cohort closed',hypervolume_reference=[1.05,1.05],rows=rows,epsilon=epsilon,provisional=True))
-    (root/'summary.md').write_text('# Comparaci?n BR-v2 (provisional)\n\n'+str(len(datasets)//2)+' combinaciones completas. Ver RESULTS.csv,EPSILON.csv,AGGREGATES.csv y PAIRED.csv. Referencia IGD+ exacta solo B; A/C usan el frente emp?rico com?n de las ejecuciones completadas. Normalizaci?n com?n por escenario; DP es parte del tiempo de b?squeda. Preparaci?n y consolidaci?n de caso repetidas en filas de m?todo: no sumar dos veces. Sin superioridad general ni optimalidad global.\n',encoding='utf-8')
+    pair_integrity=[]
+    cases={(d['case'],d['strategy'],d['seed']):d['folder'] for d in datasets}
+    for name in sorted(pooled):
+        for seed in [101,202,303,404,505]:
+            keys=[(name,v,seed) for v in ['BR-G0','BR-T0']]
+            if not all(k in cases for k in keys):continue
+            left,right=[read(cases[k]/'IDENTITY.json') for k in keys]
+            config=lambda identity:{k:v for k,v in identity['config'].items() if k!='guide_strategy'}
+            def scientific(identity):
+                return {k.replace('\\','/'):v for k,v in identity['sources'].items() if k.replace('\\','/').startswith(('src/arc_routing/','src/optimization/')) or k.replace('\\','/') in ('src/science/framework.py','experiments/combined_rates_pilot.py')}
+            entry=dict(case=name,seed=seed,identical_domain=left['domain']==right['domain'],identical_configuration_except_distribution=config(left)==config(right),identical_scientific_sources=scientific(left)==scientific(right))
+            entry['passed']=all(entry[k] for k in ['identical_domain','identical_configuration_except_distribution','identical_scientific_sources']);pair_integrity.append(entry)
+    save(destination/'PAIR_INTEGRITY.json',pair_integrity)
+
+    save(destination/'REPORT.json',dict(normalization_bounds=bounds,case_cohorts={n:dict(completed=len({(x['strategy'],x['seed']) for x in datasets if x['case']==n}),expected=10,complete=len({(x['strategy'],x['seed']) for x in datasets if x['case']==n})==10) for n in pooled},vector_count_convention='vectors: canonical nine-decimal distinct_vectors after canonical dominance; exact_numerical_vectors: unrounded diagnostic count, never used to accelerate archive',completed_method_cells=len(rows),completed_cases=len(datasets)//2,normalization='Shared case-wise min/range over all completed methods/variants/seeds and exact reference where available; provisional until cohort closed',hypervolume_reference=[1.05,1.05],rows=rows,epsilon=epsilon,provisional=True))
+    (destination/'summary.md').write_text('# Comparaci?n BR-v2 (provisional)\n\n'+str(len(datasets)//2)+' combinaciones completas. Ver RESULTS.csv,EPSILON.csv,AGGREGATES.csv y PAIRED.csv. Referencia IGD+ exacta solo B; A/C usan el frente emp?rico com?n de las ejecuciones completadas. Normalizaci?n com?n por escenario; DP es parte del tiempo de b?squeda. Preparaci?n y consolidaci?n de caso repetidas en filas de m?todo: no sumar dos veces. Sin superioridad general ni optimalidad global.\n',encoding='utf-8')
 
 def coordinate(root):
     root=Path(root);deadline='2026-12-04T05:45:00+00:00';hard=datetime.datetime.fromisoformat(deadline).timestamp();launch=datetime.datetime(2026,12,4,5,0,tzinfo=datetime.timezone.utc).timestamp()
@@ -214,9 +231,9 @@ def coordinate(root):
         report(root);save(root/'CONTROLLER_DONE.json',dict(finished_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),deadline=deadline))
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--root',required=True,type=Path);ap.add_argument('--stage',choices=['prepare','worker','coordinate','report'],required=True);ap.add_argument('--case',choices=['A','B','C']);ap.add_argument('--strategy',choices=['BR-G0','BR-T0']);ap.add_argument('--seed',type=int,choices=[101,202,303,404,505]);ap.add_argument('--deadline',default='2026-12-04T05:45:00+00:00');a=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--root',required=True,type=Path);ap.add_argument('--report-output',type=Path);ap.add_argument('--stage',choices=['prepare','worker','coordinate','report'],required=True);ap.add_argument('--case',choices=['A','B','C']);ap.add_argument('--strategy',choices=['BR-G0','BR-T0']);ap.add_argument('--seed',type=int,choices=[101,202,303,404,505]);ap.add_argument('--deadline',default='2026-12-04T05:45:00+00:00');a=ap.parse_args()
     if a.stage=='prepare':prepare(a.root)
     elif a.stage=='coordinate':coordinate(a.root)
-    elif a.stage=='report':report(a.root)
+    elif a.stage=='report':report(a.root,a.report_output)
     else:worker(a.root,a.case,a.strategy,a.seed,a.deadline)
 if __name__=='__main__':main()
