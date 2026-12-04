@@ -22,3 +22,14 @@ class EndpointTests(unittest.TestCase):
  def test_default_preserved_and_invalid_policy(self):
   self.assertEqual(PathVisitIndex(evaluator()).endpoint_rule,'canonical')
   with self.assertRaises(ValueError):PathVisitIndex(evaluator(),endpoint_rule='other')
+
+
+class ImportTests(unittest.TestCase):
+ def test_legacy_src_cannot_shadow_canonical_spatial_package(self):
+  import os,subprocess,sys
+  from pathlib import Path
+  from bootstrap import CODE,PROJECT
+  env=dict(os.environ,PARETO_PROJECT_ROOT=str(PROJECT),PYTHONPATH=str(PROJECT/'research/experiment')+os.pathsep+str(CODE))
+  code="from pathlib import Path;import bootstrap;bootstrap.activate();import src.spatial.visits as v;assert Path(v.__file__).resolve().is_relative_to(bootstrap.CODE);import experiments.br_comparison"
+  r=subprocess.run([sys.executable,'-B','-c',code],cwd=CODE,env=env,capture_output=True,text=True)
+  self.assertEqual(r.returncode,0,r.stderr)

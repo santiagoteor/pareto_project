@@ -162,7 +162,9 @@ def report(root):
         if not values:return
         import io
         stream=io.StringIO(newline='');w=csv.DictWriter(stream,fieldnames=list(values[0]));w.writeheader();w.writerows(values)
-        path=root/file;tmp=path.with_suffix('.tmp');tmp.write_text(stream.getvalue(),encoding='utf-8');tmp.replace(path)
+        path=root/file;tmp=path.with_suffix('.tmp')
+        with tmp.open('w',encoding='utf-8',newline='') as output:output.write(stream.getvalue())
+        tmp.replace(path)
     csvwrite('RESULTS.csv',rows);csvwrite('EPSILON.csv',epsilon)
     aggregates=[];paired=[]
     for name in sorted(pooled):
@@ -194,7 +196,7 @@ def coordinate(root):
             stamp=name+'-'+strategy+'-'+str(seed);log=root/'logs';log.mkdir(exist_ok=True)
             with (log/(stamp+'.log')).open('a') as stdout,(log/(stamp+'.err')).open('a') as stderr:
                 cmd=[sys.executable,'-B','-m','experiments.br_comparison','--stage','worker','--root',str(root),'--case',name,'--strategy',strategy,'--seed',str(seed),'--deadline',deadline]
-                child=subprocess.Popen(cmd,cwd=CODE,stdout=stdout,stderr=stderr,env=dict(os.environ,PARETO_PROJECT_ROOT=str(PROJECT),PYTHONHASHSEED='101'))
+                child=subprocess.Popen(cmd,cwd=CODE,stdout=stdout,stderr=stderr,env=dict(os.environ,PARETO_PROJECT_ROOT=str(PROJECT),PYTHONHASHSEED='101',PYTHONPATH=str(CODE)))
                 save(root/'ACTIVE.json',dict(controller_pid=os.getpid(),worker_pid=child.pid,command=cmd,case=name,strategy=strategy,seed=seed,started_utc=datetime.datetime.now(datetime.timezone.utc).isoformat()))
                 while child.poll() is None:
                     if time.time()>=hard+300:child.terminate();break
