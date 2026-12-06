@@ -1,0 +1,14 @@
+{
+  "commit": "ded11af",
+  "clone": "E:\\UPV\\Proyectos\\Vehicles\\pareto-consolidation-validation\\committed-clone",
+  "python_environment": "E:/UPV/Proyectos/Vehicles/pareto-consolidation-validation/.venv",
+  "original_project_access_forbidden": true,
+  "focused_tests": 56,
+  "consecutive_jobs_and_resume_fixture": true,
+  "analysis_complete": true,
+  "notebooks_complete": 10,
+  "OSRM_required": false,
+  "scientific_optimizations_launched": 0,
+  "platform": "Windows",
+  "Linux_validated": false
+}

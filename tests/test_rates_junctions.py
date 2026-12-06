@@ -156,7 +156,7 @@ class JunctionBundleTests(unittest.TestCase):
         rates = bundle.intersection_rates()
         self.assertEqual(set(rates), self.ids)
         self.assertTrue(all(v is not None and v > 0 for v in rates.values()))
-        with self.assertRaises(NotImplementedError):
+        with self.assertRaises(TypeError):  # Combined API requires explicit paths, visits and partition.
             bundle.combined_objective()
 
     def test_members_share_one_rate_and_provenance(self):

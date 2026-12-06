@@ -1,3 +1,115 @@
+# Estado actual r3 — 5 diciembre2026
+Controlador23904(launcher23416),run-id scientific-final-20261205-unified-r3. Worker r2finalizado sin interrupción;preparación N50/B10/cycling6707caminos/2550ODcertificada y preservada. Solo r3está activo;no reanudar r1/r2ni duplicar controlador.
+50comparaciones se han reutilizado por equivalencia. Preparación/reserva común N50en curso;no declarar campaña completa. Estados y bloqueos reales:outputs/arc/scientific-final-20261205-unified-r3/PROGRESS.json. Logs en logs/. Comandos:docs/others/scientific-campaign-final/unified-r3/RESUME.md.
+Leer charter,AGENTS,DEC-079,POLITICA_UNIFICADA.md. Todos los60resultados originales siguen intactos. Dos dominios N20B04cycling/walking cambian estados de frontera bajo la nueva política y no se presume equivalencia global. No modificar snapshots ni entradas congeladas. Sin cambios de GLIMS,estadística,manuscrito o web.
+
+# Relevo unificado r3 — última instrucción,5 diciembre2026
+Leer RESEARCH_CHARTER.md,AGENTS.md,DEC-079y docs/others/scientific-campaign-final/POLITICA_UNIFICADA.md.
+Última revisión:scientific-final-20261205-unified-r3;NO reanudar r1/r2.
+El controlador r2PID22864se detuvo dejando terminar su worker1904/13088. controlled_handoff.ps1espera su salida y luego inicia un único controlador r3. Consultar docs/others/scientific-campaign-final/unified-r3/HANDOFF_STATUS.json o HANDOFF_ERROR.txt antes de actuar. No duplicar el supervisor/controlador.
+Estado r3:outputs/arc/scientific-final-20261205-unified-r3/PROGRESS.json. Comandos:docs/others/scientific-campaign-final/unified-r3/RESUME.md.
+18dominios preparados reutilizados porSHAs;50comparaciones originales son equivalentes;dos dominios N20B04cycling/walking cambian resúmenes bajoT(L)común,por lo que no se presume equivalencia global. Todos los60resultados originales y runtimes permanecen intactos. Reservas deterministas conjuntas:44/B10N50y30/B08N50antes de referencias. No modificar snapshots ni inputs congelados.
+
+# Recuperación unificada autorizada — 5 diciembre2026
+Leer RESEARCH_CHARTER.md,AGENTS.md,DEC-079 y docs/others/scientific-campaign-final/POLITICA_UNIFICADA.md.
+Controlador actual PID22864,launcher23568;no duplicar. Run-id scientific-final-20261205-unified-r2.
+Estado:outputs/arc/scientific-final-20261205-unified-r2/PROGRESS.json.
+Recuperación y comandos:docs/others/scientific-campaign-final/unified-r2/RESUME.md.
+Original60comparaciones y runtime científico previo intactos. Solo se reutilizan resultados con prueba completa de equivalencia;solo se recalculan ámbitos materialmente afectados. No reanudar el controlador original ni tocar el runtime congelado nuevo.
+
+# Campaña científica definitiva — 5 diciembre2026
+
+Autorizada la matriz completa incluido N50;NO reanudar controladores antiguos.
+Leer RESEARCH_CHARTER.md,AGENTS.md,DEC-078y docs/others/scientific-campaign-final/PROTOCOLO_EXPERIMENTAL.md.
+Run-id scientific-final-20261205;progreso canónico outputs/arc/scientific-final-20261205/PROGRESS.json.
+No duplicar controlador. Runtime/configuración congelados;recuperación en docs/others/scientific-campaign-final/RESUME.md.
+Los estados restrictivos inferiores son históricos y no anulan esta autorización específica.
+
+# Official consolidation ? 4 December2026
+
+Read RESEARCH_CHARTER.md, AGENTS.md, DEC-077 and docs/OFFICIAL_ROUTING.md.
+Controlled comparison is closed:11cases/264jobs. No campaigns are running or newly authorized.
+BR-G0/H1/common initialization is now researcher-adopted; independent methods and DP remain.
+Current integration status:docs/others/final-integration-20261204/PROGRESS.json.
+Old handovers below retain their original chronology and do not authorize resumption.
+
+# Controlled BR-G0 closure - 4 December2026
+
+Read docs/others/br-method-closure-20261204/HANDOVER.md and CURRENT_RUN.json.
+All11controlled cases/264jobs are complete and certified;no campaign processes remain.
+Latest read-only consolidation:docs/others/br-method-closure-20261204/INFORME_FINAL.md.
+Do not repeat closed cases,edit its sources,launch N50 or resume older campaigns.
+DEC-076 approves H1 repair and experimental common initialization;pool-generation
+amendment and independent cold-cache controls are documented. No commit/push/merge.
+
+# Current N8 pilot — actual results, 2 December2026
+
+Read docs/combined-history-integration/N8_ELIGIBLE_RESULTS.md and PILOT_HANDOVER.md. Three driving cases complete; six cycling/walking blocked after bounded recovery. No active pilot processes, no N20/N50. Preserve source-specific results and consult DEC-070/TEC-070 before continuation. Earlier statuses below are historical.
+
+# Latest combined-H pilot status — 2 December 2026
+
+Read docs/combined-history-integration/PILOT_HANDOVER.md and REPAIR_V4.md. Frozen r4 preflight passed; smoke blocked on eight outgoing client1 OD pairs; controller exited, no N8/N20 jobs. No automatic restart or unsupported-rate fallback. Prior campaign handovers below are historical and do not authorize their resumption.
+
+# Combined-H production pilot started — 2 December 2026
+
+Read RESEARCH_CHARTER.md, AGENTS.md, docs/DECISIONS.md and
+**docs/combined-history-integration/PILOT_HANDOVER.md** before any action.
+Production delivery is now admitted with source/count/denominator/group evidence;
+old missing-delivery statements below are historical. Run-id combined-pilot-20261202
+is executing from immutable research/runtime-snapshots/combined-pilot-20261202-r3.
+Do not duplicate the controller or edit that runtime. Check DRIVER.json for live
+stage/PIDs and logs; all scientific path/tour gates remain strict. Initial Windows
+filename collision was fixed and its zero-result attempt preserved. No original
+benchmark changed. Actual smoke/N8/N20 findings remain pending; no N50 authorized.
+The handover contains exact monitor/resume commands and all output locations.
+No website edit, production refit or prior experiment rerun in this task.
+
+# PR14 integration closure — 2 December 2026
+
+Read RESEARCH_CHARTER.md, AGENTS.md and «D2 resolved — 2 December 2026» in
+docs/DECISIONS.md. Latest main b4fba0b (PR11/12/13/15) is integrated on
+santiago/combined-history-integration; manual conflicts resolved, no main merge.
+Mario's rates/ source remains byte-for-byte main; only a routing-API exception
+assertion in test_rates_junctions was updated for the now-implemented explicit API.
+Unique-support OSRM approximation, reverse normalization, literal levels, guard,
+alpha0/0.5/0.75/0.9 and episode-based final H remain approved and unchanged.
+Prospective configs agree on101/202/303/404/505; pilot101/100iterations/patience20.
+Historical seeds, demands, checkpoints and campaigns are untouched.
+
+66focused regressions pass. Full suite:117entries,111passed,2isolated-runtime
+skips,4module-import errors due to missing statsmodels in this .venv; no assertion
+failures. No production statistical fit, experiment or OSRM build.
+Browser checks pass: four method views, exact N8 overlay, witnesses, fixed axes,
+zoom/reset, SVG/PNG, tours and repeated playback,1366×768and1920×1080.
+PR16's tested Explorer restoration is included without mixing historical partial
+and combined archives. Local URL:
+file:///E:/UPV/Proyectos/Vehicles/pareto_project/research-explorer/index.html
+
+Material dependency: seven outputs/rates artifacts remain absent (six bundles
+and cruces_fisicos.json); statistical_delivery_confirmed remains FALSE. Mario
+should provide final artifacts and evidence that longitud_km (axis excluding10m
+intersection circles), event assignment, physical P groups/literal levels and
+routing ledger partition are compatible. Source delivery is merged, compatibility
+is NOT yet established. No imputation, zero fallback or denominator veto restored.
+The full statistical regression modules need an environment with statsmodels;
+no dependency installed or model refitted here. See MERGE_VALIDATION.json and
+CHECKPOINT.json in docs/combined-history-integration/.
+
+After final review/delivery: preflight → smoke → nine exact N8/method comparisons
+→ focal D1 N8/B10/driving → conditional nine N20. No N50/full-five-seed campaign.
+Prior handovers below are preserved snapshots, not current PR/seed status.
+
+# Current integration handover — 2 December2026
+
+Read root RESEARCH_CHARTER.md, AGENTS.md and latest docs/DECISIONS.md first.
+PR14 now continues under explicit additive-H, circulation-origin/destination and
+approximate OSRM approvals. New runner/config and checkpoint are documented in
+docs/combined-history-integration/. Six production rate files are still absent;
+no new Barcelona campaign is running. Do not rerun or resume old N50. Mario owns
+rates/ and the PR12statistical corrections; no unreviewed statistical merge made.
+Use the preserved101pilot/100ILS/patience20configuration only after actual delivery.
+Old handovers below are historical and their pending-D2language is superseded.
+
 # Shared validated reference — 1 December2026
 
 The researcher explicitly authorizes consolidation of tested development into **main**. Technical validation does not imply final scientific approval. Read AGENTS.md, RESEARCH_CHARTER.md, docs/DECISIONS.md and this latest section first. Older sections remain historical evidence.
@@ -142,3 +254,33 @@ The corrected N20/B08/driving block is fully complete:10 searches and10 robustne
 Original N50 remains running. Correction controller23212 now waits for the original N50/B08/driving catalogue before strictly certifying only existing path pairs. Source-aware final index PID10904 waits for parent1184 and correction23212, then reads sealed source-specific reports into outputs/arc/aligned-matrix-20261130. It never reruns science or overwrites the manuscript. Original matrix7924 and sensitivity27428 collectors remain separate. Current root source changes are outside the active frozen runtimes. Do not start duplicate wrappers. Resume commands after all previous related workers exit: .venv/Scripts/python.exe -B scripts/recover_arc_campaigns.py and .venv/Scripts/python.exe -B -m scripts.run_continuity_supplement. Their checkpoints skip sealed cases. Update waiting-PID receipts when recovering controllers after another external interruption.
 
 Current common-portfolio controls are complete for all168 N8/N20 usable cases, not only the earlier158-case freeze. The ten repaired comparison positions are source-qualified in corrected-common/CONSOLIDATED_COMMON.csv. Current N20 front changes80/84, A/B minimum-loss counts79/84 and80/84; all N8 control counts unchanged. Original source outputs remain preserved. N50 controls/final interpretation await completion; do not extrapolate these counts to N50.
+
+
+## Recuperación N50/B04 aislada — 5 diciembre2026
+El r3 activo no se modifica. Consultar docs/others/scientific-campaign-final/b04-recovery/RESUME.md y HANDOFF_STATUS.json antes de actuar. HTTP400 driving recuperado sin hints manteniendo puntos; walking31 certificado con alternativa física, sin sustitución. Dos dominios N50/B04 (driving/walking) se ejecutarán en snapshot nuevo solo tras finalizar la familia r3. Cycling/N8/N20 quedan fuera. No duplicar supervisores/controladores. Salidas:outputs/arc/scientific-final-20261205-b04-recovery; resultados N50 completos aún pendientes.
+
+
+## Recuperación DP/arranque r4 — 5 diciembre2026
+Consultar docs/others/scientific-campaign-final/dp-start-recovery/RESUME.md y COORDINATOR_STATUS.json antes de actuar. El nuevo coordinador espera al r3 y al supervisor B04 existentes; no detener ni duplicar procesos. Corrige el límite acumulativo por escalarización y el requisito singleton que contradecía el testigo de preparación.33tests y frentes reales N8/N20/N50 equivalentes; fallback B04/cycling certificado. Recuperación automática solo de N50 pendientes, con reutilización de etapas y celdas compatibles. Snapshot y salidas:scientific-final-20261205-pending-recovery-r4. No repetir N8/N20 ni modificar estadística/web/GLIMS. La finalización global estará en CONSOLIDATED_COMPLETION.json (27dominios/135celdas).
+
+
+## Recuperación final de escritura r5 — 5 diciembre2026
+R4 sigue activo e intacto. Consultar docs/others/scientific-campaign-final/atomic-write-recovery/COORDINATOR_STATUS.json y RESUME.md. La recuperación r5 espera a toda la familia r4 antes de seleccionar N50 pendientes; nunca duplica celdas completas ni ejecuta N8/N20. Snapshot/salidas:scientific-final-20261205-atomic-recovery-r5. Corrige temporales compartidos/WinError5 con commit robusto,8tests Windows aprobados. No borrar temporales únicos conservados por errores persistentes. Estado final135/27en CONSOLIDATED_COMPLETION.json de esa carpeta. No modificar estadística, costes, algoritmos ni web.
+
+
+## Tras reinicio — 6 diciembre2026 (consultar primero)
+R4 activo:familia observada13228/22548/22720/3248/9268/25852, N50/B10/walking202. NO lanzar el antiguo r5:su setup entró prematuramente y falló por startup hashseed. Snapshot y comando corregidos preparados como r6, aún sin procesos; esperar a terminar r4. Consultar docs/others/scientific-campaign-final/reboot-coordination-20261206/INFORME.md y RESUME.md. Nuevo guard:descubrimiento CIM actual+estado terminal+locks nativos; intérprete hijo iniciado conhashseed101.12tests y contraste real de índice pasan. Las copias parciales r5 están preservadas y verificadas; no se adoptan como fuentes nuevas. No repetir resultados válidos ni modificar r4/estadística/reglas.
+
+
+## Recuperación final OD r7 — 6 diciembre2026 (continuación actual)
+R4 terminó. R6 no se ejecutó. Antes de continuar consultar docs/others/scientific-campaign-final/logical-od-recovery-20261206/RESUME.md y COORDINATOR_STATUS.json. R7 recupera únicamente N50/B04/driving/preliminar42 y cinco semillas. Deduplicación de geometría confundía ID logísticos de puntos coincidentes; corrección certificada con mismo C/H,0consultasOSRM. Los otros26dominios y130celdas se conservan; no repetirlos. Snapshot/salidas:scientific-final-20261206-logical-od-recovery-r7. Conservar fallos históricos. Final27/135se verificará en CONSOLIDATED_COMPLETION.json y FINAL_CERTIFICATE_AUDIT.json. No duplicar procesos ni modificar GLIMS/tasas/reglas/web.
+
+
+## Cierre global verificado — 6 diciembre2026
+27/27dominios,135/135comparaciones,9/9exactos y18/18preliminares. No reanudar r3/r4/r5/r6/r7ni repetir semillas. Solo se ejecutaron las5pendientes B04/driving. Evidencias ytabla única:docs/others/scientific-campaign-final/logical-od-recovery-20261206/FINAL_STATUS.json,FINAL_CERTIFICATE_AUDIT.json,FINAL_RESULTS_135.csv. Se verificaron474088referencias en32bases. El exit1original corresponde solo al exportador de contadores0; informe regenerado sin tocarCOMPLETE, parche reproducible separado enreporting-patch/. Snapshots y130resultados anteriores preservados. Costes, tasas, instancias, reglas yalgoritmos intactos.
+
+
+## Consolidación científica final — 6 diciembre2026
+La campaña27/135 está cerrada; no reanudar r3–r7. Continuar desde docs/scientific-final/PROGRESS.md,INFORME_FINAL.md y RELEASE_STATUS.json, leyendo charter/AGENTS. Análisis derivado:1.080 consultas presupuestarias,64 figuras,10notebooks; todas las soluciones y tasas originales preservadas. Consumidor final usa campaign_execution con presupuesto2400 incluyendo inicialización. Rama santiago/scientific-consolidation-20261206. Web principal final y material metodológico anterior separados. Revisiones pendientes no autorizan alterar modelos ni repetir ciencia. No respaldo externo ni validación Linux declarados. Propuesta editorial separada, no reemplaza ARTICLE_COMPLETE.
+
+Consolidación publicada en santiago/scientific-consolidation-20261206(55182d6); PRno creada por403deGitHubApp. Enlace manual ytexto en docs/scientific-final/RELEASE_STATUS.json/PR_BODY.md. Main intacto. Clon realded11af pasa56tests+10notebooks,sin acceso original. No reanudar ciencia. Recursos pesados pendientesde distribución externa;32SQLiteinventariados,sin copiar. Weblocal completa135celdas;18checksChrome. Revisión editorial yPRson próximos pasos,no nueva campaña.

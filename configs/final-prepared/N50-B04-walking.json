@@ -1,0 +1,204 @@
+{
+  "profiles": {
+    "driving": "http://127.0.0.1:5010",
+    "cycling": "http://127.0.0.1:5011",
+    "walking": "http://127.0.0.1:5012"
+  },
+  "glims_root": "../../GLIMS",
+  "osrm_threads": 2,
+  "acquisition_preferences": [
+    {
+      "name": "economic_priority",
+      "alpha": 0,
+      "guard": 600,
+      "selector": "delivered_combined_rates"
+    },
+    {
+      "name": "balanced",
+      "alpha": 0.5,
+      "guard": 600,
+      "selector": "delivered_combined_rates"
+    },
+    {
+      "name": "weight_075",
+      "alpha": 0.75,
+      "guard": 600,
+      "selector": "delivered_combined_rates"
+    },
+    {
+      "name": "historical_priority",
+      "alpha": 0.9,
+      "guard": 600,
+      "selector": "delivered_combined_rates"
+    }
+  ],
+  "execution": {
+    "workers": 1,
+    "reason": "Sequential, shared preprocessing and bounded memory; no CPU/memory reservation barrier",
+    "wait_only_critical_pressure": true
+  },
+  "schema": "scientific-final-v1",
+  "sizes": [
+    50
+  ],
+  "neighborhoods": [
+    "B04"
+  ],
+  "modes": [
+    "driving",
+    "walking"
+  ],
+  "years": [
+    2024,
+    2025
+  ],
+  "optimization_seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "pilot_seed": 101,
+  "iterations": 100,
+  "patience": 20,
+  "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "epsilon_fractions": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "epsilon_guides": [
+    0.25,
+    0.75
+  ],
+  "instance_generation": "Researcher-authorized deterministic reserve replacement, 8 customers/60 parcels; same instance across modes/methods; original preserved",
+  "unknown_guard_seconds_per_km": 600,
+  "visit_policy": "circulation",
+  "exclude_origin": false,
+  "statistical_delivery_confirmed": true,
+  "rates": {
+    "driving": {
+      "corridors": "outputs\\arc\\scientific-final-20261205\\inputs\\rates\\rate_bundle_corredores_motorised.json",
+      "intersections": "outputs\\arc\\scientific-final-20261205\\inputs\\rates\\rate_bundle_cruces_motorised.json"
+    },
+    "cycling": {
+      "corridors": "outputs\\arc\\scientific-final-20261205\\inputs\\rates\\rate_bundle_corredores_cycling.json",
+      "intersections": "outputs\\arc\\scientific-final-20261205\\inputs\\rates\\rate_bundle_cruces_cycling.json"
+    },
+    "walking": {
+      "corridors": "outputs\\arc\\scientific-final-20261205\\inputs\\rates\\rate_bundle_corredores_pedestrian.json",
+      "intersections": "outputs\\arc\\scientific-final-20261205\\inputs\\rates\\rate_bundle_cruces_pedestrian.json"
+    }
+  },
+  "output_root": "outputs/arc/scientific-final-20261205-unified-r3",
+  "exact_limits": {
+    "max_labels": 400000,
+    "max_generated": 20000000
+  },
+  "search_limits": {
+    "max_labels": 200000,
+    "max_generated": 10000000
+  },
+  "n50_authorized": true,
+  "full_five_seed_campaign_authorized": true,
+  "intersection_groups": "outputs\\arc\\scientific-final-20261205\\inputs\\rates\\cruces_fisicos.json",
+  "statistical_delivery_evidence": {
+    "archive_sha256": "08510a3ec1c84b8b9dff170a75eed69e43831fd5d56292a9ea80d5bf0b737fae",
+    "manifest": "outputs/rates/delivery/MANIFEST.json",
+    "compatibility": "outputs/rates/delivery/COMPATIBILITY.json",
+    "compatibility_sha256": "6decea78959bc3e29e750ff124042f03a154adf7b51e4de34fba8481a0a9804b",
+    "scope": "source hashes, exact event-count replay, corrected geometric denominators and physical-map/routing-source identity; every acquired path/tour remains independently subject to strict support and visit certification"
+  },
+  "eligibility_authorization": "Explicit researcher instruction 2 December 2026; no selection on rate values, costs or optimization outcomes",
+  "spatial_approximation": {
+    "authorized": "researcher explicit instruction 2December2026",
+    "maximum_snap_m": 50,
+    "short_access_fragment_m": 50,
+    "new_physical_distances": false,
+    "rates": "existing mode-specific SPF-EB only; no replacement of source bundle values",
+    "driving": "preserve completed r6 results"
+  },
+  "campaign_id": "scientific-final-20261205-unified-r3",
+  "preliminary_seed": 42,
+  "python_hash_seed": 101,
+  "candidate_limit": 12,
+  "method_plan_budget": 2400,
+  "allow_sparse_supported_domain": true,
+  "cache_policy": "Physical caches reused by identity; persistent complete-domain certificates shared; DP/search states cold per independent search",
+  "preliminary_policy": "Common approved initialization seed42; separate alpha0 andalpha1 BR-G0 jobs, each total ceiling2400 including all initialization plans; same100/patience20/candidate12",
+  "budget_policy": "Charge union of complete plans queried by three initialization guides once to each method. Divide remaining ceiling evenly over5weights or3epsilon, remainder in original query order. Each search starts with initialization identities precharged; repeated queries within a search are free of distinct-plan charge. Repeats between independent subproblems consume that subproblem allowance again. Report global unique union separately; true method distinct count never exceeds2400. Hits and misses use identical accounting. If initialization exhausts2400, no unseen plan can be evaluated.",
+  "workers": 1,
+  "journal_format": "Lossless gzip JSONL level1, complete F(S), deterministic header; no scientific fields omitted",
+  "unified_policy": {
+    "endpoint_rule": "adaptive",
+    "distance_rule": "min(5,max(1,0.01*d))",
+    "contextual_max_m": 50,
+    "precision": "numeric_policy.py",
+    "stationary_service": true,
+    "preservation": "Full per-path boundary/coefficients equivalence before reuse"
+  },
+  "preservation_parent": "outputs\\arc\\scientific-final-20261205-unified-r3",
+  "reserve_cases": {},
+  "case": "N50-B04-walking",
+  "mode": "walking",
+  "prepared": {
+    "files": {
+      "catalogue": {
+        "path": "outputs\\arc\\scientific-final-20261205-b04-recovery\\domains\\N50-B04-walking\\catalogue.json",
+        "sha256": "66925e922da90f2f165bac131263c9ab90993aa7c08272c768faca93c88806d4"
+      },
+      "instance": {
+        "path": "outputs\\arc\\scientific-final-20261205-b04-recovery\\domains\\N50-B04-walking\\instance.json",
+        "sha256": "6e752526262e8cdc16b6450d8de952a93af833a41b52e1a35a3b953cc7495e4a"
+      },
+      "partition": {
+        "path": "outputs\\arc\\scientific-final-20261205-b04-recovery\\domains\\N50-B04-walking\\partition.json",
+        "sha256": "2d72fe7f324855d285694fff7f45ea70460bacf9b80dc74ccbba3027d95c5bf2"
+      },
+      "corridors": {
+        "path": "outputs\\arc\\scientific-final-20261205\\inputs\\rates\\rate_bundle_corredores_pedestrian.json",
+        "sha256": "ddc0ead16131e1a95e7342949ded390e41ecc83a83e2ad60290d77eb8c9ffb95"
+      },
+      "intersections": {
+        "path": "outputs\\arc\\scientific-final-20261205\\inputs\\rates\\rate_bundle_cruces_pedestrian.json",
+        "sha256": "509e2cbfab9d6197a39640dcd1b51a4df1dd1da0a5c02e8f2b3c60ffe51c1242"
+      },
+      "groups": {
+        "path": "outputs\\arc\\scientific-final-20261205\\inputs\\rates\\cruces_fisicos.json",
+        "sha256": "f5f774fe8062a19ff9a14e32b00bf281ec1987198aaf06afba7c5410f98f0270"
+      }
+    },
+    "endpoint_rule": "adaptive",
+    "index_sha256": "ae4bb61bf40058cb9a0577aaa192dc83ed24fd1610084856a57c283371d255bb",
+    "rules": {
+      "capacity": 20.0,
+      "preparation_min": 5.0,
+      "service_min": 5.0,
+      "maximum_duration_min": 480.0,
+      "cost_per_km": 0.0,
+      "labor_per_hour": 12.0
+    }
+  },
+  "fixed_epsilon_jobs": [
+    [
+      34.346876197344606,
+      0.7000000000000001
+    ],
+    [
+      34.78338862897606,
+      0.5000000000000001
+    ],
+    [
+      35.21990106060752,
+      0.30000000000000004
+    ]
+  ],
+  "reference_sha256": "e04cc08cc67a86ec8b780d9cd75787c18dae7f9ca9eae522aa9ca532e081e8d3"
+}

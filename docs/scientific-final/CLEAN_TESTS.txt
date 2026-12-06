@@ -1,0 +1,15 @@
+E:\UPV\Proyectos\Vehicles\pareto-consolidation-validation\tmp\tmp_kzfdmvl\outputs\arc\official\isolated\fixture\101
+{"complete": true}
+E:\UPV\Proyectos\Vehicles\pareto-consolidation-validation\committed-clone\outputs\arc\official\isolated\fixture\101
+..\.venv\Scripts\python.exe : ........................................................
+En línea: 3 Carácter: 1
++ ..\.venv\Scripts\python.exe -B -m unittest tests.test_final_analysis  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (.................................:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+----------------------------------------------------------------------
+Ran 56 tests in 49.650s
+
+OK
+Prepared identity valid; no optimization launched

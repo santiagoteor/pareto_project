@@ -35,6 +35,22 @@ def two_paths(seed=7):
     return cat,inst,rule
 
 class PathDPTests(unittest.TestCase):
+    def test_shared_job_cache_preserves_labels_and_resets_guards(self):
+        cat,inst,rule=two_paths();plan=[[1,2],[3,4]]
+        e=FixedPlanDP(cat,inst,rule,{'C':2})
+        expected=e.plan_front(plan)
+        e.begin_job(time.time()+60)
+        self.assertEqual(e.plan_front(plan),expected)
+        self.assertEqual(e.stats['plan_cache_hits'],1)
+        self.assertEqual(e.stats['labels_generated'],0)
+        for alpha in (0,.25,.75,1):
+            for epsilon in (None,1,10):
+                self.assertEqual(e.select(expected,alpha,epsilon),e.select(e.plan_front(plan),alpha,epsilon))
+        e.begin_job(time.time()+60,cache_label_budget=0)
+        self.assertEqual(e.stats['cache_evictions'],1)
+        self.assertEqual(e.plan_front(plan),expected)
+        e.begin_job(time.time()-1)
+        with self.assertRaises(DeadlineReached):e.plan_front(plan)
     def test_multiple_tours_enumeration(self):
         for seed in range(5):
             cat,inst,rule=two_paths(seed);plan=[[1,2],[3,4]];engine=FixedPlanDP(cat,inst,rule,{'C':2})

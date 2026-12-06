@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "tests_run": 59,
+  "unittest_seconds": 1.308,
+  "barcelona_pilot_cases": 0,
+  "statistical_fits": 0,
+  "n50_launched": false,
+  "synthetic_native_seed": 101,
+  "synthetic_native_iterations": 100,
+  "synthetic_native_patience": 20,
+  "completed_job_resume_preserved": true
+}

@@ -1,0 +1,258 @@
+[
+  {
+    "name": "N8-B10-driving-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N8-B10-driving-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N8-B10-cycling-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N8-B10-cycling-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N8-B10-walking-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N8-B10-walking-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N8-B04-driving-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N8-B04-driving-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N8-B04-cycling-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N8-B04-cycling-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N8-B04-walking-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N8-B04-walking-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N8-B08-driving-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N8-B08-driving-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N8-B08-cycling-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N8-B08-cycling-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N8-B08-walking-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N8-B08-walking-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N20-B10-driving-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N20-B10-driving-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N20-B10-cycling-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N20-B10-cycling-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N20-B10-walking-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N20-B10-walking-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N20-B04-driving-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N20-B04-driving-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N20-B04-cycling-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N20-B04-cycling-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N20-B04-walking-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N20-B04-walking-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N20-B08-driving-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N20-B08-driving-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N20-B08-cycling-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N20-B08-cycling-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N20-B08-walking-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N20-B08-walking-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N50-B10-driving-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N50-B10-driving-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N50-B10-cycling-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N50-B10-cycling-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N50-B10-walking-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N50-B10-walking-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N50-B04-driving-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N50-B04-driving-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N50-B04-cycling-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N50-B04-cycling-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N50-B04-walking-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N50-B04-walking-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N50-B08-driving-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N50-B08-driving-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N50-B08-cycling-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N50-B08-cycling-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N50-B08-walking-ABC",
+    "caption": "Predeclared seed 101 for every scenario; A, B and C retained separately. Discrete certified acquired-domain alternatives; no interpolation."
+  },
+  {
+    "name": "N50-B08-walking-methods",
+    "caption": "Method provenance follows archived front files. Coincident objective vectors may have multiple physical witnesses; markers are not jittered. Exact reference only for N8."
+  },
+  {
+    "name": "N8-budget-robustness",
+    "caption": "All five algorithmic seeds. Positive values mean lower H than paired A; negative values are retained. Empty selections omitted, never imputed. Discrete budget queries, not a continuous response curve."
+  },
+  {
+    "name": "N20-budget-robustness",
+    "caption": "All five algorithmic seeds. Positive values mean lower H than paired A; negative values are retained. Empty selections omitted, never imputed. Discrete budget queries, not a continuous response curve."
+  },
+  {
+    "name": "N50-budget-robustness",
+    "caption": "All five algorithmic seeds. Positive values mean lower H than paired A; negative values are retained. Empty selections omitted, never imputed. Discrete budget queries, not a continuous response curve."
+  },
+  {
+    "name": "N8-exact-recovery",
+    "caption": "Five seeds per method and case. Exactness restricted to the acquired multigraph; objective vectors are distinguished from physical witnesses. Horizontal offsets separate method labels, not objective coordinates."
+  },
+  {
+    "name": "computational-performance",
+    "caption": "Five seeds per scenario; bars indicate medians. Archived wall_seconds excludes some loading/preparation and is not campaign elapsed time. Cache state and machine load differ; no algorithm-superiority claim."
+  },
+  {
+    "name": "methodology-overview",
+    "caption": "Approved application pipeline; supporting spatial/statistical stages do not redefine the study as a new crash-prediction or metaheuristic method."
+  },
+  {
+    "name": "experimental-design",
+    "caption": "Same within-case inputs and constraints; five seeds are algorithmic replications. N8 has nine acquired-domain exact references; N20/N50 have 18 preliminary references."
+  },
+  {
+    "name": "N8-B10-walking-101-map",
+    "caption": "Predeclared examples: all sizes, Sant Antoni/walking/seed101; A and minimum archived C H at +5% cost. Actual archived OSRM geometry; no substitute straight paths or street basemap. Display projection only, not a new spatial evaluation."
+  },
+  {
+    "name": "N20-B10-walking-101-map",
+    "caption": "Predeclared examples: all sizes, Sant Antoni/walking/seed101; A and minimum archived C H at +5% cost. Actual archived OSRM geometry; no substitute straight paths or street basemap. Display projection only, not a new spatial evaluation."
+  },
+  {
+    "name": "N50-B10-walking-101-map",
+    "caption": "Predeclared examples: all sizes, Sant Antoni/walking/seed101; A and minimum archived C H at +5% cost. Actual archived OSRM geometry; no substitute straight paths or street basemap. Display projection only, not a new spatial evaluation."
+  }
+]

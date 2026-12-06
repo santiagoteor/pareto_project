@@ -1,3 +1,13 @@
+# Current integration note — 2 December 2026
+
+D2 is resolved: combined H and circulation episodes are approved and implemented
+in PR14. Acquisition uses approved unique-support distribution, not entry tolls.
+PR12/15 statistical source is merged. Final artifacts and support compatibility
+remain a separate gate; no scientific delivery flag is set by this note.
+Prospective optimization seeds101/202/303/404/505, pilot101,100iterations/patience20.
+Earlier sections are preserved chronological snapshots, including their former
+pending-D2 wording. See docs/combined-history-integration/README.md.
+
 # Parallel integration: implemented interfaces and remaining gates
 
 1 December 2026. Research alignment: support construction and interpretation of

@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "views": {
+    "weighted": {
+      "groups": 31,
+      "witnesses": 62
+    },
+    "epsilon": {
+      "groups": 31,
+      "witnesses": 62
+    },
+    "both": {
+      "groups": 31,
+      "witnesses": 93
+    },
+    "union": {
+      "groups": 31,
+      "witnesses": 93
+    }
+  },
+  "fixed_axes": true,
+  "exact_reference": true,
+  "coincident_witnesses": true,
+  "svg_png": true,
+  "zoom_reset": true,
+  "individual_tour": true,
+  "repeated_playback": true,
+  "manual_player_core_unchanged": true,
+  "combined_archive_separate": true,
+  "sizes": [
+    [
+      1366,
+      768
+    ],
+    [
+      1920,
+      1080
+    ]
+  ],
+  "experiments_run": 0
+}

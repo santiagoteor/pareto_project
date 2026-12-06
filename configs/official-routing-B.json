@@ -1,0 +1,87 @@
+{
+  "schema": "official-br-g0-v1",
+  "case": "B",
+  "mode": "driving",
+  "years": [
+    2024,
+    2025
+  ],
+  "optimization_seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "instance_generation_seed": "Frozen instance unchanged; separate from optimization seed",
+  "iterations": 100,
+  "patience": 20,
+  "candidate_limit": 12,
+  "weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "fixed_epsilon_jobs": [
+    [
+      116.63825870314811,
+      0.7000000000000001
+    ],
+    [
+      120.78514341962918,
+      0.5
+    ],
+    [
+      124.93202813611025,
+      0.30000000000000004
+    ]
+  ],
+  "weighted_plan_limit": 480,
+  "epsilon_plan_limit": 800,
+  "search_limits": {
+    "max_labels": 200000,
+    "max_generated": 10000000
+  },
+  "prepared": {
+    "files": {
+      "catalogue": {
+        "path": "outputs/arc/combined-pilot/combined-pilot-20261202-eligible-v2/N8/B10/driving/catalogue.json",
+        "sha256": "ff737a5c38ed2e6d2b857319a31089c649cb73dd8750dc4310c2247fe63d86a8"
+      },
+      "instance": {
+        "path": "outputs/arc/combined-pilot/combined-pilot-20261202-eligible-v2/N8/B10/driving/instance.json",
+        "sha256": "47c2543cbf32cf5925c0a2266f3153201850ea9a0bac1acf1f928d5cdddbb50e"
+      },
+      "partition": {
+        "path": "outputs/arc/combined-pilot/combined-pilot-20261202-eligible-v2/N8/B10/driving/partition.json",
+        "sha256": "a0a4e3b6bf29ffe88df71b89e78d745fbaaafec653f0f266f94d9229486b87ba"
+      },
+      "corridors": {
+        "path": "outputs/rates/rate_bundle_corredores_motorised.json",
+        "sha256": "4df59a072f5711187a27cfc6698bb87098965a609c8612e130a51685135115b0"
+      },
+      "intersections": {
+        "path": "outputs/rates/rate_bundle_cruces_motorised.json",
+        "sha256": "44c1b7536ba93c308f914232c2054e664d550b7f5e83e8cdcbc6f8e797abbde0"
+      },
+      "groups": {
+        "path": "outputs/rates/cruces_fisicos.json",
+        "sha256": "f5f774fe8062a19ff9a14e32b00bf281ec1987198aaf06afba7c5410f98f0270"
+      }
+    },
+    "endpoint_rule": "canonical",
+    "index_sha256": "1e99a6b74c38bead5d60d6cf9414b8fa025c5b456f28429ac8cf5f8f331c6b64",
+    "rules": {
+      "capacity": 300.0,
+      "preparation_min": 15.0,
+      "service_min": 5.0,
+      "maximum_duration_min": 480.0,
+      "cost_per_km": 0.25,
+      "labor_per_hour": 12.0
+    }
+  },
+  "policy": "Approved BR-G0/H1/three-guide certified common initialization; independent weighted and epsilon searches; no new campaign authorized by this example",
+  "python_hash_seed": 101
+}

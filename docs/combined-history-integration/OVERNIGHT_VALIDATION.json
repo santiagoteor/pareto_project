@@ -1,0 +1,67 @@
+{
+  "time": "2026-12-03T00:30:54.547022+01:00",
+  "r9_source_hashes_verified": 119,
+  "recovery_json_validated": 102,
+  "damaged_files": 0,
+  "proposed_patch_preserved": "outputs/overnight-20261202/audit/proposed-patch",
+  "rule": "verified_partial_lineage_return, independent of overlap cardinality",
+  "focused_tests_passed": 15,
+  "domain_affected": [
+    {
+      "area": "B04",
+      "mode": "cycling",
+      "compatible_joins": 362
+    },
+    {
+      "area": "B04",
+      "mode": "walking",
+      "compatible_joins": 145
+    }
+  ],
+  "domain_unaffected": [
+    {
+      "area": "B10",
+      "mode": "driving"
+    },
+    {
+      "area": "B10",
+      "mode": "cycling"
+    },
+    {
+      "area": "B10",
+      "mode": "walking"
+    },
+    {
+      "area": "B04",
+      "mode": "driving"
+    },
+    {
+      "area": "B08",
+      "mode": "driving"
+    },
+    {
+      "area": "B08",
+      "mode": "cycling"
+    },
+    {
+      "area": "B08",
+      "mode": "walking"
+    }
+  ],
+  "github_merge_blocker": "Integration API403 Resource not accessible by integration after explicit researcher approval of PR16and14",
+  "deadline_guard": "outputs/overnight-20261202/DEADLINE_GUARD.json",
+  "n8_gate_sha256": "f8a8c14922a0f71883ac74bd5c87e6106d0ed734397aeda8845f88d0ce388975",
+  "all_nine_n8_complete": true,
+  "actual_faster_certifier_replay": {
+    "validation": {
+      "validated_solutions": 1,
+      "cost_error": 0.0,
+      "historical_error": 2.6645352591003757e-15,
+      "complete_deliveries": true,
+      "capacity_duration_continuity": true,
+      "physical_paths_preserved": true
+    },
+    "original_source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\combined-pilot\\overnight-20261202-r10\\N8\\B04\\walking\\front.json",
+    "one_actual_retained_row": true
+  }
+}

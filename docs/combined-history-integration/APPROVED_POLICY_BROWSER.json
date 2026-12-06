@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "sizes": [
+    [
+      1366,
+      768
+    ],
+    [
+      1920,
+      1080
+    ]
+  ],
+  "combined_archived_cases": 0,
+  "unavailable_combined_front_explicit": true,
+  "repeated_playback": true,
+  "tour_selection": true,
+  "manual_playback_core_unchanged": true,
+  "previous_archive_preserved": true
+}

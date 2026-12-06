@@ -1,0 +1,79 @@
+{
+  "url_tested": "http://127.0.0.1:57953/research-explorer/final.html",
+  "checks": [
+    {
+      "name": "complete index",
+      "passed": true
+    },
+    {
+      "name": "real route geometry",
+      "passed": true
+    },
+    {
+      "name": "view weighted",
+      "passed": true
+    },
+    {
+      "name": "view epsilon",
+      "passed": true
+    },
+    {
+      "name": "view both",
+      "passed": true
+    },
+    {
+      "name": "view union",
+      "passed": true
+    },
+    {
+      "name": "view official",
+      "passed": true
+    },
+    {
+      "name": "same view axes",
+      "passed": true
+    },
+    {
+      "name": "point selects real witness",
+      "passed": true
+    },
+    {
+      "name": "individual tour",
+      "passed": true
+    },
+    {
+      "name": "repeated playback resets",
+      "passed": true
+    },
+    {
+      "name": "SVG export",
+      "passed": true
+    },
+    {
+      "name": "PNG export",
+      "passed": true
+    },
+    {
+      "name": "no page overflow 1366",
+      "passed": true
+    },
+    {
+      "name": "no page overflow 1920",
+      "passed": true
+    },
+    {
+      "name": "no page overflow 390",
+      "passed": true
+    },
+    {
+      "name": "empty epsilon hides stale geometry",
+      "passed": true
+    },
+    {
+      "name": "budget selection synchronizes view and route",
+      "passed": true
+    }
+  ],
+  "physical_routes": "archived geometries only",
+  "campaigns_launched": 0
+}

@@ -17,11 +17,11 @@
     "walking"
   ],
   "optimization_seeds": [
-    42,
     101,
     202,
-    307,
-    509
+    303,
+    404,
+    505
   ],
   "pilot_optimization_seeds": [
     101
@@ -43,8 +43,8 @@
   "n50_authorized": false,
   "historical_results_reuse": "evidence only; no optimization results or checkpoints imported",
   "required_before_execution": [
-    "formal D1/D2/D3 resolution and scalar objective definition",
-    "RateBundle-aware acquisition/search orchestration and boundary-state objective integration"
+    "final statistical artifacts and denominator/event-allocation/routing-support compatibility confirmation",
+    "successful approved staged pilot with boundary-aware combined objective; D1 empirical comparison"
   ],
   "execution_command": null,
   "reason": "This is a preserved researcher request, not a runnable legacy-campaign configuration.",

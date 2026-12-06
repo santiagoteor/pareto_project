@@ -1,0 +1,958 @@
+{
+  "complete": true,
+  "prepared_domains": 27,
+  "completed_ABC_comparisons": 135,
+  "expected_comparisons": 135,
+  "domains": [
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B10-driving\\MANIFEST.json",
+      "sha256": "895c6d9d34a9df2f85d46d673a2a7c31a700975b26d5ca51ada1cd98ee82ee5e",
+      "case": "N8-B10-driving"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B10-cycling\\MANIFEST.json",
+      "sha256": "1b4de904a3b2623fe4c711a7ec4caa60443d41c0731118fa986cdc3803ecaf62",
+      "case": "N8-B10-cycling"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B10-walking\\MANIFEST.json",
+      "sha256": "0d7d327e0359a8ebb5264fde18f003aa64da4318ac346facc6dbd5d393904cb8",
+      "case": "N8-B10-walking"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B04-driving\\MANIFEST.json",
+      "sha256": "5ffc44e8e76b3eed937b1f2a9bf737f57174a7792ea32e0cfda9e312b103aa52",
+      "case": "N8-B04-driving"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B04-cycling\\MANIFEST.json",
+      "sha256": "8a2c98148fa9992574683601a018589b5a6b157aec44a2f445bff610b538b4bb",
+      "case": "N8-B04-cycling"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B04-walking\\MANIFEST.json",
+      "sha256": "a2486ec1b9443ba643adda3de71ce1754f8552d1b79be8cfed7275c973cd5f9a",
+      "case": "N8-B04-walking"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B08-driving\\MANIFEST.json",
+      "sha256": "f98abf117bb4a07e3902e7d534530b31f1d3b0e0e057f54cb9a962ee84953dff",
+      "case": "N8-B08-driving"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B08-cycling\\MANIFEST.json",
+      "sha256": "0b7fe95cea1ce0b2535272340f05583258894657dc032943ace1885f3de31bf2",
+      "case": "N8-B08-cycling"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B08-walking\\MANIFEST.json",
+      "sha256": "0bcd108defa7629c50ffed54fdee64236ffd86914f1ca583b4577b33e72fe261",
+      "case": "N8-B08-walking"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B10-driving\\MANIFEST.json",
+      "sha256": "46544fac70b0efe7d5d1ba8e05ee89a940de25b8788020bf9a83599af1840baa",
+      "case": "N20-B10-driving"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B10-cycling\\MANIFEST.json",
+      "sha256": "7a770a625a0d3b846da2ac5d86c894d7f2fe626ec52b5104e679ca01bb0df7e8",
+      "case": "N20-B10-cycling"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B10-walking\\MANIFEST.json",
+      "sha256": "f622f74977873f2ddb4936a83c039111d9b46ce82d8347573d6adbfb18771070",
+      "case": "N20-B10-walking"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B04-driving\\MANIFEST.json",
+      "sha256": "e9e87e16e82c26315021392f63ac371221bc1395d64ccf4054bc531ebbf76d50",
+      "case": "N20-B04-driving"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B04-cycling\\MANIFEST.json",
+      "sha256": "18e4a0c1f9058a6d46b0caef945d065b476a717999d462154f9e663df08e1f76",
+      "case": "N20-B04-cycling"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B04-walking\\MANIFEST.json",
+      "sha256": "c5b76497b0b55814d5fa42d69244ffa29eb9df61063995cd2394e9f64ce8cc55",
+      "case": "N20-B04-walking"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B08-driving\\MANIFEST.json",
+      "sha256": "666ba0ad22db1d9f6432e6477a5dae0cfa9d8d72d2ba48298640f7f3d004e447",
+      "case": "N20-B08-driving"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B08-cycling\\MANIFEST.json",
+      "sha256": "54a7d8ea8b34cdeb450da6a17edc1d1259ba0956cb8f59195c7cff9ce84dccc0",
+      "case": "N20-B08-cycling"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B08-walking\\MANIFEST.json",
+      "sha256": "3498d7a582268cda81c246eb92b110d08940736a38c8be05e3af33f85b13ed6f",
+      "case": "N20-B08-walking"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N50-B10-driving\\MANIFEST.json",
+      "sha256": "68a8091699cb142ec08d5ac7a105938f985dc6031a6765cfcac4e8fef35777ac",
+      "case": "N50-B10-driving"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N50-B10-cycling\\MANIFEST.json",
+      "sha256": "804b7e70280ac4f77ef00f78f8637cdc4de59c71bb53767d250a7ce11e081f50",
+      "case": "N50-B10-cycling"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\domains\\N50-B10-walking\\MANIFEST.json",
+      "sha256": "efd34a1cbbea3f5da7d4260f847c17780e9b59c46cf3c58ab590467c69b54bf8",
+      "case": "N50-B10-walking"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\domains\\N50-B04-driving\\MANIFEST.json",
+      "sha256": "b8675c00a758aaec29741ec223691b9af6beef34c0e1e0534a3ef0194ceded47",
+      "case": "N50-B04-driving"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\domains\\N50-B04-cycling\\MANIFEST.json",
+      "sha256": "b1ef5920ef3338b63bf38f6ef331a96712d7efadc292c006ff9d6827dada3613",
+      "case": "N50-B04-cycling"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-b04-recovery\\domains\\N50-B04-walking\\MANIFEST.json",
+      "sha256": "c1c5147587278864705de52dd07ae5eeab215ba5800f208f1a675faaa277ab80",
+      "case": "N50-B04-walking"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N50-B08-driving\\MANIFEST.json",
+      "sha256": "f9631775ef3b8cfc5510e9ca940f284cf5776a268d73e06f3b89942bf44c1ef1",
+      "case": "N50-B08-driving"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N50-B08-cycling\\MANIFEST.json",
+      "sha256": "f2ef145ca6e5495ee744e341f3f438ad819697d8e9726befa1a236b40d2e712d",
+      "case": "N50-B08-cycling"
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N50-B08-walking\\MANIFEST.json",
+      "sha256": "0a6d8d4db32458ec57c5e763e16396dc6b8565888595b29cba031d94d9eeb635",
+      "case": "N50-B08-walking"
+    }
+  ],
+  "cases": [
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-driving\\101\\COMPLETE.json",
+      "sha256": "f75b34a945d14a1d4c2029506a23edf5769e2fb8a57a39f1e0cacc4db88a8dd1",
+      "case": "N8-B10-driving",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-driving\\202\\COMPLETE.json",
+      "sha256": "6cc08ce8235b4bca61cc93edf8a15ce1dc4daeead26e422912bde7a52f37cc2a",
+      "case": "N8-B10-driving",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-driving\\303\\COMPLETE.json",
+      "sha256": "119e28bf31cebaa2946041ece44b67dd6511d9f5629492dce883db3b4de292c5",
+      "case": "N8-B10-driving",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-driving\\404\\COMPLETE.json",
+      "sha256": "0a7a5de1718acac04e6879639a0c80843dfb07b418772d59bce787fc2d1e2483",
+      "case": "N8-B10-driving",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-driving\\505\\COMPLETE.json",
+      "sha256": "6beb27afff541e23c90034fa7bfd44ff3c49090dd26be957eddc307a93af7bae",
+      "case": "N8-B10-driving",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-cycling\\101\\COMPLETE.json",
+      "sha256": "98ef025863eda7357768c907e00fe74f155a2862540de1d7479e303b615dd139",
+      "case": "N8-B10-cycling",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-cycling\\202\\COMPLETE.json",
+      "sha256": "4224b066f0e2c17825bc1e80d08b60f7fbbf8cd1051774ed2cf5985ea4e459d7",
+      "case": "N8-B10-cycling",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-cycling\\303\\COMPLETE.json",
+      "sha256": "4306aa34780e1872d62cf3cc34c1ddbe5536ed05ed6bed27e659ea60bb807c3a",
+      "case": "N8-B10-cycling",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-cycling\\404\\COMPLETE.json",
+      "sha256": "23387bc94296a1b81ac2f502bd05df9d836b67972d444ab723e3b7562a785e20",
+      "case": "N8-B10-cycling",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-cycling\\505\\COMPLETE.json",
+      "sha256": "aaf04a281ebbe9c07b6279795c8d3994fc5e889e2969634e5313b36357d022ff",
+      "case": "N8-B10-cycling",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-walking\\101\\COMPLETE.json",
+      "sha256": "0db52238530d0661f25e90cec08c92da51f53c98306bf53f2358a366c5d56118",
+      "case": "N8-B10-walking",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-walking\\202\\COMPLETE.json",
+      "sha256": "9d04a8501fbb805538d31832b7a7d25523ddf3a6ecf3044ae9c98681a4efcdaf",
+      "case": "N8-B10-walking",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-walking\\303\\COMPLETE.json",
+      "sha256": "71020eda153e4d34dc5f21becd7110d4746519d137ae916b9f47c62c2f9f27b7",
+      "case": "N8-B10-walking",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-walking\\404\\COMPLETE.json",
+      "sha256": "15d78057bd89e7a416dd740d481416735135b5d33a7c1c3e33c5411e2420af88",
+      "case": "N8-B10-walking",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-walking\\505\\COMPLETE.json",
+      "sha256": "d2fddfb2e9100a0bcd7437cc094195a5842a6f28b79a1622cb74df4d368473d0",
+      "case": "N8-B10-walking",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-driving\\101\\COMPLETE.json",
+      "sha256": "09aceed83fcb8792fafd67ed1b4cc69786b5d951a027424a9ce5045b3a4050e2",
+      "case": "N8-B04-driving",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-driving\\202\\COMPLETE.json",
+      "sha256": "cdc0ac151fd6679d85c2e218fa4d45533f69eca193070d7d79bed688011d2402",
+      "case": "N8-B04-driving",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-driving\\303\\COMPLETE.json",
+      "sha256": "60f5c3c8fcf8b354afa8f8d03078dc69717b7edd976374c8fd41da22f615306e",
+      "case": "N8-B04-driving",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-driving\\404\\COMPLETE.json",
+      "sha256": "bd409ec6ea8472a9512f16ce01b90b028bc9b685af4801b94b102ebbd7d57ed0",
+      "case": "N8-B04-driving",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-driving\\505\\COMPLETE.json",
+      "sha256": "6f68e6dae506f3b85602fed0b5c8eb916a8e527d618a49b5ba5d3f2eed18dd0d",
+      "case": "N8-B04-driving",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-cycling\\101\\COMPLETE.json",
+      "sha256": "776d63a4388f9a2132029b0094bfa7434dba6e3a8bc8df91a3fe129763c775e7",
+      "case": "N8-B04-cycling",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-cycling\\202\\COMPLETE.json",
+      "sha256": "dadce8cec2b901a545bf5cd73a66c60c337187b5385caad7f8058ccb5f22cea5",
+      "case": "N8-B04-cycling",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-cycling\\303\\COMPLETE.json",
+      "sha256": "b25a14506cea207634cdeb8c45bfb0666e1e2d9dcddcfb3b9d2123201f70d7ff",
+      "case": "N8-B04-cycling",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-cycling\\404\\COMPLETE.json",
+      "sha256": "eb167d6a13414af432069e14634160273b58777250ba8aa149fa65d477a1c3e3",
+      "case": "N8-B04-cycling",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-cycling\\505\\COMPLETE.json",
+      "sha256": "78bdb1067209020be4afa7d45ffb5fb93653c3f79fad81df2abb460b2a414478",
+      "case": "N8-B04-cycling",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-walking\\101\\COMPLETE.json",
+      "sha256": "c80ea8e77dc4a4ec972405d5a98256dfc93277303eec624a79dab82e0083cfff",
+      "case": "N8-B04-walking",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-walking\\202\\COMPLETE.json",
+      "sha256": "466a39379120f3a30fa02417ee817516591e2381784d4c6da03f29d8735d5620",
+      "case": "N8-B04-walking",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-walking\\303\\COMPLETE.json",
+      "sha256": "3adb13f2aea05f96a497b6e72d25e1e87067e43f59902c2647992b676711ce9b",
+      "case": "N8-B04-walking",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-walking\\404\\COMPLETE.json",
+      "sha256": "ae1e9945a5802e0f8ef2033c82547a2ed605cb29855bc359a4db9851dfda755e",
+      "case": "N8-B04-walking",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-walking\\505\\COMPLETE.json",
+      "sha256": "d2067d7bfa110072aac1d0b2c9db49d70b71b2af36c91432db0bd56142e98354",
+      "case": "N8-B04-walking",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-driving\\101\\COMPLETE.json",
+      "sha256": "38fca8b4567ae6df870f43a5b1784db4b09a2a382f7555e7ac8ad5b0da042cd9",
+      "case": "N8-B08-driving",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-driving\\202\\COMPLETE.json",
+      "sha256": "b6769e5d4dcf7eda5a31f8b3f407398840dc37368c259614bc7d95684b9fbb86",
+      "case": "N8-B08-driving",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-driving\\303\\COMPLETE.json",
+      "sha256": "2bd0e053bc4581cb01a80617ffe9e9cc30b619e11e522501efe010921bbccdba",
+      "case": "N8-B08-driving",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-driving\\404\\COMPLETE.json",
+      "sha256": "a2749fe99bb8137b7e13d5cc5d313d4ab65fe8f969946980e92af0c6fe8fd4b9",
+      "case": "N8-B08-driving",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-driving\\505\\COMPLETE.json",
+      "sha256": "74b2d259e8b9c56b9aa40e866815997dafed5f9c9743b097cd563395a91dd195",
+      "case": "N8-B08-driving",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-cycling\\101\\COMPLETE.json",
+      "sha256": "77e370c2200177424f4525ad039b03f7cebe0891e322640731cd0d934e121550",
+      "case": "N8-B08-cycling",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-cycling\\202\\COMPLETE.json",
+      "sha256": "35d91aba481d403b3130e73745b9a0c248abebcaf571b4814c3fe449e501b675",
+      "case": "N8-B08-cycling",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-cycling\\303\\COMPLETE.json",
+      "sha256": "4dfe4b78847c262bd01dacb17b90753787035179400132db4a2e5636730907e3",
+      "case": "N8-B08-cycling",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-cycling\\404\\COMPLETE.json",
+      "sha256": "f4e737bc2e2775b562c5926d4941f672918d69e73eb032180631f4040d1d79e9",
+      "case": "N8-B08-cycling",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-cycling\\505\\COMPLETE.json",
+      "sha256": "18d9e054a916ec0265f0f792d4697449f15d239adb902235951244cbf0c6c62c",
+      "case": "N8-B08-cycling",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-walking\\101\\COMPLETE.json",
+      "sha256": "da19e775d3f1105147e6cd6d19090b5e188f2901ab41e0c132b9bad10a21e817",
+      "case": "N8-B08-walking",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-walking\\202\\COMPLETE.json",
+      "sha256": "edeb5ea5e568c7823a3529acb0b736058acb38c52611ccf9c52be869d27d45b2",
+      "case": "N8-B08-walking",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-walking\\303\\COMPLETE.json",
+      "sha256": "e07e727bea8e548709262225a1143e1851c579e7c1ed421e59a33d94480ce1a8",
+      "case": "N8-B08-walking",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-walking\\404\\COMPLETE.json",
+      "sha256": "eb2d08e1e434dd9535d46975aec071641867f48cc2dec604aae3f83372323a40",
+      "case": "N8-B08-walking",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-walking\\505\\COMPLETE.json",
+      "sha256": "e5a739c7e9b16b33a4f5a01398a2ada0cec4a2e86300e52192b09b0f7f78362c",
+      "case": "N8-B08-walking",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-driving\\101\\COMPLETE.json",
+      "sha256": "35be035fb6930e6714c26276358c8240ff52c9de35b94050fb0c2f8940cfead6",
+      "case": "N20-B10-driving",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-driving\\202\\COMPLETE.json",
+      "sha256": "64efd929388ffaec1efb5007753abb04dd924f48590e888bdd8725cbbc208bd3",
+      "case": "N20-B10-driving",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-driving\\303\\COMPLETE.json",
+      "sha256": "a385fa9847f4b553c256003804f2943f7f5c61166d5707f783878d4e34b795fe",
+      "case": "N20-B10-driving",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-driving\\404\\COMPLETE.json",
+      "sha256": "edb177224e516f3cf1ab8830a56a0453ee63e4830aaca4ac3770d7fc76c2408a",
+      "case": "N20-B10-driving",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-driving\\505\\COMPLETE.json",
+      "sha256": "e398390b01513f68713098a63abafa3d08bc63dcabc93e93d06adc0679ecc834",
+      "case": "N20-B10-driving",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-cycling\\101\\COMPLETE.json",
+      "sha256": "4735309a0ff69549444177b3245fe7fbe2e6406ad844c0831106d06162ef46c8",
+      "case": "N20-B10-cycling",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-cycling\\202\\COMPLETE.json",
+      "sha256": "8e6cfd19aa783f55c7e63c4b0c6e3dc96f2055704527bd761e34e768a6f8d3a5",
+      "case": "N20-B10-cycling",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-cycling\\303\\COMPLETE.json",
+      "sha256": "e4d8d905477db8c0f3089f45dd2ec8d72daab6662c7ef37435ed4f1b7a4866fc",
+      "case": "N20-B10-cycling",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-cycling\\404\\COMPLETE.json",
+      "sha256": "4ec989db075b6e51f98c33f9487eed8ed2164d59dada0e82cdcba954eb826747",
+      "case": "N20-B10-cycling",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-cycling\\505\\COMPLETE.json",
+      "sha256": "849f36dc0122f07fc9e57ad89d52898205a97cee246fc94a73b0cdf05b13b0ac",
+      "case": "N20-B10-cycling",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-walking\\101\\COMPLETE.json",
+      "sha256": "5cf4d52ff6ec67fc66a0d34f504b31fcced14173b819335408ccf64fb82321b4",
+      "case": "N20-B10-walking",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-walking\\202\\COMPLETE.json",
+      "sha256": "7396f1458487c9e53894aaf38da8b2e957170964489c7a8c56f0c01a365fd08f",
+      "case": "N20-B10-walking",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-walking\\303\\COMPLETE.json",
+      "sha256": "84ea6e80f855121839732f1ce0265bc099e0aa1362f4a2d427722bc6c27a459f",
+      "case": "N20-B10-walking",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-walking\\404\\COMPLETE.json",
+      "sha256": "4d759f87c822e1ee5e0380ff3423cae7f853a4ee67123ab29b843c9ff67e4d74",
+      "case": "N20-B10-walking",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-walking\\505\\COMPLETE.json",
+      "sha256": "34900da6867deecd903e131c4d76a92996817ba9b019d62ef4cb17e105cc608d",
+      "case": "N20-B10-walking",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-driving\\101\\COMPLETE.json",
+      "sha256": "639b69d570d857a86ca1994e244d8a993d9b87be4cf515b506a1d5849eb20660",
+      "case": "N20-B04-driving",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-driving\\202\\COMPLETE.json",
+      "sha256": "a82a016e964ea525fe54fe2d0ad78587acd9331be3f333e17e2789093d42c7b4",
+      "case": "N20-B04-driving",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-driving\\303\\COMPLETE.json",
+      "sha256": "a1fc2e8c6b20f5b952f9bcb395ddd090f16774fba6bb196ac1d2a3d9d5fb46da",
+      "case": "N20-B04-driving",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-driving\\404\\COMPLETE.json",
+      "sha256": "07023a336ccb52f29e756f258952c5a9f3bb2da9e3497b2d09e838731589c55f",
+      "case": "N20-B04-driving",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-driving\\505\\COMPLETE.json",
+      "sha256": "8d5037b59af4cde9a08b08bb523cf28824f3abbaced3350e1659d3c8913b7553",
+      "case": "N20-B04-driving",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-cycling\\101\\COMPLETE.json",
+      "sha256": "b5e92b93809c62f942cb22a20925157f10e8999da945150616d87f643722eae0",
+      "case": "N20-B04-cycling",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-cycling\\202\\COMPLETE.json",
+      "sha256": "7dfa1e91928bad8c6f6ec647c940905481860bcf95871eb290df8b85c1e25e31",
+      "case": "N20-B04-cycling",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-cycling\\303\\COMPLETE.json",
+      "sha256": "76a4ec4e06938a6384a5bc4b3ab199019a57d0d86cc23958c9b4ebf8985893c2",
+      "case": "N20-B04-cycling",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-cycling\\404\\COMPLETE.json",
+      "sha256": "d1621736835d24489b010c703afc5bb9cca32ad05f176a071a5e2d4f04272891",
+      "case": "N20-B04-cycling",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-cycling\\505\\COMPLETE.json",
+      "sha256": "f256745f280f2517e2833d1361053766fcdcf0482a4caa7e82ae4b98609afefc",
+      "case": "N20-B04-cycling",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-walking\\101\\COMPLETE.json",
+      "sha256": "987ac33552ebee3ab80e8f11fea29513fd6d00974efabc76b2404fedf6dc0bc3",
+      "case": "N20-B04-walking",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-walking\\202\\COMPLETE.json",
+      "sha256": "f8b495153b8690c7679bdd11c65e59fae37a3222fe535e3aba972d8c3736d196",
+      "case": "N20-B04-walking",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-walking\\303\\COMPLETE.json",
+      "sha256": "89481e950678f39318d55b79a1fc067ab8b146fc1319eb58ae12e66071698979",
+      "case": "N20-B04-walking",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-walking\\404\\COMPLETE.json",
+      "sha256": "fbf75f100d7940f0553fce458d23d74df9e32e1fe4f855aa14a47e085cd75b00",
+      "case": "N20-B04-walking",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-walking\\505\\COMPLETE.json",
+      "sha256": "a22b2d28d049b93d421148d5c9561243290ba14e2bc33d2cacddf5ead364ce10",
+      "case": "N20-B04-walking",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-driving\\101\\COMPLETE.json",
+      "sha256": "c26c17deb7c3f297c7bfebb0a058b3e29ab8f7598b82cee1e62cbb0738cf9855",
+      "case": "N20-B08-driving",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-driving\\202\\COMPLETE.json",
+      "sha256": "f1ddb53684ec318c5b7b14bb9c068cb1dfefd138d882a3bec580bf6c2436b0fe",
+      "case": "N20-B08-driving",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-driving\\303\\COMPLETE.json",
+      "sha256": "a630faa304297dbad40b14dadbcafebd66e160f88c2718bc2f41718cbe8bb266",
+      "case": "N20-B08-driving",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-driving\\404\\COMPLETE.json",
+      "sha256": "1c434d328b0b33e195388b53703f4f2c0a092c1dc8b757414f8c528ed2ebcdcf",
+      "case": "N20-B08-driving",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-driving\\505\\COMPLETE.json",
+      "sha256": "2ecf81875e59ad1969e2139e475915875ade1d5a91a1d6cb6a4f579db439533d",
+      "case": "N20-B08-driving",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-cycling\\101\\COMPLETE.json",
+      "sha256": "0c8e37c3d7b21edf3b3277aaa97ff9909210d45ebe1ac18cc3512ca3b40f9faa",
+      "case": "N20-B08-cycling",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-cycling\\202\\COMPLETE.json",
+      "sha256": "f64cbbe3d1458ad82997ad13f4809b6612cede2155c1754a46d20a1428903114",
+      "case": "N20-B08-cycling",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-cycling\\303\\COMPLETE.json",
+      "sha256": "568ea5af16c85bbdf45e7b49574720be976b4cbe1d050ee482950c3e71009069",
+      "case": "N20-B08-cycling",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-cycling\\404\\COMPLETE.json",
+      "sha256": "ac45b98905314e37801b145b4cb881dc87c71bf4a211b0f0baafd8003b236181",
+      "case": "N20-B08-cycling",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-cycling\\505\\COMPLETE.json",
+      "sha256": "d21b5696b2a7b6df896df1979acbc991c61604ca0f408a6a39d1f6380b9fce91",
+      "case": "N20-B08-cycling",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-walking\\101\\COMPLETE.json",
+      "sha256": "3ec6611d186d2fafd8979df703b7f941dc42c8e5535958c5fb67a966b1c8340c",
+      "case": "N20-B08-walking",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-walking\\202\\COMPLETE.json",
+      "sha256": "102b241643b71755386a5af6ee82bafc6afe4c3d201d736e25156c2b87cc1353",
+      "case": "N20-B08-walking",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-walking\\303\\COMPLETE.json",
+      "sha256": "dd1f0f0a7ed78c68d5728cb2efe1ac6802e61b09e7b53e66697f793eb36c9f30",
+      "case": "N20-B08-walking",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-walking\\404\\COMPLETE.json",
+      "sha256": "29c9bcf16829e61754f6b009fbd64025ccbe681e7197a8928fe039d92763ae0e",
+      "case": "N20-B08-walking",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-walking\\505\\COMPLETE.json",
+      "sha256": "23478b47f6b253722e210fa91e55d99f4d399c4ac90760564d0afdf12aa61f57",
+      "case": "N20-B08-walking",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-driving\\101\\COMPLETE.json",
+      "sha256": "cda6ae02ec1db222bfe9b52a88653fc2fa879ba70aaea430fc56c22479f5173c",
+      "case": "N50-B10-driving",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-driving\\202\\COMPLETE.json",
+      "sha256": "a7dfc64be4bcfb059d8a97e038faaf28bb644f705e98f1eaaf819acf0f38d26d",
+      "case": "N50-B10-driving",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-driving\\303\\COMPLETE.json",
+      "sha256": "7ef0d594aea03347e7455135b2f4731a51e1ac139f7a5d33bacf5e2af2f76003",
+      "case": "N50-B10-driving",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-driving\\404\\COMPLETE.json",
+      "sha256": "ec07cd96ba587836fb1f62bab9f19aeeb83befdd1db6dbd8cad40334a03cf6c8",
+      "case": "N50-B10-driving",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-driving\\505\\COMPLETE.json",
+      "sha256": "ec14248af9a8b8876074b782e7c426ce55a6c5c0ef3cd8a16bf55b18ad14a34f",
+      "case": "N50-B10-driving",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-cycling\\101\\COMPLETE.json",
+      "sha256": "b83397ff7b3e96405d809ce4d0eba22a256c64b58e6b43fa3ba269557a25d9a5",
+      "case": "N50-B10-cycling",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-cycling\\202\\COMPLETE.json",
+      "sha256": "d8c1e6430bd520b28a885ebaa2bf0323f2ee877452547f18a4f4688e56cdc79f",
+      "case": "N50-B10-cycling",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-cycling\\303\\COMPLETE.json",
+      "sha256": "ed525aec3bd2c963d2cc33563ddd235f2ba036068f33d1ae458879824390ed69",
+      "case": "N50-B10-cycling",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-cycling\\404\\COMPLETE.json",
+      "sha256": "9d90103f04fa5c0df75a332511613a86450aee8bc38fb955ef011230fef778fa",
+      "case": "N50-B10-cycling",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-cycling\\505\\COMPLETE.json",
+      "sha256": "8a1ef77831570e530c7a110732ead25a14333837f3ec8bc7820e2c19011ea672",
+      "case": "N50-B10-cycling",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B10-walking\\101\\COMPLETE.json",
+      "sha256": "f2feed9d6ed8d2db4b97c20651ad9a771e743219dd9165d5bcda1cc66f2e9a81",
+      "case": "N50-B10-walking",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B10-walking\\202\\COMPLETE.json",
+      "sha256": "cdf1700719981b122205923c01b1d0a19c05f9f854de72e898fae55dabbc790f",
+      "case": "N50-B10-walking",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B10-walking\\303\\COMPLETE.json",
+      "sha256": "9fb7fc592dc925c83046916326ce93727f4bc48ddf2bcc09cf5c5f5a3b7c1b76",
+      "case": "N50-B10-walking",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B10-walking\\404\\COMPLETE.json",
+      "sha256": "519b35e13bdc5094702ca0860e02c5f8681228c94ec83427ac909f768b6f0ac6",
+      "case": "N50-B10-walking",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B10-walking\\505\\COMPLETE.json",
+      "sha256": "7d46a09525a582139c04b2bbd5744091126e2f68634090143e2a71ffd985edab",
+      "case": "N50-B10-walking",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\101\\COMPLETE.json",
+      "sha256": "2c29c30f8a3b5a1807c9794e05214be02eece40b867ac621fdaf5981df67a038",
+      "case": "N50-B04-driving",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\202\\COMPLETE.json",
+      "sha256": "a7209d465bc17e52132f4b736e59628e0befdba699d0b97d5437155e8b60d49a",
+      "case": "N50-B04-driving",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\303\\COMPLETE.json",
+      "sha256": "6b091e58e11f79a8c141486892de38caecfa275579b81f7356a26d1ffb39f98c",
+      "case": "N50-B04-driving",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\404\\COMPLETE.json",
+      "sha256": "2ce8f44c87558ceda9fc4923d6f0246f04e866b8ab39394cfdb45d0863ee857b",
+      "case": "N50-B04-driving",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\505\\COMPLETE.json",
+      "sha256": "0b3dd36f6a835600f236b7b57bd229bc6da43f319f33a743ad7da7258f0ed3a3",
+      "case": "N50-B04-driving",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B04-cycling\\101\\COMPLETE.json",
+      "sha256": "34391279e5f2a04b24905570b9783464d6ffa18c3018a22092bf275b71bf1f49",
+      "case": "N50-B04-cycling",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B04-cycling\\202\\COMPLETE.json",
+      "sha256": "c950ff8668085d5932051426e5465832ae08959234ec877aa363b1f49e6385c7",
+      "case": "N50-B04-cycling",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B04-cycling\\303\\COMPLETE.json",
+      "sha256": "4740255bf9a084ab2407c64c66f387bf6dbc3f1034b444ef45482884ce2cffb2",
+      "case": "N50-B04-cycling",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B04-cycling\\404\\COMPLETE.json",
+      "sha256": "f3957f634216eeffb439cd1f27653acf3c86ff1398896653d54b3391240f1bc0",
+      "case": "N50-B04-cycling",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B04-cycling\\505\\COMPLETE.json",
+      "sha256": "3bb4e96ae3635906c58f09249db1c7530be0287ab15656b8e6ee2c31e6a2de97",
+      "case": "N50-B04-cycling",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-b04-recovery\\cases\\N50-B04-walking\\101\\COMPLETE.json",
+      "sha256": "40e4d9f2c69133c776193c3de3e3d5a668d1ff2718df46542a6943db36537c88",
+      "case": "N50-B04-walking",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-b04-recovery\\cases\\N50-B04-walking\\202\\COMPLETE.json",
+      "sha256": "80dc18971c880458b9ff877d076f91a7ad316958348253aa302ef554aaf59a28",
+      "case": "N50-B04-walking",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-b04-recovery\\cases\\N50-B04-walking\\303\\COMPLETE.json",
+      "sha256": "d6569c6c37223a70eb355f808419c030042c8bb345cbff5b2e3968471500430e",
+      "case": "N50-B04-walking",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-b04-recovery\\cases\\N50-B04-walking\\404\\COMPLETE.json",
+      "sha256": "d36e0bca50da18fb7f98f7003f9e355b1cac3548f16d9eecf26bf23c6c64f9f4",
+      "case": "N50-B04-walking",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-b04-recovery\\cases\\N50-B04-walking\\505\\COMPLETE.json",
+      "sha256": "d18d516681dd24ec5d3cdbdb3f69ee24eec7a3a5055520957e05d3c0901d01fd",
+      "case": "N50-B04-walking",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-driving\\101\\COMPLETE.json",
+      "sha256": "a9dd349cfab7983b4c02dae587543b1e3f0ca507b4b17a2e38cd939de1eb3e93",
+      "case": "N50-B08-driving",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-driving\\202\\COMPLETE.json",
+      "sha256": "32e403723bc82de415262edde34a12effc927a56855f40f0c75c8e07c5a9c415",
+      "case": "N50-B08-driving",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-driving\\303\\COMPLETE.json",
+      "sha256": "63b9486603e4107385d82903af2781ffa26282becfc77c76bad55f1da2667083",
+      "case": "N50-B08-driving",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-driving\\404\\COMPLETE.json",
+      "sha256": "28c5293d4eda3050094742abfbb46914abc873a3b1db434ec6baaf4652f3b497",
+      "case": "N50-B08-driving",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-driving\\505\\COMPLETE.json",
+      "sha256": "98893cd8a3f0599a0dc71add679cc2b8fff247acb3901244f9122f719e6523de",
+      "case": "N50-B08-driving",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-cycling\\101\\COMPLETE.json",
+      "sha256": "2a172f0e4adb7cd622dde1a4d603f6c8b3fe8de148b6b498b4e9a1e94a604833",
+      "case": "N50-B08-cycling",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-cycling\\202\\COMPLETE.json",
+      "sha256": "cfb6dedb41ac5724a76815855154d649d7f810bc05d2dd9f32009d1a501af05c",
+      "case": "N50-B08-cycling",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-cycling\\303\\COMPLETE.json",
+      "sha256": "dbd6ba5ce06126c8aedf3069678e67383d504ac8efb170b61910a146e5acc5a9",
+      "case": "N50-B08-cycling",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-cycling\\404\\COMPLETE.json",
+      "sha256": "0fe5ae4f7695778981cb9e2a2f10cc7db0d3cb205e3013432fd6a6b7042863c4",
+      "case": "N50-B08-cycling",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-cycling\\505\\COMPLETE.json",
+      "sha256": "aeea786412a61fa0e40529451b13ab89cb673f31bf7cca69123102c000d4f554",
+      "case": "N50-B08-cycling",
+      "seed": 505
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-walking\\101\\COMPLETE.json",
+      "sha256": "12d06c8840b4af9afd3e0bbb5fdd026816d08add56f298d87b097be17d8beff3",
+      "case": "N50-B08-walking",
+      "seed": 101
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-walking\\202\\COMPLETE.json",
+      "sha256": "4ac6d47b9f90665fc3bc6be0f107e3b3eb8a164579c85dc09db035dae5fb3cd4",
+      "case": "N50-B08-walking",
+      "seed": 202
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-walking\\303\\COMPLETE.json",
+      "sha256": "2f875bcb8d4ace708c2ecbefcbe74b0c5b7e1e08f8f4a46a26570dd2703ea0d9",
+      "case": "N50-B08-walking",
+      "seed": 303
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-walking\\404\\COMPLETE.json",
+      "sha256": "5e6ab7d0db26cdebe6e68207c779465d94e7513a148380d579e1312183ff75b6",
+      "case": "N50-B08-walking",
+      "seed": 404
+    },
+    {
+      "artifact": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-walking\\505\\COMPLETE.json",
+      "sha256": "0c345e5065682c32fdc17493a8a01e2c3c0086145808984c9417f0f9e91992bd",
+      "case": "N50-B08-walking",
+      "seed": 505
+    }
+  ],
+  "pending": [],
+  "time": "2026-12-06T12:22:28.774655+00:00",
+  "archives_preserved": true
+}

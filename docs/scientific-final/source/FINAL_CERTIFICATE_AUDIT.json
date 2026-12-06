@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "domains": 27,
+  "ABC_comparisons": 135,
+  "references": {
+    "exact": 9,
+    "preliminary": 18
+  },
+  "distinct_certificate_appearances_checked": 474088,
+  "certificate_databases": 32,
+  "scope": "Sealed-artifact hashes, physical/claims signatures, stored independent replay receipts and compatible numeric variants; no new optimization or physical reevaluation",
+  "original_results_preserved": true
+}

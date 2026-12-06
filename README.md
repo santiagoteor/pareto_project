@@ -1,3 +1,32 @@
+# Vehicles: final scientific campaign
+
+The definitive combined SPF–EB campaign is complete: **27 domains, 135 paired A/B/C comparisons, 9 exact N8 references and 18 preliminary N20/N50 references**. Do not resume historical recovery controllers to analyze these results.
+
+- Scientific direction: [RESEARCH_CHARTER.md](RESEARCH_CHARTER.md).
+- Final reproducibility and installation: [docs/scientific-final/REPRODUCIBILIDAD.md](docs/scientific-final/REPRODUCIBILIDAD.md).
+- Scientific report: [docs/scientific-final/analysis/INFORME_CIENTIFICO.md](docs/scientific-final/analysis/INFORME_CIENTIFICO.md).
+- Analysis notebooks: [notebooks/README.md](notebooks/README.md).
+- Interactive final results: [research-explorer/final.html](research-explorer/final.html). Older campaigns remain separate.
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt -r requirements-analysis.txt
+.\.venv\Scripts\python.exe -B run.py analysis analyze
+.\.venv\Scripts\python.exe -B run.py analysis figures
+```
+
+Archived analysis needs no OSRM. New acquisition needs the documented OSRM datasets and external dependencies; it is not launched by these commands. New scientific runs use explicit prepared inputs and a new ID: `python -B run.py official --config configs/final-prepared/N8-B10-driving.json --run-id NEW-ID --seed 101 --validate-only`. Remove `--validate-only` only to intentionally start a new experiment; repeat the identical command to resume. These final configurations dispatch to the same approved campaign executor, not the historical fixed-per-job budget path.
+
+No unsupported historical rate becomes zero. H is a historical planning index, not an individual crash probability. Exactness is restricted to the acquired multigraph. Five seeds measure algorithmic variation. Original results, raw inputs and frozen runtimes are preserved.
+
+---
+
+## Historical project documentation (preserved)
+
+# Referencia oficial actual
+
+La implementaci?n aprobada BR-G0/H1/inicializaci?n com?n/DP se documenta en [OFFICIAL_ROUTING.md](docs/OFFICIAL_ROUTING.md). Entrada: `python -B run.py official --config configs/official-routing-B.json --run-id ID --seed 101`. Los comandos y descripciones siguientes se conservan como historia de arquitecturas anteriores; no sustituyen esa referencia. No se ha lanzado la campa?a definitiva.
+
 # pareto_project ? reproducible biobjective last-mile experiments
 
 ## Separate arc-based routing architecture ? validated pilot

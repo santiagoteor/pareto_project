@@ -8,3 +8,6 @@ pandas==3.0.5
 Pillow==10.1.0
 networkx==3.6.1
 tqdm==4.67.1
+
+# Incremental certified-result consolidation; no private auxiliary import
+ijson==3.6.0

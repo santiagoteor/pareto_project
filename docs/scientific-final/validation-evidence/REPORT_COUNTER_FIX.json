@@ -1,0 +1,161 @@
+{
+  "complete": true,
+  "error": "KeyError evaluation_requests during derived report only",
+  "cause": "Counter keys with value zero were never materialized when a completed scalarization made no evaluation calls",
+  "scientific_results_and_certificates_unchanged": true,
+  "original_frozen_report_preserved": true,
+  "before_source_sha256": "ab12dc48b33b8ef02193797b220b097a5ceb4c63c00884a6a709b1e5599e8309",
+  "after_source_sha256": "f04cd70fbcf6b72d9775636c4bea5bc5484bfa75c0e5e121e541eabba279dd85",
+  "examples": [
+    {
+      "file": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\101\\jobs\\C-weighted-4.json",
+      "missing_zero_counters": [
+        "evaluation_requests",
+        "distinct_plans",
+        "requests"
+      ],
+      "consulted_plans": 0,
+      "new_budget_units": 0,
+      "complete": true
+    },
+    {
+      "file": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\303\\jobs\\C-weighted-4.json",
+      "missing_zero_counters": [
+        "evaluation_requests",
+        "distinct_plans",
+        "requests"
+      ],
+      "consulted_plans": 0,
+      "new_budget_units": 0,
+      "complete": true
+    },
+    {
+      "file": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\404\\jobs\\A-cost.json",
+      "missing_zero_counters": [
+        "evaluation_requests",
+        "distinct_plans",
+        "requests"
+      ],
+      "consulted_plans": 0,
+      "new_budget_units": 0,
+      "complete": true
+    },
+    {
+      "file": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\404\\jobs\\C-epsilon-0.json",
+      "missing_zero_counters": [
+        "evaluation_requests",
+        "distinct_plans",
+        "requests"
+      ],
+      "consulted_plans": 0,
+      "new_budget_units": 0,
+      "complete": true
+    },
+    {
+      "file": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\404\\jobs\\C-epsilon-1.json",
+      "missing_zero_counters": [
+        "evaluation_requests",
+        "distinct_plans",
+        "requests"
+      ],
+      "consulted_plans": 0,
+      "new_budget_units": 0,
+      "complete": true
+    },
+    {
+      "file": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\404\\jobs\\C-epsilon-2.json",
+      "missing_zero_counters": [
+        "evaluation_requests",
+        "distinct_plans",
+        "requests"
+      ],
+      "consulted_plans": 0,
+      "new_budget_units": 0,
+      "complete": true
+    },
+    {
+      "file": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\404\\jobs\\C-weighted-0.json",
+      "missing_zero_counters": [
+        "evaluation_requests",
+        "distinct_plans",
+        "requests"
+      ],
+      "consulted_plans": 0,
+      "new_budget_units": 0,
+      "complete": true
+    },
+    {
+      "file": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\404\\jobs\\C-weighted-1.json",
+      "missing_zero_counters": [
+        "evaluation_requests",
+        "distinct_plans",
+        "requests"
+      ],
+      "consulted_plans": 0,
+      "new_budget_units": 0,
+      "complete": true
+    },
+    {
+      "file": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\404\\jobs\\C-weighted-2.json",
+      "missing_zero_counters": [
+        "evaluation_requests",
+        "distinct_plans",
+        "requests"
+      ],
+      "consulted_plans": 0,
+      "new_budget_units": 0,
+      "complete": true
+    },
+    {
+      "file": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\404\\jobs\\C-weighted-3.json",
+      "missing_zero_counters": [
+        "evaluation_requests",
+        "distinct_plans",
+        "requests"
+      ],
+      "consulted_plans": 0,
+      "new_budget_units": 0,
+      "complete": true
+    },
+    {
+      "file": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\404\\jobs\\C-weighted-4.json",
+      "missing_zero_counters": [
+        "evaluation_requests",
+        "distinct_plans",
+        "requests"
+      ],
+      "consulted_plans": 0,
+      "new_budget_units": 0,
+      "complete": true
+    },
+    {
+      "file": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\505\\jobs\\C-weighted-3.json",
+      "missing_zero_counters": [
+        "evaluation_requests",
+        "distinct_plans",
+        "requests"
+      ],
+      "consulted_plans": 0,
+      "new_budget_units": 0,
+      "complete": true
+    },
+    {
+      "file": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\505\\jobs\\C-weighted-4.json",
+      "missing_zero_counters": [
+        "evaluation_requests",
+        "distinct_plans",
+        "requests"
+      ],
+      "consulted_plans": 0,
+      "new_budget_units": 0,
+      "complete": true
+    }
+  ],
+  "completed_cell_hashes_before": {
+    "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\101\\COMPLETE.json": "2c29c30f8a3b5a1807c9794e05214be02eece40b867ac621fdaf5981df67a038",
+    "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\202\\COMPLETE.json": "a7209d465bc17e52132f4b736e59628e0befdba699d0b97d5437155e8b60d49a",
+    "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\303\\COMPLETE.json": "6b091e58e11f79a8c141486892de38caecfa275579b81f7356a26d1ffb39f98c",
+    "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\404\\COMPLETE.json": "2ce8f44c87558ceda9fc4923d6f0246f04e866b8ab39394cfdb45d0863ee857b",
+    "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\505\\COMPLETE.json": "0b3dd36f6a835600f236b7b57bd229bc6da43f319f33a743ad7da7258f0ed3a3"
+  }
+}

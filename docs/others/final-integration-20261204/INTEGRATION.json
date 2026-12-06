@@ -1,0 +1,19 @@
+{
+  "branch": "santiago/final-integration-20261204",
+  "main_before": "b4fba0b2087e8dd725a1766d1a7380da456c42f7",
+  "github_pr_create_error": "HTTP 403 Resource not accessible by integration",
+  "merge_performed": false,
+  "pending": "Create/review/merge PR through GitHub UI; integration app HTTP403; no merge or branch deletion performed",
+  "compare_url": "https://github.com/santiagoteor/pareto_project/compare/main...santiago/final-integration-20261204",
+  "open_prs": [
+    14,
+    16
+  ],
+  "website_local_changes_preserved_unstaged": true,
+  "validated_code_commit": "ddf6a201a81d77b08ad59a733df9711c02ec9ac2",
+  "implementation_commit": "18e6f69",
+  "documentation_commit": "fa15c59",
+  "push": "Initial integration branch push succeeded; final validated recovery/receipt commit push follows",
+  "main_remote": "b4fba0b2087e8dd725a1766d1a7380da456c42f7",
+  "new_pr_url": "https://github.com/santiagoteor/pareto_project/pull/new/santiago/final-integration-20261204"
+}

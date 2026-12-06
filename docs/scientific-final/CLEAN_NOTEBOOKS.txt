@@ -1,0 +1,22 @@
+..\.venv\Scripts\python.exe : 
+E:\UPV\Proyectos\Vehicles\pareto-consolidation-validation\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: 
+Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional 
+selector thread for add_reader support via tornado. Use 
+`asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+En línea: 7 Carácter: 1
++ ..\.venv\Scripts\python.exe -B scripts/validate_final_notebooks.py *> ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (E:\UPV\Proyecto...d this warning.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self._get_loop()
+00_Complete_Scientific_Analysis.ipynb
+01_Data_and_Historical_Involvement.ipynb
+02_Experimental_Design.ipynb
+03_Pareto_Fronts.ipynb
+04_ABC_Comparison.ipynb
+05_Budget_Analysis.ipynb
+06_Robustness_and_Exact_Validation.ipynb
+07_Computational_Performance.ipynb
+08_Paper_Tables_and_Figures.ipynb
+09_Web_Data_Export.ipynb

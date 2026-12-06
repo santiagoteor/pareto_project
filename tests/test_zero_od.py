@@ -4,7 +4,7 @@ activate()
 from src.arc_routing.search import Oracle,solve_native
 from src.arc_routing.catalogue import terminal
 from src.arc_routing.common import key,load_rules
-from test_arc_routing import fixture
+from tests.test_arc_routing import fixture
 import inspect
 @unittest.skipUnless('runtime-snapshots' in inspect.getsourcefile(Oracle),'Run with the isolated zero-OD runtime')
 class ZeroTests(unittest.TestCase):

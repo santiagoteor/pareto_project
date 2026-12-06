@@ -1,3 +1,23 @@
+# Current scientific viewer — 3 December 2026
+
+Open `index.html` locally. The main page now selects replay-certified combined-H pilot results automatically by neighborhood, mode and size, using an explicit common-instance cohort. N8 shows its exact acquired-domain reference when available, with optional weighted-sum/epsilon overlays from actual archived provenance. No exact/heuristic union is invented. Pilots, incomplete comparisons and missing configurations are labeled explicitly. Full route geometry, individual tours, repeated playback, cost budget, CSV and SVG/PNG controls reuse the existing shared player/plot.
+
+`archivo-experimental.html` preserves earlier observed/Poisson/NB and development archives. Its four Pareto method views and old datasets remain available without dominating the main presentation. The historical data.json, SOURCE_MANIFEST and scientific source documents remain unchanged.
+
+Reproduce the CURRENT export, without fitting, routing or optimization:
+
+```powershell
+.\.venv\Scripts\python.exe -B -m scripts.export_combined_explorer
+.\.venv\Scripts\python.exe -B research-explorer/build.py --reuse-data
+.\.venv\Scripts\python.exe -B -m scripts.check_overnight_explorer
+```
+
+Selection policy: configs/research-explorer-cases.json; source hashes: COMBINED_SOURCE_MANIFEST.json. The combined archive uses the same standard native gzip-decompression pattern as existing route-data.js, reducing the current artifact from5.5MBtoapproximately0.6MB. No backend/network/API is required. A cohort may be changed only after validating the common instance across its modes; old results are not silently mixed with replacement instances. No production result or N20/N50 front is synthesized.
+
+Focused Chrome checks pass at1366×768and390×844: current exact/method views, maps, repeated animation, tour selection, budget, CSV, missingN50state, historical archive and no JavaScript errors/horizontal overflow. Receipt: qa/OVERNIGHT_VALIDATION.json. Internal execution/PR details stay in docs/combined-history-integration/OVERNIGHT.md rather than the scientific interface.
+
+## Earlier documentation (historical context)
+
 # Vehicles · Research Explorer
 
 Offline scientific methodology and results presentation in Spanish. **Open `index.html` directly in a browser.** No server, framework, npm, CDN, account, API key or network access is required for the experience. Optional source links/DOIs require access when clicked. This folder is a local website within the research repository; no separate hosting deployment is required.
@@ -171,3 +191,10 @@ are covered by the focused browser check.
 See docs/explorer-method-comparison/README.md for exact generation commands,
 SPF source/validation limits and reporting/ for real archive tables plus an empty
 definitive template. Local entry point remains index.html; no service is needed.
+
+## Recovered method views and combined archive
+
+See [Explorer recovery handover](../docs/explorer-recovery/HANDOVER.md).
+The shared PR11 plot and exact references coexist with PR14 combined archives.
+Use `python -B scripts/check_explorer_recovery.py` for focused offline UI checks.
+No old partial-index result is converted into the combined indicator.

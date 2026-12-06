@@ -1,0 +1,9 @@
+{
+  "canonical_source": "src/arc_routing/campaign_execution.py:131",
+  "canonical_tolerance": 1e-08,
+  "auxiliary_previous_tolerance": 1e-09,
+  "archived_membership_checks": 1008585,
+  "classification_differences": 0,
+  "scientific_implementation_changed": false,
+  "scope": "Reporting aligned to existing approved predicate, no new scientific tolerance"
+}

@@ -1,0 +1,3 @@
+# Optional original data/statistical pipeline; not needed to analyze archived fronts.
+osmium==4.3.2
+statsmodels==0.15.0
