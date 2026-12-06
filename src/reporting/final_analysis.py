@@ -125,8 +125,12 @@ def summarize(rows,groups,metrics):
             out.append(dict(zip(groups,key),metric=metric,n=len(v),median=statistics.median(v),q1=q[0],q3=q[2],IQR=q[2]-q[0],mean=statistics.mean(v),minimum=min(v),maximum=max(v)))
     return out
 
+def verify_evidence(evidence):
+    evidence=Path(evidence);manifest=read(evidence.parent/'SOURCE_MANIFEST.json')
+    if digest(evidence)!=manifest['evidence_sha256']:raise ValueError('Frozen analysis evidence changed')
+
 def analyze(evidence=DEFAULT/'evidence.json',out=DEFAULT/'analysis'):
-    evidence=Path(evidence);out=Path(out);data=read(evidence)
+    evidence=Path(evidence);out=Path(out);verify_evidence(evidence);data=read(evidence)
     rows=[];budgets=[];validation=[];performance=[];inventory=[];paired=[];epsilon=[];frontrows=[]
     for d in data['domains']:
         size,area,mode=d['case'].split('-');inventory.append(dict(case=d['case'],size=int(size[1:]),area=area,mode=mode,parcels={8:60,20:150,50:375}[int(size[1:])],source=d['source'],source_sha256=d['manifest_sha256'],reference='exact acquired domain' if size=='N8' else 'preliminary seed 42'))

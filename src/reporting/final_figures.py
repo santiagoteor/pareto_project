@@ -1,14 +1,14 @@
 """Publication plots from frozen final evidence; no new scientific evaluations."""
 from pathlib import Path
 import csv,json
-from src.reporting.final_analysis import read,DEFAULT,analyze,save,digest
+from src.reporting.final_analysis import read,DEFAULT,analyze,save,digest,verify_evidence
 
 def figures(evidence=DEFAULT/'evidence.json',out=DEFAULT/'analysis/FIGURAS_ARTICULO'):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
     from matplotlib.ticker import ScalarFormatter
-    out=Path(out);out.mkdir(parents=True,exist_ok=True);data=read(evidence)
+    out=Path(out);out.mkdir(parents=True,exist_ok=True);verify_evidence(evidence);data=read(evidence)
     plt.rcParams.update({'font.family':'DejaVu Sans','font.size':10,'axes.spines.top':False,'axes.spines.right':False,'svg.fonttype':'none','savefig.bbox':'tight'})
     palette={'A':'#222222','B':'#009E73','C':'#0072B2','weighted_sum':'#0072B2','epsilon_constraint':'#D55E00','exact':'#777777'}
     records=[]
