@@ -3,10 +3,12 @@
   "platform": "Windows",
   "isolated_environment": "E:/UPV/Proyectos/Vehicles/pareto-consolidation-validation/.venv",
   "pip_check": "No broken requirements found",
-  "source_kind": "isolated working-tree export, not yet committed clone",
-  "focused_tests": 53,
+  "source_kind": "clean clone plus new isolated venv; original project access forbidden",
+  "focused_tests": 56,
   "final_dispatch_tests": 2,
   "notebooks": 10,
   "linux_validated": false,
-  "independent_researcher_reproduction": false
+  "independent_researcher_reproduction": false,
+  "clean_committed_clone": true,
+  "tested_commit": "ded11af"
 }

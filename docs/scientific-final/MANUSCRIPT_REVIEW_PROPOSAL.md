@@ -26,11 +26,15 @@ SPF–EB delivery metadata and coefficients are transcribed, without fitting, in
 
 Short access fragments may use the approved mode-specific contextual projection to an adjacent supported physical corridor within a 50 m bound. Such contributions are spatial approximations, distinguished from direct OSM-lineage support; they do not justify inventing connectivity or modifying physical OSRM times. Controlled reserve-customer substitutions and coincident-service recovery are traced in the frozen domain records.
 
+The existing statistical validation report finds SPF better than its null comparison in12 temporal/spatial tests by the reported likelihood criterion. EB improves the likelihood comparison against raw history, while raw history has lower MAE in all six temporal comparisons. Fractional event allocations imply quasi-likelihood interpretation; reported paired intervals do not account for spatial dependence, and SPF calibration is not a measured calibration of EB. These qualified findings support a historical planning index, not a claim of improved route-level crash prediction. The source report and complete coefficients are retained in statistical-evidence/ and MODEL_PARAMETERS.csv.
+
 ## 3. Solution methodology
 
 Classical savings and iterated-local-search references are retained [@R15; @R16]; weighted-sum and epsilon-constraint scalarizations follow the established literature [@R19; @R5]. The closed architecture combines geometric BR-G0 CWS/ILS, the corrected H1 candidate treatment, a common prospective initialization, exact biobjective dynamic programming for fixed customer plans and independent weighted-sum and epsilon-constraint searches thereafter. The common initialization uses economic, historical and compromise guidance; it is not selected retrospectively from the final portfolios. A has an economic-search budget of 2,400 queried plans. Each independent C optimizer has its own approved budget of 2,400 queried plans, including initialization, distributed over five weighted jobs (weights 0, 0.25, 0.5, 0.75, 1) or three frozen epsilon targets. The C union thus aggregates two optimizers and is not an equal-total-effort competitor to A. B performs full fixed-plan path DP rather than a customer-plan search. Cache reuse does not enlarge this search budget. Seeds are 101, 202, 303, 404 and 505; the maximum iteration count and patience remain 100 and 20.
 
 Exact N8 results concern the acquired finite path domain and operational model. They do not prove global Pareto optimality over every physically possible city route. All reported fronts preserve method provenance; exploratory discoveries must not be described as admissible solutions to an epsilon target they violate.
+
+For each queried plan, DP retains the complete nondominated physical-path front. Scalarization selects an incumbent for the search trajectory; the certified archive is not restricted to the final scalarization winner. This allows a weighted-guided plan search to retain vectors beyond its scalar optimum. Epsilon results distinguish target-admissible solutions from exploratory discoveries.
 
 ## 4. Experimental design
 
@@ -58,6 +62,10 @@ At +5% cost allowance, the median paired reduction is 5.95% for B and 9.75% for 
 ### 5.2. Exact validation and algorithmic variability
 
 Across the nine N8 cases and five seeds, weighted sum recovers every exact vector in45/45 case–seed views, epsilon-constraint in5/45, and the nondominated union in45/45. The union is not an independent optimizer. Three constrained targets need not recover the complete unconstrained frontier; these counts do not alone rank the methods. VALIDACION_N8.csv reports coverage, IGD+ and endpoint gaps against common frozen references. Physical witnesses sharing an objective vector are distinguished from distinct vectors.
+
+The original independent epsilon jobs attain 376/405 targets:135/135 for N8,119/135 for N20 and122/135 for N50. For all135 N8 jobs, the best attained cost matches the acquired-domain exact admissible cost to numerical precision (maximum absolute gap below4×10⁻¹⁵ EUR). Thus incomplete recovery of the unconstrained global frontier by epsilon does not indicate failure of these N8 constrained subproblems. The29 missed larger-instance targets are recorded as search outcomes, not proofs of infeasibility; no cross-discovered solution is credited as an independent epsilon attainment. See SUBPROBLEMAS_EPSILON.csv.
+
+At the5% budget, the median paired additional H reduction of C relative to B, normalized by each case’s H_A, is4.27 percentage points. This is computed from paired differences, not from subtraction of the two marginal medians.
 
 ### 5.3. Computational effort
 

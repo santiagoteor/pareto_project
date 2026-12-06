@@ -4809,11 +4809,49 @@
         "glims_dependency": "de7276760c0c069278dda7da77dc425168cef3425041f42c15eb3b4360c5cd91"
       },
       "copy_once": true
+    },
+    "cache/arc/scientific-final/certificates/4add453418b16da084d4804fbaad7946207ac493e7444337eb9bd966dfd0deec.sqlite": {
+      "bytes": 446464,
+      "role": "certified exact/preliminary reference store",
+      "copy_once": true,
+      "case": "N8-B10-cycling"
+    },
+    "cache/arc/scientific-final/certificates/466532eb5b065e8b91bd53969187488b34e5201c112e785da1dfcfab2ee27b9a.sqlite": {
+      "bytes": 61440,
+      "role": "certified exact/preliminary reference store",
+      "copy_once": true,
+      "case": "N8-B04-driving"
+    },
+    "cache/arc/scientific-final/certificates/a44e9a9d3c091c516f9b5e1c6630739b85a80a1952a2e217a8e164afc4cdf411.sqlite": {
+      "bytes": 135168,
+      "role": "certified exact/preliminary reference store",
+      "copy_once": true,
+      "case": "N8-B04-cycling"
+    },
+    "cache/arc/scientific-final/certificates/daf5b4eeff846125827325c70980902eddf8d5f94827e9b16ea0120f975f6f97.sqlite": {
+      "bytes": 45056,
+      "role": "certified exact/preliminary reference store",
+      "copy_once": true,
+      "case": "N8-B08-driving"
+    },
+    "cache/arc/scientific-final/certificates/e65ec4c41079151cbe8756892896d6cba7894fd6fbd00aa9a9dacbc005b3611b.sqlite": {
+      "bytes": 458752,
+      "role": "certified exact/preliminary reference store",
+      "copy_once": true,
+      "case": "N8-B08-cycling"
     }
   },
   "analysis_package": "evidence.json.gz + analysis modules + notebooks",
   "full_campaign_sources": "source/CONSOLIDATED_COMPLETION.json and original frozen runtime/source manifests",
   "original_inputs": "resources/reference-inputs.json; raw_data remains unchanged and is not included in the compact analysis package",
   "external_dependencies": "resources/glims-dependency.json; OSRM only for new acquisition",
-  "external_backup_created": false
+  "external_backup_created": false,
+  "storage_summary": {
+    "unique_prepared_inputs": 88,
+    "prepared_bytes": 9775787973,
+    "physical_databases": 32,
+    "physical_database_bytes": 15595675648,
+    "sqlite_not_copied": true,
+    "external_destination_not_selected": true
+  }
 }

@@ -22,8 +22,12 @@ Con prima máxima5%, medianas descriptivas de reducción relativa H frente a A: 
 
 ## Estado y pendientes explícitos
 
-La campaña científica está terminada. La consolidación editorial/de distribución tiene pendientes: revisión de coautores del borrador y vínculo estadístico de metadatos; declaraciones editoriales y derechos; respaldo externo real; distribución del paquete pesado completo y validación Linux. La prueba aislada es una exportación de árbol de trabajo, no aún un clon de un commit final. La compilación previa del manuscrito MDPI permanece preservada; no se ha integrado ni compilado la nueva propuesta separada.
+La campaña científica está terminada. La consolidación editorial/de distribución tiene pendientes: revisión de coautores del borrador y vínculo estadístico de metadatos; declaraciones editoriales y derechos; respaldo externo real; distribución del paquete pesado completo y validación Linux. La validación final usa un clon real de ded11af y el entorno nuevo;56tests y10notebooks pasan con acceso al proyecto original prohibido. Los ajustes posteriores son de presentación y tablas auxiliares, no del motor científico. La compilación previa del manuscrito MDPI permanece preservada; no se ha integrado ni compilado la nueva propuesta separada.
 
 No se afirma publicación web hasta verificar un despliegue. No hay un respaldo externo: scripts/package_final_analysis.py prepara una copia local con manifiesto, y scripts/package_official_inputs.py empaqueta entradas sin resultados ni checkpoints. Los SQLite grandes permanecen en su sitio y no se versionan.
 
 Estado Git,PRycomprobación web finales se registran en RELEASE_STATUS.json una vez realizadas. No se eluden revisiones ni protecciones. Leer RESEARCH_CHARTER.md,AGENTS.md y ARC_HANDOVER.md antes de continuar. Nunca reanudar r3–r7para producir estos análisis.
+
+
+### Subproblemas y evidencia exacta
+376/405objetivos epsilon alcanzados en sus búsquedas originales:135/135N8,119/135N20,122/135N50. No se acreditan descubrimientos cruzados. Los135subproblemas N8 igualan el coste admisible exacto a precisión numérica (<4e-15EUR). La recuperación del frente global por epsilon5/45no indica fallo de esos subproblemas restringidos. La mediana del beneficio adicional emparejado CvsBa+5%, normalizado por H_A, es4,27puntos porcentuales.

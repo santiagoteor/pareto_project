@@ -1,0 +1,57 @@
+{
+  "python": "3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]",
+  "interpreter": "E:\\UPV\\Proyectos\\Vehicles\\pareto-consolidation-validation\\.venv\\Scripts\\python.exe",
+  "kernels": "new kernel per notebook",
+  "results": [
+    {
+      "notebook": "00_Complete_Scientific_Analysis.ipynb",
+      "cells": 4,
+      "completed": true
+    },
+    {
+      "notebook": "01_Data_and_Historical_Involvement.ipynb",
+      "cells": 4,
+      "completed": true
+    },
+    {
+      "notebook": "02_Experimental_Design.ipynb",
+      "cells": 4,
+      "completed": true
+    },
+    {
+      "notebook": "03_Pareto_Fronts.ipynb",
+      "cells": 4,
+      "completed": true
+    },
+    {
+      "notebook": "04_ABC_Comparison.ipynb",
+      "cells": 4,
+      "completed": true
+    },
+    {
+      "notebook": "05_Budget_Analysis.ipynb",
+      "cells": 4,
+      "completed": true
+    },
+    {
+      "notebook": "06_Robustness_and_Exact_Validation.ipynb",
+      "cells": 4,
+      "completed": true
+    },
+    {
+      "notebook": "07_Computational_Performance.ipynb",
+      "cells": 4,
+      "completed": true
+    },
+    {
+      "notebook": "08_Paper_Tables_and_Figures.ipynb",
+      "cells": 4,
+      "completed": true
+    },
+    {
+      "notebook": "09_Web_Data_Export.ipynb",
+      "cells": 4,
+      "completed": true
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "url_tested": "http://127.0.0.1:36339/research-explorer/final.html",
+  "url_tested": "http://127.0.0.1:57953/research-explorer/final.html",
   "checks": [
     {
       "name": "complete index",
@@ -63,6 +63,14 @@
     },
     {
       "name": "no page overflow 390",
+      "passed": true
+    },
+    {
+      "name": "empty epsilon hides stale geometry",
+      "passed": true
+    },
+    {
+      "name": "budget selection synchronizes view and route",
       "passed": true
     }
   ],
