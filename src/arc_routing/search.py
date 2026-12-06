@@ -3,7 +3,7 @@ import copy,importlib,types,time,math
 from collections import Counter
 import numpy as np
 from .common import key
-from .catalogue import terminal,continuation_valid
+from .catalogue import terminal,continuation_valid,tour_continuations_valid
 from framework import dominates
 class MatrixView:
  """No persistent square network matrix; GLIMS may request temporary stop subarrays."""
@@ -47,11 +47,12 @@ class Oracle:
    legs=[self.cat['paths'][self.chosen[u,v][0]] for u,v in zip(chain,chain[1:])]
    c=sum(self.chosen[u,v][1] for u,v in zip(chain,chain[1:]));h=sum(self.chosen[u,v][2] for u,v in zip(chain,chain[1:]));duration=self.rule.preparation_min+self.rule.service_min*len(r)+sum(p['duration_s'] for p in legs)/60
    load=sum(float(self.instance['clients'][i-1]['Demand']) for i in r)
-   joins=[continuation_valid(self.cat,stop,a['id'],b['id']) for stop,a,b in zip(r,legs,legs[1:])]
+   joins=[tour_continuations_valid(self.cat,r,[a['id'] for a in legs])]
    self.route_cache[k]={'order':list(r),'path_ids':[p['id'] for p in legs],'cost_eur':c,'historical_partial':h,'duration_min':duration,'load':load,'feasible':load<=self.rule.capacity and duration<=self.rule.maximum_duration_min+1e-8 and all(joins),'continuations_valid':all(joins)}
   else:self.stats['route_cache_hits']+=1
   return self.route_cache[k]
  def assemble(self,plan,rr):
+  if len(plan)!=len(rr) or [list(r) for r in plan]!=[list(t['order']) for t in rr]:raise ValueError('Assembled tours differ from the complete logistical plan')
   full=Counter(i for r in plan for i in r)==Counter(range(1,self.n+1))
   ids=[pid for r in rr for pid in r['path_ids']];paths=[self.cat['paths'][pid] for pid in ids]
   row={'id':key([list(plan),ids]),'plan':[list(r) for r in plan],'tours':rr,'path_ids':ids,'objectives':[sum(r['cost_eur'] for r in rr),sum(r['historical_partial'] for r in rr)],'feasible':full and all(r['feasible'] for r in rr),'distance_m':sum(p['distance_m'] for p in paths),'duration_min':sum(r['duration_min'] for r in rr),'travel_duration_s':sum(p['duration_s'] for p in paths),'historical_objective_is_partial':True,'unsupported_is_zero':False,'full_route_historical_index':None}
@@ -99,7 +100,7 @@ class Oracle:
       t['cost_eur']+=p['travel_cost_eur']-old['travel_cost_eur']
       t['historical_partial']+=self.path_history[pid]-self.path_history[old['id']]
       t['duration_min']+=(p['duration_s']-old['duration_s'])/60
-      joins=all(continuation_valid(self.cat,stop,a,b) for stop,a,b in zip(t['order'],t['path_ids'],t['path_ids'][1:]))
+      joins=tour_continuations_valid(self.cat,t['order'],t['path_ids'])
       t['continuations_valid']=joins
       t['feasible']=t['load']<=self.rule.capacity and t['duration_min']<=self.rule.maximum_duration_min+1e-8 and joins
       if hasattr(self,'certify_tour'):t=self.certify_tour(t)

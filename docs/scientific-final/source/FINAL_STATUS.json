@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "domains": 27,
+  "ABC_comparisons": 135,
+  "exact_references": 9,
+  "preliminary_references": 18,
+  "new_comparisons": 5,
+  "preserved_comparisons": 130,
+  "certificate_appearances_checked": 474088,
+  "report_recovered": true,
+  "original_controller_exit_code": 1,
+  "original_exit_reason": "Derived report KeyError for a zero Counter key; scientific tasks were complete",
+  "scientific_snapshots_preserved": true,
+  "no_new_OSRM_requests": true,
+  "time_utc": "2026-12-06T13:00:14.327472+00:00",
+  "results_csv_sha256": "f10668808038018fa244f4b7208a382d172ced4250c0011687ecc7bd4fece103",
+  "reporting_patch_sha256": "f04cd70fbcf6b72d9775636c4bea5bc5484bfa75c0e5e121e541eabba279dd85"
+}

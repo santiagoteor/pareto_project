@@ -79,7 +79,14 @@ class DPOracle(PlanBudget,Oracle):
         self.stats['distinct_plans']+=1
         started=perf_counter()
         reused=plan in self.engine.plan_cache
-        labels=self.engine.plan_front(plan)
+        try:labels=self.engine.plan_front(plan)
+        except Exception as error:
+            from .path_dp import EvaluationLimit
+            if isinstance(error,EvaluationLimit):
+                from .common import peak_rss
+                fronts=[v for cache in (self.engine.tour_cache,self.engine.plan_cache,self.engine.combination_cache) for v in cache.values()]
+                error.dp_diagnostics={'engine_stats':dict(self.engine.stats),'oracle_stats':dict(self.stats),'failed_plan':plan,'evaluation_generated':self.engine._evaluation_generated,'cached_unique_front_labels':sum(len(v) for v in {id(v):v for v in fronts}.values()),'peak_rss_bytes':peak_rss()}
+            raise
         self.stats['reused_plan_fronts' if reused else 'new_plan_fronts']+=1
         if getattr(self,'plan_observer',None):self.plan_observer(plan,labels,reused)
         self.stats['dp_seconds']+=perf_counter()-started

@@ -116,9 +116,20 @@ def solve_certified(oracle, seed, iterations, patience, candidate_limit=12, stra
         oracle.stats['common_initial_solutions']=len(initial_solutions)
     else:
         current=evaluate(canonical((i,) for i in range(1,oracle.n+1)))
-    if current is None:raise ValueError('No certified singleton starting plan')
+    if current is None:
+        from .feasible_start import service_plan,certify_start
+        from time import perf_counter
+        started=perf_counter();start_plan=service_plan(engine)
+        oracle.stats['preparation_witness_reconstruction_seconds']+=perf_counter()-started
+        current=evaluate(start_plan) # Full-plan query is charged by the normal budget mechanism.
+        if current is None:raise ValueError('No certified complete starting plan within the approved budget')
+        started=perf_counter();proof=certify_start(oracle,current)
+        oracle.stats['preparation_witness_certification_seconds']+=perf_counter()-started
+        oracle.stats['preparation_witness_fallback']+=1
+        oracle.starting_plan_provenance={'kind':'deterministically_reconstructed_preparation_witness','plan':start_plan,'validation':proof,'charged_through_normal_evaluate':True}
+
     oracle.stats['certified_initial_incumbent']+=1
-    oracle.initial_incumbent=dict(plan=current['plan'],objectives=current['objectives'],epsilon_admissible=oracle.epsilon is None or current['objectives'][1]<=oracle.epsilon+1e-8)
+    oracle.initial_incumbent=dict(plan=current['plan'],objectives=current['objectives'],epsilon_admissible=oracle.epsilon is None or current['objectives'][1]<=oracle.epsilon+1e-8,provenance=getattr(oracle,'starting_plan_provenance',{'kind':'usual_initialization'}))
     best=current
     def better(a,b):return oracle.improves(oracle.preference(a),oracle.preference(b))
     if br:

@@ -1,0 +1,448 @@
+{
+  "complete": true,
+  "files": [
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B10-driving/catalogue.json",
+      "sha256": "ff737a5c38ed2e6d2b857319a31089c649cb73dd8750dc4310c2247fe63d86a8",
+      "bytes": 15176896
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B10-driving/instance.json",
+      "sha256": "47c2543cbf32cf5925c0a2266f3153201850ea9a0bac1acf1f928d5cdddbb50e",
+      "bytes": 20116
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B10-driving/partition.json",
+      "sha256": "a0a4e3b6bf29ffe88df71b89e78d745fbaaafec653f0f266f94d9229486b87ba",
+      "bytes": 2320939
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205/inputs/rates/rate_bundle_corredores_motorised.json",
+      "sha256": "4df59a072f5711187a27cfc6698bb87098965a609c8612e130a51685135115b0",
+      "bytes": 598446
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205/inputs/rates/rate_bundle_cruces_motorised.json",
+      "sha256": "44c1b7536ba93c308f914232c2054e664d550b7f5e83e8cdcbc6f8e797abbde0",
+      "bytes": 481499
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205/inputs/rates/cruces_fisicos.json",
+      "sha256": "f5f774fe8062a19ff9a14e32b00bf281ec1987198aaf06afba7c5410f98f0270",
+      "bytes": 84321
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B10-cycling/catalogue.json",
+      "sha256": "c7bc430f8723afcf35f672ac33a03e13eb9c616fd12ef094cbbbab60402558e2",
+      "bytes": 42694061
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B10-cycling/instance.json",
+      "sha256": "47c2543cbf32cf5925c0a2266f3153201850ea9a0bac1acf1f928d5cdddbb50e",
+      "bytes": 20116
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B10-cycling/partition.json",
+      "sha256": "89338034624f9642206a44b59fd0af840fb29a2d55c51402c27f07e0bfec1fec",
+      "bytes": 4792518
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205/inputs/rates/rate_bundle_corredores_cycling.json",
+      "sha256": "6971b021cf6baf04309709838956be7c5c53bcfca873ae324ec5cb73e235dffa",
+      "bytes": 595716
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205/inputs/rates/rate_bundle_cruces_cycling.json",
+      "sha256": "20725a95e7d6d1cba2a712fc2233235b3889aefb3a61073bf66a4934fcd10ce7",
+      "bytes": 480924
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B10-walking/catalogue.json",
+      "sha256": "0f9e9e06f8dd677334d9cc13607739478a59259e98ef78c4d16beb325b5c0dc5",
+      "bytes": 39016232
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B10-walking/instance.json",
+      "sha256": "47c2543cbf32cf5925c0a2266f3153201850ea9a0bac1acf1f928d5cdddbb50e",
+      "bytes": 20116
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B10-walking/partition.json",
+      "sha256": "e97fac7be4fdb80629b20d0448cca04daac7c9e7ee856f701ffb699238a49cb6",
+      "bytes": 4151127
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205/inputs/rates/rate_bundle_corredores_pedestrian.json",
+      "sha256": "ddc0ead16131e1a95e7342949ded390e41ecc83a83e2ad60290d77eb8c9ffb95",
+      "bytes": 610782
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205/inputs/rates/rate_bundle_cruces_pedestrian.json",
+      "sha256": "509e2cbfab9d6197a39640dcd1b51a4df1dd1da0a5c02e8f2b3c60ffe51c1242",
+      "bytes": 485812
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B04-driving/catalogue.json",
+      "sha256": "bbfba8a94b218d0ac55219e795f84f7901a826b0cc9a3771fe66847f26dfb1b7",
+      "bytes": 19246225
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B04-driving/instance.json",
+      "sha256": "e470f118346ac6d2b4d32403ec8adf8f4c4b159379e8d078ac781a0e6ea12380",
+      "bytes": 19782
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B04-driving/partition.json",
+      "sha256": "d7646046cbde676629aa92af31caedb08b5028d11c0c96cb4fc9a9d37604b2eb",
+      "bytes": 3045064
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B04-cycling/catalogue.json",
+      "sha256": "b0619e9c730ead95f1eadbeff1e80977ed4ea7b5df0987cf2b1b3d1117ab6d86",
+      "bytes": 24797104
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B04-cycling/instance.json",
+      "sha256": "e470f118346ac6d2b4d32403ec8adf8f4c4b159379e8d078ac781a0e6ea12380",
+      "bytes": 19782
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B04-cycling/partition.json",
+      "sha256": "973305f9a8b04ddf2e9938bcd0bf5341bc68e948cdbfdb00a754ac8df6544e0f",
+      "bytes": 3026172
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B04-walking/catalogue.json",
+      "sha256": "ce65c3f8b95e4e2b4d7f022b4e31a27751eba98dc28900c23c00e616c3ff2e99",
+      "bytes": 12247162
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B04-walking/instance.json",
+      "sha256": "e470f118346ac6d2b4d32403ec8adf8f4c4b159379e8d078ac781a0e6ea12380",
+      "bytes": 19782
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B04-walking/partition.json",
+      "sha256": "8b3ec801296ccec9af5521c4a0520f9a6df381fef554f0d37ac7d913680ee73e",
+      "bytes": 1488475
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B08-driving/catalogue.json",
+      "sha256": "3c210a4d04bff183ceafc2368bc943b14a33a88c654bb3c501b5bdf5a6100b21",
+      "bytes": 15809034
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B08-driving/instance.json",
+      "sha256": "901b4cf0761bf8e551469bc199aaf07db215e29fc1adf4703cd65f5adcf779a3",
+      "bytes": 19757
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B08-driving/partition.json",
+      "sha256": "f674b6a71b0312f3e2a2d69ef9db2ad5e3a114c4829e9c8bfaacc90daa0b5fe2",
+      "bytes": 2408264
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B08-cycling/catalogue.json",
+      "sha256": "e12834ee1de2e1d934cb59832d38b89434c301fcf77717ab602de89fde2a90d4",
+      "bytes": 41308760
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B08-cycling/instance.json",
+      "sha256": "901b4cf0761bf8e551469bc199aaf07db215e29fc1adf4703cd65f5adcf779a3",
+      "bytes": 19757
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B08-cycling/partition.json",
+      "sha256": "ff09cb0394d94b889db9c7414fad9a634d30e5ab5927828d1a9ad7aac37e1603",
+      "bytes": 4556619
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B08-walking/catalogue.json",
+      "sha256": "2a0d846a8bb253e07fb3fb2eb09ee57306ee740fa3df0e77e7fdc341c38e5f56",
+      "bytes": 31182806
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B08-walking/instance.json",
+      "sha256": "901b4cf0761bf8e551469bc199aaf07db215e29fc1adf4703cd65f5adcf779a3",
+      "bytes": 19757
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N8-B08-walking/partition.json",
+      "sha256": "34422b225f55d839964f05f87ca555381be9e4eafc362a5ee40e590046981b3c",
+      "bytes": 3236671
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B10-driving/catalogue.json",
+      "sha256": "1a70c7ccebf7d886f98c1cff91da469d93e75238704d8ff38fa7fc082733a4c1",
+      "bytes": 95152079
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B10-driving/instance.json",
+      "sha256": "56826b8912864439bc24a10e8c84c9c4b55be0706ad051a004b3a4538d2d2064",
+      "bytes": 15048
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B10-driving/partition.json",
+      "sha256": "82fb46b86d1531c637aef91f2b1ec1fcaaa8aa8555e703c89371b50629c01cc7",
+      "bytes": 13611137
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B10-cycling/catalogue.json",
+      "sha256": "52f1e56afaf594236ff218b4d6c4a49999ab5b42c29819adddf0d0ff3ad574b4",
+      "bytes": 150862255
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B10-cycling/instance.json",
+      "sha256": "56826b8912864439bc24a10e8c84c9c4b55be0706ad051a004b3a4538d2d2064",
+      "bytes": 15048
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B10-cycling/partition.json",
+      "sha256": "69d22e554018543799ae2249e0f6790680e84608c735ccfeb5749d65eff811fd",
+      "bytes": 17014434
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B10-walking/catalogue.json",
+      "sha256": "759c046998e3b35df7ac87d18a04dfff22d4d7a9b1d4db29a8be71cba7d11ef7",
+      "bytes": 113677992
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B10-walking/instance.json",
+      "sha256": "56826b8912864439bc24a10e8c84c9c4b55be0706ad051a004b3a4538d2d2064",
+      "bytes": 15048
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B10-walking/partition.json",
+      "sha256": "feb373a9a27566f9aec3f52d9d3932a303cd1b331e8594e44299776fbbe6a373",
+      "bytes": 11902307
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B04-driving/catalogue.json",
+      "sha256": "cb456bdd5a0c830584180926fa0096868dd428ed2945fc982698f2ce5ed071d1",
+      "bytes": 153881623
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B04-driving/instance.json",
+      "sha256": "4614d305f6bf2887e6120f6064cb443f5f8f4e9b71776ddb98339aeb12d27d72",
+      "bytes": 15180
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B04-driving/partition.json",
+      "sha256": "219657ddc8a2f97726180e5009f79d3f0e28bc692453c69f7ffcd043021d5feb",
+      "bytes": 22737386
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B04-cycling/catalogue.json",
+      "sha256": "f2fbb79d2ff124a40931e7a253944d4b9f4f6dae3cf4879e416b8aae69fc9615",
+      "bytes": 185915162
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B04-cycling/instance.json",
+      "sha256": "4614d305f6bf2887e6120f6064cb443f5f8f4e9b71776ddb98339aeb12d27d72",
+      "bytes": 15180
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B04-cycling/partition.json",
+      "sha256": "e07605535cb019e4aee99c7c8f4ef7b647aa618f73f7e3b5bacc3389bec831df",
+      "bytes": 23224229
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B04-walking/catalogue.json",
+      "sha256": "4d50d62e16cda7cb62133eb8a0cfdd81d33376c0b711781b0279a2611b405828",
+      "bytes": 82882844
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B04-walking/instance.json",
+      "sha256": "4614d305f6bf2887e6120f6064cb443f5f8f4e9b71776ddb98339aeb12d27d72",
+      "bytes": 15180
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B04-walking/partition.json",
+      "sha256": "3738e72cef3aac044bc0a3e132b64607a5b5d35aa70fd4cece7783f0201918e2",
+      "bytes": 10462930
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B08-driving/catalogue.json",
+      "sha256": "67bd920129d02d05f365cfb67bf183244b88d5890b74b568cf2151141493c993",
+      "bytes": 117776602
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B08-driving/instance.json",
+      "sha256": "f5bd11872b45a464d866ee811a892a6b62401a6eddca57b5a2e05b0ff5f23857",
+      "bytes": 15096
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B08-driving/partition.json",
+      "sha256": "33d0cfc5b0f149d4e55ab28be0e6d1d37a682ef9c2be99fcb98e01c9a226c6db",
+      "bytes": 16711142
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B08-cycling/catalogue.json",
+      "sha256": "383201e7499bd36157e2322d65c5b40dc83bea67249e98ff56df66ba035fd3b2",
+      "bytes": 156798183
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B08-cycling/instance.json",
+      "sha256": "f5bd11872b45a464d866ee811a892a6b62401a6eddca57b5a2e05b0ff5f23857",
+      "bytes": 15096
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B08-cycling/partition.json",
+      "sha256": "7709a6f5528310048d73375acef27078d30027ebe554f439a88766e5ec61769a",
+      "bytes": 16888460
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B08-walking/catalogue.json",
+      "sha256": "33be670c34e6d613c18fb8badfb15589a995e5a3f488e4447e3f5237c63b414d",
+      "bytes": 140402977
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B08-walking/instance.json",
+      "sha256": "f5bd11872b45a464d866ee811a892a6b62401a6eddca57b5a2e05b0ff5f23857",
+      "bytes": 15096
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N20-B08-walking/partition.json",
+      "sha256": "374cf242b053f298c19e44bcc780650b6b1373455a1ba18884daf2693bda40d6",
+      "bytes": 14233115
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B10-driving/catalogue.json",
+      "sha256": "72993fe6638ae75fa3ceb36bb8b067fd208048c7375d67692063bbc4efc4a54a",
+      "bytes": 529945064
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B10-driving/instance.json",
+      "sha256": "4a5fa583f0944e3f35ec387f98a555a9e027f5608efdc516748f36c4ce02acf4",
+      "bytes": 107665
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B10-driving/partition.json",
+      "sha256": "97d8eea4dca27a98853b96a399e3d4d4e310d8375f8165c582dfef1566e19a45",
+      "bytes": 76079823
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B10-cycling/catalogue.json",
+      "sha256": "ab6370fec343c7b8e6dd69d2d75bb0d4c5b56f5df10f023eac87c2cb1ba75cf7",
+      "bytes": 958633163
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B10-cycling/instance.json",
+      "sha256": "4a5fa583f0944e3f35ec387f98a555a9e027f5608efdc516748f36c4ce02acf4",
+      "bytes": 107665
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B10-cycling/partition.json",
+      "sha256": "e655b416a654f20aa30701822528ecae352ceb0f2ff266187250941ebf3c80a1",
+      "bytes": 107572385
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B10-walking/catalogue.json",
+      "sha256": "0e7e47372572bc6d8a4a79eeeb4397e8d643c34a8d924395d03090214700a74c",
+      "bytes": 634560761
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B10-walking/instance.json",
+      "sha256": "4a5fa583f0944e3f35ec387f98a555a9e027f5608efdc516748f36c4ce02acf4",
+      "bytes": 107665
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B10-walking/partition.json",
+      "sha256": "630969b045d65589e27d79ee19927606fe315b5aa150bac58c19e6dcdfb174c9",
+      "bytes": 66067177
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261206-logical-od-recovery-r7/domains/N50-B04-driving/catalogue.json",
+      "sha256": "5f0a4bf7d7c487ffa1f85efb9fa2595f88d97f72a7e28705e83225833a581f4a",
+      "bytes": 993019954
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261206-logical-od-recovery-r7/domains/N50-B04-driving/instance.json",
+      "sha256": "6e752526262e8cdc16b6450d8de952a93af833a41b52e1a35a3b953cc7495e4a",
+      "bytes": 35830
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261206-logical-od-recovery-r7/domains/N50-B04-driving/partition.json",
+      "sha256": "1ab1fab7c955f29229cc263785663f32e637e53b1709596abf9ddbd8aec5cabd",
+      "bytes": 146497068
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B04-cycling/catalogue.json",
+      "sha256": "b556f49ac9e3cc570872171733a020d315021ae8e31a37c1d7885683b801d99b",
+      "bytes": 1084488475
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B04-cycling/instance.json",
+      "sha256": "6e752526262e8cdc16b6450d8de952a93af833a41b52e1a35a3b953cc7495e4a",
+      "bytes": 35830
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B04-cycling/partition.json",
+      "sha256": "08db3a2e999e20f676946a2d6323f9bd05836e0e100decee1418dd05de07963a",
+      "bytes": 132549626
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-b04-recovery/domains/N50-B04-walking/catalogue.json",
+      "sha256": "66925e922da90f2f165bac131263c9ab90993aa7c08272c768faca93c88806d4",
+      "bytes": 520030781
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-b04-recovery/domains/N50-B04-walking/instance.json",
+      "sha256": "6e752526262e8cdc16b6450d8de952a93af833a41b52e1a35a3b953cc7495e4a",
+      "bytes": 35830
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-b04-recovery/domains/N50-B04-walking/partition.json",
+      "sha256": "2d72fe7f324855d285694fff7f45ea70460bacf9b80dc74ccbba3027d95c5bf2",
+      "bytes": 64312470
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B08-driving/catalogue.json",
+      "sha256": "d17381bb734e3fe5b60f3c15954dcbecdd1895ca2ab3adbb584cf1ca38bb80b6",
+      "bytes": 670332677
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B08-driving/instance.json",
+      "sha256": "6509e4c8a5220319598d0ef67bf2bfc719227b0a6a5da404eacca4879b12ec67",
+      "bytes": 107578
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B08-driving/partition.json",
+      "sha256": "115fc8e25e4db5ad61c9bd2010ec4a58d3c4bc5b9f05d9cf46c295abbcc431a3",
+      "bytes": 95495045
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B08-cycling/catalogue.json",
+      "sha256": "e98d2e02f3b30e2ffa43f77be659605900abbb68032484e692c47a7bb49c2dc0",
+      "bytes": 1065603896
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B08-cycling/instance.json",
+      "sha256": "6509e4c8a5220319598d0ef67bf2bfc719227b0a6a5da404eacca4879b12ec67",
+      "bytes": 107578
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B08-cycling/partition.json",
+      "sha256": "c799cd93de23df4c9163b145de94b7cc3d5c4462da02f3074053684428548b13",
+      "bytes": 116986198
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B08-walking/catalogue.json",
+      "sha256": "cad1166b7968be24dbbd84dc69dd06c31d43517381a440e81f7cae57f24a9b22",
+      "bytes": 811247638
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B08-walking/instance.json",
+      "sha256": "6509e4c8a5220319598d0ef67bf2bfc719227b0a6a5da404eacca4879b12ec67",
+      "bytes": 107578
+    },
+    {
+      "path": "outputs/arc/scientific-final-20261205-unified-r3/domains/N50-B08-walking/partition.json",
+      "sha256": "59f094aef2e57428c7cdaa3829090798183d2aca2a2857abae47d33a1bc63d88",
+      "bytes": 83321130
+    }
+  ],
+  "seconds": 163.51347210002132,
+  "scope": "unique hash-pinned prepared inputs; no new model fitting or geometric certification",
+  "optimizations": 0
+}

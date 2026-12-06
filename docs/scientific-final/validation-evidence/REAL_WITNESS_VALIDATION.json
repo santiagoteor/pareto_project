@@ -1,0 +1,42 @@
+{
+  "complete": true,
+  "same_original_plan_certificate": {
+    "validated_solutions": 1,
+    "cost_error": 0.0,
+    "historical_error": 9.094947017729282e-13,
+    "complete_deliveries": true,
+    "capacity_duration_continuity": true,
+    "physical_paths_preserved": true
+  },
+  "unchanged_original_witness_objectives": [
+    135.8396,
+    1079.166198954935
+  ],
+  "standard_preparation_witness_certificate": {
+    "validated_solutions": 1,
+    "cost_error": 5.684341886080802e-14,
+    "historical_error": 1.8189894035458565e-12,
+    "complete_deliveries": true,
+    "capacity_duration_continuity": true,
+    "physical_paths_preserved": true
+  },
+  "binding_repairs": 463,
+  "coincident_turn_witness_transfers": 6,
+  "index_sha256": "0d61f7491a2ba57d1e6a9b4949c90ba184f45a5769e9a1cea7ffae3f87a10b8a",
+  "files": {
+    "catalogue": "88412a7cfb1ccb826342e466947bb22b151f816d74b444a75a5a8187fb31fef3",
+    "instance": "6e752526262e8cdc16b6450d8de952a93af833a41b52e1a35a3b953cc7495e4a",
+    "partition": "1ab1fab7c955f29229cc263785663f32e637e53b1709596abf9ddbd8aec5cabd"
+  },
+  "source_files": {
+    "catalogue": "1a3fd73ac8dd23c3d5112a0c59b4b7ea6796a62a088072f0fa4d390a5f42f4ea",
+    "instance": "6e752526262e8cdc16b6450d8de952a93af833a41b52e1a35a3b953cc7495e4a",
+    "partition": "04019380d718bd79da75ac57c3b3cad02d636d564344ac5a9f8d26567344dd1b"
+  },
+  "source_instance_identical": true,
+  "seconds": 199.24255840000114,
+  "peak_rss_bytes": 6664806400,
+  "OSRM_requests": 0,
+  "spatial_reassignment": false,
+  "optimization_run": false
+}

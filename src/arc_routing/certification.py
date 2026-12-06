@@ -6,16 +6,21 @@ from .combined_history import evaluate_combined
 
 def validate_rows(rows,cat,instance,rule,rates,costfn,*,historical_evaluator=None):
     from collections import Counter
-    from src.arc_routing.catalogue import continuation_valid
+    from src.arc_routing.catalogue import continuation_valid,tour_continuations_valid
     max_cost=max_h=0.
     for row in rows:
         assert Counter(i for r in row['plan'] for i in r)==Counter(range(1,len(instance['clients'])+1))
+        assert len(row['plan'])==len(row['tours']), 'Tour count differs from logistical plan'
+        assert [list(t['order']) for t in row['tours']]==[list(r) for r in row['plan']], 'Tour orders differ from logistical plan'
+        assert row['path_ids']==[pid for t in row['tours'] for pid in t['path_ids']], 'Flattened physical paths differ from tours'
         c=h=duration_total=distance=0.
         for tour in row['tours']:
             chain=[0,*tour['order'],0];paths=[cat['paths'][pid] for pid in tour['path_ids']]
-            assert len(paths)==len(chain)-1
-            assert all(p['origin']==u and p['destination']==v for p,u,v in zip(paths,chain,chain[1:]))
-            assert all(continuation_valid(cat,s,a,b) for s,a,b in zip(tour['order'],tour['path_ids'],tour['path_ids'][1:]))
+            assert len(paths)==len(chain)-1, f'Path/transition count mismatch for tour {tour["order"]}: {len(paths)} vs {len(chain)-1}'
+            for leg in range(len(chain)-1):
+                p=paths[leg];u,v=chain[leg:leg+2]
+                assert (p['origin'],p['destination'])==(u,v), f'OD mismatch in tour {tour["order"]}, leg {leg}, path {tour["path_ids"][leg]}: expected {(u,v)}, actual {(p["origin"],p["destination"])}'
+            assert tour_continuations_valid(cat,tour['order'],tour['path_ids'])
             load=sum(float(instance['clients'][i-1]['Demand']) for i in tour['order']);assert load<=rule.capacity
             dur=rule.preparation_min+rule.service_min*len(tour['order'])+sum(p['duration_s'] for p in paths)/60
             assert dur<=rule.maximum_duration_min+1e-8

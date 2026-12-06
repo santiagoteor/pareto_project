@@ -12,21 +12,14 @@ def iter_rows(path, prefix='front.item'):
 
 
 def write_array(path, rows):
-    path = Path(path)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    fd, temporary = tempfile.mkstemp(prefix=path.name+'.', suffix='.tmp', dir=path.parent)
-    try:
-        with os.fdopen(fd, 'w', encoding='utf-8', newline='') as stream:
-            stream.write('[')
-            for i, row in enumerate(rows):
-                if i: stream.write(',')
-                json.dump(row, stream, ensure_ascii=False, allow_nan=False, separators=(',', ':'))
-            stream.write(']')
-            stream.flush()
-            os.fsync(stream.fileno())
-        os.replace(temporary, path)
-    finally:
-        if os.path.exists(temporary): os.unlink(temporary)
+    from .atomic_io import atomic_write
+    def write(stream):
+        stream.write('[')
+        for i,row in enumerate(rows):
+            if i:stream.write(',')
+            json.dump(row,stream,ensure_ascii=False,allow_nan=False,separators=(',',':'))
+        stream.write(']')
+    atomic_write(path,write)
 
 
 def job_metadata(path):

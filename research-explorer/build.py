@@ -8,19 +8,25 @@ HERE = Path(__file__).resolve().parent
 # this same player through ui-boot.js; never reconstruct it from older exports.
 SHARED_RUNTIME = ('route-explorer.js','route-explorer.css','ui-boot.js',
                   'route-data.js','combined-data.js','method-data.js','pareto-plot.js', 'exact-reference.js','pareto-plot.css','content.js','app.js',
-                  'archivo-experimental.html','archivo-app.js','archivo-content.js','archivo-boot.js','COMBINED_SOURCE_MANIFEST.json')
+                  'archivo-experimental.html','archivo-app.js','archivo-content.js','archivo-boot.js','COMBINED_SOURCE_MANIFEST.json','final-app.js','final-template.html')
 
 def copy_shared_runtime(out):
     out=Path(out)
     if out.resolve()==HERE.resolve():return  # Preserve local manual fixes byte-for-byte.
     for name in SHARED_RUNTIME:shutil.copy2(HERE/name,out/name)
     if (HERE/'reporting').exists():shutil.copytree(HERE/'reporting',out/'reporting',dirs_exist_ok=True)
+    if (HERE/'final').exists():shutil.copytree(HERE/'final',out/'final',dirs_exist_ok=True)
 
 def render_html(dataset,out):
     serialized=json.dumps(dataset,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     html=(HERE/'template.html').read_text(encoding='utf-8').replace('/*__CSS__*/',(HERE/'style.css').read_text(encoding='utf-8')).replace('/*__DATA__*/',serialized).replace('/*__CONTENT__*/',(HERE/'content.js').read_text(encoding='utf-8')).replace('/*__APP__*/',(HERE/'app.js').read_text(encoding='utf-8'))
     copy_shared_runtime(out)
-    (out/'index.html').write_text(html,encoding='utf-8')
+    (out/'methodology.html').write_text(html,encoding='utf-8')
+    if (HERE/'final-template.html').exists():
+        final=(HERE/'final-template.html').read_text(encoding='utf-8')
+        (out/'index.html').write_text(final,encoding='utf-8')
+        (out/'final.html').write_text(final,encoding='utf-8')
+    else:(out/'index.html').write_text(html,encoding='utf-8')
     return html
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -111,7 +117,7 @@ def main():
     instances={}
     for area in ['B04','B08','B10']:
         inst=read(base/f'N8/{area}/instance.json')
-        instances[area]={'depot':{'name':'Vanapedal — Estació de França' if area=='B04' else 'Ecopol — Mercat del Ninot','lon':inst['depot']['lon'],'lat':inst['depot']['lat']},
+        instances[area]={'depot':{'name':'Vanapedal â€” EstaciÃ³ de FranÃ§a' if area=='B04' else 'Ecopol â€” Mercat del Ninot','lon':inst['depot']['lon'],'lat':inst['depot']['lat']},
             'clients':[{'id':c['customer_id'],'lon':c['Longitude'],'lat':c['Latitude'],'demand':c['Demand'],'address':c['address']} for c in inst['clients']]}
     status={}
     for label,root in [('parent',base),('stationary',P/'outputs/arc/definitive/20261128T190431Z'),('correctedN20',P/'outputs/arc/continuity-20261130/N20'),('correctedN50',P/'outputs/arc/continuity-20261130/N50')]:

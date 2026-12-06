@@ -33,8 +33,10 @@ def load_prepared(cfg):
     for name,file in files.items():
         if sha(file)!=spec['files'][name]['sha256']:raise ValueError('Prepared input identity changed: '+name)
     cat=read(files['catalogue']);inst=read(files['instance']);part=read(files['partition'])
+    from src.arc_routing.logical_paths import validate_bindings
+    validate_bindings(cat)
     bundle=merge_rate_bundles(read(files['corridors']),read(files['intersections']),mode=cfg['mode'],years=cfg['years'],intersection_groups=read(files['groups']))
-    _,index,_,_=compile_catalogue(dict(cat,paths={},pairs=[]),load_context(),bundle)
+    _,index,_,_=compile_catalogue(dict(cat,paths={},pairs=[]),load_context(),bundle,endpoint_rule=spec['endpoint_rule'])
     endpoint=spec['endpoint_rule']
     if endpoint!='canonical':
         previous=index;index=PathVisitIndex(previous.ev,visit_policy='circulation',endpoint_rule=endpoint);index.intersection_aliases=previous.intersection_aliases
@@ -152,8 +154,14 @@ def main():
     if args.seed not in cfg['optimization_seeds']:raise ValueError('Unapproved optimization seed')
     prepared=load_prepared(cfg);out=PROJECT/'outputs/arc/official'/args.run_id/cfg['case']/str(args.seed);print(str(out.resolve()),flush=True)
     if args.validate_only:print('Prepared identity valid; no optimization launched');return
-    result=run_prepared(cfg,out,args.seed,prepared)
-    if args.export:
+    if cfg.get('schema')=='scientific-final-v1':
+        from src.arc_routing.campaign_execution import execute_cell
+        if args.export:raise ValueError('Final campaign: use the read-only final analysis/export tools, not legacy --export')
+        result=execute_cell(cfg,out,args.seed,prepared,source_identity())
+    else:
+        # Explicit historical configuration compatibility, not a second final method.
+        result=run_prepared(cfg,out,args.seed,prepared)
+    if args.export and cfg.get('schema')!='scientific-final-v1':
         with CertifiedStore(out/'solutions.sqlite',read(out/'IDENTITY.json')) as store:write_array(out/'front-expanded.json',store.rows(read(out/'front.json')))
     print(json.dumps(result,allow_nan=False),flush=True)
 

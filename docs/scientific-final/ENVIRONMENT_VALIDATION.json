@@ -1,0 +1,12 @@
+{
+  "python": "3.12.2",
+  "platform": "Windows",
+  "isolated_environment": "E:/UPV/Proyectos/Vehicles/pareto-consolidation-validation/.venv",
+  "pip_check": "No broken requirements found",
+  "source_kind": "isolated working-tree export, not yet committed clone",
+  "focused_tests": 53,
+  "final_dispatch_tests": 2,
+  "notebooks": 10,
+  "linux_validated": false,
+  "independent_researcher_reproduction": false
+}

@@ -1,0 +1,189 @@
+{
+  "complete": true,
+  "domains": [
+    {
+      "case": "N8-B10-driving",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B10-driving\\catalogue.json",
+      "paths": 81,
+      "OD_references": 81,
+      "mismatches": []
+    },
+    {
+      "case": "N8-B10-cycling",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B10-cycling\\catalogue.json",
+      "paths": 194,
+      "OD_references": 194,
+      "mismatches": []
+    },
+    {
+      "case": "N8-B10-walking",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B10-walking\\catalogue.json",
+      "paths": 163,
+      "OD_references": 163,
+      "mismatches": []
+    },
+    {
+      "case": "N8-B04-driving",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B04-driving\\catalogue.json",
+      "paths": 76,
+      "OD_references": 76,
+      "mismatches": []
+    },
+    {
+      "case": "N8-B04-cycling",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B04-cycling\\catalogue.json",
+      "paths": 150,
+      "OD_references": 150,
+      "mismatches": []
+    },
+    {
+      "case": "N8-B04-walking",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B04-walking\\catalogue.json",
+      "paths": 86,
+      "OD_references": 86,
+      "mismatches": []
+    },
+    {
+      "case": "N8-B08-driving",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B08-driving\\catalogue.json",
+      "paths": 86,
+      "OD_references": 86,
+      "mismatches": []
+    },
+    {
+      "case": "N8-B08-cycling",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B08-cycling\\catalogue.json",
+      "paths": 212,
+      "OD_references": 212,
+      "mismatches": []
+    },
+    {
+      "case": "N8-B08-walking",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N8-B08-walking\\catalogue.json",
+      "paths": 158,
+      "OD_references": 158,
+      "mismatches": []
+    },
+    {
+      "case": "N20-B10-driving",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B10-driving\\catalogue.json",
+      "paths": 500,
+      "OD_references": 500,
+      "mismatches": []
+    },
+    {
+      "case": "N20-B10-cycling",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B10-cycling\\catalogue.json",
+      "paths": 920,
+      "OD_references": 920,
+      "mismatches": []
+    },
+    {
+      "case": "N20-B10-walking",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B10-walking\\catalogue.json",
+      "paths": 613,
+      "OD_references": 613,
+      "mismatches": []
+    },
+    {
+      "case": "N20-B04-driving",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B04-driving\\catalogue.json",
+      "paths": 499,
+      "OD_references": 499,
+      "mismatches": []
+    },
+    {
+      "case": "N20-B04-cycling",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B04-cycling\\catalogue.json",
+      "paths": 940,
+      "OD_references": 940,
+      "mismatches": []
+    },
+    {
+      "case": "N20-B04-walking",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B04-walking\\catalogue.json",
+      "paths": 488,
+      "OD_references": 488,
+      "mismatches": []
+    },
+    {
+      "case": "N20-B08-driving",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B08-driving\\catalogue.json",
+      "paths": 616,
+      "OD_references": 616,
+      "mismatches": []
+    },
+    {
+      "case": "N20-B08-cycling",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B08-cycling\\catalogue.json",
+      "paths": 991,
+      "OD_references": 991,
+      "mismatches": []
+    },
+    {
+      "case": "N20-B08-walking",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N20-B08-walking\\catalogue.json",
+      "paths": 822,
+      "OD_references": 822,
+      "mismatches": []
+    },
+    {
+      "case": "N50-B10-driving",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N50-B10-driving\\catalogue.json",
+      "paths": 3004,
+      "OD_references": 3004,
+      "mismatches": []
+    },
+    {
+      "case": "N50-B10-cycling",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N50-B10-cycling\\catalogue.json",
+      "paths": 6175,
+      "OD_references": 6175,
+      "mismatches": []
+    },
+    {
+      "case": "N50-B10-walking",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N50-B10-walking\\catalogue.json",
+      "paths": 3870,
+      "OD_references": 3870,
+      "mismatches": []
+    },
+    {
+      "case": "N50-B04-cycling",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N50-B04-cycling\\catalogue.json",
+      "paths": 5481,
+      "OD_references": 5481,
+      "mismatches": []
+    },
+    {
+      "case": "N50-B04-walking",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-b04-recovery\\domains\\N50-B04-walking\\catalogue.json",
+      "paths": 2996,
+      "OD_references": 2996,
+      "mismatches": []
+    },
+    {
+      "case": "N50-B08-driving",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N50-B08-driving\\catalogue.json",
+      "paths": 3691,
+      "OD_references": 3691,
+      "mismatches": []
+    },
+    {
+      "case": "N50-B08-cycling",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N50-B08-cycling\\catalogue.json",
+      "paths": 6587,
+      "OD_references": 6587,
+      "mismatches": []
+    },
+    {
+      "case": "N50-B08-walking",
+      "catalogue": "outputs\\arc\\scientific-final-20261205-unified-r3\\domains\\N50-B08-walking\\catalogue.json",
+      "paths": 4894,
+      "OD_references": 4894,
+      "mismatches": []
+    }
+  ],
+  "previous_ABC_comparisons": 130,
+  "all_prior_prepared_catalogues_OD_consistent": true
+}

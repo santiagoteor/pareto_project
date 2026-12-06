@@ -35,7 +35,7 @@ def merge_rate_bundles(corridor,node,*,mode,years,allow_test_fixture=False,inter
         source=c.payload['source']+'; '+n.payload['source'])
     return RateBundle.parse(payload,mode=mode,years=years,allow_test_fixture=allow_test_fixture)
 
-def compile_catalogue(cat,context,bundle):
+def compile_catalogue(cat,context,bundle,*,endpoint_rule="adaptive"):
     """Use unchanged U2 classification; retain raw paths and explicit rejection rows.
 
     Paths without fully partitioned support are not certified complete. They remain
@@ -50,7 +50,7 @@ def compile_catalogue(cat,context,bundle):
         signatures={tuple(context.ev.units[u]['signature']) for u in members}
         if len(signatures)!=1:raise ValueError('Physical intersection cannot mix literal levels')
         ev.units[physical]=dict(id=physical,type='intersection',nodes=sorted({n for u in members for n in context.ev.units[u]['nodes']}),signature=list(next(iter(signatures))),original_units=members)
-    index=PathVisitIndex(ev,visit_policy='circulation');index.intersection_aliases=aliases
+    index=PathVisitIndex(ev,visit_policy='circulation',endpoint_rule=endpoint_rule);index.intersection_aliases=aliases
     active={};intervals={};rejected=[];provisional=[];recoveries=[];unresolved=[]
     def owner(uid):return aliases.get(uid,uid)
     def grouped_piece(piece):

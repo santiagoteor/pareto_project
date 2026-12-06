@@ -1,0 +1,27 @@
+{
+  "domains": 27,
+  "comparisons": 135,
+  "budget_rows": 1080,
+  "budget_available": 1074,
+  "exact_validation_rows": 135,
+  "exact_complete_recovery_rows": 95,
+  "source_evidence_sha256": "f7af56a1c96efea1e8dcb708c091e555c26f70b68ded02bee2a0289e29268772",
+  "zero_H_A": 0,
+  "budget_C_worse_than_B": 1,
+  "case_seed_search_seconds": 37794.10082049995,
+  "maximum_C_H_shortfall": 1.5802044117663172e-09,
+  "exact_recovery_by_method": {
+    "weighted_sum": {
+      "complete": 45,
+      "total": 45
+    },
+    "epsilon_constraint": {
+      "complete": 5,
+      "total": 45
+    },
+    "C": {
+      "complete": 45,
+      "total": 45
+    }
+  }
+}

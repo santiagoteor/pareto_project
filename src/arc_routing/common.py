@@ -9,8 +9,9 @@ def sha(p):
  return h.hexdigest()
 def key(x):return hashlib.sha256(json.dumps(x,sort_keys=True,separators=(',',':')).encode()).hexdigest()
 def save(p,x):
- p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);t=p.with_name(p.name+'.tmp')
- t.write_text(json.dumps(x,indent=2,allow_nan=False),encoding='utf-8');os.replace(t,p)
+ from .atomic_io import atomic_write
+ text=json.dumps(x,indent=2,allow_nan=False)
+ atomic_write(p,lambda stream:stream.write(text),newline=None)
 def load_rules():
  from regression import setup,HERE
  return setup(HERE/'config.json')

@@ -8,6 +8,7 @@ from math import isfinite, fsum
 from .distance_reconciliation import distance_receipt
 from .intersection_visits import Episode,CirculationEpisode,visit_counts
 from .path_dp import FixedPlanDP
+from .catalogue import last_moving
 from .rate_integration import require_dimensions,NODE_UNITS,evaluate_components
 
 def freeze(e):
@@ -145,7 +146,7 @@ class CombinedFixedPlanDP(FixedPlanDP):
         if self.require_complete_visits and self.visits.pending(label.boundary):
             self.stats['unresolved_visit_tour_rejections']+=1;return None
         return replace(label,history=label.history+self.visits.finish(label.boundary),boundary=None)
-    def continuation_key(self,pid,label):return (pid,label.boundary)
+    def continuation_key(self,pid,label):return (last_moving(self.cat,label),label.boundary)
     def insert(self,bucket,label):
         # Also protects the last layer, where all paths are aggregated.
         equal=[x for x in bucket if x.boundary==label.boundary]

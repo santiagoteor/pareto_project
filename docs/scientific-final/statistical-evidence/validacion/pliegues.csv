@@ -1,0 +1,31 @@
+unidad,grupo,pliegue,unidades,accidentes,loglik_spf,loglik_nulo,variables
+corredores,motorised,1,539,271.1301587301587,-0.7308132447296642,-0.7990136388446061,principal conexion calmada oneway carril_bici log_longitud
+corredores,motorised,2,537,264.6285714285715,-0.8366328296067593,-0.9127971753284747,principal conexion calmada oneway carril_bici log_longitud
+corredores,motorised,3,537,323.48809523809524,-0.8187030534295399,-0.8829118792715979,principal conexion calmada oneway carril_bici log_longitud
+corredores,motorised,4,537,234.83333333333334,-0.7346839846722192,-0.7997950613315649,principal conexion calmada oneway carril_bici log_longitud
+corredores,motorised,5,539,290.16666666666663,-0.773462809336855,-0.8651279699317873,principal conexion calmada oneway carril_bici log_longitud
+corredores,cycling,1,539,51.75,-0.26493938300148695,-0.2904856423808605,principal conexion calmada oneway carril_bici log_longitud
+corredores,cycling,2,537,44.904761904761905,-0.25713027715659037,-0.2836499263090333,principal conexion calmada oneway carril_bici log_longitud
+corredores,cycling,3,537,63.333333333333336,-0.28857158447185716,-0.3363099244537766,principal conexion calmada oneway carril_bici log_longitud
+corredores,cycling,4,537,36.0,-0.22530447259273062,-0.2329903177965546,principal conexion calmada oneway carril_bici log_longitud
+corredores,cycling,5,539,47.5,-0.2600820339831591,-0.2747228820766912,principal conexion calmada oneway carril_bici log_longitud
+corredores,pedestrian,1,539,52.672222222222224,-0.28787381559052866,-0.2922755126032743,principal conexion calmada oneway carril_bici log_longitud
+corredores,pedestrian,2,537,54.77619047619048,-0.2970290716652032,-0.3081746203956826,principal conexion calmada oneway carril_bici log_longitud
+corredores,pedestrian,3,537,78.20238095238095,-0.3696028589247542,-0.3891543524073994,principal conexion calmada oneway carril_bici log_longitud
+corredores,pedestrian,4,537,45.33333333333333,-0.25639981082103314,-0.2542592267504786,principal conexion calmada oneway carril_bici log_longitud
+corredores,pedestrian,5,539,43.83333333333333,-0.27204434822467705,-0.2715382506345931,principal conexion calmada oneway carril_bici log_longitud
+cruces,motorised,1,288,261.0,-0.9902175520812578,-1.1518238614990262,ramas_4mas principal conexion calmada semaforo
+cruces,motorised,2,290,296.0,-1.0841884831888222,-1.2315733451609308,ramas_4mas principal conexion calmada semaforo
+cruces,motorised,3,288,396.75,-1.183021524834655,-1.3446701355964912,ramas_4mas principal conexion calmada semaforo
+cruces,motorised,4,287,318.0,-1.0591206149532408,-1.2395715664794411,ramas_4mas principal conexion calmada semaforo
+cruces,motorised,5,289,270.0,-0.9818129348520358,-1.1337397170244727,ramas_4mas principal conexion calmada semaforo
+cruces,cycling,1,288,37.0,-0.35533963940752955,-0.4341940185797004,ramas_4mas principal conexion calmada semaforo
+cruces,cycling,2,290,40.0,-0.37218167823792175,-0.402697447872785,ramas_4mas principal conexion calmada semaforo
+cruces,cycling,3,288,73.0,-0.4988944939144132,-0.5838800253034347,ramas_4mas principal conexion calmada semaforo
+cruces,cycling,4,287,56.0,-0.42104292699979673,-0.5082332681281264,ramas_4mas principal conexion calmada semaforo
+cruces,cycling,5,289,46.0,-0.37165807071885837,-0.44342323187133104,ramas_4mas principal conexion calmada semaforo
+cruces,pedestrian,1,288,46.0,-0.3902422438050287,-0.45896516845183793,ramas_4mas principal conexion calmada semaforo
+cruces,pedestrian,2,290,41.0,-0.381448369422279,-0.42154775915269804,ramas_4mas principal conexion calmada semaforo
+cruces,pedestrian,3,288,52.0,-0.44973118084544655,-0.49321730406133185,ramas_4mas principal conexion calmada semaforo
+cruces,pedestrian,4,287,39.0,-0.38737735955122315,-0.42064202812451185,ramas_4mas principal conexion calmada semaforo
+cruces,pedestrian,5,289,44.0,-0.414426835186634,-0.454858182605917,ramas_4mas principal conexion calmada semaforo

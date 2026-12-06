@@ -24,3 +24,9 @@ docs/others/
 *.tex
 *.bib
 *.docx
+
+# Lossless compressed final evidence is versioned; raw analysis copy is local.
+docs/scientific-final/evidence.json
+
+# Regenerated 110 MB witness CSV; all witnesses remain in compressed evidence.
+docs/scientific-final/analysis/VECTORES_Y_TESTIGOS.csv

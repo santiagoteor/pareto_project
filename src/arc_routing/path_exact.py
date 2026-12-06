@@ -1,7 +1,9 @@
-"""Finite acquired-path Held–Karp with tour partitioning, not full-network exactness."""
+"""Finite acquired-path Heldâ€“Karp with tour partitioning, not full-network exactness."""
 from collections import defaultdict
-from .path_dp import Label,LabelLimit,objective_front
+from .catalogue import last_moving
+from .path_dp import Label,LabelLimit,objective_front,evaluation_scope
 
+@evaluation_scope
 def held_karp(engine):
     n=engine.n
     if n>10:raise ValueError('This bounded reference is restricted to at most10 customers')
@@ -15,7 +17,7 @@ def held_karp(engine):
         if not current:continue
         closed=[]
         for (last,state_key),labels in current.items():
-            incoming=labels[0].paths[-1] if labels[0].paths else None
+            incoming=last_moving(engine.cat,labels[0])
             visited_states+=1
             if mask:
                 for pid in engine.options.get((last,0),()):

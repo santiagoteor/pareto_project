@@ -9,11 +9,33 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass
 from math import isfinite
 from time import time,perf_counter
-from .catalogue import continuation_valid
+from functools import wraps
+from .catalogue import continuation_valid,last_moving
 
 class EvaluationLimit(RuntimeError):pass
 class DeadlineReached(EvaluationLimit):pass
 class LabelLimit(EvaluationLimit):pass
+
+def evaluation_scope(fn):
+    """Generated-work protection belongs to one complete evaluation, not its engine lifetime."""
+    @wraps(fn)
+    def run(self,*args,**kwargs):
+        outer=self._evaluation_depth==0
+        if outer:
+            self._evaluation_generated=0
+            self.stats['evaluations_started']+=1
+            if fn.__name__=='plan_front':
+                cache=self.trim_completed_caches(self.cache_label_budget)
+                self.stats['between_evaluation_entries_evicted']+=cache['cache_entries_evicted']
+                self.stats['maximum_retained_cache_labels']=max(self.stats['maximum_retained_cache_labels'],cache['cache_start_labels'])
+        self._evaluation_depth+=1
+        try:return fn(self,*args,**kwargs)
+        finally:
+            self._evaluation_depth-=1
+            if outer:
+                self.stats['last_evaluation_generated']=self._evaluation_generated
+                self.stats['maximum_evaluation_generated']=max(self.stats['maximum_evaluation_generated'],self._evaluation_generated)
+    return run
 
 @dataclass(frozen=True,slots=True)
 class Label:
@@ -36,7 +58,8 @@ def objective_front(labels):
     for label in sorted(labels,key=lambda x:(x.cost,x.history,x.duration,x.paths)):
         value=(label.cost,label.history)
         if value in seen:continue
-        if any(x.cost<=label.cost and x.history<=label.history for x in result):continue
+        # Sorted C/H makes the last retained H the exact prefix minimum.
+        if result and result[-1].history<=label.history:continue
         result.append(label);seen.add(value)
     return result
 
@@ -44,6 +67,7 @@ class FixedPlanDP:
     def __init__(self,catalogue,instance,rule,rates,*,deadline=None,max_labels=200000,max_generated=2000000):
         self.cat=catalogue;self.instance=instance;self.rule=rule;self.n=len(instance['clients'])
         self.deadline=deadline;self.max_labels=max_labels;self.max_generated=max_generated
+        self._evaluation_depth=0;self._evaluation_generated=0;self.cache_label_budget=200000
         self.stats=Counter();self.tour_cache={};self.plan_cache={};self.turn_cache={};self.combination_cache={};self.tour_row_cache={}
         self.options={(p['u'],p['v']):tuple(p['paths']) for p in catalogue['pairs']}
         self.history={pid:sum(length/1000*rates[u] for u,length in p['unit_lengths_m'].items()) for pid,p in catalogue['paths'].items()}
@@ -52,11 +76,13 @@ class FixedPlanDP:
             if not all(isfinite(x) and x>=0 for x in [p['travel_cost_eur'],p['duration_s'],self.history[pid]]):
                 raise ValueError('Path coefficients must be finite and nonnegative')
     def begin_job(self,deadline,cache_label_budget=200000):
-        """Reuse only completed, scalarization-independent labels in this engine.
-
-        Reset per-job guards/counters; evict complete front entries between jobs if large.
-        No label truncation, cross-instance reuse or archive inheritance.
-        """
+        """Keep exact completed fronts only; reset job statistics, not scientific state."""
+        cache=self.trim_completed_caches(cache_label_budget)
+        self.stats.clear();self.deadline=deadline;self.cache_label_budget=cache_label_budget
+        self._evaluation_generated=0
+        self.stats.update(cache)
+    def trim_completed_caches(self,cache_label_budget):
+        """Evict whole completed entries between evaluations; never truncate labels."""
         # Count shared front lists once; remove whole entries, never labels.
         caches=(self.plan_cache,self.combination_cache,self.tour_cache)
         refs=Counter(id(v) for cache in caches for v in cache.values())
@@ -71,8 +97,7 @@ class FixedPlanDP:
         if removed:
             # Materialized rows may retain labels from evicted fronts.
             self.tour_row_cache.clear()
-        self.stats.clear();self.deadline=deadline
-        self.stats.update(cache_start_labels=retained,cache_before_labels=before,
+        return dict(cache_start_labels=retained,cache_before_labels=before,
                           cache_start_tours=len(self.tour_cache),cache_start_plans=len(self.plan_cache),
                           cache_evictions=int(bool(removed)),cache_entries_evicted=removed)
     def initial_label(self,cost,duration,order=()):
@@ -81,7 +106,7 @@ class FixedPlanDP:
         return Label(old.cost+self.cat['paths'][pid]['travel_cost_eur']+extra_cost,
                      old.history+self.history[pid],duration,old.paths+(pid,),order)
     def finish_label(self,label):return label
-    def continuation_key(self,pid,label):return pid
+    def continuation_key(self,pid,label):return last_moving(self.cat,label)
     def check(self):
         if self.deadline is not None and time()>=self.deadline:raise DeadlineReached('Experimental deadline reached; no approximate front returned')
     def compatible(self,stop,incoming,outgoing):
@@ -90,10 +115,13 @@ class FixedPlanDP:
             self.turn_cache[k]=continuation_valid(self.cat,stop,incoming,outgoing);self.stats['continuation_checks']+=1
         else:self.stats['continuation_cache_hits']+=1
         return self.turn_cache[k]
-    def insert(self,bucket,label):
+    def generated(self):
         self.stats['labels_generated']+=1
-        if self.stats['labels_generated']%256==0:self.check()
-        if self.stats['labels_generated']>self.max_generated:raise LabelLimit('Generated-label guard reached; evaluation uncompleted, not truncated')
+        self._evaluation_generated+=1
+        if self._evaluation_generated%256==0:self.check()
+        if self._evaluation_generated>self.max_generated:raise LabelLimit('Generated-label guard reached within one evaluation; evaluation uncompleted, not truncated')
+    def insert(self,bucket,label):
+        self.generated()
         for old in bucket:
             if (old.cost,old.history,old.duration)==(label.cost,label.history,label.duration) or resource_dominates(old,label):
                 self.stats['labels_pruned']+=1;return False
@@ -102,6 +130,7 @@ class FixedPlanDP:
         self.stats['maximum_bucket_labels']=max(self.stats['maximum_bucket_labels'],len(bucket))
         if len(bucket)>self.max_labels:raise LabelLimit('Active-label guard reached; evaluation uncompleted, not truncated')
         return True
+    @evaluation_scope
     def fixed_tour(self,order):
         self.check();order=tuple(order);self.stats['tour_requests']+=1
         if order in self.tour_cache:self.stats['tour_cache_hits']+=1;return self.tour_cache[order]
@@ -113,7 +142,7 @@ class FixedPlanDP:
         for u,v in zip(chain,chain[1:]):
             self.check();next_states=defaultdict(list)
             for state_key,labels in states.items():
-                incoming=labels[0].paths[-1] if labels[0].paths else None
+                incoming=last_moving(self.cat,labels[0])
                 for pid in self.options.get((u,v),()):
                     if incoming is not None and not self.compatible(u,incoming,pid):continue
                     path=self.cat['paths'][pid]
@@ -123,6 +152,7 @@ class FixedPlanDP:
                         label=self.extend_label(old,pid,duration,order)
                         self.insert(next_states[self.continuation_key(pid,label)],label)
             states=next_states
+            self.stats['maximum_live_layer_labels']=max(self.stats['maximum_live_layer_labels'],sum(map(len,states.values())))
             if sum(map(len,states.values()))>self.max_labels:raise LabelLimit('Layer guard reached; evaluation uncompleted')
         result=[]
         for labels in states.values():
@@ -130,6 +160,7 @@ class FixedPlanDP:
                 finished=self.finish_label(label)
                 if finished is not None:self.insert(result,finished)
         self.tour_cache[order]=result;return result
+    @evaluation_scope
     def plan_front(self,plan):
         self.check();plan=tuple(sorted(tuple(r) for r in plan if r));self.stats['plan_requests']+=1
         flat=[i for r in plan for i in r]
@@ -145,15 +176,14 @@ class FixedPlanDP:
             started=perf_counter();next_front=[]
             for a in front:
                 for b in routes:
-                    self.stats['labels_generated']+=1
-                    if self.stats['labels_generated']%256==0:self.check()
-                    if self.stats['labels_generated']>self.max_generated:raise LabelLimit('Generated-label guard reached; evaluation uncompleted, not truncated')
+                    self.generated()
                     next_front.append(Label(a.cost+b.cost,a.history+b.history,a.duration+b.duration,a.paths+b.paths,parts=a.parts+(b,)))
                     if len(next_front)>=4096:next_front=objective_front(next_front)
             # Every constituent tour already obeys its own duration limit.
             # There is no fleet-wide sum-duration constraint. Exact C/H pruning
             # here preserves every attainable nondominated F(S) objective vector.
             front=objective_front(next_front)
+            self.stats['maximum_combination_front_labels']=max(self.stats['maximum_combination_front_labels'],len(front))
             if len(front)>self.max_labels:raise LabelLimit('Active-label guard reached; evaluation uncompleted, not truncated')
             self.combination_cache[prefix]=front
             self.stats['combination_seconds']+=perf_counter()-started
