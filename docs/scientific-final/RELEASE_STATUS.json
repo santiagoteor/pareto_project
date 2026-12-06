@@ -1,0 +1,20 @@
+{
+  "branch": "santiago/scientific-consolidation-20261206",
+  "published_commit": "55182d6347b716c051c90fb276658e5d93aa5b24",
+  "branch_url": "https://github.com/santiagoteor/pareto_project/tree/santiago/scientific-consolidation-20261206",
+  "pull_request_created": false,
+  "pull_request_blocker": "GitHub connector 403: Resource not accessible by integration",
+  "manual_pull_request_url": "https://github.com/santiagoteor/pareto_project/pull/new/santiago/scientific-consolidation-20261206",
+  "pull_request_body": "docs/scientific-final/PR_BODY.md",
+  "main_merged": false,
+  "main_reason": "Human review and PR creation required; no review/protection bypass",
+  "website_published": false,
+  "local_entry": "research-explorer/index.html",
+  "campaign_complete": true,
+  "scientific_experiments_repeated": 0,
+  "original_135_preserved": true,
+  "external_backup": false,
+  "linux_validated": false,
+  "clean_clone_validation": "ded11af: 56 focused tests + 10 notebooks, original project access forbidden",
+  "prior_PR14_and_PR16_heads_preserved": true
+}
