@@ -31,3 +31,12 @@ Estado Git,PRycomprobación web finales se registran en RELEASE_STATUS.json una 
 
 ### Subproblemas y evidencia exacta
 376/405objetivos epsilon alcanzados en sus búsquedas originales:135/135N8,119/135N20,122/135N50. No se acreditan descubrimientos cruzados. Los135subproblemas N8 igualan el coste admisible exacto a precisión numérica (<4e-15EUR). La recuperación del frente global por epsilon5/45no indica fallo de esos subproblemas restringidos. La mediana del beneficio adicional emparejado CvsBa+5%, normalizado por H_A, es4,27puntos porcentuales.
+
+
+### Estado remoto y distribución final
+
+Código y materiales publicados en la rama santiago/scientific-consolidation-20261206. La creación de PR falla con403(Resource not accessible by integration); abrir el enlace de RELEASE_STATUS.json y pegar PR_BODY.md. Main sigue b4fba0b; no se ha eludido revisión. PR14y16 son ancestros preservados.
+
+Paquete local final: vehicles-final-analysis-20261206-v2.zip;289archivos, CRC ySHA256de cada miembro verificados (PACKAGE_RECEIPT.json). No es respaldo externo ni contiene los9,10GiBde entrada y32bases originales. La publicación web y la compilación MDPI de la propuesta nueva siguen pendientes; la compilación anterior se conserva como evidencia histórica, no se presenta como el nuevo artículo.
+
+El clon limpio probado es ded11af; los commits posteriores añaden únicamente informes, evidencias auxiliares y ajustes de presentación. No hay modificaciones de rates/,GLIMS,instancias,objetivos,semillas,presupuestos ni reglas científicas. El archivo.editorconfigpreexistente queda sin tocar ysin incorporar.

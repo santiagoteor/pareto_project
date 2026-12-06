@@ -53,3 +53,10 @@ Get-ChildItem configs/final-prepared/*.json | ForEach-Object { $inputArgs += @('
 La adquisición nueva necesita los perfiles y datasets OSRM originales (driving5010,cycling5011,walking5012), sus imágenes y versiones exactas. No se han vuelto a inspeccionar, desplegar ni validado en Linux; los dominios preparados evitan esa dependencia para nueva búsqueda en esos mismos caminos. No se declara reproducción de adquisición desde PBF solo con el paquete compacto.
 
 Los notebooks pueden abrirse con VSCode/Jupyter; la ejecución automatizada utiliza únicamente nbclient/ipykernel. No es necesario instalar un servidor Jupyter para Run All mediante el script. Las figuras/tables derivadas se versionan o regeneran; no convierten los experimentos anteriores en datos nuevos.
+
+
+## Paquete de análisis y alcance
+
+El ZIP de análisis incluye evidencia, tablas/figuras, módulos reutilizables, notebooks y tres paquetes geométricos de los ejemplos cartográficos. No es el archivo completo de 32 SQLite ni la web completa; la web completa se obtiene del repositorio. La evidencia comprimida contiene todos los frentes y testigos, no solo los tres mapas. El notebook09 distingue los archivos exportados de los disponibles localmente. Para preparar casos nuevos o regenerar toda la web desde SQLite hacen falta el clon completo y los recursos pesados documentados.
+
+La prueba limpia no usa los resultados originales ni sus rutas absolutas: opera con la evidencia compacta. El flujo de preparación/ejecución completa conserva separadores de rutas Windows en configuraciones históricas; Linux requiere normalización explícita y sigue sin validación. No se afirma compatibilidad probada solo porque Python sea multiplataforma.

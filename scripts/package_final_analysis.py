@@ -8,7 +8,7 @@ def main():
  paths=[]
  for folder in ('docs/scientific-final','notebooks'):
   paths.extend(q for q in (ROOT/folder).rglob('*') if q.is_file() and '.ipynb_checkpoints' not in q.parts and q.name not in ('evidence.json','VECTORES_Y_TESTIGOS.csv'))
- paths.extend(ROOT/q for q in ('src/reporting/final_analysis.py','src/reporting/final_figures.py','src/reporting/final_extra_figures.py','bootstrap.py','run.py','requirements.txt','requirements-analysis.txt'))
+ paths.extend(ROOT/q for q in ('src/reporting/final_analysis.py','src/reporting/final_figures.py','src/reporting/final_extra_figures.py','bootstrap.py','run.py','requirements.txt','requirements-analysis.txt','scripts/validate_final_notebooks.py'))
  paths.extend(ROOT/'research-explorer/final'/(f'N{n}-B10-walking-101.js') for n in (8,20,50))
  paths.append(ROOT/'research-explorer/final/MANIFEST.json')
  a.output.parent.mkdir(parents=True,exist_ok=True)

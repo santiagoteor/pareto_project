@@ -16,5 +16,21 @@
   "external_backup": false,
   "linux_validated": false,
   "clean_clone_validation": "ded11af: 56 focused tests + 10 notebooks, original project access forbidden",
-  "prior_PR14_and_PR16_heads_preserved": true
+  "prior_PR14_and_PR16_heads_preserved": true,
+  "clean_clone_tests": 56,
+  "clean_clone_notebooks": 10,
+  "prepared_inputs_hash_checked": 88,
+  "figures": 64,
+  "browser_checks": 18,
+  "package_receipt": "docs/scientific-final/PACKAGE_RECEIPT.json",
+  "epsilon_independent_jobs_attained": 376,
+  "epsilon_independent_jobs": 405,
+  "remaining": [
+    "Create PR using provided link/body: connector returned403",
+    "Human integration/review before main merge",
+    "External distribution/backup for large inputs and32SQLite",
+    "Coauthor integration of proposal, final MDPI compilation/declarations",
+    "Public website deployment not verified",
+    "Linux remains unvalidated"
+  ]
 }
