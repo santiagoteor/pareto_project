@@ -1,6 +1,6 @@
 """Read saved evidence into an offline companion. Never evaluate routes or models."""
 from pathlib import Path
-import argparse, csv, datetime, hashlib, json, shutil, subprocess
+import argparse, csv, datetime, hashlib, json, shutil, subprocess, re
 
 HERE = Path(__file__).resolve().parent
 
@@ -8,7 +8,7 @@ HERE = Path(__file__).resolve().parent
 # this same player through ui-boot.js; never reconstruct it from older exports.
 SHARED_RUNTIME = ('route-explorer.js','route-explorer.css','ui-boot.js',
                   'route-data.js','combined-data.js','method-data.js','pareto-plot.js', 'exact-reference.js','pareto-plot.css','content.js','app.js',
-                  'archivo-experimental.html','archivo-app.js','archivo-content.js','archivo-boot.js','COMBINED_SOURCE_MANIFEST.json','final-app.js','final-template.html')
+                  'archivo-experimental.html','archivo-app.js','archivo-content.js','archivo-boot.js','COMBINED_SOURCE_MANIFEST.json','application.js','application.css','application.template.html','embedded-page.js','explorer.js','explorer.css','aggregates.js','aggregates.json','geography-context.js','budget_results.csv','paired_sign_tests.csv')
 
 def copy_shared_runtime(out):
     out=Path(out)
@@ -20,13 +20,20 @@ def copy_shared_runtime(out):
 def render_html(dataset,out):
     serialized=json.dumps(dataset,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     html=(HERE/'template.html').read_text(encoding='utf-8').replace('/*__CSS__*/',(HERE/'style.css').read_text(encoding='utf-8')).replace('/*__DATA__*/',serialized).replace('/*__CONTENT__*/',(HERE/'content.js').read_text(encoding='utf-8')).replace('/*__APP__*/',(HERE/'app.js').read_text(encoding='utf-8'))
+    bridge=hashlib.sha256((HERE/'embedded-page.js').read_bytes()).hexdigest()[:12]
+    html=re.sub(r'src="embedded-page.js(?:\?[^"]*)?"','src="embedded-page.js?v='+bridge+'"',html)
     copy_shared_runtime(out)
+    archive=out/'archivo-experimental.html'
+    if archive.exists():archive.write_text(re.sub(r'src="embedded-page.js(?:\?[^"]*)?"','src="embedded-page.js?v='+bridge+'"',archive.read_text(encoding='utf-8')),encoding='utf-8')
     (out/'methodology.html').write_text(html,encoding='utf-8')
-    if (HERE/'final-template.html').exists():
-        final=(HERE/'final-template.html').read_text(encoding='utf-8')
+    if (HERE/'application.template.html').exists():
+        names=('route-explorer.css','pareto-plot.css','explorer.css','application.css','aggregates.js','final/index.js','geography-context.js','route-explorer.js','explorer.js','application.js','methodology.html','archivo-experimental.html')
+        versions={n:hashlib.sha256((out/n if (out/n).exists() else HERE/n).read_bytes()).hexdigest()[:12] for n in names}
+        final=(HERE/'application.template.html').read_text(encoding='utf-8').replace('/*__RESOURCES__*/',json.dumps(versions,separators=(',',':')))
+        for name,value in versions.items():final=final.replace(' src="'+name+'"',' src="'+name+'?v='+value+'"').replace(' href="'+name+'"',' href="'+name+'?v='+value+'"')
         (out/'index.html').write_text(final,encoding='utf-8')
-        (out/'final.html').write_text(final,encoding='utf-8')
-    else:(out/'index.html').write_text(html,encoding='utf-8')
+        (out/'final.html').write_text('<!doctype html><meta charset="utf-8"><script>location.replace("index.html"+location.hash)</script><a href="index.html">Research Explorer</a>',encoding='utf-8')
+    else:raise FileNotFoundError('Canonical application.template.html is required; refusing to restore an older page')
     return html
 def main():
     parser = argparse.ArgumentParser(description=__doc__)

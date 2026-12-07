@@ -1,3 +1,39 @@
+# Vehicles ? Research Explorer consolidado
+
+Entrada oficial: **`index.html`**. Puede abrirse directamente; todos sus archivos relativos deben conservarse. No requiere backend, npm ni servicios cient?ficos. La aplicaci?n conserva el dise?o aprobado y ofrece seis ?reas: estudio, datos y metodolog?a, explorador, an?lisis, validaci?n y archivo.
+
+## Fuentes y actualizaci?n
+
+- `application.template.html`, `application.css`, `application.js`: estructura y navegaci?n comunes.
+- `explorer.js`, `explorer.css`: gr?ficos, estad?sticas y controles aprobados.
+- `route-explorer.js`, `route-explorer.css`: reproductor aprobado; no reemplazar por una copia hist?rica.
+- `template.html`, `content.js`, `app.js`: contenido cient?fico original, integrado mediante `embedded-page.js`.
+- `archivo-experimental.html`: archivo cient?fico accesible desde la navegaci?n com?n.
+- `final/`, `aggregates.*`, `geography-context.js`: datos ya exportados; esta consolidaci?n no los recalcula.
+- `build.py`: genera la aplicaci?n y sus m?dulos con hashes autom?ticos de recursos. `final.html` redirige a la entrada oficial.
+
+Desde la ra?z del repositorio, PowerShell:
+
+```powershell
+.\.venv\Scripts\python.exe -B research-explorer/build.py --reuse-data
+.\.venv\Scripts\python.exe -B -m unittest discover -s research-explorer/tests -p "test_*.py"
+.\.venv\Scripts\python.exe -B research-explorer/tests/browser_consolidation.py --label after
+Start-Process research-explorer/index.html
+# Servidor opcional para revisi?n:
+.\.venv\Scripts\python.exe -m http.server 8765 --bind 127.0.0.1
+# http://127.0.0.1:8765/research-explorer/
+```
+
+Para publicar, copiar la carpeta completa a un alojamiento est?tico autorizado. Esta tarea no realiza ning?n despliegue. Mantener las rutas relativas y los datos junto al HTML. Las fuentes HTML/CSS/JavaScript son editables sin framework, tambi?n por otros asistentes.
+
+**`--reuse-data` es el comando editorial ordinario**: no ejecuta experimentos ni actualiza datos cient?ficos. No ejecutar exportadores ni `statistical_tests.py` para un cambio de presentaci?n. La documentaci?n anterior se conserva abajo como historia; sus fechas, alcance de datos y comandos no describen la entrada actual.
+
+V?ase `CONSOLIDATION.md` para preservaci?n, mediciones, pruebas y l?mites; `qa/consolidation/` contiene resultados y capturas. `tests/approved-source.json` protege los datos y el reproductor aprobados mediante SHA256.
+
+---
+
+## Documentaci?n anterior conservada (hist?rica)
+
 # Current scientific viewer — 3 December 2026
 
 Open `index.html` locally. The main page now selects replay-certified combined-H pilot results automatically by neighborhood, mode and size, using an explicit common-instance cohort. N8 shows its exact acquired-domain reference when available, with optional weighted-sum/epsilon overlays from actual archived provenance. No exact/heuristic union is invented. Pilots, incomplete comparisons and missing configurations are labeled explicitly. Full route geometry, individual tours, repeated playback, cost budget, CSV and SVG/PNG controls reuse the existing shared player/plot.
