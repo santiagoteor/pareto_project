@@ -2,6 +2,18 @@
 
 Entrada oficial: **`index.html`**. Puede abrirse directamente; todos sus archivos relativos deben conservarse. No requiere backend, npm ni servicios cient?ficos. La aplicaci?n conserva el dise?o aprobado y ofrece seis ?reas: estudio, datos y metodolog?a, explorador, an?lisis, validaci?n y archivo.
 
+## Estado de subproblemas ε
+
+La vista exclusiva de ε distingue un frente vacío de la ausencia general de datos. El detalle de tres casos verificados se mantiene en `epsilon-status.js`; procede de `export_epsilon_status.py`, que solo lee archivos archivados y valida sus hashes. Para actualizar esa metadata y después la presentación:
+
+```powershell
+.\.venv\Scripts\python.exe -B research-explorer/export_epsilon_status.py
+.\.venv\Scripts\python.exe -B research-explorer/build.py --reuse-data
+```
+
+Diagnóstico y pruebas: `qa/epsilon-status/DIAGNOSTICO.md`. No se atribuyen a ε las soluciones de B o de suma ponderada.
+
+
 ## Fuentes y actualizaci?n
 
 - `application.template.html`, `application.css`, `application.js`: estructura y navegaci?n comunes.

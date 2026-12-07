@@ -88,6 +88,7 @@ function draw(){
    });
   }
  }});
+ window.renderEpsilonEmptyState?.({view,records:rec,current,key,seed:chosenSeed});
  summary();boxplots();trend();comparison();
 }
 

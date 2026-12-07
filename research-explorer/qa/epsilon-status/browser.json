@@ -1,0 +1,21 @@
+{
+  "checks": [
+    {
+      "case": "N50-B10-driving-101",
+      "epsilon_points": 0,
+      "positive_geometry_checked": false
+    },
+    {
+      "case": "N8-B10-driving-101",
+      "epsilon_points": 5,
+      "positive_geometry_checked": true
+    },
+    {
+      "case": "N20-B10-driving-101",
+      "epsilon_points": 5,
+      "positive_geometry_checked": true
+    }
+  ],
+  "errors": [],
+  "experiments_executed": 0
+}
