@@ -1,8 +1,8 @@
 """Convert the simple existing canvas SVG primitives to vector PDF using the installed PDF runtime."""
 from pathlib import Path
 import xml.etree.ElementTree as ET
-import fitz
-ROOT=Path(__file__).resolve().parents[1];SOURCE=ROOT/'docs/editorial-review-20261208/figures'
+import fitz,os
+ROOT=Path(__file__).resolve().parents[1];SOURCE=Path(os.environ.get('PUBLICATION_FIGURE_OUT',str(ROOT/'docs/editorial-review-20261208')))/'figures'
 def colour(s):
  s=s.lstrip('#');return tuple(int(s[i:i+2],16)/255 for i in [0,2,4])
 def main():

@@ -1,10 +1,13 @@
 """Publication figures from archived results only; no optimization or model evaluation."""
 from pathlib import Path
-import sys,json,csv,hashlib,shutil
+import sys,json,csv,hashlib,shutil,os
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT));from src.reporting import figure_canvas as fc
-OUT=ROOT/'docs/editorial-review-20261208';fc.ROOT=OUT
+DATA=Path(os.environ.get('PUBLICATION_EVIDENCE_ROOT',str(ROOT/'docs/scientific-final')))
+OUT=Path(os.environ.get('PUBLICATION_FIGURE_OUT',str(ROOT/'docs/editorial-review-20261208')));fc.ROOT=OUT
 COL={'A':'#56646d','B':'#009e73','C':'#0072b2','WS':'#0072b2','epsilon':'#d55e00','exact':'#56646d'}
-def data():return json.loads((ROOT/'docs/scientific-final/evidence.json').read_text(encoding='utf-8-sig'))
+def data():
+ from src.reporting.final_analysis import read
+ return read(DATA/'evidence.json')
 def groups(ps):
  d={}
  for p in ps:d.setdefault(tuple(format(v,'.14g') for v in p['objectives']),[]).append(p)
@@ -98,7 +101,7 @@ def make():
   p=g[0];x,y=X(p['objectives'][0]),Y(p['objectives'][1]);c.line(x-4.5,y,x+4.5,y,COL['epsilon'],1.5);c.line(x,y-4.5,x,y+4.5,COL['epsilon'],1.5)
  c.text(450,428,'Operating cost C (EUR)',18,anchor='middle');c.text(24,240,'Historical involvement H (annual equivalents)',18,rotate=True,anchor='middle');c.text(450,459,'Coincident vectors: exact square, WS circle and epsilon cross share their true coordinates.',15,anchor='middle');c.save('search-exact',dict(source='docs/scientific-final/evidence.json',case=case,seed=101,weights_and_method_provenance='Original independently archived weighted_sum and epsilon_constraint fronts',exact_scope='Finite acquired multigraph',physical_counts={k:len(cell['fronts'][k]) for k in ['weighted_sum','epsilon_constraint']}));records.append(dict(name='search-exact',source=cell['source'],case=case,seed=101))
  # Use already validated size-level summaries; no new statistical estimates.
- with (ROOT/'docs/scientific-final/analysis/TABLAS_ARTICULO/BY_SIZE.csv').open(encoding='utf-8-sig') as f:rr=list(csv.DictReader(f))
+ with (DATA/'analysis/TABLAS_ARTICULO/BY_SIZE.csv').open(encoding='utf-8-sig') as f:rr=list(csv.DictReader(f))
  c=fc.Canvas(900,430);c.text(450,26,'Cost allowance and historical-index reduction',22,anchor='middle');c.text(450,53,'Points: medians · bars: interquartile ranges · nine domains and five seeds per size',16,anchor='middle')
  vals=[float(r['q3'])*100 for r in rr if r['metric']=='relative_H_reduction'];top=max(vals)*1.12
  for j,size in enumerate([8,20,50]):

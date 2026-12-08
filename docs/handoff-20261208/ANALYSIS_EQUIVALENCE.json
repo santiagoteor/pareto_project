@@ -1,0 +1,110 @@
+{
+  "summary_equal": true,
+  "tables": [
+    {
+      "file": "ADMISIBILIDAD_EPSILON.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "COMPARACIONES_EMPAREJADAS.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "INVENTARIO_DEFINITIVO.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "MODEL_METADATA.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "MODEL_PARAMETERS.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "OPERATIONAL_PARAMETERS.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "RENDIMIENTO_COMPUTACIONAL.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "RESULTADOS_ABC.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "RESULTADOS_PRESUPUESTOS.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "RESUMEN_ESTADISTICO.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "ROBUSTEZ_SEMILLAS.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "SUBPROBLEMAS_EPSILON.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "TABLAS_ARTICULO/BY_MODE.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "TABLAS_ARTICULO/BY_NEIGHBORHOOD.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "TABLAS_ARTICULO/BY_SIZE.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "VALIDACION_N8.csv",
+      "present": true,
+      "identical": true
+    },
+    {
+      "file": "VECTORES_Y_TESTIGOS.csv",
+      "present": true,
+      "identical": true
+    }
+  ],
+  "figures": 64,
+  "editorial_figures": [
+    {
+      "name": "methodology-overview",
+      "svg_identical": true
+    },
+    {
+      "name": "planning-ABC",
+      "svg_identical": true
+    },
+    {
+      "name": "search-exact",
+      "svg_identical": true
+    },
+    {
+      "name": "budget-sensitivity",
+      "svg_identical": true
+    }
+  ],
+  "metadata_reused_from_verified_archives": true
+}

@@ -1,0 +1,33 @@
+{
+  "source_commit": "16e3fc09ee904aedabcc444348fc26d1f0ac9391",
+  "checks": {
+    "compact_compressed_sha256": true,
+    "compact_content_sha256": true,
+    "27_domains": true,
+    "135_unique_case_seed": true,
+    "five_seeds": true
+  },
+  "domains": 27,
+  "prepared_unique_files": 88,
+  "prepared_hashes_checked": true,
+  "prepared_failures": [],
+  "sealed_sources": 6089,
+  "sealed_hashes_checked": true,
+  "sealed_failures": [],
+  "certificate_databases": 32,
+  "certificate_database_bytes": 15595675648,
+  "database_bytes_not_hashed_or_recertified": true,
+  "archived_physical_references_by_method": {
+    "A": 135,
+    "B": 8645,
+    "C": 221651,
+    "weighted_sum": 160770,
+    "epsilon_constraint": 175425
+  },
+  "campaign_directories": 105,
+  "canonical_source_files": 385,
+  "local_path_occurrences": 19,
+  "elapsed_seconds": 944.2418687000027,
+  "raw_local_path_occurrences": 196,
+  "path_report_note": "HTTP URL suffix false positives removed; scientific input/result hashes unchanged"
+}

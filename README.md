@@ -1,5 +1,7 @@
 # Vehicles: final scientific campaign
 
+> Windows handoff (8 December 2026): start with [README_MARIO.md](README_MARIO.md), [INSTALL_WINDOWS.md](INSTALL_WINDOWS.md) and [VALIDATION_REPORT.md](VALIDATION_REPORT.md). They distinguish the final official consumer from preserved legacy commands and use new directories for reproduction. No new campaign is authorized by installation.
+
 The definitive combined SPF–EB campaign is complete: **27 domains, 135 paired A/B/C comparisons, 9 exact N8 references and 18 preliminary N20/N50 references**. Do not resume historical recovery controllers to analyze these results.
 
 - Scientific direction: [RESEARCH_CHARTER.md](RESEARCH_CHARTER.md).

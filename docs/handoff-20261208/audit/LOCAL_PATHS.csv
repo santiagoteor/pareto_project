@@ -1,0 +1,20 @@
+﻿file,line,local_path,classification
+configs/arc-continuity-N20-20261130.json,19,E:/UPV/Proyectos/GLIMS,provenance/default/test path; review consumer before relocating
+configs/arc-continuity-N50-20261130.json,19,E:/UPV/Proyectos/GLIMS,provenance/default/test path; review consumer before relocating
+configs/arc-definitive.json,19,E:/UPV/Proyectos/GLIMS,provenance/default/test path; review consumer before relocating
+configs/arc-pilot.json,29,E:/UPV/Proyectos/GLIMS,provenance/default/test path; review consumer before relocating
+configs/arc-zero-od.json,19,E:/UPV/Proyectos/GLIMS,provenance/default/test path; review consumer before relocating
+experiments/arc_readiness.py,13,E:/UPV/Proyectos/GLIMS,provenance/default/test path; review consumer before relocating
+scripts/check_explorer_recovery.py,11,C:/Program Files/Google/Chrome/Application/chrome.exe,provenance/default/test path; review consumer before relocating
+scripts/check_path_dp_explorer.py,10,C:/Program Files/Google/Chrome/Application/chrome.exe,provenance/default/test path; review consumer before relocating
+scripts/finalize_arc_after_queue.ps1,3,E:\UPV\Proyectos\Vehicles\pareto_project,provenance/default/test path; review consumer before relocating
+scripts/finalize_publication_evidence.py,4,E:/UPV/Proyectos/Otros/ClaudeGPT/test/Scientific-Papers/Paper_Vehicles/03_methodology/chatgpt/paper,provenance/default/test path; review consumer before relocating
+scripts/prepare_publication_manuscript.py,4,E:/UPV/Proyectos/Otros/ClaudeGPT/test/Scientific-Papers/Paper_Vehicles/03_methodology/chatgpt/paper,provenance/default/test path; review consumer before relocating
+scripts/publication_review_vector_pdf.py,10,C:/Windows/Fonts/arial.ttf,provenance/default/test path; review consumer before relocating
+src/reporting/figure_canvas.py,17,C:/Windows,provenance/default/test path; review consumer before relocating
+src/runtime/host_paths.py,23,C:/Program Files/Google/Chrome/Application/chrome.exe,provenance/default/test path; review consumer before relocating
+src/runtime/host_paths.py,23,C:/Program Files (x86)/Google/Chrome/Application/chrome.exe,provenance/default/test path; review consumer before relocating
+src/runtime/portable_runtime.py,9,E:/UPV/Proyectos/Otros/ClaudeGPT/test/Scientific-Papers/Paper_Vehicles/03_methodology/chatgpt,provenance/default/test path; review consumer before relocating
+src/runtime/portable_runtime.py,23,E:/UPV/Proyectos/Vehicles/pareto_project,provenance/default/test path; review consumer before relocating
+src/runtime/portable_runtime.py,23,E:/UPV/Proyectos/GLIMS,provenance/default/test path; review consumer before relocating
+src/runtime/portable_runtime.py,23,E:/UPV/Proyectos/hybrid-lastmile-sim,provenance/default/test path; review consumer before relocating
