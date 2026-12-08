@@ -1,40 +1,27 @@
-\section{Problem and historical objective}
+\section{Historical Information and Problem Formulation}
+\subsection{Data and spatial representation}
+Official municipal vehicle- and person-involvement records for 2024--2025 provide historical crash participation \cite{R32,R33}. A crash keeps its year--identifier identity when several participant rows describe it. Motorized, cycling and pedestrian groups can overlap; their presence describes involvement rather than the precise road installation or the allocation of injuries. Official addresses and neighborhood boundaries support the benchmark instances \cite{R34,R35}. Street-network provenance and modal routing profiles define the physical-path domain \cite{R27,R37}.
 
-\subsection{Data provenance and participant identity}
-Official municipal vehicle- and person-involvement records for 2024--2025 provide historical crash participation \cite{R32,R33}. A crash retains its year--identifier identity when several participant rows describe the same event. Motorized, cycling and pedestrian groups may overlap; involvement alone neither identifies a particular installation nor attributes each injury to every vehicle. The model uses crash involvement rather than injury severity. Official address and neighborhood data support deterministic benchmark generation \cite{R34,R35}. Street-network provenance and routing profiles remain distinct from the statistical support \cite{R27,R37}.
+Historical information is represented by corridors between intersections and grouped physical intersection units. Corrected corridor lengths provide the linear statistical denominators. Mode-specific safety performance functions estimate length elasticity, and Empirical Bayes estimation combines modeled expectations and assigned historical observations \cite{R39,R40}. Unknown coefficients remain explicit. Short service-access fragments can use the approved mode-specific contextual association to an adjacent supported corridor within a 50 m bound. Direct and approximated contributions remain identifiable; physical distance and duration are preserved.
 
-
-A solution specifies customer allocation to tours, within-tour order and one acquired directed physical path for every consecutive service transition. It must deliver all parcels within the existing capacities, preparation/service times, maximum tour durations and physical-continuity constraints. Operating cost C is computed by the unchanged economic functions, using physical distance and duration; acquisition penalties do not alter reported travel times or costs.
-
-The second objective is
-
-\begin{equation}\label{eq:H}H(S)=\sum_e d_e(S)\lambda_e+\sum_j v_j(S)\rho_j.\end{equation}
-
-where the corridor distance is traveled corridor distance in kilometers, $\lambda_e$ an annual modal corridor rate per kilometer, the visit count the number of genuine visits to a physical intersection and $\rho_j$ its annual rate. Repeated travel and genuine reentries contribute repeatedly; consecutive path fragments inside one continuous visit do not create extra visits. Logical service identities remain distinct at coincident coordinates, while stationary transitions create no artificial physical travel or visits. Corridor and intersection components remain separately reportable. Unsupported or unknown rates are not treated as zeros.
-
-SPF--EB delivery metadata and coefficients are transcribed, without fitting, in MODEL\_PARAMETERS.csv and MODEL\_METADATA.csv.  The length coefficient is estimated rather than fixed as an offset; physical intersection grouping and corrected corridor denominators are used as documented in the approved implementation.
-
-Short access fragments may use the approved mode-specific contextual projection to an adjacent supported physical corridor within a 50 m bound. Such contributions are spatial approximations, distinguished from direct OSM-lineage support; they do not justify inventing connectivity or modifying physical OSRM times. Controlled reserve-customer substitutions and coincident-service recovery are traced in the frozen domain records.
-
-The existing statistical validation report finds SPF better than its null comparison in 12 temporal/spatial tests by the reported likelihood criterion. EB improves the likelihood comparison against raw history, while raw history has lower MAE in all six temporal comparisons. Fractional event allocations imply quasi-likelihood interpretation; reported paired intervals do not account for spatial dependence, and SPF calibration is not a measured calibration of EB. These qualified findings support a historical planning index, not a claim of improved route-level crash prediction. Complete coefficient estimates and source validation metadata are supplied in the supplement.
-
-\subsection{Planning formulation}
-
-A solution groups customers into tours, fixes their visiting order and selects one acquired physical path for every directed service transition. Every customer is served once, tour parcel loads respect modal capacity, and physical travel, preparation and service respect the maximum tour duration. There is no additional fixed-fleet or single-courier constraint. All physical continuations must be valid.
-
-\begin{equation}\min_{S\in\mathcal{F}}(C(S),H(S)),\qquad C(S)=c_m^{\rm km}D(S)+\frac{c_m^{\rm hour}}{60}\bigl(T(S)-r(S)t_m^{\rm prep}\bigr).\end{equation}
-Here T includes preparation for operational feasibility, r is the number of tours, and the cost boundary excludes preparation/loading time while retaining travel and customer service. The distance coefficient is an aggregate variable vehicle cost; energy and maintenance are not added again.
-\begin{equation}\sum_{i\in t}q_i\leq Q_m,\qquad T_t(S)\leq T_m^{\max}.\end{equation}
-
-Dominance uses componentwise minimization with one strict improvement. Physical witnesses and objective vectors retain separate identities. Acquisition preferences do not change physical distance, duration or operating cost. Epsilon search minimizes C subject to H not exceeding its frozen bound; operational feasibility is not the same as epsilon admissibility.
-
-\subsection{Statistical coefficient construction}
-The supplied corridor count model uses an NB2 safety performance function,
-\begin{equation}
- \log\mu_e=\log T+\beta_0+\beta_L\log L_e+\boldsymbol{\beta}^{\mathsf T}\mathbf{x}_e,
+\subsection{Objectives and operational constraints}
+A feasible solution S groups customers into tours, orders their visits and selects one acquired physical path for every directed service transition. Its historical objective is
+\begin{equation}\label{eq:H}
+ H(S)=\underbrace{\sum_e d_e(S)\lambda_e}_{H_{\rm corridor}(S)}+
+ \underbrace{\sum_j v_j(S)\rho_j}_{H_{\rm intersection}(S)}.
 \end{equation}
-where $T=2$ years, $L_e$ is the corrected corridor length in kilometers and the retained covariates describe road type, direction and cycling infrastructure. The length elasticity $\beta_L$ is estimated. Robust sandwich standard errors accompany the fractional-count quasi-likelihood interpretation. For a fitted expected count $\mu$, observed assigned count $N$ and NB2 dispersion $k$, the supplied Empirical Bayes calculation is
-\begin{equation}
- w=(1+k\mu)^{-1},\qquad N_{\rm EB}=w\mu+(1-w)N,\qquad r_{\rm EB}=N_{\rm EB}/E.
+Here $d_e$ is traveled corridor distance in kilometers, $\lambda_e$ is its annual modal historical coefficient per kilometer, $v_j$ is the number of genuine visits to physical intersection j, and $\rho_j$ is its annual historical coefficient. The unit of H is annual historical-involvement equivalents. Repeated travel and genuine reentries contribute repeatedly. Consecutive path fragments forming one continuous intersection visit are composed through their boundary state. The spatial partition distinguishes corridor and intersection contributions, which remain separately reportable.
+
+H summarizes historical involvement associated with a modeled itinerary. Traffic-exposure denominators are not incorporated, so H is neither an individual accident probability nor an estimate of crashes avoided. The statistical and spatial definitions, including annualization and validation, are provided in the supplementary methodological notes.
+
+Operating cost, in euros, is
+\begin{equation}\label{eq:C}
+ C(S)=c_m^{\rm km}D(S)+\frac{c_m^{\rm hour}}{60}\bigl(T(S)-r(S)t_m^{\rm prep}\bigr).
 \end{equation}
-The normalizer $E$ is reference corridor length times years for corridors and years for intersections. It is not a measured traffic-exposure denominator. Physical intersection grouping and branch descriptors supply the corresponding nodal model. The six modal model metadata tables and complete parameter estimates are supplied without refitting.
+D is total physical distance in kilometers, T is total operational duration in minutes, r is the number of tours and $t_m^{\rm prep}$ is modal preparation time per tour. Preparation counts toward operational duration but is excluded from billed labor; travel and customer service remain included. The distance coefficient is an aggregate variable vehicle cost.
+
+The multi-objective problem minimizes $(C(S),H(S))$ over feasible plans. Every customer is served once, with
+\begin{equation}
+ \sum_{i\in t}q_i\leq Q_m,\qquad T_t(S)\leq T_m^{\max}
+\end{equation}
+for every tour t. Physical continuations must also be admissible. Multiple tours are allowed without an additional fixed-fleet or single-courier restriction. Customers at coincident coordinates retain their individual demands and service operations; stationary transitions add no artificial travel or intersection visits. A solution dominates another when it is no worse in both objectives and strictly better in at least one. Physical witnesses and objective vectors retain distinct identities.

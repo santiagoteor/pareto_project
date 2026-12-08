@@ -1,6 +1,6 @@
 """Editorial assembly only; no scientific execution."""
 from pathlib import Path
-import shutil,re,json,csv
+import shutil,re,json,csv,os
 ROOT=Path(__file__).resolve().parents[1];DEST=ROOT/'paper/vehicles';OLD=Path('E:/UPV/Proyectos/Otros/ClaudeGPT/test/Scientific-Papers/Paper_Vehicles/03_methodology/chatgpt/paper');A=ROOT/'docs/scientific-final/analysis'
 def write(name,s):
  p=DEST/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(s.strip()+'\n',encoding='utf-8',newline='\n')
@@ -157,6 +157,8 @@ Entry: main.tex. The existing official MDPI Vehicles class and bibliography styl
 
 All figures and tables are local. No routing server, statistical database or scientific computation is needed to compile. Earlier manuscripts remain preserved. Stable citation keys reuse the existing verified bibliography. The publisher template is used for journal review and submission, not for public preprint deployment. Author metadata and final publication declarations require author confirmation before submission; their status is documented outside the publication package.
 """)
+ from publication_editorial import apply
+ apply(DEST)
  forbidden=re.compile('glims|codex|chatgpt|claude',re.I)
  for p in DEST.rglob('*'):
   if p.suffix.lower() in {'.tex','.bib','.md','.csv'}:assert not forbidden.search(p.read_text(encoding='utf-8-sig')),str(p)
@@ -165,5 +167,5 @@ All figures and tables are local. No routing server, statistical database or sci
   for group in re.findall(r'\\cite\{([^}]+)\}',p.read_text(encoding="utf-8")):cited.update(group.split(','))
  assert cited<=keys,cited-keys
  report=dict(citation_keys=len(keys),cited_keys=len(cited),undefined_keys=sorted(cited-keys),prohibited_terms_found=False,existing_manuscripts_unchanged=True,source_results='docs/scientific-final/analysis',publication_ready=False)
- (ROOT/'docs/publication-20261208/MANUSCRIPT_CHECKS.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps(report))
+ (Path(os.environ.get('PUBLICATION_REPORT_DIR',str(ROOT/'docs/publication-20261208')))/'MANUSCRIPT_CHECKS.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps(report))
 if __name__=='__main__':main()

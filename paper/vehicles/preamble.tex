@@ -47,3 +47,4 @@
 \let\ReviewPlain\ps@plain
 \def\ps@plain{\ReviewPlain\fancyfoot[R]{}}
 \makeatother
+\ifdefined\XeTeXversion\special{pdf:minorversion 7}\else\pdfminorversion=7\fi

@@ -1,7 +1,7 @@
-# Vehicles manuscript review project
+# Vehicles review manuscript
 
-Entry: main.tex. The existing official MDPI Vehicles class and bibliography style are preserved in Definitions/. Compile with pdfLaTeX, BibTeX, pdfLaTeX twice, or Tectonic using the included XeTeX compatibility file. Import the accompanying ZIP into a new Overleaf project; no existing remote project has been connected or overwritten.
+Compile main.tex with XeLaTeX and BibTeX, or the existing Tectonic runtime. Compile supplementary.tex for the two-page methodological and validation supplement. The official publisher class remains unchanged. All figure resources are local; no routing, statistical or optimization service is needed.
 
-All figures and tables are local. No routing server, statistical database or scientific computation is needed to compile. Earlier manuscripts remain preserved. Stable citation keys reuse the existing verified bibliography. The publisher template is used for journal review and submission, not for public preprint deployment. Author metadata and final publication declarations require author confirmation before submission; their status is documented outside the publication package.
+The main manuscript uses the supervisor's approved title and the unchanged 27-domain, 135-comparison results. Four main figures show the workflow, A/B/C planning, method overlap with the exact acquired-domain reference, and budget sensitivity by size. Full N50 detail is retained in the supplement.
 
-For the closest match to the locally tested engine, choose XeLaTeX with BibTeX in Overleaf. Local compilation used Tectonic/XeTeX; pdfLaTeX has not been tested on this computer.
+Import vehicles-overleaf.zip into a new Overleaf project, choose main.tex and XeLaTeX. No existing remote project has been connected or overwritten. Author metadata, declarations and scientific sign-off remain for supervisor review. The previous manuscript package and its provenance remain preserved outside this import project.

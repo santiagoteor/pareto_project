@@ -31,6 +31,12 @@ Allen, J.; Piecyk, M.; Piotrowska, M.; Cherrett, T.; McLeod, F.; Oakey, A.;
   {\em 10},~65--85.
 \newblock {\url{https://doi.org/10.1504/WRITR.2021.113491}}.
 
+\bibitem[Narayanan and Antoniou(2022)]{R8}
+Narayanan, S.; Antoniou, C.
+\newblock Electric cargo cycles - A comprehensive review.
+\newblock {\em Transport Policy} {\bf 2022}, {\em 116},~278--303.
+\newblock {\url{https://doi.org/10.1016/j.tranpol.2021.12.011}}.
+
 \bibitem[Fröhlich et~al.(2023)Fröhlich, Gansterer, and Doerner]{R3}
 Fröhlich, G.E.A.; Gansterer, M.; Doerner, K.F.
 \newblock Safe and secure vehicle routing: a survey on minimization of risk
@@ -39,11 +45,11 @@ Fröhlich, G.E.A.; Gansterer, M.; Doerner, K.F.
   {\em 30},~3087--3121.
 \newblock {\url{https://doi.org/10.1111/itor.13130}}.
 
-\bibitem[Narayanan and Antoniou(2022)]{R8}
-Narayanan, S.; Antoniou, C.
-\newblock Electric cargo cycles - A comprehensive review.
-\newblock {\em Transport Policy} {\bf 2022}, {\em 116},~278--303.
-\newblock {\url{https://doi.org/10.1016/j.tranpol.2021.12.011}}.
+\bibitem[McDonald et~al.(2019)McDonald, Yuan, and Naumann]{R22}
+McDonald, N.; Yuan, Q.; Naumann, R.B.
+\newblock Urban freight and road safety in the era of e-commerce.
+\newblock {\em Traffic Injury Prevention} {\bf 2019}, {\em 20},~764--770.
+\newblock {\url{https://doi.org/10.1080/15389588.2019.1651930}}.
 
 \bibitem[Gruber et~al.(2014)Gruber, Kihm, and Lenz]{R9}
 Gruber, J.; Kihm, A.; Lenz, B.
