@@ -1,0 +1,21 @@
+{
+  "converter": "Ghostscript 10.08.0, TeX Live tlgs.windows revision80216",
+  "source": "https://mirrors.ctan.org/systems/texlive/tlnet/archive/tlgs.windows.tar.xz",
+  "archive_sha256": "e30aa1b9310ff1e2a4093901cdd26a92ca84a668b4bb443b3175f0da6a8863b8",
+  "command": "gswin64c -IResource/Init;lib;kanji -sGenericResourceDir=Resource/ -dSAFER -dBATCH -dNOPAUSE -dEPSCrop -dCompatibilityLevel=1.5 -sDEVICE=pdfwrite -sOutputFile=build_assets/logo.pdf Definitions/logo.eps",
+  "original_definitions_unchanged": true,
+  "files": [
+    {
+      "original": "logo-mdpi.eps",
+      "original_sha256": "f02d31469c6b2666c9de2da8d8731773bce3751d2fa99a27ff4bcf61a106cdcf",
+      "pdf": "logo-mdpi.pdf",
+      "pdf_sha256": "8ea2492879851f29ef59c6559fa67cc838c5c65ab624a594d96f9f69193d9767"
+    },
+    {
+      "original": "logo-updates.eps",
+      "original_sha256": "71ad8b00bcca718b62f3286af02ea56678e8199b5843d7ed4fdc86bd969c2809",
+      "pdf": "logo-updates.pdf",
+      "pdf_sha256": "b92e680c9d259f12ae42ecddba3aae6d391ca681ec5cf0d25b6923e82a9d22ff"
+    }
+  ]
+}

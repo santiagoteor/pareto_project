@@ -1,0 +1,38 @@
+\section{Results}
+
+
+\subsection{Budget-conditioned trade-offs}
+
+For each paired case, the cost allowance is C\_A(1+p), p in {0, 0.01, 0.05, 0.10}; among actually archived B or C alternatives, we select the minimum H satisfying that allowance. The analysis contains 1,080 rows. There are 1,074 admissible selections; the six absent selections concern C under the zero-premium allowance. Missing alternatives remain missing.
+
+\begin{table}[htbp]\centering\caption{Budget-conditioned relative H reductions from the paired economic reference. Available selections remain explicit.}\begin{tabular}{lrrrr}\toprule
+Allowance & B available & B median & C available & C median\\
+0\% & 135/135 & 0.00\% & 129/135 & 0.00\%\\
+1\% & 135/135 & 5.33\% & 135/135 & 7.51\%\\
+5\% & 135/135 & 5.95\% & 135/135 & 9.75\%\\
+10\% & 135/135 & 5.95\% & 135/135 & 9.75\%\\
+\bottomrule\end{tabular}\end{table}
+
+At +5\% cost allowance, the median paired reduction is 5.95\% for B and 9.75\% for C. The median within-pair additional reduction is 4.27 percentage points; it is calculated before aggregation. The only negative raw paired B--C benefit is 1.58$\times$$10^{-9}$ H units (N50/B08/walking, seed505, zero-premium allowance). It remains in the tables but is not interpreted as a substantive search-quality loss. By contrast, the six absent C zero-premium selections involve economic gaps of approximately EUR0.018--0.395 above A, rather than numerical H differences. Similar +5\% and +10\% medians show saturation of these retained portfolios; they do not prove that no better paths or plans exist outside them.
+
+\subsection{Exact validation and algorithmic variability}
+
+Across the nine N8 cases and five seeds, weighted sum recovers every exact vector in 45/45 case--seed views, epsilon-constraint in 5/45, and the nondominated union in 45/45. The union is not an independent optimizer. Three constrained targets need not recover the complete unconstrained frontier; these counts do not alone rank the methods. Acquired-domain validation records coverage, IGD+ and endpoint gaps against the common frozen references. Physical witnesses sharing an objective vector are distinguished from distinct vectors.
+
+The original independent epsilon jobs attain 376/405 targets:135/135 for N8,119/135 for N20 and122/135 for N50. For all 135 N8 jobs, the best attained cost matches the acquired-domain exact admissible cost to numerical precision (maximum absolute gap below 4$\times$$10^{-15}$ EUR). Thus incomplete recovery of the unconstrained global frontier by epsilon does not indicate failure of these N8 constrained subproblems. Compatible certified archives contain admissible witnesses for all 29 missed larger-instance targets. These are search outcomes, not proofs of infeasibility; no cross-discovered solution is credited as an independent epsilon attainment. Complete target-level results are supplied in the supplement.
+
+At the 5\% budget, the median paired additional H reduction of C relative to B, normalized by each case's baseline H, is 4.27 percentage points. This is computed from paired differences, not from subtraction of the two marginal medians.
+
+\subsection{Computational effort}
+
+The sum of sealed per-cell wall time is 37,794.10 s (10.50 h). This excludes some loading/preparation and is not elapsed campaign duration. Per-job reporting separates search, nested DP, pool retrieval and certification/storage where available. Nested DP time must not be added again to total search. Timing comparisons are conditioned on cache order and machine load; cumulative process RSS is not necessarily isolated job memory.
+
+
+
+\subsection{Domain variation}
+
+At a 5\% cost allowance, the median B/C reductions are 11.32/12.85\% for N8, 6.45/8.04\% for N20 and 5.31/9.93\% for N50. Each size summary contains 45 paired cases. Within cycling they are 12.40/27.45\%; within driving, 0.77/5.22\%; and within walking, 6.70/9.09\%. These within-mode relative changes do not rank absolute modal safety. Complete distributions by neighborhood, mode and seed are retained in the supplement.
+Figures~\ref{fig:N20-B04-driving-ABC}--\ref{fig:N50-budget-robustness} illustrate the planning comparison, exact small-domain reference and seed-wise budget variation using archived data.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/N20-B04-driving-ABC.pdf}\caption{Certified discrete alternatives for the three planning strategies in Ribera, N20, driving, seed 101. B preserves the economic plan of A; C also changes customer grouping and order. The acquired domain and historical coefficients are common.}\label{fig:N20-B04-driving-ABC}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/N8-B10-driving-methods.pdf}\caption{Independent weighted and epsilon search archives with the exact reference for Sant Antoni, N8, driving, seed 101. Exactness concerns the acquired multigraph and operational model, not all physically possible street-network paths.}\label{fig:N8-B10-driving-methods}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/N50-budget-robustness.pdf}\caption{Five-seed budget-conditioned reductions in H for the N50 domains. Allowances are relative to the economic reference of the same domain and seed. Summaries describe discrete archived alternatives, not an average feasible route.}\label{fig:N50-budget-robustness}\end{figure}

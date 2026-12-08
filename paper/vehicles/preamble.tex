@@ -1,0 +1,49 @@
+\documentclass[vehicles,article,submit,moreauthors]{Definitions/mdpi}
+\firstpage{1} 
+\makeatletter 
+\setcounter{page}{\@firstpage} 
+\makeatother
+\pubvolume{1}
+\issuenum{1}
+\articlenumber{0}
+\pubyear{2026}
+\copyrightyear{2026}
+%\externaleditor{Firstname Lastname} % More than 1 editor, please add `` and '' before the last editor name
+\datereceived{ } 
+\daterevised{ } % Comment out if no revised date
+\dateaccepted{ } 
+\datepublished{ } 
+%\datecorrected{} % For corrected papers: "Corrected: XXX" date in the original paper.
+%\dateretracted{} % For retracted papers: "Retracted: XXX" date in the original paper.
+%\doinum{} % Used for some special journals, like molbank
+%\pdfoutput=1 % Uncommented for upload to arXiv.org
+%\CorrStatement{yes}  % For updates
+%\longauthorlist{yes} % For many authors that exceed the left citation part
+%\IsAssociation{yes} % For association journals
+
+%=================================================================
+
+% Working-paper additions; official Definitions files are unchanged.
+\usepackage{textcomp,longtable,calc}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{\resizebox{\linewidth}{!}{#1}}
+\setlength{\emergencystretch}{3em}
+
+% Optional Tectonic/XeTeX compatibility; official class and EPS assets unchanged.
+\ifdefined\XeTeXversion
+\input{xetex_compat.tex}
+\fi
+\setlength{\headheight}{18.2pt}
+
+
+\newcommand{\EditorialNeedspace}[1]{\par\begingroup\dimen0=\pagegoal\advance\dimen0 by -\pagetotal\ifdim\dimen0<#1\relax\newpage\fi\endgroup}
+
+\doinum{}
+
+% Review copy: no assigned DOI; preserve the publisher class unchanged.
+\fancyfoot[R]{}
+\makeatletter
+\let\ReviewPlain\ps@plain
+\def\ps@plain{\ReviewPlain\fancyfoot[R]{}}
+\makeatother

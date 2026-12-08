@@ -1,0 +1,15 @@
+\section{Experimental setup}
+
+Sant Antoni (B10), Sant Pere--Santa Caterina--la Ribera (B04) and l'Antiga Esquerra de l'Eixample (B08) are crossed with driving, cycling and walking and N8/N20/N50. Demand is 60/150/375 parcels, respectively. The microhubs are Ecopol--Mercat del Ninot and Vanapedal--Estació de França as specified by each frozen instance. These are modeled operational scenarios, not reproductions of a verified commercial operation. Instances, replacements and physical-network recovery records are preserved; customer selection did not use favorable cost or H outcomes.
+
+A searches for an economic plan within the common acquired catalogue and common prospective initialization. It is a modeled economic reference, not an observed operator plan or a proven global cost minimum. Acquisition uses preferences 0, 0.5, 0.75 and 0.9, distinct from optimization scalarization weights. Epsilon fractions 0.25, 0.5 and 0.75 are frozen from exact N8 or preliminary N20/N50 references before the five evaluation seeds; preliminary optimization uses seed 42. B retains exactly A's tours and customer order and computes alternative paths through DP. C jointly explores plans and paths. All share the same scenario inputs, rates, physical domain, operational/economic assumptions and corresponding optimization seed. A mathematical inclusion of feasible choices does not ensure the heuristic C search rediscovers every B alternative. No B witnesses are retrospectively credited to C.
+
+\begin{equation}\label{eq:epsilon-target}
+ \varepsilon(q)=H_{\min}^{\rm ref}+q(H_C^{\rm ref}-H_{\min}^{\rm ref}),\qquad q\in\{0.25,0.50,0.75\}.
+\end{equation}
+The original bounds and their source references are supplied per domain; later empirical unions do not redefine them.
+\begin{table}[htbp]\centering\caption{Modal operational and cost parameters. Capacity is parcels and times are minutes.}\label{tab:operations}\begin{tabular}{lrrrrrr}\toprule
+Mode & Capacity & Preparation & Service & Maximum & EUR/km & EUR/h\\\midrule
+Driving & 300 & 15 & 5 & 480 & 0.25 & 12\\
+Cycling & 60 & 5 & 5 & 480 & 0.42 & 12\\
+Walking & 20 & 5 & 5 & 480 & 0 & 12\\\bottomrule\end{tabular}\end{table}
