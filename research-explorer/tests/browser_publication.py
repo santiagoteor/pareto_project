@@ -34,12 +34,19 @@ def main():
   check('external layers initially off',"['pub-domain','pub-witness','pub-dominated','pub-cooperative','pub-exact'].every(id=>!document.getElementById(id).checked)")
   check('initialization initially retained',"document.querySelector('#pub-initial').checked")
   check('known front explanation',"document.querySelector('.publication-context').textContent.includes('Frente no dominado conocido') && !document.querySelector('.publication-context').textContent.includes('Testigos externos')")
+  check('guides omit dominated and duplicate coordinates',"VehiclesFrontGuides.nondominated([{cost:1,H:3},{cost:2,H:2},{cost:2.5,H:3},{cost:2+1e-12,H:2+1e-12}]).length===2")
+  check('guides separate seeds and methods',"VehiclesFrontGuides.series([101,202].flatMap(seed=>['weighted_sum','epsilon_constraint'].flatMap(method=>[{cost:1,H:3,seed,method},{cost:2,H:2,seed,method}]))).length===4")
+  check('guides precede point markers',"(()=>{const s=document.querySelector('#pareto'),g=s.querySelector('[data-front-guide]'),p=s.querySelector('[data-pub-point]');return !!g&&!!p&&!!(g.compareDocumentPosition(p)&Node.DOCUMENT_POSITION_FOLLOWING)})()")
+  dev.evaluate("(()=>{const s=document.createElement('script');s.src='pareto-plot.js';document.head.append(s)})()")
+  wait("typeof ScientificParetoPlot==='function'")
+  check('shared plot guides remain method-specific and nondominated',"(()=>{const e=document.createElementNS('http://www.w3.org/2000/svg','svg');e.id='guide-test';document.body.append(e);const p=new ScientificParetoPlot(e);p.set({key:'fixture',series:['weighted_sum','epsilon_constraint'].map(id=>({id,methodView:'union',label:id,points:[{objectives:[1,3]},{objectives:[2,2]},{objectives:[3,4]}]}))});const paths=[...e.querySelectorAll('[data-guide]')],ok=paths.length===2&&paths.every(q=>(q.getAttribute('d').match(/L/g)||[]).length===1)&&!e.querySelector('[data-guide=union]');p.toolbar.remove();p.tip.remove();e.remove();return ok})()")
   (OUT/'default-simplified.png').write_bytes(base64.b64decode(dev.call('Page.captureScreenshot',format='png')['data']))
   cases=[('50','B10','driving','epsilon_constraint'),('8','B10','driving','epsilon_constraint'),('20','B04','driving','weighted_sum'),('8','B10','driving','C'),('8','B04','driving','B')]
   for n,b,m,view in cases:
    key=f'N{n}-{b}-{m}-101';dev.evaluate("(()=>{for(const [id,v]of "+json.dumps([['size',n],['area',b],['mode',m],['seed','101'],['solution-view',view]])+")document.getElementById(id).value=v;document.getElementById('size').dispatchEvent(new Event('change'));return true})()")
    wait("window.PUBLICATION_SELECTIONS?.['"+key+"'] && document.querySelector('#mapviewer')?.front?.key.startsWith('"+key+"/') && document.querySelector('#pub-metrics')?.textContent.includes('HV normalizado') && document.querySelector('#pareto')?.dataset.publicationKey==='"+key+"' && document.querySelector('#pareto')?.dataset.publicationView==='"+view+"'")
    check(key+' epsilon lines',"document.querySelectorAll('#pareto line[stroke-dasharray]').length===3")
+   if n=='8' and b=='B10':check(key+' method guide present',"document.querySelectorAll('#pareto [data-front-guide]').length>0")
    check(key+' preserved map',"document.querySelector('#mapviewer').legs.length>0 && !document.querySelector('#mapviewer').geometryError")
    if n=='50':
     wait("document.querySelector('#plot-meta').textContent.includes('Sin solución admisible')")

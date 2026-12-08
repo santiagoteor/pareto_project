@@ -1,0 +1,11 @@
+// Empirical stepwise boundary, only within a single seed. No invented averaged routes.
+if($('seed').value!=='all' && records.length){
+ const unique=records.filter(r=>Number.isFinite(r.cost)&&Number.isFinite(r.H)).sort((a,b)=>a.cost-b.cost||a.H-b.H);
+ const frontier=[];let best=Infinity;
+ for(const r of unique){if(r.H<best-1e-10){frontier.push(r);best=r.H;}}
+ if(frontier.length){let d=`M ${X(frontier[0].cost)} ${Y(frontier[0].H)}`;
+  for(let i=1;i<frontier.length;i++)d+=` H ${X(frontier[i].cost)} V ${Y(frontier[i].H)}`;
+  h+=svg('path',{d,fill:'none',stroke:'#273f48','stroke-width':2.8,'stroke-dasharray':'7 5',class:'pareto-boundary'});
+  h+=svg('text',{x:W-R-8,y:T+16,'text-anchor':'end',class:'axislabel'},'Límite observado · dominadas arriba/derecha');
+ }
+}

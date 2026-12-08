@@ -80,7 +80,7 @@ A feasible itinerary above the bound remains operationally feasible but is not a
 
 \subsection{A/B/C comparison}
 A searches for an economic reference plan in the acquired domain. B fixes exactly A's tours and visiting order and evaluates their biobjective path front. C allows changes to tours, order and physical paths. All three use the same demand, network, rates and operational model. This decomposition distinguishes the benefit of physical-path selection from the additional opportunity offered by reorganizing deliveries. Figure~\ref{fig:workflow} summarizes the workflow.
-\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/methodology-overview.pdf}\caption{Integration of historical crash information into distribution planning. Physical paths provide travel quantities; modal corridor coefficients and intersection visits define H. The A/B/C comparison separates fixed-plan path selection from integrated planning.}\label{fig:workflow}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/methodology-overview.pdf}\caption{Integration of historical crash information into distribution planning. Physical paths provide travel quantities; modal corridor coefficients and intersection visits define H. B preserves the grouping and visit order of A; C optimizes grouping, order and physical paths.}\label{fig:workflow}\end{figure}
 ''')
  p=dest/'sections/05.tex';v=p.read_text(encoding='utf-8');v=v.replace('Instances, replacements and physical-network recovery records are preserved; customer selection did not use favorable cost or H outcomes.','Deterministic instance generation and service-eligibility rules are documented in the supplement; customer selection did not use favorable cost or H outcomes.')
  # Budgets were stated in the previous methodology; retain them explicitly in the setup.
@@ -102,13 +102,13 @@ Allowance & B available & B median & C available & C median\\\midrule
 At a 5\% cost allowance, B reduces H by a median 5.95\% and C by 9.75\%. The median additional within-pair benefit of C is 4.27 percentage points. It is calculated from paired differences, not by subtracting the marginal medians. At a 1\% allowance the B/C medians are 5.33/7.51\%. The aggregate medians at 10\% equal those at 5\%, although individual domains can have different available compromises.
 
 Figure~\ref{fig:planning} shows how this decomposition appears in an archived N20 walking example. Separate panels with common axes distinguish the economic reference, alternatives that preserve its grouping and order, and integrated planning. The full physical archives are retained when several routes share numerically coincident objective values.
-\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/planning-ABC.pdf}\caption{A/B/C alternatives for Sant Antoni, N20, walking, seed 101. Panels share the same cost and H axes. B changes only physical paths; C can also change grouping and order. Numerically coincident vectors share a marker, while individual physical solutions remain archived.}\label{fig:planning}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/planning-ABC.pdf}\caption{A/B/C alternatives for Sant Antoni, N20, walking, seed 101. Panels share the same cost and H axes. B changes only physical paths; C can also change grouping and order. Numerically coincident vectors share a marker, while individual physical solutions remain archived. Thin lines connect consecutive nondominated alternatives within each optimizer only; they are visual guides, not feasible intermediate solutions.}\label{fig:planning}\end{figure}
 
 \subsection{Search coverage and exact small-domain references}
 Weighted search recovers the complete acquired-domain N8 vector frontier in all 45 domain--seed views; the C union also does so in 45/45, while the epsilon archive does so in 5/45. Three constrained targets need not recover the complete unconstrained frontier. Figure~\ref{fig:exact} separates method membership and the exact reference without moving coincident coordinates.
 
 Independent epsilon searches attain 376/405 targets: 135/135 for N8, 119/135 for N20 and 122/135 for N50. The best attained cost matches the exact admissible acquired-domain cost at numerical precision in all 135 N8 subproblems. All 29 missed larger-instance bounds have compatible certified external witnesses. They are limitations of independent search recovery, not proofs of infeasibility; those witnesses are not credited to the original searches.
-\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/search-exact.pdf}\caption{Weighted-sum and epsilon archives for Sant Antoni, N8, driving, seed 101. Exact squares, weighted-sum circles and epsilon crosses are nested at their true coordinates where methods coincide. The exact reference applies to the acquired multigraph and operational model.}\label{fig:exact}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/search-exact.pdf}\caption{Weighted-sum and epsilon archives for Sant Antoni, N8, driving, seed 101. Exact squares, weighted-sum circles and epsilon crosses are nested at their true coordinates where methods coincide. The exact reference applies to the acquired multigraph and operational model. Thin lines are method-specific visual guides between discrete nondominated alternatives; they do not represent feasible intermediate solutions.}\label{fig:exact}\end{figure}
 
 \subsection{Variation across sizes and delivery modes}
 At a 5\% allowance, median B/C reductions are 11.32/12.85\% for N8, 6.45/8.04\% for N20 and 5.31/9.93\% for N50. Each size summary contains 45 paired cases. Figure~\ref{fig:budget} reports the observed budget levels and their existing size-level median and interquartile summaries. The full neighborhood--mode detail is provided in the supplement.
@@ -120,7 +120,6 @@ Within cycling the corresponding medians are 12.40/27.45\%; within driving, 0.77
 The sum of sealed per-cell wall times is 37,794.10 s (10.50 h), excluding some loading and preparation. It is not elapsed campaign duration. Per-job evaluation counts, search and nested DP times, certification/storage costs, cache context and memory records are retained in the supplementary reporting tables.
 ''')
  write('sections/07.tex',r'''
-\clearpage
 \section{Discussion}
 The results show how historical road-safety information can become an explicit planning criterion rather than a post hoc description of a delivery route. The common spatial and economic model produces alternatives in which the cost premium and the change in H can be examined together. This gives operators a way to distinguish route changes compatible with their current delivery organization from changes requiring a different organization.
 
@@ -144,7 +143,7 @@ Barcelona open crash information can be integrated into last-mile planning throu
 
 At a 5\% cost allowance, the median H reduction is 5.95\% for fixed-plan path optimization and 9.75\% for integrated planning, with a 4.27-percentage-point median additional paired benefit. These findings quantify how planning flexibility changes the available economic--historical compromises. The central output is a set of certified distribution alternatives that supports explicit discussion of cost premiums and logistical changes, with the historical interpretation and domain limits of H retained.
 ''')
- for name in ['planning-ABC','search-exact','budget-sensitivity']:
+ for name in ['methodology-overview','planning-ABC','search-exact','budget-sensitivity']:
   for ext in ['pdf','svg','png']:shutil.copy2(review/'figures'/f'{name}.{ext}',dest/'figures'/f'{name}.{ext}')
  write('supplementary.tex',r'''
 \documentclass[11pt,a4paper]{article}

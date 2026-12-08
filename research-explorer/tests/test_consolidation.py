@@ -10,6 +10,8 @@ class ConsolidationTests(unittest.TestCase):
  def test_g_charts_statistics_and_selection_preserved(self):
   j=(ROOT/'explorer.js').read_text(encoding='utf-8');body=j[j.index('const n='):j.index('async function load')]
   # Normalize only the authorized presentation hooks and explicit epsilon wording.
+  start=body.index('// Authorized visual guides');end=body.index('records.forEach',start)
+  body=body[:start]+(ROOT/'tests/previous-guide-block.txt').read_text(encoding='utf-8')+body[end:]
   body=body.replace(' window.renderEpsilonEmptyState?.({view,records:rec,current,key,seed:chosenSeed});\n','')
   body=body.replace(' window.renderPublicationView?.({current,key,seed:chosenSeed,view,records:rec,selectPoint});\n','')
   body=body.replace('ε-restricción: se minimiza C sujeto a H ≤ ε.','ε-restricción: se minimiza un objetivo imponiendo un límite al otro.')

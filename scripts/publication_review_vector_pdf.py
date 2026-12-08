@@ -1,4 +1,4 @@
-﻿"""Convert the simple existing canvas SVG primitives to vector PDF using the installed PDF runtime."""
+"""Convert the simple existing canvas SVG primitives to vector PDF using the installed PDF runtime."""
 from pathlib import Path
 import xml.etree.ElementTree as ET
 import fitz
@@ -6,7 +6,7 @@ ROOT=Path(__file__).resolve().parents[1];SOURCE=ROOT/'docs/editorial-review-2026
 def colour(s):
  s=s.lstrip('#');return tuple(int(s[i:i+2],16)/255 for i in [0,2,4])
 def main():
- for name in ['planning-ABC','search-exact','budget-sensitivity']:
+ for name in ['methodology-overview','planning-ABC','search-exact','budget-sensitivity']:
   root=ET.fromstring((SOURCE/(name+'.svg')).read_text(encoding='utf-8'));_,_,w,h=map(float,root.attrib['viewBox'].split());doc=fitz.open();p=doc.new_page(width=w,height=h);fontfile='C:/Windows/Fonts/arial.ttf';font=fitz.Font(fontfile=fontfile);p.insert_font(fontname='figurefont',fontfile=fontfile)
   for item in root:
    a=item.attrib;tag=item.tag.split('}')[-1]
@@ -21,5 +21,5 @@ def main():
     if 'transform' in a:p.insert_text((x,y+offset),text,fontname='figurefont',fontsize=size,color=colour(a['fill']),rotate=90)
     else:p.insert_text((x-offset,y),text,fontname='figurefont',fontsize=size,color=colour(a['fill']))
   doc.subset_fonts();doc.save(SOURCE/(name+'.pdf'),garbage=4,deflate=True);doc.close()
- print('Three vector PDFs generated from source SVG primitives.')
+ print('Four vector PDFs generated from source SVG primitives.')
 if __name__=='__main__':main()

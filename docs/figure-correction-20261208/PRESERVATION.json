@@ -1,0 +1,15 @@
+{
+  "unchanged_assets": {
+    "docs/scientific-final/evidence.json": true,
+    "docs/publication-20261208/EPSILON_ORIGINAL.csv": true,
+    "research-explorer/aggregates.json": true,
+    "research-explorer/route-explorer.js": true
+  },
+  "previous_staging_preserved": true,
+  "no_new_experiments": true,
+  "guide_membership_records": 3917,
+  "browser_checks": 37,
+  "regression_tests": 5,
+  "original_pdf_locked": true,
+  "revised_pdf": "paper/vehicles/main-revised.pdf"
+}
