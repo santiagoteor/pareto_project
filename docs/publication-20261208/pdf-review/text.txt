@@ -1,0 +1,983 @@
+Received:
+Revised:
+Accepted:
+Published:
+Copyright: © 2026 by the authors.
+Submitted to Vehicles for possible
+open access publication under the
+terms and conditions of the Creative
+Commons Attribution (CC BY)
+license.
+Article
+Cost–Historical Crash-Involvement Trade-offs in Multimodal
+Last-Mile Delivery: Path Selection and Integrated Planning in
+Barcelona
+Santiago Tejada, Mario Soto, Angel A. Juan and Elena Perez-Bernabeu
+Abstract
+1
+Historical crash information can inform last-mile planning without representing individ-
+2
+ual accident probability. This study compares modeled operating cost and an annual his-
+3
+torical crash-involvement index across economic planning, ﬁxed-plan biobjective physical-
+4
+path selection, and integrated grouping, order and path optimization. Barcelona open data
+5
+support 27 neighborhood–size–mode domains and 135 paired comparisons across ﬁve op-
+6
+timization seeds. At a 5% cost allowance, median H reductions are 5.95% for path-only
+7
+changes and 9.75% for integrated planning. The median within-pair additional reduction
+8
+is 4.27 percentage points. Nine eight-customer acquired-domain exact references qualify
+9
+search quality; larger instances use preliminary references. Independent epsilon searches
+10
+attain 376 of 405 prescribed targets. The results identify discrete logistical compromises
+11
+associated with lower historical involvement, without inferring route-level accident prob-
+12
+abilities or causal safety improvements.
+13
+Keywords: last-mile delivery; biobjective routing; historical crash involvement; Pareto
+14
+alternatives; urban logistics
+15
+1. Introduction
+16
+City-logistics and last-mile reviews provide the operational setting [1,2].
+Exist-
+17
+ing work compares cargo-cycle/truck costs and van–porter arrangements [3,4], whereas
+18
+safe-routing reviews establish a broader risk-sensitive routing context [5]. These prece-
+19
+dents motivate, rather than establish the novelty of, the present applied cost–historical-
+20
+involvement comparison.
+21
+The scientiﬁc contribution is an applied decomposition of how historical crash infor-
+22
+mation changes last-mile plans: whether physical-path choice alone offers alternatives to
+23
+an economic plan and what additional trade-offs emerge when customer groupings and
+24
+visit orders may change. The contribution is not a new metaheuristic or a validated crash-
+25
+prediction system.
+26
+2. Related work
+27
+Urban logistics and last-mile reviews describe the interaction between demand, net-
+28
+work structure and delivery technology [1,2]. Cargo-cycle comparisons depend on capac-
+29
+ity, delivery density and service organization [3,6,7]. Walking with vehicle support and
+30
+consolidation centers provide distinct operational options [4,8,9]. Here the origin and syn-
+31
+thetic demand are scenario inputs rather than location-optimization decisions.
+32
+Version December 8, 2026 submitted to Vehicles
+
+Version December 8, 2026 submitted to Vehicles
+2 of 11
+Classical routing chooses groups and visiting sequences [10,11]. Alternative-path
+33
+routing recognizes that the same order can produce different physical and objective re-
+34
+alizations [12]. Established iterated local search and multiobjective-routing methods pro-
+35
+vide search and dominance tools [13–16]. Multiobjective shortest-path research motivates
+36
+complete ﬁxed-order label fronts [17]. Weighted and epsilon-constraint scalarizations sup-
+37
+ply complementary guides rather than guarantees of full Pareto recovery [18–20].
+38
+Crash-frequency modeling and Empirical Bayes estimation combine recorded infor-
+39
+mation and modeled expectations [21,22]. Exposure denominators, reporting complete-
+40
+ness and segmentation qualify their use [23–26]. Street-network provenance matters when
+41
+translating those coefﬁcients to routes [27–29]. The contribution examined here is the in-
+42
+cremental planning beneﬁt of allowing grouping and order changes beyond ﬁxed-plan
+43
+physical-path optimization in a common acquired domain. The study does not claim that
+44
+alternative-path routing or historical safety-sensitive planning is itself new.
+45
+3. Problem and historical objective
+46
+3.1. Data provenance and participant identity
+47
+Ofﬁcial municipal vehicle- and person-involvement records for 2024–2025 provide
+48
+historical crash participation [30,31]. A crash retains its year–identiﬁer identity when sev-
+49
+eral participant rows describe the same event. Motorized, cycling and pedestrian groups
+50
+may overlap; involvement alone neither identiﬁes a particular installation nor attributes
+51
+each injury to every vehicle. The model uses crash involvement rather than injury sever-
+52
+ity. Ofﬁcial address and neighborhood data support deterministic benchmark generation
+53
+[32,33]. Street-network provenance and routing proﬁles remain distinct from the statistical
+54
+support [29,34].
+55
+A solution speciﬁes customer allocation to tours, within-tour order and one acquired
+56
+directed physical path for every consecutive service transition. It must deliver all parcels
+57
+within the existing capacities, preparation/service times, maximum tour durations and
+58
+physical-continuity constraints.
+Operating cost C is computed by the unchanged eco-
+59
+nomic functions, using physical distance and duration; acquisition penalties do not alter
+60
+reported travel times or costs.
+61
+The second objective is
+62
+H(S) = ∑
+e
+de(S)λe + ∑
+j
+vj(S)ρj.
+(1)
+63
+where the corridor distance is traveled corridor distance in kilometers, λe an annual
+64
+modal corridor rate per kilometer, the visit count the number of genuine visits to a phys-
+65
+ical intersection and ρj its annual rate. Repeated travel and genuine reentries contribute
+66
+repeatedly; consecutive path fragments inside one continuous visit do not create extra vis-
+67
+its. Logical service identities remain distinct at coincident coordinates, while stationary
+68
+transitions create no artiﬁcial physical travel or visits. Corridor and intersection compo-
+69
+nents remain separately reportable. Unsupported or unknown rates are not treated as
+70
+zeros.
+71
+SPF–EB delivery metadata and coefﬁcients are transcribed, without ﬁtting, in
+72
+MODEL_PARAMETERS.csv and MODEL_METADATA.csv.
+The length coefﬁcient is
+73
+estimated rather than ﬁxed as an offset; physical intersection grouping and corrected
+74
+corridor denominators are used as documented in the approved implementation.
+75
+Short access fragments may use the approved mode-speciﬁc contextual projection to
+76
+an adjacent supported physical corridor within a 50 m bound. Such contributions are spa-
+77
+tial approximations, distinguished from direct OSM-lineage support; they do not justify
+78
+
+Version December 8, 2026 submitted to Vehicles
+3 of 11
+inventing connectivity or modifying physical OSRM times. Controlled reserve-customer
+79
+substitutions and coincident-service recovery are traced in the frozen domain records.
+80
+The existing statistical validation report ﬁnds SPF better than its null comparison in
+81
+12 temporal/spatial tests by the reported likelihood criterion. EB improves the likelihood
+82
+comparison against raw history, while raw history has lower MAE in all six temporal
+83
+comparisons. Fractional event allocations imply quasi-likelihood interpretation; reported
+84
+paired intervals do not account for spatial dependence, and SPF calibration is not a mea-
+85
+sured calibration of EB. These qualiﬁed ﬁndings support a historical planning index, not a
+86
+claim of improved route-level crash prediction. Complete coefﬁcient estimates and source
+87
+validation metadata are supplied in the supplement.
+88
+3.2. Planning formulation
+89
+A solution groups customers into tours, ﬁxes their visiting order and selects one ac-
+90
+quired physical path for every directed service transition. Every customer is served once,
+91
+tour parcel loads respect modal capacity, and physical travel, preparation and service re-
+92
+spect the maximum tour duration. There is no additional ﬁxed-ﬂeet or single-courier con-
+93
+straint. All physical continuations must be valid.
+94
+min
+S∈F(C(S), H(S)),
+C(S) = ckm
+m D(S) + chour
+m
+60
+(
+T(S) −r(S)tprep
+m
+)
+.
+(2)
+95
+Here T includes preparation for operational feasibility, r is the number of tours, and the
+96
+cost boundary excludes preparation/loading time while retaining travel and customer ser-
+97
+vice. The distance coefﬁcient is an aggregate variable vehicle cost; energy and maintenance
+98
+are not added again.
+99
+∑
+i∈t
+qi ≤Qm,
+Tt(S) ≤Tmax
+m
+.
+(3)
+100
+Dominance uses componentwise minimization with one strict improvement. Physi-
+101
+cal witnesses and objective vectors retain separate identities. Acquisition preferences do
+102
+not change physical distance, duration or operating cost. Epsilon search minimizes C sub-
+103
+ject to H not exceeding its frozen bound; operational feasibility is not the same as epsilon
+104
+admissibility.
+105
+3.3. Statistical coefﬁcient construction
+106
+The supplied corridor count model uses an NB2 safety performance function,
+107
+log µe = log T + β0 + βL log Le + βTxe,
+(4)
+108
+where T = 2 years, Le is the corrected corridor length in kilometers and the retained
+109
+covariates describe road type, direction and cycling infrastructure. The length elasticity
+110
+βL is estimated. Robust sandwich standard errors accompany the fractional-count quasi-
+111
+likelihood interpretation. For a ﬁtted expected count µ, observed assigned count N and
+112
+NB2 dispersion k, the supplied Empirical Bayes calculation is
+113
+w = (1 + kµ)−1,
+NEB = wµ + (1 −w)N,
+rEB = NEB/E.
+(5)
+114
+The normalizer E is reference corridor length times years for corridors and years for inter-
+115
+sections. It is not a measured trafﬁc-exposure denominator. Physical intersection group-
+116
+ing and branch descriptors supply the corresponding nodal model. The six modal model
+117
+metadata tables and complete parameter estimates are supplied without reﬁtting.
+118
+
+Version December 8, 2026 submitted to Vehicles
+4 of 11
+4. Solution methodology
+119
+Classical savings and iterated-local-search references are retained [11,13]; weighted-
+120
+sum and epsilon-constraint scalarizations follow the established literature [19,20]. The
+121
+solution architecture combines geometric biased-randomized savings and iterated local
+122
+search, a common prospective initialization, exact biobjective dynamic programming for
+123
+ﬁxed customer plans and independent weighted-sum and epsilon-constraint searches
+124
+thereafter. The common initialization uses economic, historical and compromise guidance;
+125
+it is not selected retrospectively from the ﬁnal portfolios. A has an economic-search bud-
+126
+get of 2,400 queried plans. Each independent C optimizer has its own approved budget of
+127
+2,400 queried plans, including initialization, distributed over ﬁve weighted jobs (weights
+128
+0, 0.25, 0.5, 0.75, 1) or three frozen epsilon targets. The C union thus aggregates two op-
+129
+timizers and is not an equal-total-effort competitor to A. B performs full ﬁxed-plan path
+130
+DP rather than a customer-plan search. Cache reuse does not enlarge this search budget.
+131
+Seeds are 101, 202, 303, 404 and 505; the maximum iteration count and patience remain
+132
+100 and 20.
+133
+Exact N8 results concern the acquired ﬁnite path domain and operational model.
+134
+They do not prove global Pareto optimality over every physically possible city route.
+135
+All reported fronts preserve method provenance; exploratory discoveries must not be de-
+136
+scribed as admissible solutions to an epsilon target they violate.
+137
+For each queried plan, DP retains the complete nondominated physical-path front.
+138
+Scalarization selects an incumbent for the search trajectory; the certiﬁed archive is not
+139
+restricted to the ﬁnal scalarization winner. This allows a weighted-guided plan search to
+140
+retain vectors beyond its scalar optimum. Epsilon results distinguish target-admissible
+141
+solutions from exploratory discoveries.
+142
+Figure 1 summarizes the common data-to-planning workﬂow.
+Open municipal data
+2024 2025 crash participation; OSM
+Historical support
+Corridors + physical intersections
+SPF EB rates
+Modal annual coefficients; strict unknowns
+Acquired paths
+Physical time/cost; approximate preference
+Planning A / B / C
+Fixed plans versus integrated planning
+Scientific comparison
+Discrete budgets; exact N8; seed variability
+Figure 1. Common data-to-planning workﬂow. Acquired physical paths provide travel quantities;
+modal historical coefﬁcients and full-tour evaluation provide H. The comparison separates ﬁxed-
+plan path selection from integrated planning.
+143
+5. Experimental setup
+144
+Sant Antoni (B10), Sant Pere–Santa Caterina–la Ribera (B04) and l’Antiga Esquerra
+145
+de l’Eixample (B08) are crossed with driving, cycling and walking and N8/N20/N50. De-
+146
+mand is 60/150/375 parcels, respectively. The microhubs are Ecopol–Mercat del Ninot
+147
+and Vanapedal–Estació de França as speciﬁed by each frozen instance. These are modeled
+148
+operational scenarios, not reproductions of a veriﬁed commercial operation. Instances, re-
+149
+placements and physical-network recovery records are preserved; customer selection did
+150
+not use favorable cost or H outcomes.
+151
+
+Version December 8, 2026 submitted to Vehicles
+5 of 11
+A searches for an economic plan within the common acquired catalogue and com-
+152
+mon prospective initialization. It is a modeled economic reference, not an observed oper-
+153
+ator plan or a proven global cost minimum. Acquisition uses preferences 0, 0.5, 0.75 and
+154
+0.9, distinct from optimization scalarization weights. Epsilon fractions 0.25, 0.5 and 0.75
+155
+are frozen from exact N8 or preliminary N20/N50 references before the ﬁve evaluation
+156
+seeds; preliminary optimization uses seed 42. B retains exactly A’s tours and customer
+157
+order and computes alternative paths through DP. C jointly explores plans and paths. All
+158
+share the same scenario inputs, rates, physical domain, operational/economic assump-
+159
+tions and corresponding optimization seed. A mathematical inclusion of feasible choices
+160
+does not ensure the heuristic C search rediscovers every B alternative. No B witnesses are
+161
+retrospectively credited to C.
+162
+ε(q) = Href
+min + q(Href
+C −Href
+min),
+q ∈{0.25, 0.50, 0.75}.
+(6)
+163
+The original bounds and their source references are supplied per domain; later empirical
+164
+unions do not redeﬁne them.
+Table 1. Modal operational and cost parameters. Capacity is parcels and times are minutes.
+Mode
+Capacity
+Preparation
+Service
+Maximum
+EUR/km
+EUR/h
+Driving
+300
+15
+5
+480
+0.25
+12
+Cycling
+60
+5
+5
+480
+0.42
+12
+Walking
+20
+5
+5
+480
+0
+12
+165
+6. Results
+166
+6.1. Budget-conditioned trade-offs
+167
+For each paired case, the cost allowance is C_A(1+p), p in 0, 0.01, 0.05, 0.10; among
+168
+actually archived B or C alternatives, we select the minimum H satisfying that allowance.
+169
+The analysis contains 1,080 rows. There are 1,074 admissible selections; the six absent selec-
+170
+tions concern C under the zero-premium allowance. Missing alternatives remain missing.
+171
+Table 2. Budget-conditioned relative H reductions from the paired economic reference. Available
+selections remain explicit.
+Allowance
+B available
+B median
+C available
+C median
+0%
+135/135
+0.00%
+129/135
+0.00%
+1%
+135/135
+5.33%
+135/135
+7.51%
+5%
+135/135
+5.95%
+135/135
+9.75%
+10%
+135/135
+5.95%
+135/135
+9.75%
+At +5% cost allowance, the median paired reduction is 5.95% for B and 9.75% for
+172
+C. The median within-pair additional reduction is 4.27 percentage points; it is calculated
+173
+before aggregation.
+The only negative raw paired B–C beneﬁt is 1.58×10−9 H units
+174
+(N50/B08/walking, seed505, zero-premium allowance). It remains in the tables but is
+175
+not interpreted as a substantive search-quality loss. By contrast, the six absent C zero-
+176
+premium selections involve economic gaps of approximately EUR0.018–0.395 above A,
+177
+rather than numerical H differences. Similar +5% and +10% medians show saturation of
+178
+these retained portfolios; they do not prove that no better paths or plans exist outside
+179
+them.
+180
+
+Version December 8, 2026 submitted to Vehicles
+6 of 11
+6.2. Exact validation and algorithmic variability
+181
+Across the nine N8 cases and ﬁve seeds, weighted sum recovers every exact vector in
+182
+45/45 case–seed views, epsilon-constraint in 5/45, and the nondominated union in 45/45.
+183
+The union is not an independent optimizer. Three constrained targets need not recover the
+184
+complete unconstrained frontier; these counts do not alone rank the methods. Acquired-
+185
+domain validation records coverage, IGD+ and endpoint gaps against the common frozen
+186
+references. Physical witnesses sharing an objective vector are distinguished from distinct
+187
+vectors.
+188
+The original independent epsilon jobs attain 376/405 targets:135/135 for N8,119/135
+189
+for N20 and122/135 for N50.
+For all 135 N8 jobs, the best attained cost matches the
+190
+acquired-domain exact admissible cost to numerical precision (maximum absolute gap
+191
+below 4×10−15 EUR). Thus incomplete recovery of the unconstrained global frontier by
+192
+epsilon does not indicate failure of these N8 constrained subproblems. Compatible certi-
+193
+ﬁed archives contain admissible witnesses for all 29 missed larger-instance targets. These
+194
+are search outcomes, not proofs of infeasibility; no cross-discovered solution is credited
+195
+as an independent epsilon attainment. Complete target-level results are supplied in the
+196
+supplement.
+197
+At the 5% budget, the median paired additional H reduction of C relative to B, nor-
+198
+malized by each case’s baseline H, is 4.27 percentage points. This is computed from paired
+199
+differences, not from subtraction of the two marginal medians.
+200
+6.3. Computational effort
+201
+The sum of sealed per-cell wall time is 37,794.10 s (10.50 h). This excludes some load-
+202
+ing/preparation and is not elapsed campaign duration. Per-job reporting separates search,
+203
+nested DP, pool retrieval and certiﬁcation/storage where available. Nested DP time must
+204
+not be added again to total search. Timing comparisons are conditioned on cache order
+205
+and machine load; cumulative process RSS is not necessarily isolated job memory.
+206
+6.4. Domain variation
+207
+At a 5% cost allowance, the median B/C reductions are 11.32/12.85% for N8,
+208
+6.45/8.04% for N20 and 5.31/9.93% for N50. Each size summary contains 45 paired cases.
+209
+Within cycling they are 12.40/27.45%; within driving, 0.77/5.22%; and within walking,
+210
+6.70/9.09%. These within-mode relative changes do not rank absolute modal safety. Com-
+211
+plete distributions by neighborhood, mode and seed are retained in the supplement. Fig-
+212
+ures 2–4 illustrate the planning comparison, exact small-domain reference and seed-wise
+213
+budget variation using archived data.
+214
+
+Version December 8, 2026 submitted to Vehicles
+7 of 11
+29.41
+29.42
+29.43
+29.44
+29.45
+29.46
+Modeled operating cost C (EUR)
+73.7
+73.8
+73.9
+74.0
+74.1
+74.2
+74.3
+Historical involvement index H (annual-equivalent units)
+N20-B04-driving · seed 101
+A
+B
+C
+Figure 2. Certiﬁed discrete alternatives for the three planning strategies in Ribera, N20, driving,
+seed 101. B preserves the economic plan of A; C also changes customer grouping and order. The
+acquired domain and historical coefﬁcients are common.
+14.4
+14.5
+14.6
+14.7
+14.8
+14.9
+15.0
+15.1
+Modeled operating cost C (EUR)
+112.5
+115.0
+117.5
+120.0
+122.5
+125.0
+127.5
+130.0
+Historical involvement index H (annual-equivalent units)
+N8-B10-driving · seed 101
+weighted sum
+epsilon constraint
+Exact acquired-domain reference
+Figure 3. Independent weighted and epsilon search archives with the exact reference for Sant Antoni,
+N8, driving, seed 101. Exactness concerns the acquired multigraph and operational model, not all
+physically possible street-network paths.
+
+Version December 8, 2026 submitted to Vehicles
+8 of 11
+0.0
+2.5
+5.0
+7.5
+10.0
+12.5
+15.0
+Change in H relative to A (%)
+B10 · driving
+B
+C
+0
+5
+10
+15
+20
+25
+B10 · cycling
+0
+2
+4
+6
+8
+10
+B10 · walking
+0
+2
+4
+6
+8
+10
+Change in H relative to A (%)
+B04 · driving
+0
+10
+20
+30
+B04 · cycling
+0
+2
+4
+6
+B04 · walking
+0
+1
+5
+10
+Additional cost budget (%)
+0.0
+2.5
+5.0
+7.5
+10.0
+12.5
+Change in H relative to A (%)
+B08 · driving
+0
+1
+5
+10
+Additional cost budget (%)
+0
+10
+20
+30
+B08 · cycling
+0
+1
+5
+10
+Additional cost budget (%)
+0
+2
+4
+6
+8
+10
+B08 · walking
+Figure 4. Five-seed budget-conditioned reductions in H for the N50 domains. Allowances are rela-
+tive to the economic reference of the same domain and seed. Summaries describe discrete archived
+alternatives, not an average feasible route.
+
+Version December 8, 2026 submitted to Vehicles
+9 of 11
+7. Discussion
+215
+B isolates what can change through physical routing without reorganizing deliver-
+216
+ies. C evaluates the additional opportunity offered by changes in customer grouping and
+217
+order. The results support an operational interpretation in terms of economic premiums
+218
+and changes in a historical planning index. They do not demonstrate accident prevention
+219
+or a causal neighborhood/mode effect. Reductions in H can be discussed jointly with
+220
+unchanged or altered tours, but differences in support and modal statistical populations
+221
+constrain absolute comparisons.
+222
+The study is a reproducible application of established search and dynamic program-
+223
+ming, rather than a metaheuristic competition. Exact small-domain references qualify
+224
+search adequacy. Preserving absent C zero-premium alternatives and tiny numerical dif-
+225
+ferences without exaggeration is important: the larger integrated feasible domain does not
+226
+turn ﬁnite-budget search into a global optimizer. Five seeds measure algorithmic variation
+227
+on each ﬁxed instance, not urban sampling uncertainty.
+228
+8. Limitations
+229
+The domain consists of acquired paths, customer instances are synthetic, service loca-
+230
+tions are network-adjusted and physical accessibility/legal cargo-bicycle feasibility is not
+231
+certiﬁed solely by OSRM. H lacks complete comparable modal exposure denominators
+232
+and is not an individual accident probability. Unknown coefﬁcients are not assigned zero.
+233
+Seed variability is not uncertainty in the estimated historical rates; it does not propagate
+234
+coefﬁcient uncertainty. Model and external-validation uncertainty remain distinct from
+235
+optimization-seed variability. The original 61-parcel Sant Antoni and previous partial-
+236
+index experiments remain distinct historical evidence and are not pooled with this deﬁni-
+237
+tive combined-H campaign.
+238
+9. Conclusions
+239
+The ﬁnal design provides 135 paired comparisons separating economic planning,
+240
+path-only change and integrated planning. Discrete budgets reveal opportunities to lower
+241
+the historical involvement index under modest modeled cost allowances, with variation
+242
+and occasional heuristic shortfalls retained transparently. The principal output is a set
+243
+of feasible cost–historical-involvement alternatives for planning, not a claim of measured
+244
+real-world safety improvement.
+245
+Supplementary Materials: Supplementary tables preserve domain identities, modal parameters,
+246
+ﬁtted coefﬁcient metadata, original epsilon bounds, seed-level results and archive provenance.
+247
+Data Availability Statement: Barcelona municipal open data and attributed street-network data
+248
+support this study. Compact derived tables and manuscript sources accompany these review mate-
+249
+rials.
+250
+References
+251
+1.
+Savelsbergh, M.; Van Woensel, T. 50th Anniversary Invited Article—City Logistics: Challenges and Opportunities. Transporta-
+252
+tion Science 2016, 50, 579–590. https://doi.org/10.1287/trsc.2016.0675.
+253
+2.
+Boysen, N.; Fedtke, S.; Schwerdfeger, S. Last-mile delivery concepts: a survey from an operational research perspective. OR
+254
+Spectrum 2021, 43, 1–58. https://doi.org/10.1007/s00291-020-00607-8.
+255
+3.
+Sheth, M.; Butrina, P.; Goodchild, A.; McCormack, E. Measuring delivery route cost trade-offs between electric-assist cargo
+256
+bicycles and delivery trucks in dense urban areas. European Transport Research Review 2019, 11. https://doi.org/10.1186/s12544
+257
+-019-0349-5.
+258
+4.
+Allen, J.; Piecyk, M.; Piotrowska, M.; Cherrett, T.; McLeod, F.; Oakey, A.; Bates, O.; Friday, A.; Cheliotis, K.; Wise, S.; et al.
+259
+Combining on-foot porters with vans for last-mile parcel deliveries: Results of a study in central London.
+World Review of
+260
+Intermodal Transportation Research 2021, 10, 65–85. https://doi.org/10.1504/WRITR.2021.113491.
+261
+
+Version December 8, 2026 submitted to Vehicles
+10 of 11
+5.
+Fröhlich, G.E.A.; Gansterer, M.; Doerner, K.F. Safe and secure vehicle routing: a survey on minimization of risk exposure.
+262
+International Transactions in Operational Research 2023, 30, 3087–3121. https://doi.org/10.1111/itor.13130.
+263
+6.
+Narayanan, S.; Antoniou, C.
+Electric cargo cycles - A comprehensive review.
+Transport Policy 2022, 116, 278–303.
+https:
+264
+//doi.org/10.1016/j.tranpol.2021.12.011.
+265
+7.
+Gruber, J.; Kihm, A.; Lenz, B. A new vehicle for urban freight? An ex-ante evaluation of electric cargo bikes in courier services.
+266
+Research in Transportation Business & Management 2014, 11, 53–62. https://doi.org/10.1016/j.rtbm.2014.03.004.
+267
+8.
+Browne, M.; Allen, J.; Leonardi, J. Evaluating the use of an urban consolidation centre and electric vehicles in central London.
+268
+IATSS Research 2011, 35, 1–6. https://doi.org/10.1016/j.iatssr.2011.06.002.
+269
+9.
+Enthoven, D.L.J.U.; Jargalsaikhan, B.; Roodbergen, K.J.; uit het Broek, M.A.J.; Schrotenboer, A.H. The two-echelon vehicle
+270
+routing problem with covering options: City logistics with cargo bikes and parcel lockers. Computers & Operations Research 2020,
+271
+118. https://doi.org/10.1016/j.cor.2020.104919.
+272
+10.
+Dantzig, G.B.; Ramser, J.H. The Truck Dispatching Problem. Management Science 1959, 6, 80–91. https://doi.org/10.1287/mnsc.
+273
+6.1.80.
+274
+11.
+Clarke, G.; Wright, J.W. Scheduling of Vehicles from a Central Depot to a Number of Delivery Points. Operations Research 1964,
+275
+12, 568–581. https://doi.org/10.1287/opre.12.4.568.
+276
+12.
+Garaix, T.; Artigues, C.; Feillet, D.; Josselin, D. Vehicle routing problems with alternative paths: An application to on-demand
+277
+transportation. European Journal of Operational Research 2010, 204, 62–75. https://doi.org/10.1016/j.ejor.2009.10.002.
+278
+13.
+Lourenço, H.R.; Martin, O.C.; Stützle, T. Iterated Local Search. In Handbook of Metaheuristics; Glover, F.; Kochenberger, G.A.,
+279
+Eds.; Kluwer Academic Publishers / Springer, 2003; Vol. 57, pp. 320–353. https://doi.org/10.1007/0-306-48056-5_11.
+280
+14.
+Juan, A.A.; Faulin, J.; Jorba, J.; Riera, D.; Masip, D.; Barrios, B. On the use of Monte Carlo simulation, cache and splitting
+281
+techniques to improve the Clarke and Wright savings heuristics. Journal of the Operational Research Society 2011, 62, 1085–1097.
+282
+https://doi.org/10.1057/jors.2010.29.
+283
+15.
+Jozefowiez, N.; Semet, F.; Talbi, E.G. Multi-objective vehicle routing problems. European Journal of Operational Research 2008, 189.
+284
+https://doi.org/10.1016/j.ejor.2007.05.055.
+285
+16.
+Zajac, S.; Huber, S. Objectives and methods in multi-objective routing problems: a survey and classiﬁcation scheme. European
+286
+Journal of Operational Research 2021, 290, 1–25. https://doi.org/10.1016/j.ejor.2020.07.005.
+287
+17.
+Salzman, O.; Felner, A.; Hernández, C.; Zhang, H.; Chan, S.H.; Koenig, S. Heuristic-Search Approaches for the Multi-Objective
+288
+Shortest-Path Problem: Progress and Research Opportunities. In Proceedings of the Proceedings of the Thirty-Second Interna-
+289
+tional Joint Conference on Artiﬁcial Intelligence, 2023, pp. 6759–6768. https://doi.org/10.24963/ijcai.2023/757.
+290
+18.
+Marler, R.T.; Arora, J.S. Survey of multi-objective optimization methods for engineering. Structural and Multidisciplinary Opti-
+291
+mization 2004, 26, 369–395. https://doi.org/10.1007/s00158-003-0368-6.
+292
+19.
+Marler, R.T.; Arora, J.S. The weighted sum method for multi-objective optimization: new insights.
+Structural and Multidisci-
+293
+plinary Optimization 2010, 41, 853–862. https://doi.org/10.1007/s00158-009-0460-7.
+294
+20.
+Mavrotas, G. Effective implementation of the ε-constraint method in Multi-Objective Mathematical Programming problems.
+295
+Applied Mathematics and Computation 2009, 213, 455–465. https://doi.org/10.1016/j.amc.2009.03.037.
+296
+21.
+Lord, D.; Mannering, F. The statistical analysis of crash-frequency data: A review and assessment of methodological alternatives.
+297
+Transportation Research Part A: Policy and Practice 2010, 44, 291–305. https://doi.org/10.1016/j.tra.2010.02.001.
+298
+22.
+Hauer, E.; Harwood, D.W.; Council, F.M.; Grifﬁth, M.S. Estimating Safety by the Empirical Bayes Method: A Tutorial. Trans-
+299
+portation Research Record 2002, 1784, 126–131. https://doi.org/10.3141/1784-16.
+300
+23.
+Mahmoud, N.; Abdel-Aty, M.; Cai, Q.; Zheng, O. Vulnerable road users’ crash hotspot identiﬁcation on multi-lane arterial roads
+301
+using estimated exposure and considering context classiﬁcation. Accident Analysis & Prevention 2021, 159. https://doi.org/10.1
+302
+016/j.aap.2021.106294.
+303
+24.
+Soltani, A.; Harrison, J.E.; Ryder, C.; Flavel, J.; Watson, A. Police and hospital data linkage for trafﬁc injury surveillance: A
+304
+systematic review. Accident Analysis & Prevention 2024, 197. https://doi.org/10.1016/j.aap.2023.107426.
+305
+25.
+Silva, P.B.; Andrade, M.; Ferreira, S. Inﬂuence of segment length on the ﬁtness of multivariate crash prediction models applied
+306
+to a Brazilian multilane highway. IATSS Research 2021, 45, 493–502. https://doi.org/10.1016/j.iatssr.2021.05.001.
+307
+26.
+Xie, Z.; Yan, J. Kernel Density Estimation of trafﬁc accidents in a network space. Computers, Environment and Urban Systems 2008,
+308
+32, 396–406. https://doi.org/10.1016/j.compenvurbsys.2008.05.001.
+309
+27.
+Haklay, M. How Good is Volunteered Geographical Information? A Comparative Study of OpenStreetMap and Ordnance
+310
+Survey Datasets. Environment and Planning B: Planning and Design 2010, 37, 682–703. https://doi.org/10.1068/b35097.
+311
+28.
+Boeing, G. OSMnx: New methods for acquiring, constructing, analyzing, and visualizing complex street networks. Computers,
+312
+Environment and Urban Systems 2017, 65, 126–139. https://doi.org/10.1016/j.compenvurbsys.2017.05.004.
+313
+29.
+Luxen, D.; Vetter, C. Real-time routing with OpenStreetMap data. In Proceedings of the Proceedings of the 19th ACM SIGSPA-
+314
+TIAL International Conference on Advances in Geographic Information Systems. ACM, 2011. https://doi.org/10.1145/209397
+315
+3.2094062.
+316
+
+Version December 8, 2026 submitted to Vehicles
+11 of 11
+30.
+Ajuntament de Barcelona. Vehículos implicados en accidentes gestionados por la Guardia Urbana en la ciudad de Barcelona.
+317
+Available online: https://opendata-ajuntament.barcelona.cat/data/dataset/accidents-vehicles-gu-bcn. Municipal series; anal-
+318
+ysis periods identiﬁed in frozen input manifests; publication year not asserted.
+319
+31.
+Ajuntament de Barcelona. Personas involucradas en accidentes gestionados por la Guardia Urbana en la ciudad de Barcelona.
+320
+Available online: https://opendata-ajuntament.barcelona.cat/data/dataset/accidents-persones-gu-bcn.
+Municipal series;
+321
+analysis periods identiﬁed in frozen input manifests; publication year not asserted.
+322
+32.
+Ajuntament de Barcelona. Todas las direcciones elementales de la ciudad de Barcelona. Available online: https://opendata-
+323
+ajuntament.barcelona.cat/data/es/dataset/taula-direle. Snapshot acquired 18 November 2026; publication year not asserted.
+324
+33.
+Ajuntament de Barcelona.
+Límites administrativos de distritos y barrios de Barcelona.
+Available online: https://opendata-
+325
+ajuntament.barcelona.cat/data/es/dataset/20170706-districtes-barris. Snapshot acquired 18 November 2026; publication year
+326
+not asserted.
+327
+34.
+OpenStreetMap contributors.
+OpenStreetMap: Copyright and License.
+Available online: https://www.openstreetmap.org/
+328
+copyright. Local extract version identiﬁed by hash; undated copyright source.
+329

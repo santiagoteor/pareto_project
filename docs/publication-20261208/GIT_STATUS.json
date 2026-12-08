@@ -1,0 +1,14 @@
+{
+  "branch": "santiago/publication-results-20261208",
+  "content_commits": [
+    "6a1534c Prepare complete Vehicles review manuscript with official MDPI resources",
+    "3b57a7a Add provenance-aware Pareto layers and lightweight archived-data loading",
+    "5704f30 Consolidate archived publication results and original epsilon provenance"
+  ],
+  "final_validation_commit": "Commit containing this file; inspect git log -1 after delivery",
+  "remote": "https://github.com/santiagoteor/pareto_project",
+  "remote_visibility": "public",
+  "pushed": false,
+  "reason": "Editorial package retained locally pending restricted distribution and author declarations; no main merge",
+  "preexisting_staging_preserved": true
+}
