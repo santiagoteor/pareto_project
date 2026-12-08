@@ -4,7 +4,7 @@ const NS='http://www.w3.org/2000/svg',TOL=1e-9;
 const equal=(a,b)=>a.every((v,i)=>Math.abs(v-b[i])<=TOL);
 const dominates=(a,b)=>a.every((v,i)=>v<=b[i]+TOL)&&a.some((v,i)=>v<b[i]-TOL);
 const nd=rows=>rows.filter(p=>!rows.some(q=>dominates(q.objectives,p.objectives)));
-const fmt=x=>x===0?'0':Math.abs(x)<.001||Math.abs(x)>=1e5?x.toExponential(2):new Intl.NumberFormat('es-ES',{maximumSignificantDigits:5}).format(x);
+const fmt=x=>new Intl.NumberFormat('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2}).format(x);
 const node=(tag,attrs={},text)=>{const e=document.createElementNS(NS,tag);for(const [k,v]of Object.entries(attrs))e.setAttribute(k,v);if(text!=null)e.textContent=text;return e};
 function groups(series){const result=[];for(const s of series)for(const p of s.points){let g=result.find(g=>equal(g.objectives,p.objectives));if(!g){g={objectives:p.objectives,members:[]};result.push(g)}g.members.push({series:s,point:p})}return result;}
 function methods(record){const points=new Map(record.points.map(p=>[p.id,p]));const get=m=>(record.groups[m]||[]).map(id=>{if(!points.has(id))throw Error('Missing archived witness '+id);return points.get(id)});const ws=nd(get('weighted_sum')),ep=nd(get('epsilon_constraint')),union=nd([...ws,...ep]);const all=groups([{id:'weighted_sum',points:ws},{id:'epsilon_constraint',points:ep}]);return {ws,ep,union,domain:[...ws,...ep],counts:{weighted:groups([{points:ws}]).length,epsilon:groups([{points:ep}]).length,shared:all.filter(g=>new Set(g.members.map(m=>m.series.id)).size>1).length,weightedOnly:all.filter(g=>g.members.every(m=>m.series.id==='weighted_sum')).length,epsilonOnly:all.filter(g=>g.members.every(m=>m.series.id==='epsilon_constraint')).length,union:groups([{points:union}]).length}};}

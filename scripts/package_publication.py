@@ -6,7 +6,7 @@ def main():
  global OUT
  parser=argparse.ArgumentParser();parser.add_argument('--report-dir',type=Path);parser.add_argument('--compiled-main',type=Path,help='Use a separately compiled main PDF when the previous PDF is open in a viewer');args=parser.parse_args()
  if args.report_dir:OUT=args.report_dir.resolve();OUT.mkdir(parents=True,exist_ok=True)
- files=[p for p in PAPER.rglob('*') if p.name!='main-revised.pdf' and p.is_file() and p.suffix.lower() not in {'.aux','.log','.out','.blg','.xdv'} and not p.name.endswith('.synctex.gz')]
+ files=[p for p in PAPER.rglob('*') if p.name not in {'main-revised.pdf','main-B-nondominated.pdf'} and p.is_file() and p.suffix.lower() not in {'.aux','.log','.out','.blg','.xdv'} and not p.name.endswith('.synctex.gz')]
  maintex='\n'.join(p.read_text(encoding='utf-8') for p in (PAPER/'sections').glob('*.tex'))
  used={Path(x).stem for x in re.findall(r'\\includegraphics(?:\[[^\]]*\])?\{figures/([^}]+)\}',maintex)}
  files=[p for p in files if p.relative_to(PAPER).parts[0]!='figures' or p.stem in used]

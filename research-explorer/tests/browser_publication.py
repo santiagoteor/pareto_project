@@ -41,13 +41,22 @@ def main():
   wait("typeof ScientificParetoPlot==='function'")
   check('shared plot guides remain method-specific and nondominated',"(()=>{const e=document.createElementNS('http://www.w3.org/2000/svg','svg');e.id='guide-test';document.body.append(e);const p=new ScientificParetoPlot(e);p.set({key:'fixture',series:['weighted_sum','epsilon_constraint'].map(id=>({id,methodView:'union',label:id,points:[{objectives:[1,3]},{objectives:[2,2]},{objectives:[3,4]}]}))});const paths=[...e.querySelectorAll('[data-guide]')],ok=paths.length===2&&paths.every(q=>(q.getAttribute('d').match(/L/g)||[]).length===1)&&!e.querySelector('[data-guide=union]');p.toolbar.remove();p.tip.remove();e.remove();return ok})()")
   (OUT/'default-simplified.png').write_bytes(base64.b64decode(dev.call('Page.captureScreenshot',format='png')['data']))
-  cases=[('50','B10','driving','epsilon_constraint'),('8','B10','driving','epsilon_constraint'),('20','B04','driving','weighted_sum'),('8','B10','driving','C'),('8','B04','driving','B')]
+  cases=[('20','B10','walking','B'),('50','B10','driving','epsilon_constraint'),('8','B10','driving','epsilon_constraint'),('20','B04','driving','weighted_sum'),('8','B10','driving','C'),('8','B04','driving','B')]
   for n,b,m,view in cases:
    key=f'N{n}-{b}-{m}-101';dev.evaluate("(()=>{for(const [id,v]of "+json.dumps([['size',n],['area',b],['mode',m],['seed','101'],['solution-view',view]])+")document.getElementById(id).value=v;document.getElementById('size').dispatchEvent(new Event('change'));return true})()")
    wait("window.PUBLICATION_SELECTIONS?.['"+key+"'] && document.querySelector('#mapviewer')?.front?.key.startsWith('"+key+"/') && document.querySelector('#pub-metrics')?.textContent.includes('HV normalizado') && document.querySelector('#pareto')?.dataset.publicationKey==='"+key+"' && document.querySelector('#pareto')?.dataset.publicationView==='"+view+"'")
    check(key+' epsilon lines',"document.querySelectorAll('#pareto line[stroke-dasharray]').length===3")
    if n=='8' and b=='B10':check(key+' method guide present',"document.querySelectorAll('#pareto [data-front-guide]').length>0")
    check(key+' preserved map',"document.querySelector('#mapviewer').legs.length>0 && !document.querySelector('#mapviewer').geometryError")
+   if n=='20' and b=='B10':
+    check('B full archive preserved 203',"window.PUBLICATION_SELECTIONS['"+key+"'].fronts.B.length===203")
+    check('B strict view contains 198',"document.querySelector('#pub-status').textContent.includes('198 alternativas')")
+    check('two decimal axis labels',"[...document.querySelectorAll('#pareto text[x=\"82\"]')].every(t=>/^-?[0-9.]+,[0-9]{2}$/.test(t.textContent))")
+    dev.evaluate("document.querySelector('#pareto [data-pub-point]')?.dispatchEvent(new MouseEvent('click',{bubbles:true}))")
+    check('exact objectives remain available',"document.querySelector('#selected').textContent.includes('Valores exactos archivados')")
+    dev.evaluate("document.querySelector('.publication-context').open=true;document.querySelector('#pub-dominated').click()")
+    check('B dominated context remains selectable',"document.querySelectorAll('#pareto [data-pub-point]').length>=197")
+    dev.evaluate("document.querySelector('#pub-dominated').click()")
    if n=='50':
     wait("document.querySelector('#plot-meta').textContent.includes('Sin solución admisible')")
     check('N50 empty stays zero',"window.PUBLICATION_SELECTIONS['"+key+"'].jobs.filter(j=>j.method==='epsilon_constraint').every(j=>j.front.length===0)")
@@ -59,7 +68,7 @@ def main():
     dev.evaluate("document.querySelector('#pareto [data-pub-point]')?.dispatchEvent(new MouseEvent('click',{bubbles:true}))");check('own point geometry remains selectable',"document.querySelector('#selected').textContent.includes('Alternativa')")
    time.sleep(.4);dev.evaluate("document.querySelector('#pareto').scrollIntoView({block:'center'})")
    clip=dev.evaluate("(()=>{const b=document.querySelector('#pareto').getBoundingClientRect();return {x:0,y:Math.max(0,b.top+scrollY-100),width:1366,height:768,scale:1}})()");(OUT/(key+'-'+view+'.png')).write_bytes(base64.b64decode(dev.call('Page.captureScreenshot',format='png',captureBeyondViewport=True,clip=clip)['data']))
-   if view=='B':check('singleton B remains a point with HV',"window.PUBLICATION_SELECTIONS['"+key+"'].fronts.B.length===1 && document.querySelector('#pub-metrics').textContent.includes('HV normalizado')")
+   if view=='B' and n=='8':check('singleton B remains a point with HV',"window.PUBLICATION_SELECTIONS['"+key+"'].fronts.B.length===1 && document.querySelector('#pub-metrics').textContent.includes('HV normalizado')")
   dev.evaluate("document.querySelector('#pub-zoom-in').click()")
   check('zoom preserves archived objectives',"document.querySelector('#pub-metrics').textContent.includes('HV normalizado')")
   dev.evaluate("document.querySelector('#pub-reset').click()")

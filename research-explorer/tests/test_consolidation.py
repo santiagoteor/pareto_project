@@ -10,6 +10,11 @@ class ConsolidationTests(unittest.TestCase):
  def test_g_charts_statistics_and_selection_preserved(self):
   j=(ROOT/'explorer.js').read_text(encoding='utf-8');body=j[j.index('const n='):j.index('async function load')]
   # Normalize only the authorized presentation hooks and explicit epsilon wording.
+  body=body.replace(' rec=window.VehiclesFrontGuides.filterB(rec,{caseKey:key});\n','')
+  body=body.replace('n(h,2)','n(h,4)')
+  body=body.replace('n(p.objectives[1],2)','n(p.objectives[1],5)')
+  body=body.replace('n(r.H,2)','n(r.H,5)')
+  body=body.replace('<br><details><summary>Valores exactos archivados</summary>C=${p.objectives[0]} EUR<br>H=${p.objectives[1]}</details><a href="#mapa">','<br><a href="#mapa">')
   start=body.index('// Authorized visual guides');end=body.index('records.forEach',start)
   body=body[:start]+(ROOT/'tests/previous-guide-block.txt').read_text(encoding='utf-8')+body[end:]
   body=body.replace(' window.renderEpsilonEmptyState?.({view,records:rec,current,key,seed:chosenSeed});\n','')

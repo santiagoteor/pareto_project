@@ -12,14 +12,24 @@ def groups(ps):
  d={}
  for p in ps:d.setdefault(tuple(format(v,'.14g') for v in p['objectives']),[]).append(p)
  return list(d.values())
+def strict_points(points):
+ buckets={}
+ for p in points:buckets.setdefault(p['objectives'][0],[]).append(p)
+ keep=set();best=float('inf')
+ for cost,rows in sorted(buckets.items()):
+  h=min(p['objectives'][1]for p in rows)
+  if h<best:keep.add((cost,h))
+  best=min(best,h)
+ return [p for p in points if tuple(p['objectives'])in keep]
+
 def frame(c,x,y,w,h,points,show_y=True):
  xx=[p['objectives'][0] for p in points];yy=[p['objectives'][1] for p in points];lo,hi=min(xx),max(xx);bot,top=min(yy),max(yy);dx=(hi-lo or 1)*.12;dy=(top-bot or 1)*.12;lo-=dx;hi+=dx;bot-=dy;top+=dy
  X=lambda v:x+(v-lo)/(hi-lo)*w;Y=lambda v:y+h-(v-bot)/(top-bot)*h
  for i in range(4):
   v=bot+(top-bot)*i/3;c.line(x,Y(v),x+w,Y(v),'#e1e6e9')
-  if show_y:c.text(x-8,Y(v)+5,f'{v:.1f}',16,anchor='end')
+  if show_y:c.text(x-8,Y(v)+5,f'{v:.2f}',16,anchor='end')
  for i in range(3):
-  v=lo+(hi-lo)*i/2;c.text(X(v),y+h+25,f'{v:.1f}',16,anchor='middle')
+  v=lo+(hi-lo)*i/2;c.text(X(v),y+h+25,f'{v:.2f}',16,anchor=('start' if i==0 else 'end' if i==2 else 'middle'))
  c.line(x,y,x,y+h,'#89969e');c.line(x,y+h,x+w,y+h,'#89969e');return X,Y
 
 
@@ -71,7 +81,7 @@ def make():
  case='N20-B10-walking';cell=next(c for c in e['cells'] if c['case']==case and c['seed']==101);allp=sum([cell['fronts'][k] for k in ['A','B','C']],[])
  c=fc.Canvas(900,455);c.text(450,28,'Sant Antoni · N20 · walking · seed 101',22,anchor='middle')
  for i,k in enumerate(['A','B','C']):
-  x=95+i*263;X,Y=frame(c,x,92,225,250,allp,i==0);ps=cell['fronts'][k];gg=groups(ps);c.text(x+112,59,{'A':'A · Economic plan','B':'B · Fixed-plan paths','C':'C · Integrated planning'}[k],18,anchor='middle')
+  x=95+i*263;X,Y=frame(c,x,92,225,250,allp,i==0);ps=strict_points(cell['fronts'][k]) if k=='B' else cell['fronts'][k];gg=groups(ps) if k!='B' else list({v:[p for p in ps if tuple(p['objectives'])==v] for v in dict.fromkeys(tuple(p['objectives'])for p in ps)}.values());c.text(x+112,59,{'A':'A · Economic plan','B':'B · Fixed-plan paths','C':'C · Integrated planning'}[k],18,anchor='middle')
   if k=='C':
    eligible={p['physical'] for p in ps}
    for method in ['weighted_sum','epsilon_constraint']:draw_guides(c,[p for p in cell['fronts'][method] if p['physical'] in eligible],X,Y,COL[k],4 if method=='epsilon_constraint' else 0)

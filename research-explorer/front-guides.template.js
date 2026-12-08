@@ -1,5 +1,7 @@
 ﻿/* Visual guides only. Archived objective values and metrics are never modified. */
-(()=>{'use strict';const sources=/*__MEMBERSHIP__*/;
+(()=>{'use strict';const sources=/*__MEMBERSHIP__*/;const bFronts=/*__B_FRONTS__*/;const bSets=new Map(Object.entries(bFronts).map(([k,v])=>[k,new Set(v)]));
+function strict(records){const a=[...records].sort((p,q)=>p.cost-q.cost||p.H-q.H),keep=new Set();let best=Infinity;for(let i=0;i<a.length;){let j=i;while(j<a.length&&a[j].cost===a[i].cost)j++;const h=a[i].H;if(h<best)for(let k=i;k<j;k++)if(a[k].H===h)keep.add(a[k]);best=Math.min(best,h);i=j}return records.filter(p=>keep.has(p))}
+function filterB(records,{caseKey=''}={}){const fallback=new Map();return records.filter(r=>{if((r.frontMethod||r.method)!=='B')return true;const known=bSets.get(caseKey+'|'+r.seed);if(known)return known.has(r.p?.id||r.id);if(!fallback.has(r.seed))fallback.set(r.seed,new Set(strict(records.filter(q=>(q.frontMethod||q.method)==='B'&&q.seed===r.seed))));return fallback.get(r.seed).has(r)})}
 function nondominated(records){
  const a=records.filter(p=>Number.isFinite(p.cost)&&Number.isFinite(p.H)).sort((p,q)=>p.cost-q.cost||p.H-q.H),cs=a.map(p=>p.cost),mins=[];let best=Infinity;
  for(const p of a){best=Math.min(best,p.H);mins.push(best)}
@@ -17,4 +19,4 @@ function series(records,{current=null,caseKey=''}={}){
  return [...groups.values()].map(g=>({...g,points:nondominated(g.points)})).filter(g=>g.points.length>1);
 }
 function svg(records,X,Y,context={}){return series(records,context).map(g=>{const color={A:'#56646d',B:'#009e73',weighted_sum:'#0072b2',epsilon_constraint:'#0072b2',exact:'#56646d'}[g.method],dash=g.method==='epsilon_constraint'?' stroke-dasharray="3 3"':g.method==='exact'?' stroke-dasharray="1 3"':'';return `<path data-front-guide="1" data-method="${g.method}" data-seed="${g.seed}" d="${g.points.map((p,i)=>(i?'L':'M')+X(p.cost).toFixed(6)+' '+Y(p.H).toFixed(6)).join(' ')}" fill="none" stroke="${color}" stroke-width="0.8" opacity="0.7"${dash}><title>Guía visual · ${g.method} · semilla ${g.seed}. Alternativas discretas; no representa soluciones intermedias factibles.</title></path>`}).join('')}
-window.VehiclesFrontGuides={nondominated,series,svg};})();
+window.VehiclesFrontGuides={nondominated,series,svg,strict,filterB};})();

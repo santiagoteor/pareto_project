@@ -3,16 +3,16 @@
 <rect width="100%" height="100%" fill="white"/>
 <text x="450.00000" y="27.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">Sant Antoni · N8 · driving · seed 101</text>
 <line x1="100.00000" y1="375.00000" x2="835.00000" y2="375.00000" stroke="#e1e6e9" stroke-width="1"/>
-<text x="92.00000" y="380.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">110.5</text>
+<text x="92.00000" y="380.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">110.50</text>
 <line x1="100.00000" y1="285.00000" x2="835.00000" y2="285.00000" stroke="#e1e6e9" stroke-width="1"/>
-<text x="92.00000" y="290.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">117.4</text>
+<text x="92.00000" y="290.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">117.36</text>
 <line x1="100.00000" y1="195.00000" x2="835.00000" y2="195.00000" stroke="#e1e6e9" stroke-width="1"/>
-<text x="92.00000" y="200.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">124.2</text>
+<text x="92.00000" y="200.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">124.21</text>
 <line x1="100.00000" y1="105.00000" x2="835.00000" y2="105.00000" stroke="#e1e6e9" stroke-width="1"/>
-<text x="92.00000" y="110.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">131.1</text>
-<text x="100.00000" y="400.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">14.4</text>
-<text x="467.50000" y="400.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">14.7</text>
-<text x="835.00000" y="400.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">15.1</text>
+<text x="92.00000" y="110.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">131.07</text>
+<text x="100.00000" y="400.00000" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">14.37</text>
+<text x="467.50000" y="400.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">14.74</text>
+<text x="835.00000" y="400.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">15.11</text>
 <line x1="100.00000" y1="105.00000" x2="100.00000" y2="375.00000" stroke="#89969e" stroke-width="1"/>
 <line x1="100.00000" y1="375.00000" x2="835.00000" y2="375.00000" stroke="#89969e" stroke-width="1"/>
 <text x="135.00000" y="63.00000" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18" fill="#25313b">Weighted sum</text>

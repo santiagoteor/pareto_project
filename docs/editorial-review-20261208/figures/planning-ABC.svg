@@ -3,16 +3,16 @@
 <rect width="100%" height="100%" fill="white"/>
 <text x="450.00000" y="28.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">Sant Antoni · N20 · walking · seed 101</text>
 <line x1="95.00000" y1="342.00000" x2="320.00000" y2="342.00000" stroke="#e1e6e9" stroke-width="1"/>
-<text x="87.00000" y="347.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">66.3</text>
+<text x="87.00000" y="347.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">66.30</text>
 <line x1="95.00000" y1="258.66667" x2="320.00000" y2="258.66667" stroke="#e1e6e9" stroke-width="1"/>
-<text x="87.00000" y="263.66667" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">68.6</text>
+<text x="87.00000" y="263.66667" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">68.59</text>
 <line x1="95.00000" y1="175.33333" x2="320.00000" y2="175.33333" stroke="#e1e6e9" stroke-width="1"/>
-<text x="87.00000" y="180.33333" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">70.9</text>
+<text x="87.00000" y="180.33333" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">70.89</text>
 <line x1="95.00000" y1="92.00000" x2="320.00000" y2="92.00000" stroke="#e1e6e9" stroke-width="1"/>
-<text x="87.00000" y="97.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">73.2</text>
-<text x="95.00000" y="367.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">77.8</text>
-<text x="207.50000" y="367.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">78.7</text>
-<text x="320.00000" y="367.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">79.7</text>
+<text x="87.00000" y="97.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">73.19</text>
+<text x="95.00000" y="367.00000" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">77.75</text>
+<text x="207.50000" y="367.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">78.73</text>
+<text x="320.00000" y="367.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">79.71</text>
 <line x1="95.00000" y1="92.00000" x2="95.00000" y2="342.00000" stroke="#89969e" stroke-width="1"/>
 <line x1="95.00000" y1="342.00000" x2="320.00000" y2="342.00000" stroke="#89969e" stroke-width="1"/>
 <text x="207.00000" y="59.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18" fill="#25313b">A · Economic plan</text>
@@ -24,9 +24,9 @@
 <line x1="358.00000" y1="258.66667" x2="583.00000" y2="258.66667" stroke="#e1e6e9" stroke-width="1"/>
 <line x1="358.00000" y1="175.33333" x2="583.00000" y2="175.33333" stroke="#e1e6e9" stroke-width="1"/>
 <line x1="358.00000" y1="92.00000" x2="583.00000" y2="92.00000" stroke="#e1e6e9" stroke-width="1"/>
-<text x="358.00000" y="367.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">77.8</text>
-<text x="470.50000" y="367.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">78.7</text>
-<text x="583.00000" y="367.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">79.7</text>
+<text x="358.00000" y="367.00000" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">77.75</text>
+<text x="470.50000" y="367.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">78.73</text>
+<text x="583.00000" y="367.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">79.71</text>
 <line x1="358.00000" y1="92.00000" x2="358.00000" y2="342.00000" stroke="#89969e" stroke-width="1"/>
 <line x1="358.00000" y1="342.00000" x2="583.00000" y2="342.00000" stroke="#89969e" stroke-width="1"/>
 <text x="470.00000" y="59.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18" fill="#25313b">B · Fixed-plan paths</text>
@@ -257,6 +257,7 @@
 <circle cx="381.04121" cy="161.57476" r="3" fill="#009e73"/>
 <circle cx="381.07960" cy="167.31214" r="3" fill="#009e73"/>
 <circle cx="381.11800" cy="167.33162" r="3" fill="#009e73"/>
+<circle cx="381.11800" cy="167.33162" r="3" fill="#009e73"/>
 <circle cx="381.15639" cy="167.35110" r="3" fill="#009e73"/>
 <circle cx="381.19478" cy="167.37059" r="3" fill="#009e73"/>
 <circle cx="381.23318" cy="167.39007" r="3" fill="#009e73"/>
@@ -283,7 +284,6 @@
 <circle cx="382.15464" cy="195.40596" r="3" fill="#009e73"/>
 <circle cx="382.19304" cy="195.42544" r="3" fill="#009e73"/>
 <circle cx="382.23143" cy="195.44492" r="3" fill="#009e73"/>
-<circle cx="382.26983" cy="195.46441" r="3" fill="#009e73"/>
 <circle cx="382.26983" cy="195.81920" r="3" fill="#009e73"/>
 <circle cx="382.30822" cy="195.83868" r="3" fill="#009e73"/>
 <circle cx="382.34661" cy="201.57606" r="3" fill="#009e73"/>
@@ -294,10 +294,8 @@
 <circle cx="382.57698" cy="206.82727" r="3" fill="#009e73"/>
 <circle cx="382.61537" cy="206.84675" r="3" fill="#009e73"/>
 <circle cx="382.65377" cy="206.86623" r="3" fill="#009e73"/>
-<circle cx="382.69216" cy="206.88572" r="3" fill="#009e73"/>
 <circle cx="382.69216" cy="207.24051" r="3" fill="#009e73"/>
 <circle cx="382.73056" cy="207.25999" r="3" fill="#009e73"/>
-<circle cx="382.76895" cy="207.27947" r="3" fill="#009e73"/>
 <circle cx="382.76895" cy="212.99737" r="3" fill="#009e73"/>
 <circle cx="382.80735" cy="213.01685" r="3" fill="#009e73"/>
 <circle cx="382.84574" cy="213.03634" r="3" fill="#009e73"/>
@@ -332,7 +330,6 @@
 <circle cx="384.03596" cy="241.54340" r="3" fill="#009e73"/>
 <circle cx="384.07436" cy="241.56288" r="3" fill="#009e73"/>
 <circle cx="384.11275" cy="241.58237" r="3" fill="#009e73"/>
-<circle cx="384.18954" cy="242.86181" r="3" fill="#009e73"/>
 <circle cx="384.18954" cy="246.75564" r="3" fill="#009e73"/>
 <circle cx="384.22794" cy="246.77512" r="3" fill="#009e73"/>
 <circle cx="384.26633" cy="246.79460" r="3" fill="#009e73"/>
@@ -425,15 +422,15 @@
 <circle cx="392.40593" cy="297.87807" r="3" fill="#009e73"/>
 <circle cx="393.36579" cy="297.89581" r="3" fill="#009e73"/>
 <text x="470.00000" y="388.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" fill="#25313b">Operating cost C (EUR)</text>
-<text x="470.00000" y="414.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14" fill="#25313b">Objective vectors: 200</text>
-<text x="470.00000" y="438.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14" fill="#25313b">Physical solutions: 203</text>
+<text x="470.00000" y="414.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14" fill="#25313b">Objective vectors: 197</text>
+<text x="470.00000" y="438.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14" fill="#25313b">Physical solutions: 198</text>
 <line x1="621.00000" y1="342.00000" x2="846.00000" y2="342.00000" stroke="#e1e6e9" stroke-width="1"/>
 <line x1="621.00000" y1="258.66667" x2="846.00000" y2="258.66667" stroke="#e1e6e9" stroke-width="1"/>
 <line x1="621.00000" y1="175.33333" x2="846.00000" y2="175.33333" stroke="#e1e6e9" stroke-width="1"/>
 <line x1="621.00000" y1="92.00000" x2="846.00000" y2="92.00000" stroke="#e1e6e9" stroke-width="1"/>
-<text x="621.00000" y="367.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">77.8</text>
-<text x="733.50000" y="367.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">78.7</text>
-<text x="846.00000" y="367.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">79.7</text>
+<text x="621.00000" y="367.00000" text-anchor="start" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">77.75</text>
+<text x="733.50000" y="367.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">78.73</text>
+<text x="846.00000" y="367.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="16" fill="#25313b">79.71</text>
 <line x1="621.00000" y1="92.00000" x2="621.00000" y2="342.00000" stroke="#89969e" stroke-width="1"/>
 <line x1="621.00000" y1="342.00000" x2="846.00000" y2="342.00000" stroke="#89969e" stroke-width="1"/>
 <text x="733.00000" y="59.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="18" fill="#25313b">C · Integrated planning</text>
