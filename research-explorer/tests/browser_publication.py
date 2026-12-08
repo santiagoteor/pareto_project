@@ -3,7 +3,7 @@ import base64,functools,http.server,json,os,subprocess,sys,threading,time
 from pathlib import Path
 SITE=Path(__file__).resolve().parents[1];ROOT=SITE.parent;sys.path.insert(0,str(SITE))
 from browser_check import connect
-OUT=ROOT/'docs/publication-20261208/browser'
+OUT=Path(os.environ.get('PUBLICATION_BROWSER_OUT',str(ROOT/'docs/publication-20261208/browser')))
 def main():
  OUT.mkdir(parents=True,exist_ok=True);profile=OUT/('profile-'+str(time.time_ns()));profile.mkdir()
  class Handler(http.server.SimpleHTTPRequestHandler):
@@ -11,7 +11,12 @@ def main():
  server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Handler,directory=str(ROOT)));threading.Thread(target=server.serve_forever,daemon=True).start()
  chrome=os.environ.get('CHROME_EXECUTABLE',r'C:\Program Files\Google\Chrome\Application\chrome.exe');p=subprocess.Popen([chrome,'--headless=new','--disable-gpu','--no-first-run','--remote-debugging-port=0','--user-data-dir='+str(profile),'about:blank'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0));dev=None;checks=[]
  try:
-  dev=connect(profile);dev.s.settimeout(120);dev.call('Page.enable');dev.call('Runtime.enable');dev.call('Page.addScriptToEvaluateOnNewDocument',source="window.__errors=[];addEventListener('error',e=>__errors.push(e.message||e.target?.src||'resource'),true);addEventListener('unhandledrejection',e=>__errors.push(String(e.reason)));")
+
+  for attempt in range(10):
+   try:dev=connect(profile);break
+   except PermissionError:time.sleep(.2)
+  if dev is None:raise RuntimeError('Chrome port not ready')
+  dev.s.settimeout(120);dev.call('Page.enable');dev.call('Runtime.enable');dev.call('Page.addScriptToEvaluateOnNewDocument',source="window.__errors=[];addEventListener('error',e=>__errors.push(e.message||e.target?.src||'resource'),true);addEventListener('unhandledrejection',e=>__errors.push(String(e.reason)));")
   dev.call('Emulation.setDeviceMetricsOverride',width=1366,height=768,deviceScaleFactor=1,mobile=False)
   def wait(js,timeout=90):
    t=time.monotonic()
@@ -24,6 +29,12 @@ def main():
    checks.append(name)
   url=f'http://127.0.0.1:{server.server_port}/research-explorer/index.html#explorador';dev.call('Page.navigate',url=url)
   wait("document.querySelector('#pub-metrics')?.textContent.includes('HV normalizado')")
+  check('default C archive selected',"document.querySelector('#solution-view').value==='C'")
+  check('advanced metrics initially folded',"!document.querySelector('#pub-advanced').open")
+  check('external layers initially off',"['pub-domain','pub-witness','pub-dominated','pub-cooperative','pub-exact'].every(id=>!document.getElementById(id).checked)")
+  check('initialization initially retained',"document.querySelector('#pub-initial').checked")
+  check('known front explanation',"document.querySelector('.publication-context').textContent.includes('Frente no dominado conocido') && !document.querySelector('.publication-context').textContent.includes('Testigos externos')")
+  (OUT/'default-simplified.png').write_bytes(base64.b64decode(dev.call('Page.captureScreenshot',format='png')['data']))
   cases=[('50','B10','driving','epsilon_constraint'),('8','B10','driving','epsilon_constraint'),('20','B04','driving','weighted_sum'),('8','B10','driving','C'),('8','B04','driving','B')]
   for n,b,m,view in cases:
    key=f'N{n}-{b}-{m}-101';dev.evaluate("(()=>{for(const [id,v]of "+json.dumps([['size',n],['area',b],['mode',m],['seed','101'],['solution-view',view]])+")document.getElementById(id).value=v;document.getElementById('size').dispatchEvent(new Event('change'));return true})()")
@@ -33,8 +44,8 @@ def main():
    if n=='50':
     wait("document.querySelector('#plot-meta').textContent.includes('Sin solución admisible')")
     check('N50 empty stays zero',"window.PUBLICATION_SELECTIONS['"+key+"'].jobs.filter(j=>j.method==='epsilon_constraint').every(j=>j.front.length===0)")
-    dev.evaluate("document.querySelector('#pub-witness').click();document.querySelector('#pub-domain').click()")
-    wait("document.querySelector('#pub-metrics').textContent.includes('HV empírico externo')")
+    dev.evaluate("document.querySelector('.publication-context').open=true;document.querySelector('#pub-witness').click();document.querySelector('#pub-domain').click()")
+    wait("document.querySelector('#pub-metrics').textContent.includes('HV del frente no dominado conocido')")
     check('external witness does not alter own HV',"document.querySelector('#pub-metrics').textContent.includes('0 físicos')")
    if n=='8':check('N8 targets attained',"window.PUBLICATION_SELECTIONS['"+key+"'].jobs.filter(j=>j.method==='epsilon_constraint').every(j=>j.front.length>0)")
    if n=='8' and b=='B10':
