@@ -1,0 +1,18 @@
+[
+  {
+    "name": "planning-ABC",
+    "source": "outputs/arc/scientific-final-20261205-unified-r3/cases/N20-B10-walking/101/COMPLETE.json",
+    "case": "N20-B10-walking",
+    "seed": 101
+  },
+  {
+    "name": "search-exact",
+    "source": "outputs/arc/scientific-final-20261205-unified-r3/cases/N8-B10-driving/101/COMPLETE.json",
+    "case": "N8-B10-driving",
+    "seed": 101
+  },
+  {
+    "name": "budget-sensitivity",
+    "source": "docs/scientific-final/analysis/TABLAS_ARTICULO/BY_SIZE.csv"
+  }
+]

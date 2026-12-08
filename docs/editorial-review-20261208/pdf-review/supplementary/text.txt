@@ -1,0 +1,122 @@
+Supplementary Material
+Supplementary methodological and validation detail
+The complete coeﬀicient estimates, production model metadata, source identities and case-level vali-
+dation tables accompany the study. The following estimation definitions are retained from the original
+formulation.
+Statistical coeﬀicient construction
+The supplied corridor count model uses an NB2 safety performance function,
+log µe = log T + β0 + βL log Le + βTxe,
+(1)
+where T = 2 years, Le is the corrected corridor length in kilometers and the retained covariates
+describe road type, direction and cycling infrastructure. The length elasticity βL is estimated. Robust
+sandwich standard errors accompany the fractional-count quasi-likelihood interpretation. For a fitted
+expected count µ, observed assigned count N and NB2 dispersion k, the supplied Empirical Bayes
+calculation is
+w = (1 + kµ)−1,
+NEB = wµ + (1 −w)N,
+rEB = NEB/E.
+(2)
+The normalizer E is reference corridor length times years for corridors and years for intersections. It is
+not a measured traﬀic-exposure denominator. Physical intersection grouping and branch descriptors
+supply the corresponding nodal model. The six modal model metadata tables and complete parameter
+estimates are supplied without refitting.
+Validation and numerical interpretation
+The source validation reports favor the fitted functions against null comparisons in twelve tempo-
+ral/spatial tests by the reported likelihood criterion. Empirical Bayes improves the likelihood compar-
+ison against raw history, while raw history has lower MAE in all six temporal comparisons. Fractional
+assignments imply a quasi-likelihood interpretation; paired intervals do not account for spatial depen-
+dence, and SPF calibration is not a measured calibration of the posterior rates. These results qualify
+a historical planning index rather than validate future route-level crash prediction.
+The maximum raw C-versus-B budget shortfall is 1.58 × 10−9 H units. Original objective values
+and physical identities are retained; a 10−9 comparison tolerance is reported separately.
+The six
+unavailable C zero-premium selections have economic gaps of approximately EUR 0.018–0.395 above
+A. Full original targets, admissibility records and retained external witnesses remain separate from
+individual discovery archives.
+The original nine-panel N50 budget figure is retained in the supplementary figure directory. The
+main article reports the simpler size-level summary without replacing any case-level observations.
+1
+
+N50 detail by neighborhood and mode
+0.0
+2.5
+5.0
+7.5
+10.0
+12.5
+15.0
+Change in H relative to A (%)
+B10 · driving
+B
+C
+0
+5
+10
+15
+20
+25
+B10 · cycling
+0
+2
+4
+6
+8
+10
+B10 · walking
+0
+2
+4
+6
+8
+10
+Change in H relative to A (%)
+B04 · driving
+0
+10
+20
+30
+B04 · cycling
+0
+2
+4
+6
+B04 · walking
+0
+1
+5
+10
+Additional cost budget (%)
+0.0
+2.5
+5.0
+7.5
+10.0
+12.5
+Change in H relative to A (%)
+B08 · driving
+0
+1
+5
+10
+Additional cost budget (%)
+0
+10
+20
+30
+B08 · cycling
+0
+1
+5
+10
+Additional cost budget (%)
+0
+2
+4
+6
+8
+10
+B08 · walking
+The original neighborhood–mode detail is retained. The principal manuscript instead uses a size-
+level summary with larger labels. Both figures derive from the same archived budget-conditioned
+observations.
+2
