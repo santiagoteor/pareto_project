@@ -1,0 +1,67 @@
+"""Focused browser checks of archived publication layers. No scientific computations."""
+import base64,functools,http.server,json,os,subprocess,sys,threading,time
+from pathlib import Path
+SITE=Path(__file__).resolve().parents[1];ROOT=SITE.parent;sys.path.insert(0,str(SITE))
+from browser_check import connect
+OUT=ROOT/'docs/publication-20261208/browser'
+def main():
+ OUT.mkdir(parents=True,exist_ok=True);profile=OUT/('profile-'+str(time.time_ns()));profile.mkdir()
+ class Handler(http.server.SimpleHTTPRequestHandler):
+  def log_message(self,*a):pass
+ server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Handler,directory=str(ROOT)));threading.Thread(target=server.serve_forever,daemon=True).start()
+ chrome=os.environ.get('CHROME_EXECUTABLE',r'C:\Program Files\Google\Chrome\Application\chrome.exe');p=subprocess.Popen([chrome,'--headless=new','--disable-gpu','--no-first-run','--remote-debugging-port=0','--user-data-dir='+str(profile),'about:blank'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0));dev=None;checks=[]
+ try:
+  dev=connect(profile);dev.s.settimeout(120);dev.call('Page.enable');dev.call('Runtime.enable');dev.call('Page.addScriptToEvaluateOnNewDocument',source="window.__errors=[];addEventListener('error',e=>__errors.push(e.message||e.target?.src||'resource'),true);addEventListener('unhandledrejection',e=>__errors.push(String(e.reason)));")
+  dev.call('Emulation.setDeviceMetricsOverride',width=1366,height=768,deviceScaleFactor=1,mobile=False)
+  def wait(js,timeout=90):
+   t=time.monotonic()
+   while time.monotonic()-t<timeout:
+    if dev.evaluate(js):return
+    time.sleep(.1)
+   raise AssertionError('Timeout '+js+' '+str(dev.evaluate("document.querySelector('#pub-metrics')?.textContent")))
+  def check(name,js):
+   assert dev.evaluate(js),name
+   checks.append(name)
+  url=f'http://127.0.0.1:{server.server_port}/research-explorer/index.html#explorador';dev.call('Page.navigate',url=url)
+  wait("document.querySelector('#pub-metrics')?.textContent.includes('HV normalizado')")
+  cases=[('50','B10','driving','epsilon_constraint'),('8','B10','driving','epsilon_constraint'),('20','B04','driving','weighted_sum'),('8','B10','driving','C'),('8','B04','driving','B')]
+  for n,b,m,view in cases:
+   key=f'N{n}-{b}-{m}-101';dev.evaluate("(()=>{for(const [id,v]of "+json.dumps([['size',n],['area',b],['mode',m],['seed','101'],['solution-view',view]])+")document.getElementById(id).value=v;document.getElementById('size').dispatchEvent(new Event('change'));return true})()")
+   wait("window.PUBLICATION_SELECTIONS?.['"+key+"'] && document.querySelector('#mapviewer')?.front?.key.startsWith('"+key+"/') && document.querySelector('#pub-metrics')?.textContent.includes('HV normalizado') && document.querySelector('#pareto')?.dataset.publicationKey==='"+key+"' && document.querySelector('#pareto')?.dataset.publicationView==='"+view+"'")
+   check(key+' epsilon lines',"document.querySelectorAll('#pareto line[stroke-dasharray]').length===3")
+   check(key+' preserved map',"document.querySelector('#mapviewer').legs.length>0 && !document.querySelector('#mapviewer').geometryError")
+   if n=='50':
+    wait("document.querySelector('#plot-meta').textContent.includes('Sin solución admisible')")
+    check('N50 empty stays zero',"window.PUBLICATION_SELECTIONS['"+key+"'].jobs.filter(j=>j.method==='epsilon_constraint').every(j=>j.front.length===0)")
+    dev.evaluate("document.querySelector('#pub-witness').click();document.querySelector('#pub-domain').click()")
+    wait("document.querySelector('#pub-metrics').textContent.includes('HV empírico externo')")
+    check('external witness does not alter own HV',"document.querySelector('#pub-metrics').textContent.includes('0 físicos')")
+   if n=='8':check('N8 targets attained',"window.PUBLICATION_SELECTIONS['"+key+"'].jobs.filter(j=>j.method==='epsilon_constraint').every(j=>j.front.length>0)")
+   if n=='8' and b=='B10':
+    dev.evaluate("document.querySelector('#pareto [data-pub-point]')?.dispatchEvent(new MouseEvent('click',{bubbles:true}))");check('own point geometry remains selectable',"document.querySelector('#selected').textContent.includes('Alternativa')")
+   time.sleep(.4);dev.evaluate("document.querySelector('#pareto').scrollIntoView({block:'center'})")
+   clip=dev.evaluate("(()=>{const b=document.querySelector('#pareto').getBoundingClientRect();return {x:0,y:Math.max(0,b.top+scrollY-100),width:1366,height:768,scale:1}})()");(OUT/(key+'-'+view+'.png')).write_bytes(base64.b64decode(dev.call('Page.captureScreenshot',format='png',captureBeyondViewport=True,clip=clip)['data']))
+   if view=='B':check('singleton B remains a point with HV',"window.PUBLICATION_SELECTIONS['"+key+"'].fronts.B.length===1 && document.querySelector('#pub-metrics').textContent.includes('HV normalizado')")
+  dev.evaluate("document.querySelector('#pub-zoom-in').click()")
+  check('zoom preserves archived objectives',"document.querySelector('#pub-metrics').textContent.includes('HV normalizado')")
+  dev.evaluate("document.querySelector('#pub-reset').click()")
+  check('individual tours',"(()=>{const v=document.querySelector('#mapviewer'),s=v.q('[data-control=tour]');s.value='0';s.dispatchEvent(new Event('change'));return v.legs.length>0&&v.legs.every(l=>l.tour===1)})()")
+  dev.evaluate("(()=>{const v=document.querySelector('#mapviewer');v.progress=1;v.play()})()")
+  time.sleep(.3);check('repeated playback',"(()=>{const v=document.querySelector('#mapviewer');const ok=v.playing&&v.progress>0&&v.progress<1;v.pause();return ok})()")
+  for width,height in [(1366,768),(1920,1080)]:
+   dev.call('Emulation.setDeviceMetricsOverride',width=width,height=height,deviceScaleFactor=1,mobile=False);check('no overflow '+str(width),'document.documentElement.scrollWidth<=window.innerWidth+1')
+  dev.call('Browser.setDownloadBehavior',behavior='allow',downloadPath=str(OUT.resolve()))
+  dev.evaluate("document.querySelector('#pub-svg').click();document.querySelector('#pub-png').click()")
+  deadline=time.monotonic()+15
+  while time.monotonic()<deadline and (not list(OUT.glob('coste-H-*.svg')) or not list(OUT.glob('coste-H-*.png'))):time.sleep(.2)
+  assert list(OUT.glob('coste-H-*.svg')) and list(OUT.glob('coste-H-*.png')),'figure exports'
+  checks.append('SVG and high-resolution PNG downloaded')
+  dev.call('Page.navigate',url=(SITE/'index.html').resolve().as_uri()+'#explorador')
+  wait("document.querySelector('#pub-metrics')?.textContent.includes('HV normalizado')")
+  checks.append('direct local file loading')
+  check('no browser exceptions','window.__errors.length===0')
+  (OUT/'VALIDATION.json').write_text(json.dumps(dict(passed=True,checks=checks,errors=dev.evaluate('window.__errors'),local_entry=str(SITE/'index.html')),indent=2),encoding='utf-8');print(json.dumps(dict(passed=True,checks=len(checks))))
+ finally:
+  if dev:dev.close()
+  p.terminate();p.wait(timeout=15);server.shutdown()
+if __name__=='__main__':main()

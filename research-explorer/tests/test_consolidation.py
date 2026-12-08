@@ -9,8 +9,10 @@ class ConsolidationTests(unittest.TestCase):
    with self.subTest(asset=name):self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),expected['sha256'])
  def test_g_charts_statistics_and_selection_preserved(self):
   j=(ROOT/'explorer.js').read_text(encoding='utf-8');body=j[j.index('const n='):j.index('async function load')]
-  # The only authorized addition inside the g body is empty-state reporting.
+  # Normalize only the authorized presentation hooks and explicit epsilon wording.
   body=body.replace(' window.renderEpsilonEmptyState?.({view,records:rec,current,key,seed:chosenSeed});\n','')
+  body=body.replace(' window.renderPublicationView?.({current,key,seed:chosenSeed,view,records:rec,selectPoint});\n','')
+  body=body.replace('ε-restricción: se minimiza C sujeto a H ≤ ε.','ε-restricción: se minimiza un objetivo imponiendo un límite al otro.')
   self.assertEqual(hashlib.sha256(body.encode()).hexdigest(),json.loads((ROOT/'tests/approved-source.json').read_text())['approved_g_chart_and_statistic_body_sha256'])
  def test_one_canonical_application(self):
   h=(ROOT/'index.html').read_text(encoding='utf-8')

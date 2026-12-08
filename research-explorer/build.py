@@ -8,7 +8,7 @@ HERE = Path(__file__).resolve().parent
 # this same player through ui-boot.js; never reconstruct it from older exports.
 SHARED_RUNTIME = ('route-explorer.js','route-explorer.css','ui-boot.js',
                   'route-data.js','combined-data.js','method-data.js','pareto-plot.js', 'exact-reference.js','pareto-plot.css','content.js','app.js',
-                  'archivo-experimental.html','archivo-app.js','archivo-content.js','archivo-boot.js','COMBINED_SOURCE_MANIFEST.json','application.js','application.css','application.template.html','embedded-page.js','explorer.js','explorer.css','aggregates.js','aggregates.json','geography-context.js','budget_results.csv','paired_sign_tests.csv','epsilon-status.js','epsilon-empty-state.js')
+                  'archivo-experimental.html','archivo-app.js','archivo-content.js','archivo-boot.js','COMBINED_SOURCE_MANIFEST.json','application.js','application.css','application.template.html','embedded-page.js','explorer.js','explorer.css','aggregates.js','aggregates.json','geography-context.js','budget_results.csv','paired_sign_tests.csv','epsilon-status.js','epsilon-empty-state.js','publication-view.js')
 
 def copy_shared_runtime(out):
     out=Path(out)
@@ -27,7 +27,7 @@ def render_html(dataset,out):
     if archive.exists():archive.write_text(re.sub(r'src="embedded-page.js(?:\?[^"]*)?"','src="embedded-page.js?v='+bridge+'"',archive.read_text(encoding='utf-8')),encoding='utf-8')
     (out/'methodology.html').write_text(html,encoding='utf-8')
     if (HERE/'application.template.html').exists():
-        names=('route-explorer.css','pareto-plot.css','explorer.css','application.css','aggregates.js','final/index.js','geography-context.js','route-explorer.js','explorer.js','epsilon-status.js','epsilon-empty-state.js','application.js','methodology.html','archivo-experimental.html')
+        names=('route-explorer.css','pareto-plot.css','explorer.css','application.css','aggregates.js','final/index.js','geography-context.js','route-explorer.js','explorer.js','epsilon-status.js','epsilon-empty-state.js','publication-view.js','application.js','methodology.html','archivo-experimental.html')
         versions={n:hashlib.sha256((out/n if (out/n).exists() else HERE/n).read_bytes()).hexdigest()[:12] for n in names}
         final=(HERE/'application.template.html').read_text(encoding='utf-8').replace('/*__RESOURCES__*/',json.dumps(versions,separators=(',',':')))
         for name,value in versions.items():final=final.replace(' src="'+name+'"',' src="'+name+'?v='+value+'"').replace(' href="'+name+'"',' href="'+name+'?v='+value+'"')

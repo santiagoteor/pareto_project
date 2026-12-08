@@ -30,7 +30,7 @@ const methodDescriptions={
  abc:'Comparación operativa: A minimiza solo el coste; B mantiene agrupaciones y orden de A pero optimiza caminos; C integra agrupación, orden y caminos.',
  all:'Se muestran todos los métodos archivados para esta semilla. Los métodos de búsqueda y las estrategias operativas no son categorías equivalentes.',
  weighted_sum:'Suma ponderada (WS): se optimiza una combinación de C y H para varios pesos. No recupera necesariamente todas las soluciones no convexas.',
- epsilon_constraint:'ε-restricción: se minimiza un objetivo imponiendo un límite al otro. Solo se representan soluciones realmente archivadas; los umbrales no alcanzados no se imputan.',
+ epsilon_constraint:'ε-restricción: se minimiza C sujeto a H ≤ ε. Solo se representan soluciones realmente archivadas; los umbrales no alcanzados no se imputan.',
  nd:'No dominadas de la unión de soluciones archivadas en esta semilla. Es una visualización comparativa; no se incorporan retrospectivamente a ningún método.',
  B:'Estrategia B: agrupaciones y orden fijados según A; se modifican los caminos.',
  C:'Estrategia C: búsqueda biobjetivo integrada de agrupación, orden y caminos.'
@@ -89,6 +89,7 @@ function draw(){
   }
  }});
  window.renderEpsilonEmptyState?.({view,records:rec,current,key,seed:chosenSeed});
+ window.renderPublicationView?.({current,key,seed:chosenSeed,view,records:rec,selectPoint});
  summary();boxplots();trend();comparison();
 }
 
