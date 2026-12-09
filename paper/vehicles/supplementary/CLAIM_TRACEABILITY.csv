@@ -1,0 +1,11 @@
+﻿claim,source,field,operation,value
+B median H reduction at +5% cost,docs/scientific-final/analysis/RESULTADOS_PRESUPUESTOS.csv,relative_H_reduction,median of 135 B rows at premium_budget=.05 times 100,5.952944617575908
+C median H reduction at +5% cost,docs/scientific-final/analysis/RESULTADOS_PRESUPUESTOS.csv,relative_H_reduction,median of 135 C rows at premium_budget=.05 times 100,9.746682621310404
+Paired additional C reduction at +5%,docs/scientific-final/analysis/RESULTADOS_PRESUPUESTOS.csv,"case,seed,relative_H_reduction",median of 135 within-pair differences C minus B times 100,4.270355635687209
+Completed domains,docs/scientific-final/source/CONSOLIDATED_COMPLETION.json,domains,length of sealed list,27
+Paired comparisons,docs/scientific-final/source/CONSOLIDATED_COMPLETION.json,cases,length of sealed list,135
+Independent epsilon targets attained,docs/publication-20261208/EPSILON_ORIGINAL.csv,attained,count true out of 405 original epsilon jobs,376
+Missed targets with certified compatible witness,docs/publication-20261208/EPSILON_ORIGINAL.csv,"attained,external_admissible_physical",count false with external_admissible_physical > 0,29
+"Search wall time, seconds",docs/scientific-final/analysis/SUMMARY.json,case_seed_search_seconds,sealed sum; not calendar duration,37794.10082049995
+Weighted full exact N8 recovery,docs/scientific-final/analysis/SUMMARY.json,exact_recovery_by_method.weighted_sum.complete,count; denominator 45 case-seed views,45
+Epsilon full unconstrained exact N8 recovery,docs/scientific-final/analysis/SUMMARY.json,exact_recovery_by_method.epsilon_constraint.complete,count; distinct from attaining all constrained optima,5

@@ -1,0 +1,102 @@
+{
+  "title_exact": true,
+  "scientific_inputs_unchanged": {
+    "docs/scientific-final/evidence.json": true,
+    "docs/publication-20261208/EPSILON_ORIGINAL.csv": true,
+    "docs/scientific-final/analysis/RESULTADOS_PRESUPUESTOS.csv": true
+  },
+  "route_player_byte_identical": true,
+  "preexisting_staging_preserved": true,
+  "browser": {
+    "passed": true,
+    "checks": [
+      "default C archive selected",
+      "advanced metrics initially folded",
+      "external layers initially off",
+      "initialization initially retained",
+      "known front explanation",
+      "N50-B10-driving-101 epsilon lines",
+      "N50-B10-driving-101 preserved map",
+      "N50 empty stays zero",
+      "external witness does not alter own HV",
+      "N8-B10-driving-101 epsilon lines",
+      "N8-B10-driving-101 preserved map",
+      "N8 targets attained",
+      "own point geometry remains selectable",
+      "N20-B04-driving-101 epsilon lines",
+      "N20-B04-driving-101 preserved map",
+      "N8-B10-driving-101 epsilon lines",
+      "N8-B10-driving-101 preserved map",
+      "N8 targets attained",
+      "own point geometry remains selectable",
+      "N8-B04-driving-101 epsilon lines",
+      "N8-B04-driving-101 preserved map",
+      "N8 targets attained",
+      "singleton B remains a point with HV",
+      "zoom preserves archived objectives",
+      "individual tours",
+      "repeated playback",
+      "no overflow 1366",
+      "no overflow 1920",
+      "SVG and high-resolution PNG downloaded",
+      "direct local file loading",
+      "no browser exceptions"
+    ],
+    "errors": [],
+    "local_entry": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\research-explorer\\index.html"
+  },
+  "PDFs": [
+    {
+      "document": "main",
+      "pages": 10,
+      "words": 4776,
+      "rendered_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sha256": "a1b874357bd119d5991551f313db791096f40ecd90c19665b5a5c89c8f80a7de",
+      "pdf_header": "%PDF-1.7",
+      "missing_glyph_replacements": false,
+      "prohibited_terms": false
+    },
+    {
+      "document": "supplementary",
+      "pages": 2,
+      "words": 511,
+      "rendered_pages": [
+        1,
+        2
+      ],
+      "sha256": "8f5cc12e1788696e6696914c34759fa33ee141c9250eefa1d80707b555de73ef",
+      "pdf_header": "%PDF-1.5",
+      "missing_glyph_replacements": false,
+      "prohibited_terms": false
+    }
+  ],
+  "figure2_counts_agree_with_original_summary": {
+    "A": [
+      1,
+      1
+    ],
+    "B": [
+      200,
+      203
+    ],
+    "C": [
+      243,
+      17369
+    ]
+  },
+  "no_optimization": true,
+  "no_new_certification": true,
+  "no_remote_publication": true,
+  "visual_review": "All main and supplementary pages inspected; Figures 2,3,4 inspected at enlarged scale"
+}

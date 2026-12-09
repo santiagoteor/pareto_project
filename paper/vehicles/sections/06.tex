@@ -1,0 +1,45 @@
+\section{Results}
+\subsection{Operating cost and historical involvement}
+The completed design contains 27 domains and 135 paired A/B/C comparisons. The cost-allowance analysis selects the minimum archived H under $C\leq C_A(1+p)$ for $p\in\{0,0.01,0.05,0.10\}$. There are 1,074 available selections among 1,080 strategy--budget combinations; the six absences concern C at zero additional cost.
+
+\begin{table}[htbp]\centering\caption{Budget-conditioned relative H reductions from the paired economic reference. Summaries use available archived alternatives.}\label{tab:budgets}\begin{tabular}{lrrrr}\toprule
+Allowance & B available & B median & C available & C median\\\midrule
+0\% & 135/135 & 0.00\% & 129/135 & 0.00\%\\
+1\% & 135/135 & 5.33\% & 135/135 & 7.51\%\\
+5\% & 135/135 & 5.95\% & 135/135 & 9.75\%\\
+10\% & 135/135 & 5.95\% & 135/135 & 9.75\%\\\bottomrule\end{tabular}\end{table}
+
+At a 5\% cost allowance, B reduces H by a median 5.95\% and C by 9.75\%. The median additional within-pair benefit of C is 4.27 percentage points. It is calculated from paired differences, not by subtracting the marginal medians. At a 1\% allowance the B/C medians are 5.33/7.51\%. The aggregate medians at 10\% equal those at 5\%, although individual domains can have different available compromises.
+
+Figure~\ref{fig:planning} shows how this decomposition appears in an archived N20 walking example. Separate panels with common axes distinguish the economic reference, alternatives that preserve its grouping and order, and integrated planning. Complete certified physical archives can contain distinct routes with coincident vectors and alternatives dominated under the final archived objectives; they are not necessarily strictly nondominated fronts. The figure uses the strictly nondominated view while preserving all archived physical alternatives and official metrics. Archive and numerical conventions are documented in \suppref{Section~S9}.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/planning-ABC.pdf}\caption{A/B/C alternatives for Sant Antoni, N20, walking, seed 101. Panels share the same cost and H axes. B changes only physical paths and displays its strictly nondominated view of the final archived objectives; all original physical alternatives remain archived. C can also change grouping and order. Coincident vectors share a marker. Thin lines connect consecutive nondominated alternatives within each optimizer only; they are visual guides, not feasible intermediate solutions.}\label{fig:planning}\end{figure}
+
+\subsection{Domain-aggregated comparison and historical components}
+After taking the seed-median paired difference within each domain, the median additional C--B reduction is 4.14 percentage points, with a descriptive domain-bootstrap 95\% interval of 2.01--8.05. This differs from the original 4.27-point median over all 135 seed-level pairs. There are 23 positive and four zero domain differences. Under the signed-rank null assumptions, \(W=0\), conditional two-sided \(p=2.38\times10^{-7}\), and rank-biserial effect 1.00 for the 23 nonzero pairs. The effect summarizes signed-rank consistency, not H reduction magnitude. Domain-median B and C reductions are 6.16\% (interval 1.04--9.75) and 9.93\% (7.58--17.71), respectively. These secondary summaries do not replace the original aggregate results; shared spatial data and fixed domain selection qualify inferential interpretation (\suppref{Table~S10}).
+
+Stored corridor and intersection contributions are available for all 270 budget-selected B/C alternatives. Median within-solution intersection shares range from 70.71\% to 76.84\% across mode--strategy groups. This describes the composition of modeled H rather than the fraction of actual crash risk due to intersections. Component values and original selected-solution identities appear in \suppref{Tables~S11 and S22}. No component was reconstructed from a total or newly assigned to a route.
+
+\subsection{Search coverage and exact small-domain references}
+Weighted search recovers the complete acquired-domain N8 vector frontier in all 45 domain--seed views; the C union also does so in 45/45, while the epsilon archive does so in 5/45. Three constrained targets need not recover the complete unconstrained frontier. Figure~\ref{fig:exact} separates method membership and the exact reference without moving coincident coordinates.
+
+Independent epsilon searches attain 376/405 targets: 135/135 for N8, 119/135 for N20 and 122/135 for N50. The best attained cost matches the exact admissible acquired-domain cost at numerical precision in all 135 N8 subproblems. All 29 missed larger-instance bounds have compatible certified external witnesses. They are limitations of independent search recovery, not proofs of infeasibility; those witnesses are not credited to the original searches. Per-target attainment and provenance are provided in \suppref{Table~S18} and \suppref{Section~S5}.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/search-exact.pdf}\caption{Weighted-sum and epsilon archives for Sant Antoni, N8, driving, seed 101. Exact squares, weighted-sum circles and epsilon crosses are nested at their true coordinates where methods coincide. The exact reference applies to the acquired multigraph and operational model. Thin lines are method-specific visual guides between discrete nondominated alternatives; they do not represent feasible intermediate solutions.}\label{fig:exact}\end{figure}
+
+\subsection{Variation across sizes and delivery modes}
+Table~\ref{tab:size-results} separates the results by instance size. The median reduction obtained by changing paths alone is lower in the larger benchmark sizes, whereas the C medians do not follow a monotonic size pattern. N8 shows relatively similar B and C marginal medians; N50 exhibits a wider separation. These patterns describe the fixed benchmark instances and do not establish an effect of customer count: demand, feasible tour structures and acquired path opportunities differ between sizes. Nor can a within-pair benefit be obtained by subtracting the table's marginal medians.
+
+\begin{table}[htbp]\centering
+\caption{Median relative H reduction at a 5\% cost allowance, by instance size. Each size comprises three neighborhoods, three modes and five optimization seeds on fixed instances. B and C columns are marginal medians, not paired differences.}\label{tab:size-results}
+\begin{tabular}{lrrrr}\toprule
+Size & Parcels & Paired cases & B reduction & C reduction\\\midrule
+N8 & 60 & 45 & 11.32\% & 12.85\%\\
+N20 & 150 & 45 & 6.45\% & 8.04\%\\
+N50 & 375 & 45 & 5.31\% & 9.93\%\\
+\bottomrule\end{tabular}\end{table}
+
+Figure~\ref{fig:budget} reports the observed budget levels and existing median and interquartile summaries. Paired comparisons are supplied in \suppref{Table~S20} and \suppref{Section~S6}. The N50 neighborhood--mode detail appears in \suppref{Section~S7 and Figure~S1}.
+
+Within cycling the corresponding medians are 12.40/27.45\%; within driving, 0.77/5.22\%; and within walking, 6.70/9.09\%. These are relative changes from different modal references and statistical populations, not an absolute safety ranking.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/budget-sensitivity.pdf}\caption{Sensitivity to additional cost allowance, grouped by instance size. Points are existing median H reductions and bars are interquartile ranges for B and C; no intermediate feasible solutions are interpolated. Each size contains nine domains and five seeds. Summaries use available alternatives, with six C zero-allowance selections absent across the complete experiment. Full N50 neighborhood--mode detail is retained in the supplement.}\label{fig:budget}\end{figure}
+
+Execution-level evaluation counts, timings, cache context and memory records are provided in \suppref{Table~S17} and \suppref{Section~S8}; these records support computational reproducibility rather than a speed comparison between algorithms.

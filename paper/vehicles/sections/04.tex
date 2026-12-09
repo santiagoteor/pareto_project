@@ -1,0 +1,20 @@
+\section{Solution Methodology}
+\subsection{Physical paths and fixed-plan evaluation}
+The Open Source Routing Machine (OSRM) acquires candidate paths over OpenStreetMap using the available modal routing profiles \cite{R27,R37}. These paths form a shared directed multigraph whose alternatives retain their geometries, physical distances and durations. Acquisition precedes optimization: the optimizer selects among stored paths rather than asking OSRM to solve the vehicle-routing problem.
+
+Economic and approximate historical acquisition preferences guide which physical paths enter the catalogue. Their weights affect path selection, not the physical travel quantities used in operating cost. The historical coefficients come from the separate statistical and spatial construction in Section~3; definitive H is evaluated on complete tours through Equation~\ref{eq:H}, including episode-based intersection visits and boundary-state composition. Thus OSRM acquisition, logistical optimization and historical evaluation have distinct roles. Acquisition settings and fixed-plan evaluation are documented in \suppref{Section~S4}.
+
+For fixed customer groups and visit orders, biobjective dynamic programming retains the complete nondominated front of feasible physical-path combinations. Resource and boundary states maintain valid continuation. Thus one logistical plan may produce several cost--H alternatives. Reported solutions retain their selected paths and have archived independent physical certification.
+
+\subsection{Plan search and scalarization}
+Geometric biased-randomized savings and iterated local search explore customer groupings and orders using established routing operators \cite{R15,R16,R17}. A prospective initialization includes economic, historical and normalized-compromise guidance. Weighted-sum and epsilon-constraint searches receive the same certified initial pool, choose their own incumbent and explore independently thereafter \cite{R19,R5}. Their subsequent discoveries and random states are not shared.
+
+Weighted search uses five weights, 0, 0.25, 0.5, 0.75 and 1, with the frozen normalization. Epsilon search solves
+\begin{equation}
+ \min C(S)\quad\text{subject to }H(S)\leq\varepsilon.
+\end{equation}
+A feasible itinerary above the bound remains operationally feasible but is not admissible for that subproblem. Both searches retain certified alternatives from the full fixed-plan DP front, not only their final scalarization winner. The C portfolio is the nondominated union of independently obtained weighted and epsilon alternatives.
+
+\subsection{A/B/C comparison}
+A searches for an economic reference plan in the acquired domain. B fixes exactly A's tours and visiting order and evaluates their biobjective path front. C allows changes to tours, order and physical paths. All three use the same demand, network, rates and operational model. This decomposition distinguishes the benefit of physical-path selection from the additional opportunity offered by reorganizing deliveries. Figure~\ref{fig:workflow} summarizes the workflow.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/methodology-overview.pdf}\caption{Integration of historical crash information into distribution planning. Physical paths provide travel quantities; modal corridor coefficients and intersection visits define H. B preserves the grouping and visit order of A; C optimizes grouping, order and physical paths.}\label{fig:workflow}\end{figure}

@@ -1,0 +1,21 @@
+[
+  "docs/others/e2-epsilon-robustness-20261207/INVENTARIO.md",
+  "docs/others/e2-epsilon-robustness-20261207/PILOT_PROGRESS.md",
+  "docs/others/e2-epsilon-robustness-20261207/PILOT_RESULTS.md",
+  "docs/others/e2-epsilon-robustness-20261207/PROTOCOLO.md",
+  "docs/others/e2-epsilon-robustness-20261207/README.md",
+  "docs/others/e2-epsilon-robustness-20261207/audit_discoveries.py",
+  "docs/others/e2-epsilon-robustness-20261207/inventory.py",
+  "docs/others/e2-epsilon-robustness-20261207/pilot.py",
+  "docs/others/e2-epsilon-robustness-20261207/report_pilot.py",
+  "docs/others/e2-epsilon-robustness-20261207/test_inventory.py",
+  "docs/others/e2-epsilon-robustness-20261207/test_pilot.py",
+  "docs/others/e2-epsilon-robustness-20261207/verify_pilot.py",
+  "docs/others/e3-bidirectional-design-20261207/DISENO_TECNICO.md",
+  "docs/others/e3-bidirectional-design-20261207/ESFUERZO_Y_RIESGOS.md",
+  "docs/others/e3-bidirectional-design-20261207/INVENTARIO.md",
+  "docs/others/e3-bidirectional-design-20261207/PROTOCOLO.md",
+  "docs/others/e3-bidirectional-design-20261207/README.md",
+  "docs/others/e3-bidirectional-design-20261207/inventory.py",
+  "docs/others/e3-bidirectional-design-20261207/validate_inventory.py"
+]

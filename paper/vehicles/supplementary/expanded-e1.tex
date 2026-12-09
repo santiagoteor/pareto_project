@@ -1,0 +1,357 @@
+\section{Scope, evidence and interpretation}\label{supp:S1}
+
+This supplement documents the frozen E1 campaign and the accompanying tabular artifacts. It does not merge later exploratory robustness or cooperative-search pilots into the original experiments. Numerical claims are based on the provided E1 completion record and the supplied supplementary CSV files. The attached CSV files preserve original floating-point values; rounded figures in this PDF are for presentation only.
+
+
+\begin{table}[htbp]\caption{Scope and completion of the original experiment.}\label{supp:tab:audit}\centering\small\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{@{}YY@{}}
+\toprule
+Audit item & Validated record\\\midrule
+Acquired domains & 27: 3 instance sizes \(\times\) 3 neighborhoods \(\times\) 3 travel modes\\
+Paired A/B/C comparisons & 135: five search seeds per domain\\
+Reference scope & 9 exact acquired-domain N8 references; 18 preliminary N20/N50 references\\
+Certified appearances audited & 474,088, as reported by FINAL\_STATUS.json\\
+Completion & complete = true; scientific snapshots preserved; no new OSRM requests\\
+\bottomrule\end{tabularx}\end{table}
+
+\section{Experimental domains and operational inputs}\label{supp:S2}
+
+N8, N20 and N50 indicate the number of delivery customers in the acquired-domain cases. The three neighborhoods are B10 (Sant Antoni), B04 (Ribera) and B08 (Antiga Esquerra); the travel modes are driving, cycling and walking. The five paired seeds vary the search, not the domain instance. Within-domain solutions must share clients, demands, network and constraints before being pooled for descriptive reference fronts.
+
+
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{.22\linewidth}p{.13\linewidth}p{.13\linewidth}p{.13\linewidth}p{.13\linewidth}p{.13\linewidth}}\caption{Frozen benchmark domains and operational inputs.}\label{supp:tab:domains}\\
+\toprule
+Domain & Parcels & Reference & Capacity & Cost/km & Labor/hour\\\midrule
+\endfirsthead
+Domain & Parcels & Reference & Capacity & Cost/km & Labor/hour\\\midrule
+\endhead
+N8-B04-cycling & 60 & Exact & 60 & 0.42 & 12.00\\
+N8-B04-driving & 60 & Exact & 300 & 0.25 & 12.00\\
+N8-B04-walking & 60 & Exact & 20 & 0.00 & 12.00\\
+N8-B08-cycling & 60 & Exact & 60 & 0.42 & 12.00\\
+N8-B08-driving & 60 & Exact & 300 & 0.25 & 12.00\\
+N8-B08-walking & 60 & Exact & 20 & 0.00 & 12.00\\
+N8-B10-cycling & 60 & Exact & 60 & 0.42 & 12.00\\
+N8-B10-driving & 60 & Exact & 300 & 0.25 & 12.00\\
+N8-B10-walking & 60 & Exact & 20 & 0.00 & 12.00\\
+N20-B04-cycling & 150 & Preliminary & 60 & 0.42 & 12.00\\
+N20-B04-driving & 150 & Preliminary & 300 & 0.25 & 12.00\\
+N20-B04-walking & 150 & Preliminary & 20 & 0.00 & 12.00\\
+N20-B08-cycling & 150 & Preliminary & 60 & 0.42 & 12.00\\
+N20-B08-driving & 150 & Preliminary & 300 & 0.25 & 12.00\\
+N20-B08-walking & 150 & Preliminary & 20 & 0.00 & 12.00\\
+N20-B10-cycling & 150 & Preliminary & 60 & 0.42 & 12.00\\
+N20-B10-driving & 150 & Preliminary & 300 & 0.25 & 12.00\\
+N20-B10-walking & 150 & Preliminary & 20 & 0.00 & 12.00\\
+N50-B04-cycling & 375 & Preliminary & 60 & 0.42 & 12.00\\
+N50-B04-driving & 375 & Preliminary & 300 & 0.25 & 12.00\\
+N50-B04-walking & 375 & Preliminary & 20 & 0.00 & 12.00\\
+N50-B08-cycling & 375 & Preliminary & 60 & 0.42 & 12.00\\
+N50-B08-driving & 375 & Preliminary & 300 & 0.25 & 12.00\\
+N50-B08-walking & 375 & Preliminary & 20 & 0.00 & 12.00\\
+N50-B10-cycling & 375 & Preliminary & 60 & 0.42 & 12.00\\
+N50-B10-driving & 375 & Preliminary & 300 & 0.25 & 12.00\\
+N50-B10-walking & 375 & Preliminary & 20 & 0.00 & 12.00\\
+\bottomrule\end{longtable}}
+
+All operational inputs, including preparation, service and maximum duration, appear in OPERATIONAL\_PARAMETERS.csv. Domain source identities and SHA-256 values appear in INVENTARIO\_DEFINITIVO.csv. The domain reference describes the acquired physical multigraph and operational model, not an unconstrained citywide optimum.
+
+
+\section{Historical crash-involvement indicator}\label{supp:S3}
+
+The indicator H is an additive historical crash-involvement equivalent associated with traversed corridors and physical intersections. It is not a per-trip crash probability, a causal estimate of safety, or a forecast of collisions avoided by changing routes.
+
+
+For the supplied corridor count model, the NB2 safety performance function uses \(\log\mu_e=\log T+\beta_0+\beta_L\log L_e+\boldsymbol{\beta}^{\mathsf T}\mathbf{x}_e\), with T = 2 years. The length elasticity is estimated. Empirical Bayes smoothing combines a fitted count mu with assigned history N using \(w=(1+k\mu)^{-1}\), \(N_{\mathrm{EB}}=w\mu+(1-w)N\), and \(r_{\mathrm{EB}}=N_{\mathrm{EB}}/E\). E is a length/time normalization for corridors and a time normalization for intersections, not a measured traffic-exposure denominator.
+
+
+\begin{table}[htbp]\caption{Production model metadata; dispersion is the NB2 parameter k.}\label{supp:tab:modelmeta}\centering\small\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{@{}YYYYY@{}}
+\toprule
+Physical unit & Participant group & Units (n) & Assigned events & Dispersion k\\\midrule
+corridor & motorised & 2,689 & 1384.25 & 0.741\\
+corridor & cycling & 2,689 & 243.49 & 0.491\\
+corridor & pedestrian & 2,689 & 274.82 & 0.000\\
+intersection & motorised & 1,442 & 1541.75 & 2.109\\
+intersection & cycling & 1,442 & 252.00 & 1.679\\
+intersection & pedestrian & 1,442 & 222.00 & 1.104\\
+\bottomrule\end{tabularx}\end{table}
+
+The supplied source validation reports favorable fitted-versus-null likelihood comparisons in twelve temporal/spatial tests. Empirical Bayes improves the likelihood comparison against raw history, while raw history has lower MAE in all six temporal comparisons. Fractional assignments warrant a quasi-likelihood interpretation; paired intervals do not model spatial dependence. These checks do not validate prospective route-level accident probabilities. Full coefficients, standard errors and p-values are provided in MODEL\_PARAMETERS.csv.
+
+
+
+\subsection*{Assignment and production models}
+Each crash retains its year--identifier identity. Confirmed assignments receive weight one. Originally outside or unassignable records and unresolved level conflicts remain excluded. Eligible ambiguous records with one candidate receive its full mass; otherwise intersection candidates take precedence over corridors and the mass is shared uniformly within the selected type. Every assigned event contributes total mass one. The inventory retains 3,099 of 4,013 events: 1,565 original confirmed and 1,534 recovered fractional allocations. Participant groups overlap and must not be added as distinct crashes.
+
+For group g, the corridor NB2 model is
+\begin{equation}
+\log\mu_{eg}=\log T+\beta_{0g}+\beta_{Lg}\log L_e+\sum_a\beta_{ag}I_{ea}+\beta_{og}O_e+\beta_{bg}B_e,
+\end{equation}
+with \(\operatorname{Var}(N_{eg})=\mu_{eg}+k_g\mu_{eg}^2\), corrected length \(L_e\) in kilometers and \(T=2\) years. The three road indicators distinguish principal, connection and calmed classes from the local reference. Classification uses dominant lineage-linked length; O indicates a majority of linked length tagged one-way, and B an accepted cycling-facility relation. Length elasticity is estimated; speed limit is not a production covariate. Fractional counts motivate the supplied quasi-likelihood interpretation and HC0 sandwich errors.
+
+Physical intersections group nodes transitively at less than 15 m, with a shared roadway way and equal literal layer/level/bridge/tunnel signatures. The group extent can exceed 15 m. External roadway ends define branches; internal links and area contours are excluded. The NB2 intersection model uses a year offset, road-class indicators relative to local, an indicator for at least four branches relative to three, and traffic-signal presence within 30 m of a member node. Of 1,496 physical groups, 1,442 enter estimation. The other 54 receive SPF predictions using the three-branch reference, without an EB count update. No production corridor rate was imputed; 675 remain unknown.
+
+The EB update is \(w=(1+k\mu)^{-1}\), \(N_{\rm EB}=w\mu+(1-w)N\). Annual corridor and intersection coefficients are \(N_{\rm EB}/(TL_e)\) and \(N_{\rm EB}/T\), respectively. These normalizers are not traffic exposure. All supplied coefficients follow; alpha stores NB2 dispersion k. Production pedestrian-corridor k is approximately 0.000493, not exactly zero; its temporal 2024-only fit can reach the Poisson boundary.
+
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{p{.15\linewidth}p{.12\linewidth}p{.20\linewidth}rrr}
+\caption{Complete supplied production coefficients and HC0 standard errors; alpha denotes NB2 dispersion k.}\label{supp:tab:coefficients}\\
+\toprule
+Unit & Group & Term & Estimate & SE & p\\\midrule
+\endfirsthead
+\toprule
+Unit & Group & Term & Estimate & SE & p\\\midrule
+\endhead
+corridor & motorised & const & -0.327193 & 0.233938 & 0.162\\
+corridor & motorised & principal & 1.264218 & 0.101219 & 8.47e-36\\
+corridor & motorised & conexion & 0.781313 & 0.111169 & 2.09e-12\\
+corridor & motorised & calmada & -0.142474 & 0.124700 & 0.253\\
+corridor & motorised & oneway & 0.349057 & 0.126820 & 0.00592\\
+corridor & motorised & carril\_bici & 0.457213 & 0.084776 & 6.92e-08\\
+corridor & motorised & log\_longitud & 0.713672 & 0.062636 & 4.48e-30\\
+corridor & motorised & alpha & 0.740814 & 0.079336 & 9.84e-21\\
+corridor & cycling & const & -2.594153 & 0.324476 & 1.3e-15\\
+corridor & cycling & principal & 0.479971 & 0.190792 & 0.0119\\
+corridor & cycling & conexion & -0.099100 & 0.231376 & 0.668\\
+corridor & cycling & calmada & 0.068564 & 0.218964 & 0.754\\
+corridor & cycling & oneway & 0.744711 & 0.228940 & 0.00114\\
+corridor & cycling & carril\_bici & 1.367821 & 0.159374 & 9.29e-18\\
+corridor & cycling & log\_longitud & 0.677285 & 0.075705 & 3.67e-19\\
+corridor & cycling & alpha & 0.490779 & 0.193113 & 0.011\\
+corridor & pedestrian & const & -1.458570 & 0.383041 & 0.00014\\
+corridor & pedestrian & principal & 0.594567 & 0.180908 & 0.00101\\
+corridor & pedestrian & conexion & 0.350130 & 0.187699 & 0.0621\\
+corridor & pedestrian & calmada & 0.418253 & 0.189940 & 0.0277\\
+corridor & pedestrian & oneway & 0.398582 & 0.194939 & 0.0409\\
+corridor & pedestrian & carril\_bici & 0.589029 & 0.147064 & 6.2e-05\\
+corridor & pedestrian & log\_longitud & 0.848353 & 0.099011 & 1.05e-17\\
+corridor & pedestrian & alpha & 0.000493 & 0.120639 & 0.997\\
+intersection & motorised & const & -2.708459 & 0.140917 & 2.51e-82\\
+intersection & motorised & ramas\_4mas & 1.496557 & 0.125972 & 1.5e-32\\
+intersection & motorised & principal & 1.410325 & 0.143068 & 6.35e-23\\
+intersection & motorised & conexion & 1.055803 & 0.145383 & 3.81e-13\\
+intersection & motorised & calmada & -0.901716 & 0.229147 & 8.32e-05\\
+intersection & motorised & semaforo & 0.449735 & 0.123418 & 0.000268\\
+intersection & motorised & alpha & 2.109284 & 0.185542 & 6.02e-30\\
+intersection & cycling & const & -4.429262 & 0.276802 & 1.25e-57\\
+intersection & cycling & ramas\_4mas & 1.488369 & 0.222210 & 2.11e-11\\
+intersection & cycling & principal & 0.681059 & 0.251343 & 0.00673\\
+intersection & cycling & conexion & 0.788590 & 0.256199 & 0.00208\\
+intersection & cycling & calmada & -0.683587 & 0.361407 & 0.0586\\
+intersection & cycling & semaforo & 1.064747 & 0.188577 & 1.64e-08\\
+intersection & cycling & alpha & 1.678692 & 0.328606 & 3.25e-07\\
+intersection & pedestrian & const & -4.031087 & 0.224438 & 3.95e-72\\
+intersection & pedestrian & ramas\_4mas & 1.398201 & 0.196782 & 1.2e-12\\
+intersection & pedestrian & principal & 0.611527 & 0.213033 & 0.0041\\
+intersection & pedestrian & conexion & 0.599240 & 0.237260 & 0.0115\\
+intersection & pedestrian & calmada & -0.366461 & 0.297294 & 0.218\\
+intersection & pedestrian & semaforo & 0.477301 & 0.174795 & 0.00632\\
+intersection & pedestrian & alpha & 1.104147 & 0.305857 & 0.000306\\
+\bottomrule\end{longtable}}
+
+\subsection*{Temporal validation}
+Models were fitted to 2024 and evaluated against 2025 in the same statistical units. The six cases cross two unit types with three participant groups. Likelihood uses fitted NB2 dispersion, with the Poisson expression at the boundary. Raw-history zero means are floored at 0.01 for likelihood and 0.5 in the sensitivity check; its MAE always uses unmodified counts. EB has higher mean log-likelihood under both floors but higher MAE than raw history in all six cases. EB improves on SPF under likelihood in five cases and ties for pedestrian corridors. Thus smoothing is favored under one score, not uniformly superior prediction. Spatial validation uses five folds of 500 m blocks; the supplied paired score intervals ignore spatial dependence. Calibration concerns SPF, not independently calibrated EB posterior rates. One pair of years does not validate route-level crash probabilities.
+
+\begin{table}[!htbp]\centering\small\caption{2024-to-2025 validation. MAE measures annual assigned event mass per unit; higher mean log-likelihood (LL) is better. Raw LL uses floor 0.01; complete scores accompany the electronic tables.}\label{supp:tab:temporal}\begin{tabularx}{\linewidth}{@{}YYYYYYY@{}}
+\toprule
+Unit & Group & Raw MAE & SPF MAE & EB MAE & Raw LL & EB LL\\\midrule
+Corridor & cycling & 0.0653 & 0.0787 & 0.0785 & -0.2097 & -0.1659\\
+Corridor & motorised & 0.2710 & 0.3202 & 0.2918 & -0.6882 & -0.4940\\
+Corridor & pedestrian & 0.0844 & 0.0889 & 0.0889 & -0.2474 & -0.1778\\
+Intersection & cycling & 0.1151 & 0.1443 & 0.1342 & -0.2891 & -0.2275\\
+Intersection & motorised & 0.4339 & 0.6371 & 0.4717 & -0.8547 & -0.6818\\
+Intersection & pedestrian & 0.1096 & 0.1338 & 0.1323 & -0.3435 & -0.2518\\
+\bottomrule\end{tabularx}\end{table}
+
+\FloatBarrier
+\section{Planning strategies and search methods}\label{supp:S4}
+
+\textbf{A} is an economic reference plan. \textbf{B} keeps A's customer grouping and visit order while changing physical paths. \textbf{C} also changes grouping and order. The search methods weighted sum (WS) and epsilon-constraint operate within the optimization strategies; they are not additional distribution strategies. Each E1 seed is an independent search on the same frozen domain.
+
+
+The epsilon formulation minimizes operating cost C subject to H \(\leq\) epsilon. Three interior levels are formed from the original domain reference values: epsilon\_q = H\_min(ref) + q [H\_C(ref) - H\_min(ref)] for q = 0.25, 0.50 and 0.75. These H constraints are distinct from the economic allowances delta = 0, 1, 5 and 10\% relative to A.
+
+
+Search outcomes and external certified witnesses must be distinguished. An independently missed epsilon target is not evidence that the domain is infeasible if a compatible admissible certified witness exists elsewhere. Such a witness was not retrospectively credited to the original search.
+
+
+\section{Epsilon target recovery and provenance}\label{supp:S5}
+
+\begin{table}[htbp]\caption{Original epsilon-target attainment by size.}\label{supp:tab:epsilonattainment}\centering\small\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{@{}YYYYY@{}}
+\toprule
+Instance size & Attained & Targets & Rate & Missed\\\midrule
+N8 & 135 & 135 & 100.0\% & 0\\
+N20 & 119 & 135 & 88.1\% & 16\\
+N50 & 122 & 135 & 90.4\% & 13\\
+\bottomrule\end{tabularx}\end{table}
+
+The 29 misses occur in four domain-mode combinations. The supplied epsilon provenance table records compatible external admissible physical solutions for each missed target. The original execution-specific attainment flags remain unchanged.
+
+
+\begin{table}[htbp]\caption{Domains with originally unattained epsilon targets.}\label{supp:tab:epsilonmisses}\centering\small\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{@{}YY@{}}
+\toprule
+Domain & Missed targets\\\midrule
+N20-B04-driving & 13\\
+N20-B04-walking & 3\\
+N50-B08-driving & 2\\
+N50-B10-driving & 11\\
+\bottomrule\end{tabularx}\end{table}
+
+The N8 epsilon searches attain the acquired-domain exact admissible cost in all 135 constrained subproblems, as documented in the original validation tables. This does not imply that the three epsilon searches recover the complete unconstrained exact Pareto frontier.
+
+
+\section{Paired comparisons and cost sensitivity}\label{supp:S6}
+
+COMPARACIONES\_EMPAREJADAS.csv contains 270 strategy-specific records: one B and one C record for each of the 135 paired domain-seed instances. Each row reports the A baseline, the minimum-H alternative and its cost premium. These endpoint comparisons are not the same as selecting the best H under a 5\% cost allowance.
+
+
+\begin{table}[htbp]\caption{Minimum-H endpoints, not budget-conditioned selections.}\label{supp:tab:endpoints}\centering\small\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{@{}YYYYY@{}}
+\toprule
+Size & B rows & C rows & Median endpoint H reduction B & Median endpoint H reduction C\\\midrule
+N8 & 45 & 45 & 11.32\% & 12.85\%\\
+N20 & 45 & 45 & 6.45\% & 8.04\%\\
+N50 & 45 & 45 & 5.31\% & 9.93\%\\
+\bottomrule\end{tabularx}\end{table}
+
+At the \textbf{5\% economic allowance}, the source traceability table reports median H reductions of \textbf{5.95\%} for B and \textbf{9.75\%} for C across 135 cases; the median of within-pair C-minus-B reductions is \textbf{4.27 percentage points}. The latter is not obtained by subtracting the two marginal medians. These values are retained from CLAIM\_TRACEABILITY.csv, which points to the sealed budget-selection table; the underlying budget-selection rows are included in RESULTADOS\_PRESUPUESTOS.csv.
+
+
+\begin{table}[htbp]\caption{Size-level median H reductions at a 5\% allowance.}\label{supp:tab:sizes}\centering\small\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{@{}YYY@{}}
+\toprule
+Size & B median at 5\% & C median at 5\%\\\midrule
+N8 & 11.32\% & 12.85\%\\
+N20 & 6.45\% & 8.04\%\\
+N50 & 5.31\% & 9.93\%\\
+\bottomrule\end{tabularx}\end{table}
+
+Size-level values in the table immediately above are retained from the supplied manuscript and match the accompanying BY\_SIZE.csv; they are not computed from the endpoint comparison file. The differences describe observed instance-size groups; they do not establish that increasing customer count causes a particular H reduction. The detailed 0/1/5/10\% per-domain seed summaries remain in ROBUSTEZ\_SEMILLAS.csv.
+
+
+
+\subsection*{Domain-level secondary comparison at a 5\% allowance}
+The original budget-selection rows, not the minimum-H endpoint file, define this analysis. Let
+\begin{equation}
+R_{kds}=100(H_{Ads}-H_{kds}^{(5\%)})/H_{Ads},\quad\Delta_{ds}=R_{Cds}-R_{Bds},\quad D_d=\operatorname{median}_s\Delta_{ds}.
+\end{equation}
+The secondary contrast is the median of 27 domain-level values after the five paired seeds are aggregated. It is not the original median over 135 pairs or the difference of marginal medians. B and C domain summaries are their separate within-domain seed medians.
+
+One two-sided Wilcoxon signed-rank comparison excludes exact zeros and assigns average ranks to tied absolute values. Its conditional probability uses all sign assignments of those ranks through integer convolution. The paired rank-biserial effect is \((W_+-W_-)/(W_++W_-)\). Twenty thousand paired domain bootstrap resamples, analysis seed 20261209, yield percentile 95\% intervals. Each resampled domain retains its five-seed aggregate; individual searches are not independent physical replicates.
+
+\begin{table}[!htbp]\centering\small\caption{Secondary domain-level summaries at the 5\% allowance, in percentage points. These are medians of 27 domain aggregates, not the original 135-pair summaries.}\label{supp:tab:domaincontrast}\begin{tabularx}{\linewidth}{@{}YYYY@{}}
+\toprule
+Quantity & Median & 95\% lower & 95\% upper\\\midrule
+B reduction & 6.16 & 1.04 & 9.75\\
+C reduction & 9.93 & 7.58 & 17.71\\
+Paired additional C--B reduction & 4.14 & 2.01 & 8.05\\
+\bottomrule\end{tabularx}\end{table}
+There are 23 positive and four zero domain differences, none negative. With 23 nonzero pairs, \(W=0\), conditional two-sided \(p=2.384185791015625\times10^{-7}\), and rank-biserial effect 1.00. The effect summarizes signed-rank consistency, not percentage H reduction. The test assumes independent signs under a symmetric zero-centered null. Domains share neighborhoods, network data and rates and were not randomly sampled. Those assumptions are not guaranteed: p-values and bootstrap intervals are exploratory benchmark summaries, not causal or population-wide evidence. They do not propagate coefficient, temporal or new-demand uncertainty. The original 4.27-point seed-level contrast remains unchanged.
+
+\subsection*{Stored historical components and operational descriptors}
+All 270 B/C alternatives selected at 5\% retain corridor and intersection H. Their sums reproduce archived H to floating-point precision, without spatial reevaluation or recertification. Shares are computed per selected solution before taking medians. Component medians need not sum to median total H. We do not reconstruct A components from a total or infer the source of a paired improvement by subtracting marginal component medians.
+
+\begin{table}[!htbp]\centering\small\caption{Stored H contributions at 5\%, in annual historical-involvement equivalents. The share is the median within-solution intersection fraction, not a ratio of component medians.}\label{supp:tab:components}\begin{tabularx}{\linewidth}{@{}YYYYYY@{}}
+\toprule
+Mode & Strategy & Cases & Corridor H & Intersection H & Intersection share\\\midrule
+cycling & B & 45 & 4.06 & 12.60 & 76.84\%\\
+cycling & C & 45 & 3.84 & 10.73 & 74.61\%\\
+driving & B & 45 & 40.18 & 111.62 & 73.22\%\\
+driving & C & 45 & 39.00 & 112.46 & 74.43\%\\
+walking & B & 45 & 9.49 & 22.50 & 72.25\%\\
+walking & C & 45 & 9.56 & 21.74 & 70.71\%\\
+\bottomrule\end{tabularx}\end{table}
+
+\begin{table}[!htbp]\centering\small\caption{Median operational descriptors at 5\%, pooling the three studied sizes within each mode. These are not matched real-world modal performance estimates.}\label{supp:tab:operations}\begin{tabularx}{\linewidth}{@{}YYYYYY@{}}
+\toprule
+Mode & Strategy & Cases & Tours & km & Minutes\\\midrule
+cycling & B & 45 & 3 & 7.25 & 188.29\\
+cycling & C & 45 & 3 & 7.49 & 192.84\\
+driving & B & 45 & 1 & 9.45 & 144.89\\
+driving & C & 45 & 1 & 9.69 & 145.20\\
+walking & B & 45 & 8 & 13.99 & 308.27\\
+walking & C & 45 & 8 & 14.50 & 314.38\\
+\bottomrule\end{tabularx}\end{table}
+
+\FloatBarrier
+\clearpage
+\section{N50 neighborhood and mode sensitivity}\label{supp:S7}
+
+The nine-panel N50 figure below is retained from the original supplement. Panels compare B and C by neighborhood and travel mode over the four additional-cost allowances. The curves are summaries of archived discrete alternatives, not continuously feasible solutions.
+
+
+\begin{figure}[!htbp]\centering\includegraphics[width=\linewidth]{supplementary/figures/N50-budget-robustness.pdf}\caption{N50 historical-index reduction relative to strategy A under additional-cost allowances 0, 1, 5 and 10\%, stratified by neighborhood and travel mode. See ROBUSTEZ\_SEMILLAS.csv for exact numerical summaries.}\label{supp:fig:S1}\end{figure}
+
+\FloatBarrier
+\section{Search effort and computational interpretation}\label{supp:S8}
+
+The original campaign includes search timing, initialization accounting, nondominated archive metrics and peak memory. FINAL\_RESULTS\_135.csv records per-domain-seed execution time excluding loading and peak process RSS. RUN\_BASES\_AND\_METRICS.csv records individual search jobs and their budgets. These are descriptive computational-effort measures, not normalized wall-clock comparisons across heterogeneous hardware or equivalent total work across strategies.
+
+
+\begin{table}[htbp]\caption{Descriptive effort of original executions.}\label{supp:tab:effort}\centering\small\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{@{}YYYY@{}}
+\toprule
+Size & Cases & Median execution time excl. load (s) & Median peak RSS (MiB)\\\midrule
+N8 & 45 & 11.52 & 650.3\\
+N20 & 45 & 46.77 & 910.3\\
+N50 & 45 & 354.21 & 2968.9\\
+\bottomrule\end{tabularx}\end{table}
+
+The traceability file records 37,794.10 seconds as the summed case-seed search wall times; this is not campaign calendar duration. Neither those times nor the medians above include a controlled hardware-normalized benchmarking protocol.
+
+
+\FloatBarrier
+\section{Numerical safeguards, limitations and data map}\label{supp:S9}
+
+Reported objectives are retained at original precision for dominance, epsilon admissibility and certification. Display rounding must not alter decisions. The supplied notes report a maximum raw C-versus-B budget shortfall of 1.58 \(\times\) 10\textasciicircum{}-9 H units; a 10\textasciicircum{}-9 diagnostic comparison tolerance is reported separately. Six C zero-premium selections are unavailable, with economic gaps approximately EUR 0.018--0.395 above A. Original data are not replaced or silently repaired.
+
+
+Nine N8 exact references apply only to their acquired-domain models. The 18 N20/N50 references are preliminary. A combined reference front across compatible seeds may be useful descriptively, but it is not the independent achievement of any one search or proof of global Pareto optimality. Historical involvement is not measured crash risk or an expected causal effect.
+
+
+\begin{table}[htbp]\caption{Original supporting artifacts and roles.}\label{supp:tab:artifacts}\centering\small\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{@{}YY@{}}
+\toprule
+Artifact & Role\\\midrule
+INVENTARIO\_DEFINITIVO.csv & 27 domain identities and reference classes\\
+OPERATIONAL\_PARAMETERS.csv & Operational constraints and costs\\
+MODEL\_METADATA.csv / MODEL\_PARAMETERS.csv & Six statistical model summaries and coefficients\\
+COMPARACIONES\_EMPAREJADAS.csv & 135 paired B/C endpoint comparisons\\
+ROBUSTEZ\_SEMILLAS.csv & Domain-level seed variability and cost allowances\\
+EPSILON\_ORIGINAL.csv / SUBPROBLEMAS\_EPSILON.csv & Original epsilon targets, attainment and provenance\\
+INITIAL\_POOLS.csv / RUN\_BASES\_AND\_METRICS.csv & Initialization, search budgets, metrics and timing\\
+CLAIM\_TRACEABILITY.csv & Source mapping for key published claims\\
+FINAL\_RESULTS\_135.csv / FINAL\_STATUS.json & Sealed completion summary and audit manifest\\
+\bottomrule\end{tabularx}\end{table}
+
+Data availability note. This package provides the uploaded analysis tables and manifest. It does not reproduce the underlying physical route-certificate SQLite databases, the full acquired road network or the full original optimization journals. Budget-selection microdata are included in RESULTADOS\_PRESUPUESTOS.csv. The supplied E1 manifest reports prior certification; no new optimization, OSRM acquisition or route recertification was performed in preparing this supplement.
+
+
+\paragraph{Archive interpretation.}
+Complete certified physical archives can contain distinct routes with coincident objective vectors and alternatives dominated under their final archived objectives. Strictly nondominated graphical views preserve those original archives, certificates and official metrics. Dominance uses original objective precision, not display rounding.
+
+\paragraph{Additional backing tables.}
+The review package also includes \nolinkurl{supplementary/data/RESULTADOS_PRESUPUESTOS.csv}, with the original 1,080 strategy--budget selections (1,074 available), and \nolinkurl{supplementary/data/BY_SIZE.csv}, with the archived size-level summaries. These copies preserve the source bytes and do not replace the endpoint tables.
+
+\subsection*{Scope of the 50 m contextual association}
+The 50 m value is a researcher-approved engineering bound for associating existing modal paths to supported statistical units, not an empirically validated spatial-identity threshold. It creates no physical street connection. The implementation uses a 50 m lateral search limit and a 50 m short-fragment condition. Longer parallel pieces may qualify under applicable name, evidence and alignment checks; unnamed aligned pieces can also be approximated. The scope is broader than short microhub connectors alone.
+
+Missing rates remain unknown. Modal access tags are screened; prohibited/private access and unsupported bicycle steps are rejected. Corridor candidates are ranked by name/evidence and geometric distance, with identifier tie-breaks rather than rate values. Literal level signatures are normally matched, with recorded short-fragment exceptions for parking aisles and walking footways, steps or paths. Short crossing pieces can be projected to physical intersections under the implemented crossing/footprint rules. These remain approximations, not confirmed identity or a field inspection of buildings, barriers or legal accessibility.
+
+The archived rule adds zero physical distance and time: it changes the statistical association of movement already present in an OSRM path. Earlier certified partitions may be inherited; a zero fresh-proof count is not evidence that a domain has no inherited approximations. No tolerance, coefficient, route or assignment was changed for this revision, and no new tolerance sensitivity analysis was performed.
+
+\FloatBarrier
+\subsection*{Electronic supplementary tables}
+The following formal tables are editable machine-readable files in the same project, not additional optimization runs.
+
+\refstepcounter{table}\label{supp:tab:bounds}\paragraph{Table S15. Original epsilon bounds and attainment.} \nolinkurl{supplementary/data/EPSILON_ORIGINAL.csv}.
+
+\refstepcounter{table}\label{supp:tab:initialization}\paragraph{Table S16. Certified common initial pools.} \nolinkurl{supplementary/data/INITIAL_POOLS.csv}.
+
+\refstepcounter{table}\label{supp:tab:jobs}\paragraph{Table S17. Original jobs, budgets, timing and accounting.} \nolinkurl{supplementary/data/RUN_BASES_AND_METRICS.csv}.
+
+\refstepcounter{table}\label{supp:tab:epsilondetail}\paragraph{Table S18. Original epsilon outcomes.} \nolinkurl{supplementary/data/SUBPROBLEMAS_EPSILON.csv}.
+
+\refstepcounter{table}\label{supp:tab:endpointdata}\paragraph{Table S19. Original minimum-H endpoint records.} \nolinkurl{supplementary/data/COMPARACIONES_EMPAREJADAS.csv}.
+
+\refstepcounter{table}\label{supp:tab:budgetdata}\paragraph{Table S20. Original 1,080 strategy--budget selections.} \nolinkurl{supplementary/data/RESULTADOS_PRESUPUESTOS.csv}.
+
+\refstepcounter{table}\label{supp:tab:domainpairs}\paragraph{Table S21. New secondary aggregates for 27 domains.} \nolinkurl{supplementary/data/DOMAIN_AGGREGATES_27.csv}.
+
+\refstepcounter{table}\label{supp:tab:componentdata}\paragraph{Table S22. Stored components for 270 selected alternatives.} \nolinkurl{supplementary/data/H_COMPONENTS_5PCT_270.csv}.
+
+\refstepcounter{table}\label{supp:tab:validationdata}\paragraph{Table S23. Original validation metrics.} \nolinkurl{supplementary/data/VALIDATION_METRICS_ORIGINAL.csv}.

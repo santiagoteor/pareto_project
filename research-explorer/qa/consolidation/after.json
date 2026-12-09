@@ -1,0 +1,189 @@
+{
+  "label": "after",
+  "checks": [
+    "error instrumentation active",
+    "streets and boundary N8-B04-walking-303",
+    "bounded routes N8-B04-walking-303",
+    "streets and boundary N50-B08-cycling-101",
+    "bounded routes N50-B08-cycling-101",
+    "streets and boundary N20-B10-driving-101",
+    "bounded routes N20-B10-driving-101",
+    "tour and geometry",
+    "single-seed stepped reference",
+    "representative map selection",
+    "individual tour selection",
+    "repeatable animation",
+    "focused/full map",
+    "geography N8-B10-driving-101",
+    "geography N20-B04-cycling-101",
+    "geography N50-B08-walking-101",
+    "geography N8-B08-cycling-101",
+    "geography N20-B10-walking-101",
+    "geography N50-B04-driving-101",
+    "method weighted_sum",
+    "method epsilon_constraint",
+    "method nd",
+    "method abc",
+    "five-seed statistics",
+    "navigation",
+    "width 1366",
+    "width 1920",
+    "width 390",
+    "file opening with integrated methodology"
+  ],
+  "measurements": [
+    {
+      "operation": "initial",
+      "milliseconds": 1892.7936999998565
+    },
+    {
+      "operation": "scenario",
+      "key": "N8-B04-walking-303",
+      "milliseconds": 197.390300000734
+    },
+    {
+      "operation": "scenario",
+      "key": "N50-B08-cycling-101",
+      "milliseconds": 373.84060000022146
+    },
+    {
+      "operation": "scenario",
+      "key": "N20-B10-driving-101",
+      "milliseconds": 165.57110000030661
+    },
+    {
+      "operation": "seed",
+      "milliseconds": 162.8098000001046
+    },
+    {
+      "operation": "point_selection",
+      "milliseconds": 76.59930000045279
+    },
+    {
+      "operation": "map_render",
+      "milliseconds": 25
+    }
+  ],
+  "JSHeapUsedSize": 515323856,
+  "DOMNodes": 24876,
+  "JSHeapAfterGC": 342612764,
+  "paired_JSHeapUsedSize": 39259044,
+  "paired_DOMNodes": 28099,
+  "paired_downloaded_bytes": 2837891,
+  "resources": [
+    {
+      "name": "route-explorer.css?v=4b5fc8621de2",
+      "transfer": 6096,
+      "bytes": 5796
+    },
+    {
+      "name": "pareto-plot.css?v=88dde9817503",
+      "transfer": 1945,
+      "bytes": 1645
+    },
+    {
+      "name": "explorer.css?v=3e52d9883ab0",
+      "transfer": 8897,
+      "bytes": 8597
+    },
+    {
+      "name": "application.css?v=6527c18ab744",
+      "transfer": 1672,
+      "bytes": 1372
+    },
+    {
+      "name": "index.js?v=99ef471da48b",
+      "transfer": 18650,
+      "bytes": 18350
+    },
+    {
+      "name": "aggregates.js?v=b2be51201165",
+      "transfer": 1353314,
+      "bytes": 1353014
+    },
+    {
+      "name": "route-explorer.js?v=4a4efc7c57eb",
+      "transfer": 28308,
+      "bytes": 28008
+    },
+    {
+      "name": "geography-context.js?v=3b3f3d2ba032",
+      "transfer": 868222,
+      "bytes": 867922
+    },
+    {
+      "name": "explorer.js?v=fad141328076",
+      "transfer": 16201,
+      "bytes": 15901
+    },
+    {
+      "name": "application.js?v=b12d5ac2e85b",
+      "transfer": 3987,
+      "bytes": 3687
+    },
+    {
+      "name": "N20-B10-driving-101.js?v=35be035fb6930e6714c26276358c8240ff52c9de35b94050fb0c2f8940cfead6",
+      "transfer": 17850,
+      "bytes": 17550
+    },
+    {
+      "name": "N8-B04-walking-303.js?v=3adb13f2aea05f96a497b6e72d25e1e87067e43f59902c2647992b676711ce9b",
+      "transfer": 71293,
+      "bytes": 70993
+    },
+    {
+      "name": "N50-B08-cycling-101.js?v=2a172f0e4adb7cd622dde1a4d603f6c8b3fe8de148b6b498b4e9a1e94a604833",
+      "transfer": 426542,
+      "bytes": 426242
+    },
+    {
+      "name": "N20-B10-driving-202.js?v=64efd929388ffaec1efb5007753abb04dd924f48590e888bdd8725cbbc208bd3",
+      "transfer": 14914,
+      "bytes": 14614
+    },
+    {
+      "name": "N8-B10-driving-101.js?v=f75b34a945d14a1d4c2029506a23edf5769e2fb8a57a39f1e0cacc4db88a8dd1",
+      "transfer": 8453,
+      "bytes": 8153
+    },
+    {
+      "name": "N20-B04-cycling-101.js?v=b5e92b93809c62f942cb22a20925157f10e8999da945150616d87f643722eae0",
+      "transfer": 210230,
+      "bytes": 209930
+    },
+    {
+      "name": "N50-B08-walking-101.js?v=12d06c8840b4af9afd3e0bbb5fdd026816d08add56f298d87b097be17d8beff3",
+      "transfer": 5697182,
+      "bytes": 5696882
+    },
+    {
+      "name": "N8-B08-cycling-101.js?v=77e370c2200177424f4525ad039b03f7cebe0891e322640731cd0d934e121550",
+      "transfer": 57065,
+      "bytes": 56765
+    },
+    {
+      "name": "N20-B10-walking-101.js?v=5cf4d52ff6ec67fc66a0d34f504b31fcced14173b819335408ccf64fb82321b4",
+      "transfer": 9444062,
+      "bytes": 9443762
+    },
+    {
+      "name": "N50-B04-driving-101.js?v=2c29c30f8a3b5a1807c9794e05214be02eece40b867ac621fdaf5981df67a038",
+      "transfer": 21206,
+      "bytes": 20906
+    },
+    {
+      "name": "methodology.html?v=1cf7822e086a",
+      "transfer": 0,
+      "bytes": 0
+    },
+    {
+      "name": "archivo-experimental.html?v=ed8d4176ad0a",
+      "transfer": 0,
+      "bytes": 0
+    }
+  ],
+  "downloaded_bytes": 18276089,
+  "errors": [],
+  "conditions": "Single local Chrome session; cold profile, warm OS filesystem; UI only, no scientific computations",
+  "url": "http://127.0.0.1:48186/research-explorer/index.html"
+}

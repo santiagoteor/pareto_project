@@ -1,0 +1,36 @@
+[
+  {
+    "document": "main",
+    "pages": 10,
+    "words": 4867,
+    "rendered_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "sha256": "c7ee0801a0267174b741c93cbf089eb245074e518bbdd90468df6a0ded14db55",
+    "pdf_header": "%PDF-1.7",
+    "missing_glyph_replacements": false,
+    "prohibited_terms": false
+  },
+  {
+    "document": "supplementary",
+    "pages": 2,
+    "words": 511,
+    "rendered_pages": [
+      1,
+      2
+    ],
+    "sha256": "8f5cc12e1788696e6696914c34759fa33ee141c9250eefa1d80707b555de73ef",
+    "pdf_header": "%PDF-1.5",
+    "missing_glyph_replacements": false,
+    "prohibited_terms": false
+  }
+]

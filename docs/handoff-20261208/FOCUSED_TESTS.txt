@@ -1,0 +1,9 @@
+C:\Users\hp\AppData\Local\Temp\tmpgz5wobge\outputs\arc\official\isolated\fixture\101
+{"complete": true}
+E:\UPV\Proyectos\Vehicles\pareto_project\cache\handoff-validation-20261208\checkout\outputs\arc\official\isolated\fixture\101
+Prepared identity valid; no optimization launched
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.138s
+
+OK

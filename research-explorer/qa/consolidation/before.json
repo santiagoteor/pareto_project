@@ -1,0 +1,121 @@
+{
+  "label": "before",
+  "checks": [
+    "streets and boundary N8-B04-walking-303",
+    "bounded routes N8-B04-walking-303",
+    "streets and boundary N50-B08-cycling-101",
+    "bounded routes N50-B08-cycling-101",
+    "streets and boundary N20-B10-driving-101",
+    "bounded routes N20-B10-driving-101",
+    "tour and geometry",
+    "width 1366",
+    "width 1920",
+    "width 390"
+  ],
+  "measurements": [
+    {
+      "operation": "initial",
+      "milliseconds": 2144.03829999992
+    },
+    {
+      "operation": "scenario",
+      "key": "N8-B04-walking-303",
+      "milliseconds": 171.15879999983008
+    },
+    {
+      "operation": "scenario",
+      "key": "N50-B08-cycling-101",
+      "milliseconds": 415.5852000003506
+    },
+    {
+      "operation": "scenario",
+      "key": "N20-B10-driving-101",
+      "milliseconds": 132.56949999959033
+    },
+    {
+      "operation": "seed",
+      "milliseconds": 174.61199999979726
+    },
+    {
+      "operation": "point_selection",
+      "milliseconds": 105.12329999983194
+    },
+    {
+      "operation": "map_render",
+      "milliseconds": 34.200000000186265
+    }
+  ],
+  "JSHeapUsedSize": 39504168,
+  "DOMNodes": 28100,
+  "resources": [
+    {
+      "name": "route-explorer.css?rev=20261207g",
+      "transfer": 6096,
+      "bytes": 5796
+    },
+    {
+      "name": "pareto-plot.css",
+      "transfer": 1945,
+      "bytes": 1645
+    },
+    {
+      "name": "explorer.css?rev=20261207c",
+      "transfer": 8897,
+      "bytes": 8597
+    },
+    {
+      "name": "aggregates.js",
+      "transfer": 1353314,
+      "bytes": 1353014
+    },
+    {
+      "name": "index.js",
+      "transfer": 18650,
+      "bytes": 18350
+    },
+    {
+      "name": "route-explorer.js?rev=20261207g",
+      "transfer": 28308,
+      "bytes": 28008
+    },
+    {
+      "name": "geography-context.js?rev=20261207e",
+      "transfer": 868222,
+      "bytes": 867922
+    },
+    {
+      "name": "explorer.js?rev=20261207e",
+      "transfer": 15773,
+      "bytes": 15473
+    },
+    {
+      "name": "N20-B10-driving-101.js?rev=20261207b",
+      "transfer": 17850,
+      "bytes": 17550
+    },
+    {
+      "name": "favicon.ico",
+      "transfer": 635,
+      "bytes": 335
+    },
+    {
+      "name": "N8-B04-walking-303.js?rev=20261207b",
+      "transfer": 71293,
+      "bytes": 70993
+    },
+    {
+      "name": "N50-B08-cycling-101.js?rev=20261207b",
+      "transfer": 426542,
+      "bytes": 426242
+    },
+    {
+      "name": "N20-B10-driving-202.js?rev=20261207b",
+      "transfer": 14914,
+      "bytes": 14614
+    }
+  ],
+  "downloaded_bytes": 2832439,
+  "errors": null,
+  "conditions": "Single local Chrome session; cold profile, warm OS filesystem; UI only, no scientific computations",
+  "url": "http://127.0.0.1:2155/research-explorer/index.html"
+}

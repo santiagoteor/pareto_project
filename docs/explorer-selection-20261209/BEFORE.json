@@ -1,0 +1,29 @@
+{
+  "staged": [
+    "docs/others/e2-epsilon-robustness-20261207/INVENTARIO.md",
+    "docs/others/e2-epsilon-robustness-20261207/PILOT_PROGRESS.md",
+    "docs/others/e2-epsilon-robustness-20261207/PILOT_RESULTS.md",
+    "docs/others/e2-epsilon-robustness-20261207/PROTOCOLO.md",
+    "docs/others/e2-epsilon-robustness-20261207/README.md",
+    "docs/others/e2-epsilon-robustness-20261207/audit_discoveries.py",
+    "docs/others/e2-epsilon-robustness-20261207/inventory.py",
+    "docs/others/e2-epsilon-robustness-20261207/pilot.py",
+    "docs/others/e2-epsilon-robustness-20261207/report_pilot.py",
+    "docs/others/e2-epsilon-robustness-20261207/test_inventory.py",
+    "docs/others/e2-epsilon-robustness-20261207/test_pilot.py",
+    "docs/others/e2-epsilon-robustness-20261207/verify_pilot.py",
+    "docs/others/e3-bidirectional-design-20261207/DISENO_TECNICO.md",
+    "docs/others/e3-bidirectional-design-20261207/ESFUERZO_Y_RIESGOS.md",
+    "docs/others/e3-bidirectional-design-20261207/INVENTARIO.md",
+    "docs/others/e3-bidirectional-design-20261207/PROTOCOLO.md",
+    "docs/others/e3-bidirectional-design-20261207/README.md",
+    "docs/others/e3-bidirectional-design-20261207/inventory.py",
+    "docs/others/e3-bidirectional-design-20261207/validate_inventory.py"
+  ],
+  "hashes": {
+    "route-explorer.js": "4a4efc7c57eb63cb0b82a8d99e1d1dbaa0924edcee4a3168634ba7330026bd79",
+    "aggregates.json": "a827baf95a460faf6f56b6542cf88c892397b72f4cd7251637a3fcfcaa8b1679",
+    "data.json": "3dbabe66f23df621b2142021c829f3957e245ae35bffc93ad1658f23d99f5fd2",
+    "final/index.js": "99ef471da48becd794f48be8e7d52c65b4c4dd3030e192d3d902511ee33627c0"
+  }
+}

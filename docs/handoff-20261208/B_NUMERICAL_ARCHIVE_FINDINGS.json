@@ -1,0 +1,4223 @@
+{
+  "portfolios": 21,
+  "all_B": true,
+  "flagged_vectors": 263,
+  "max_abs_delta_C": 4.200000000764703e-05,
+  "strictly_dominated_after_materialization": 242,
+  "only_cost_ties_at_1e_9": false,
+  "witnesses": [
+    {
+      "case": "N20-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        77.96233333333333,
+        70.33718660969119
+      ],
+      "dominator": [
+        77.96233333333333,
+        70.32740465383442
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        77.96600000000001,
+        70.02228948506509
+      ],
+      "dominator": [
+        77.96600000000001,
+        70.01250752920832
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        77.96666666666667,
+        70.01143316898222
+      ],
+      "dominator": [
+        77.96666666666667,
+        69.85378495067202
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831020015,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        77.97033333333333,
+        69.69653604435612
+      ],
+      "dominator": [
+        77.97033333333334,
+        69.53888782604592
+      ],
+      "delta_C": 1.4210854715202004e-14,
+      "delta_H": -0.15764821831020015,
+      "strict_domination": false
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        77.979,
+        69.03039198757217
+      ],
+      "dominator": [
+        77.979,
+        68.92303510543614
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.10735688213603112,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        77.94466666666666,
+        71.90081591673882
+      ],
+      "dominator": [
+        77.94466666666668,
+        71.74316769842862
+      ],
+      "delta_C": 1.4210854715202004e-14,
+      "delta_H": -0.15764821831020015,
+      "strict_domination": false
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        77.952,
+        71.27102166748662
+      ],
+      "dominator": [
+        77.952,
+        71.11337344917642
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831020015,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        77.955,
+        70.96698085894339
+      ],
+      "dominator": [
+        77.955,
+        70.95719890308662
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        77.95933333333333,
+        70.64122741823442
+      ],
+      "dominator": [
+        77.95933333333333,
+        70.48357919992422
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831020015,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        77.96233333333333,
+        70.33718660969119
+      ],
+      "dominator": [
+        77.96233333333333,
+        70.32740465383442
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        77.96666666666667,
+        70.01143316898222
+      ],
+      "dominator": [
+        77.96666666666667,
+        69.85378495067202
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831020015,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        77.96966666666667,
+        69.70739236043899
+      ],
+      "dominator": [
+        77.96966666666667,
+        69.69761040458222
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        77.97333333333333,
+        69.39249523581289
+      ],
+      "dominator": [
+        77.97333333333333,
+        69.38271327995612
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        77.977,
+        69.07759811118679
+      ],
+      "dominator": [
+        77.977,
+        69.06781615533002
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        77.989,
+        68.55537002302465
+      ],
+      "dominator": [
+        77.989,
+        68.5335997471096
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.021770275915045545,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        77.992,
+        68.38720715687657
+      ],
+      "dominator": [
+        77.992,
+        68.3774252010198
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        77.998,
+        68.2276194970682
+      ],
+      "dominator": [
+        77.998,
+        68.21783754121144
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        78.00733333333334,
+        68.03387989845143
+      ],
+      "dominator": [
+        78.00733333333334,
+        68.0121096225364
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.021770275915031334,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        77.96233333333333,
+        70.33718660969119
+      ],
+      "dominator": [
+        77.96233333333333,
+        70.32740465383442
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        77.96600000000001,
+        70.02228948506509
+      ],
+      "dominator": [
+        77.96600000000001,
+        70.01250752920832
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        77.96666666666667,
+        70.01143316898222
+      ],
+      "dominator": [
+        77.96666666666667,
+        69.85378495067202
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831020015,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        77.97033333333333,
+        69.69653604435612
+      ],
+      "dominator": [
+        77.97033333333334,
+        69.53888782604592
+      ],
+      "delta_C": 1.4210854715202004e-14,
+      "delta_H": -0.15764821831020015,
+      "strict_domination": false
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        77.979,
+        69.03039198757217
+      ],
+      "dominator": [
+        77.979,
+        68.92303510543614
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.10735688213603112,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        77.94466666666666,
+        71.90081591673882
+      ],
+      "dominator": [
+        77.94466666666666,
+        71.74316769842862
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831020015,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        77.952,
+        71.27102166748662
+      ],
+      "dominator": [
+        77.952,
+        71.11337344917644
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        77.95566666666666,
+        70.95612454286052
+      ],
+      "dominator": [
+        77.95566666666666,
+        70.79847632455034
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        77.963,
+        70.32633029360832
+      ],
+      "dominator": [
+        77.96300000000001,
+        70.16868207529814
+      ],
+      "delta_C": 1.4210854715202004e-14,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": false
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        77.96666666666667,
+        70.01143316898222
+      ],
+      "dominator": [
+        77.96666666666667,
+        69.85378495067204
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        77.979,
+        69.03039198757217
+      ],
+      "dominator": [
+        77.979,
+        68.92303510543614
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.10735688213603112,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-cycling",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        98.96225933333334,
+        86.15573188676346
+      ],
+      "dominator": [
+        98.96221733333334,
+        86.15573188676346
+      ],
+      "delta_C": -4.199999999343618e-05,
+      "delta_H": 0.0,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.63633333333334,
+        175.79957717213154
+      ],
+      "dominator": [
+        191.63633333333334,
+        175.64192895382135
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.64366666666666,
+        175.16978292287936
+      ],
+      "dominator": [
+        191.64366666666666,
+        175.01213470456915
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831021436,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.651,
+        174.53998867362716
+      ],
+      "dominator": [
+        191.651,
+        174.38234045531695
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831021436,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.662,
+        173.59529729974886
+      ],
+      "dominator": [
+        191.662,
+        173.43764908143868
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.66566666666668,
+        173.28040017512276
+      ],
+      "dominator": [
+        191.66566666666668,
+        173.12275195681258
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.673,
+        172.65060592587056
+      ],
+      "dominator": [
+        191.673,
+        172.49295770756038
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.67666666666668,
+        172.33570880124446
+      ],
+      "dominator": [
+        191.67666666666668,
+        172.17806058293428
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.68033333333332,
+        172.02081167661837
+      ],
+      "dominator": [
+        191.68033333333332,
+        171.86316345830818
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.69133333333335,
+        171.07612030274007
+      ],
+      "dominator": [
+        191.69133333333335,
+        170.91847208442988
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.695,
+        170.76122317811397
+      ],
+      "dominator": [
+        191.695,
+        170.60357495980378
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.69866666666667,
+        170.44632605348787
+      ],
+      "dominator": [
+        191.69866666666667,
+        170.28867783517768
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.70233333333334,
+        170.13142892886177
+      ],
+      "dominator": [
+        191.70233333333334,
+        169.97378071055158
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.70600000000002,
+        169.81653180423567
+      ],
+      "dominator": [
+        191.70600000000002,
+        169.65888358592548
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.71466666666666,
+        169.2006790836259
+      ],
+      "dominator": [
+        191.71466666666666,
+        169.1503877474517
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.05029133617418324,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.71666666666667,
+        169.055898033732
+      ],
+      "dominator": [
+        191.71666666666667,
+        169.00560669755782
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.05029133617418324,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.71800000000002,
+        168.99367602124886
+      ],
+      "dominator": [
+        191.71800000000002,
+        168.9121913440642
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.08148467718464758,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.724,
+        168.68132692906926
+      ],
+      "dominator": [
+        191.72400000000002,
+        168.5998422518846
+      ],
+      "delta_C": 2.842170943040401e-14,
+      "delta_H": -0.08148467718464758,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.72566666666668,
+        168.5468650151452
+      ],
+      "dominator": [
+        191.72566666666668,
+        168.53708305928842
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.727,
+        168.4622670860321
+      ],
+      "dominator": [
+        191.727,
+        168.4436677057948
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.018599380237304786,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.73166666666668,
+        168.23451592296558
+      ],
+      "dominator": [
+        191.73166666666668,
+        168.22473396710882
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.733,
+        168.1685173740898
+      ],
+      "dominator": [
+        191.733,
+        168.1499179938525
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.018599380237276364,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.73366666666666,
+        168.09855229745222
+      ],
+      "dominator": [
+        191.73366666666666,
+        168.07995291721494
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.018599380237276364,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.73766666666668,
+        167.94076621102326
+      ],
+      "dominator": [
+        191.73766666666668,
+        167.93098425516652
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856738023,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.739,
+        167.9288355347143
+      ],
+      "dominator": [
+        191.739,
+        167.8561682819102
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.07266725280410924,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.73966666666666,
+        167.80480258550992
+      ],
+      "dominator": [
+        191.73966666666666,
+        167.7862032052726
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.018599380237304786,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.74366666666668,
+        167.64701649908096
+      ],
+      "dominator": [
+        191.74366666666668,
+        167.6372345432242
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.74966666666668,
+        167.48742883927258
+      ],
+      "dominator": [
+        191.74966666666668,
+        167.47764688341584
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856738023,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.75566666666668,
+        167.32784117946423
+      ],
+      "dominator": [
+        191.75566666666668,
+        167.31805922360746
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        191.76033333333334,
+        167.12942633927247
+      ],
+      "dominator": [
+        191.76033333333334,
+        167.1196443834157
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.59566666666666,
+        177.71960673332327
+      ],
+      "dominator": [
+        191.59566666666666,
+        177.25544368003136
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.4641630532919123,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.60666666666665,
+        176.46840052446328
+      ],
+      "dominator": [
+        191.60666666666668,
+        176.31075230615306
+      ],
+      "delta_C": 2.842170943040401e-14,
+      "delta_H": -0.15764821831021436,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.614,
+        175.83860627521108
+      ],
+      "dominator": [
+        191.614,
+        175.6809580569009
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.61766666666668,
+        175.52370915058498
+      ],
+      "dominator": [
+        191.61766666666668,
+        175.36606093227476
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831021436,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.625,
+        174.89391490133278
+      ],
+      "dominator": [
+        191.625,
+        174.7362666830226
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.62866666666667,
+        174.57901777670668
+      ],
+      "dominator": [
+        191.62866666666667,
+        174.4213695583965
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.63233333333335,
+        174.26412065208058
+      ],
+      "dominator": [
+        191.63233333333335,
+        174.1064724337704
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.63966666666667,
+        173.63432640282838
+      ],
+      "dominator": [
+        191.63966666666667,
+        173.4766781845182
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.64333333333335,
+        173.31942927820228
+      ],
+      "dominator": [
+        191.64333333333335,
+        173.1617810598921
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.647,
+        173.00453215357618
+      ],
+      "dominator": [
+        191.647,
+        172.846883935266
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.65433333333334,
+        172.37473790432398
+      ],
+      "dominator": [
+        191.65433333333334,
+        172.2170896860138
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.658,
+        172.05984077969788
+      ],
+      "dominator": [
+        191.65800000000002,
+        171.9021925613877
+      ],
+      "delta_C": 2.842170943040401e-14,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.66166666666666,
+        171.74494365507178
+      ],
+      "dominator": [
+        191.66166666666666,
+        171.5872954367616
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.66533333333334,
+        171.43004653044568
+      ],
+      "dominator": [
+        191.66533333333334,
+        171.2723983121355
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.669,
+        171.11514940581958
+      ],
+      "dominator": [
+        191.669,
+        170.9575011875094
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.67266666666666,
+        170.80025228119348
+      ],
+      "dominator": [
+        191.67266666666666,
+        170.6426040628833
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.67633333333333,
+        170.48535515656738
+      ],
+      "dominator": [
+        191.67633333333333,
+        170.3277069382572
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.68033333333332,
+        170.16992085182824
+      ],
+      "dominator": [
+        191.68033333333332,
+        170.03814483846944
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.1317760133588024,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.68233333333333,
+        170.0153578460776
+      ],
+      "dominator": [
+        191.68233333333333,
+        169.89336378857553
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.12199405750206438,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.685,
+        169.8695024359576
+      ],
+      "dominator": [
+        191.685,
+        169.81921109978344
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.05029133617415482,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.687,
+        169.72472138606372
+      ],
+      "dominator": [
+        191.687,
+        169.67443004988954
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.05029133617418324,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.689,
+        169.57994033616984
+      ],
+      "dominator": [
+        191.689,
+        169.52964899999566
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.05029133617418324,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.69133333333335,
+        169.50632482749077
+      ],
+      "dominator": [
+        191.69133333333335,
+        169.42484015030612
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.08148467718464758,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.69433333333333,
+        169.28726498445363
+      ],
+      "dominator": [
+        191.69433333333333,
+        169.26866560421632
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.018599380237304786,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.696,
+        169.2156883674769
+      ],
+      "dominator": [
+        191.696,
+        169.20590641162013
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.699,
+        169.0595138213871
+      ],
+      "dominator": [
+        191.699,
+        169.04973186553033
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.70033333333333,
+        168.99351527251133
+      ],
+      "dominator": [
+        191.70033333333333,
+        168.97491589227403
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.018599380237304786,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.701,
+        168.92355019587376
+      ],
+      "dominator": [
+        191.701,
+        168.90495081563645
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.018599380237304786,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.705,
+        168.7657641094448
+      ],
+      "dominator": [
+        191.705,
+        168.75598215358804
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.70633333333333,
+        168.7538334331358
+      ],
+      "dominator": [
+        191.70633333333333,
+        168.68116618033173
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.07266725280408082,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.707,
+        168.62980048393143
+      ],
+      "dominator": [
+        191.707,
+        168.61120110369416
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.018599380237276364,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.711,
+        168.47201439750248
+      ],
+      "dominator": [
+        191.711,
+        168.4622324416457
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.717,
+        168.31242673769412
+      ],
+      "dominator": [
+        191.717,
+        168.30264478183736
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.723,
+        168.15283907788574
+      ],
+      "dominator": [
+        191.723,
+        168.14305712202898
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        191.72366666666667,
+        168.11221032412294
+      ],
+      "dominator": [
+        191.72366666666667,
+        168.09361094388566
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.018599380237276364,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.65133333333333,
+        178.07633242277078
+      ],
+      "dominator": [
+        191.65133333333333,
+        177.61216936947886
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.4641630532919123,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.65866666666668,
+        177.14002333853685
+      ],
+      "dominator": [
+        191.65866666666668,
+        176.98237512022666
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.666,
+        176.51022908928465
+      ],
+      "dominator": [
+        191.666,
+        176.35258087097446
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.677,
+        175.56553771540635
+      ],
+      "dominator": [
+        191.677,
+        175.40788949709616
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.68066666666667,
+        175.25064059078025
+      ],
+      "dominator": [
+        191.68066666666667,
+        175.09299237247006
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.688,
+        174.62084634152808
+      ],
+      "dominator": [
+        191.688,
+        174.46319812321786
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831021436,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.69166666666666,
+        174.30594921690198
+      ],
+      "dominator": [
+        191.69166666666666,
+        174.14830099859176
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831021436,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.70633333333333,
+        173.04636071839758
+      ],
+      "dominator": [
+        191.70633333333333,
+        172.8887125000874
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.71,
+        172.73146359377148
+      ],
+      "dominator": [
+        191.71,
+        172.5738153754613
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.71366666666665,
+        172.41656646914538
+      ],
+      "dominator": [
+        191.71366666666668,
+        172.2589182508352
+      ],
+      "delta_C": 2.842170943040401e-14,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.71733333333333,
+        172.10166934451928
+      ],
+      "dominator": [
+        191.71733333333333,
+        171.9440211262091
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.721,
+        171.78677221989318
+      ],
+      "dominator": [
+        191.721,
+        171.629124001583
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.72466666666668,
+        171.47187509526708
+      ],
+      "dominator": [
+        191.72466666666668,
+        171.3142268769569
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.72833333333332,
+        171.15697797064098
+      ],
+      "dominator": [
+        191.72833333333332,
+        170.9993297523308
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.73233333333334,
+        170.84154366590184
+      ],
+      "dominator": [
+        191.73233333333334,
+        170.709767652543
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.13177601335883082,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.73433333333332,
+        170.6869806601512
+      ],
+      "dominator": [
+        191.73433333333332,
+        170.56498660264913
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.12199405750206438,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.737,
+        170.5411252500312
+      ],
+      "dominator": [
+        191.737,
+        170.49083391385702
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.05029133617418324,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.739,
+        170.39634420013732
+      ],
+      "dominator": [
+        191.739,
+        170.34605286396314
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.05029133617418324,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.741,
+        170.2515631502434
+      ],
+      "dominator": [
+        191.741,
+        170.20127181406926
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.05029133617415482,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.746,
+        170.03209223144438
+      ],
+      "dominator": [
+        191.746,
+        170.0223102755876
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.74633333333333,
+        170.02177309547457
+      ],
+      "dominator": [
+        191.74633333333333,
+        169.94028841828992
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.08148467718464758,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.749,
+        169.87591768535458
+      ],
+      "dominator": [
+        191.749,
+        169.8661357294978
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.74933333333334,
+        169.86559854938477
+      ],
+      "dominator": [
+        191.74933333333334,
+        169.80271325243743
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.0628852969473428,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.75233333333333,
+        169.66513808658493
+      ],
+      "dominator": [
+        191.75233333333333,
+        169.64653870634763
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.018599380237304786,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.75233333333333,
+        169.71920595915174
+      ],
+      "dominator": [
+        191.75233333333333,
+        169.64653870634763
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.07266725280410924,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.757,
+        169.43738692351837
+      ],
+      "dominator": [
+        191.757,
+        169.42760496766164
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856738023,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.75900000000001,
+        169.30142329800503
+      ],
+      "dominator": [
+        191.75900000000001,
+        169.28282391776773
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.018599380237304786,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.769,
+        168.9840495517677
+      ],
+      "dominator": [
+        191.769,
+        168.97426759591096
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856738023,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.77100000000002,
+        168.8955132640596
+      ],
+      "dominator": [
+        191.77100000000002,
+        168.82948654601705
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06602671804253646,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.77533333333332,
+        168.73989873312092
+      ],
+      "dominator": [
+        191.77533333333332,
+        168.73861150481648
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.0012872283044487176,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.77733333333333,
+        168.60489963908378
+      ],
+      "dominator": [
+        191.77733333333333,
+        168.59511768322704
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856738023,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.77933333333334,
+        168.46893601357044
+      ],
+      "dominator": [
+        191.77933333333334,
+        168.45033663333314
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.018599380237304786,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.78933333333333,
+        168.1515622673331
+      ],
+      "dominator": [
+        191.78933333333333,
+        168.14178031147637
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856738023,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.80166666666668,
+        167.78965980256828
+      ],
+      "dominator": [
+        191.80166666666668,
+        167.7798778467115
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.80766666666668,
+        167.6300721427599
+      ],
+      "dominator": [
+        191.80766666666668,
+        167.62029018690313
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        191.81366666666668,
+        167.47048448295155
+      ],
+      "dominator": [
+        191.81366666666668,
+        167.46070252709478
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.614,
+        179.0536782030088
+      ],
+      "dominator": [
+        191.614,
+        178.58951514971687
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.4641630532919123,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.63233333333332,
+        177.17267774489656
+      ],
+      "dominator": [
+        191.63233333333332,
+        177.01502952658637
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.639,
+        176.55373981172724
+      ],
+      "dominator": [
+        191.639,
+        176.54395785587047
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.64333333333335,
+        176.2279863710183
+      ],
+      "dominator": [
+        191.64333333333335,
+        176.07033815270808
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831021436,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.65433333333334,
+        175.28329499714
+      ],
+      "dominator": [
+        191.65433333333334,
+        175.12564677882978
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831021436,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.658,
+        174.9683978725139
+      ],
+      "dominator": [
+        191.658,
+        174.81074965420368
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831021436,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.672,
+        173.71966569009234
+      ],
+      "dominator": [
+        191.672,
+        173.70988373423558
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.67566666666667,
+        173.40476856546624
+      ],
+      "dominator": [
+        191.67566666666667,
+        173.39498660960948
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.67933333333335,
+        173.08987144084014
+      ],
+      "dominator": [
+        191.67933333333335,
+        173.0800894849834
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856738023,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.683,
+        172.77497431621404
+      ],
+      "dominator": [
+        191.683,
+        172.7651923603573
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856738023,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.68666666666667,
+        172.46007719158797
+      ],
+      "dominator": [
+        191.68666666666667,
+        172.4502952357312
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.69033333333334,
+        172.14518006696187
+      ],
+      "dominator": [
+        191.69033333333334,
+        172.1353981111051
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.69133333333335,
+        172.13378657076595
+      ],
+      "dominator": [
+        191.69133333333335,
+        172.00201055740712
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.13177601335883082,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.69333333333333,
+        171.9792235650153
+      ],
+      "dominator": [
+        191.69333333333333,
+        171.85722950751324
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.12199405750206438,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.69633333333334,
+        171.78253963860809
+      ],
+      "dominator": [
+        191.69633333333334,
+        171.70105496142344
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.08148467718464758,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.69933333333333,
+        171.56347979557094
+      ],
+      "dominator": [
+        191.69933333333333,
+        171.54488041533364
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.018599380237304786,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.70233333333334,
+        171.47019054642848
+      ],
+      "dominator": [
+        191.70233333333334,
+        171.38870586924384
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.08148467718464758,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.70533333333333,
+        171.25113070339134
+      ],
+      "dominator": [
+        191.70533333333333,
+        171.23253132315403
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.018599380237304786,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.70833333333334,
+        171.15784145424888
+      ],
+      "dominator": [
+        191.70833333333334,
+        171.09495615730154
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.0628852969473428,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.712,
+        170.93770725098562
+      ],
+      "dominator": [
+        191.712,
+        170.86881653457417
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06889071641145961,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.71433333333334,
+        170.86409174230658
+      ],
+      "dominator": [
+        191.71433333333334,
+        170.8012064453592
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06288529694737122,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.718,
+        170.64395753904333
+      ],
+      "dominator": [
+        191.71800000000002,
+        170.57506682263184
+      ],
+      "delta_C": 2.842170943040401e-14,
+      "delta_H": -0.06889071641148803,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.721,
+        170.56926767013815
+      ],
+      "dominator": [
+        191.721,
+        170.43749165677934
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.1317760133588024,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.724,
+        170.4228750799051
+      ],
+      "dominator": [
+        191.724,
+        170.28131711068954
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.14155796921556885,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.72833333333332,
+        170.265973320662
+      ],
+      "dominator": [
+        191.72833333333332,
+        170.19044206948894
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.07553125117306081,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.73,
+        170.1877561689237
+      ],
+      "dominator": [
+        191.73000000000002,
+        170.12172945088116
+      ],
+      "delta_C": 2.842170943040401e-14,
+      "delta_H": -0.06602671804253646,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.73233333333334,
+        170.10521996655103
+      ],
+      "dominator": [
+        191.73233333333334,
+        170.03632925013957
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06889071641145961,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.73433333333332,
+        170.03214163798503
+      ],
+      "dominator": [
+        191.73433333333332,
+        170.0308544096806
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.0012872283044487176,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.73833333333334,
+        169.81147025460874
+      ],
+      "dominator": [
+        191.73833333333334,
+        169.74257953819725
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06889071641148803,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.74133333333333,
+        169.73678038570355
+      ],
+      "dominator": [
+        191.74133333333333,
+        169.60500437234475
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.1317760133588024,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.74433333333334,
+        169.59038779547052
+      ],
+      "dominator": [
+        191.74433333333334,
+        169.44882982625495
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.14155796921556885,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.75033333333334,
+        169.43080013566217
+      ],
+      "dominator": [
+        191.75033333333334,
+        169.28924216644657
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.14155796921559727,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        191.75633333333334,
+        169.2712124758538
+      ],
+      "dominator": [
+        191.75633333333334,
+        169.12965450663822
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.14155796921556885,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        191.99,
+        178.39104352178077
+      ],
+      "dominator": [
+        191.99,
+        178.08463336890134
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.30641015287943674,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        191.99033333333335,
+        177.9263432883758
+      ],
+      "dominator": [
+        191.99033333333335,
+        177.61993313549638
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.3064101528794083,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        191.99066666666667,
+        177.46164305497084
+      ],
+      "dominator": [
+        191.99066666666667,
+        177.1552329020914
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.30641015287943674,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.02,
+        174.6360559050826
+      ],
+      "dominator": [
+        192.02,
+        174.6359512229803
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.00010468210228964381,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.02766666666668,
+        174.00572447571736
+      ],
+      "dominator": [
+        192.02766666666668,
+        173.84797157530488
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15775290041247558,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.038,
+        173.07178473581965
+      ],
+      "dominator": [
+        192.038,
+        173.06200277996288
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.04233333333335,
+        172.74603129511067
+      ],
+      "dominator": [
+        192.04233333333335,
+        172.58838307680048
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.05266666666668,
+        171.81219623731525
+      ],
+      "dominator": [
+        192.05266666666668,
+        171.80241428145848
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.05700000000002,
+        171.48644279660627
+      ],
+      "dominator": [
+        192.05700000000002,
+        171.32879457829608
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.06066666666666,
+        171.17154567198017
+      ],
+      "dominator": [
+        192.06066666666666,
+        171.01389745366998
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831018594,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.06433333333334,
+        170.8566485473541
+      ],
+      "dominator": [
+        192.06433333333334,
+        170.69900032904388
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831021436,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.068,
+        170.541751422728
+      ],
+      "dominator": [
+        192.068,
+        170.38410320441778
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.15764821831021436,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.076,
+        169.93675501820107
+      ],
+      "dominator": [
+        192.076,
+        169.9269730623443
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.08266666666665,
+        169.5730402296212
+      ],
+      "dominator": [
+        192.08266666666668,
+        169.56325827376443
+      ],
+      "delta_C": 2.842170943040401e-14,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.08866666666665,
+        169.26069113744157
+      ],
+      "dominator": [
+        192.08866666666668,
+        169.2509091815848
+      ],
+      "delta_C": 2.842170943040401e-14,
+      "delta_H": -0.009781955856766444,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.092,
+        169.10397941123873
+      ],
+      "dominator": [
+        192.092,
+        169.03131215843462
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.07266725280410924,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.098,
+        168.81022969929643
+      ],
+      "dominator": [
+        192.098,
+        168.73756244649232
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.07266725280410924,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        192.11833333333334,
+        167.97774241486184
+      ],
+      "dominator": [
+        192.11833333333334,
+        167.90507516205773
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.07266725280410924,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        84.11399666666667,
+        17.920936629647333
+      ],
+      "dominator": [
+        84.11395466666667,
+        17.920936629647336
+      ],
+      "delta_C": -4.199999999343618e-05,
+      "delta_H": 3.552713678800501e-15,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        84.119784,
+        17.91980866599131
+      ],
+      "dominator": [
+        84.119742,
+        17.919808665991315
+      ],
+      "delta_C": -4.199999999343618e-05,
+      "delta_H": 3.552713678800501e-15,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        84.20649399999999,
+        17.887568447202923
+      ],
+      "dominator": [
+        84.206452,
+        17.887568447202923
+      ],
+      "delta_C": -4.199999999343618e-05,
+      "delta_H": 0.0,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        84.208076,
+        17.886876394223698
+      ],
+      "dominator": [
+        84.208034,
+        17.886876394223698
+      ],
+      "delta_C": -4.200000000764703e-05,
+      "delta_H": 0.0,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        84.21228133333334,
+        17.886440483546902
+      ],
+      "dominator": [
+        84.21223933333333,
+        17.886440483546902
+      ],
+      "delta_C": -4.200000000764703e-05,
+      "delta_H": 0.0,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        84.21386333333334,
+        17.885748430567677
+      ],
+      "dominator": [
+        84.21382133333333,
+        17.88574843056768
+      ],
+      "delta_C": -4.200000000764703e-05,
+      "delta_H": 3.552713678800501e-15,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        84.234044,
+        17.88560401161867
+      ],
+      "dominator": [
+        84.234002,
+        17.88560401161867
+      ],
+      "delta_C": -4.199999999343618e-05,
+      "delta_H": 0.0,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        84.23983133333333,
+        17.88447604796265
+      ],
+      "dominator": [
+        84.23978933333333,
+        17.88447604796265
+      ],
+      "delta_C": -4.199999999343618e-05,
+      "delta_H": 0.0,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        84.28002866666667,
+        17.854712208916748
+      ],
+      "dominator": [
+        84.27998666666667,
+        17.85471220891675
+      ],
+      "delta_C": -4.199999999343618e-05,
+      "delta_H": 3.552713678800501e-15,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        84.285816,
+        17.853584245260727
+      ],
+      "dominator": [
+        84.285774,
+        17.85358424526073
+      ],
+      "delta_C": -4.199999999343618e-05,
+      "delta_H": 3.552713678800501e-15,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B04-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        119.88566666666667,
+        36.14387395679378
+      ],
+      "dominator": [
+        119.88566666666667,
+        36.138556720073986
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.005317236719797336,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B04-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        119.88833333333334,
+        36.081554204959474
+      ],
+      "dominator": [
+        119.88833333333332,
+        36.07623696823968
+      ],
+      "delta_C": -1.4210854715202004e-14,
+      "delta_H": -0.005317236719797336,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B04-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        119.88333333333333,
+        36.06103928287707
+      ],
+      "dominator": [
+        119.88333333333333,
+        36.05572204615727
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.005317236719797336,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B04-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        119.886,
+        35.99871953104276
+      ],
+      "dominator": [
+        119.886,
+        35.993402294322955
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.005317236719804441,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B04-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        119.886,
+        36.21117966457062
+      ],
+      "dominator": [
+        119.886,
+        36.205862427850825
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.005317236719797336,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B04-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        119.893,
+        35.99156305905101
+      ],
+      "dominator": [
+        119.893,
+        35.98624582233121
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.005317236719797336,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-cycling",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        82.65674266666666,
+        59.67450062634944
+      ],
+      "dominator": [
+        82.65670066666667,
+        59.67450062634944
+      ],
+      "delta_C": -4.199999999343618e-05,
+      "delta_H": 0.0,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-cycling",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        82.908746,
+        58.78902588998498
+      ],
+      "dominator": [
+        82.908704,
+        58.789025889984984
+      ],
+      "delta_C": -4.199999999343618e-05,
+      "delta_H": 7.105427357601002e-15,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B08-cycling",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        83.08335133333333,
+        58.46086510167298
+      ],
+      "dominator": [
+        83.08330933333333,
+        58.46086510167298
+      ],
+      "delta_C": -4.199999999343618e-05,
+      "delta_H": 0.0,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-cycling",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        83.62060066666666,
+        57.36393860360211
+      ],
+      "dominator": [
+        83.62055866666667,
+        57.36393860360211
+      ],
+      "delta_C": -4.199999999343618e-05,
+      "delta_H": 0.0,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-cycling",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        84.17628133333334,
+        56.78834187744751
+      ],
+      "dominator": [
+        84.17623933333333,
+        56.788341877447515
+      ],
+      "delta_C": -4.200000000764703e-05,
+      "delta_H": 7.105427357601002e-15,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        110.792,
+        82.23209878143699
+      ],
+      "dominator": [
+        110.792,
+        82.16885355617775
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525923726,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        110.79766666666667,
+        81.46743135096855
+      ],
+      "dominator": [
+        110.79766666666667,
+        81.40418612570932
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525923726,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        110.81266666666667,
+        79.98947284728804
+      ],
+      "dominator": [
+        110.81266666666667,
+        79.92622762202879
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        110.81566666666667,
+        79.83329830119824
+      ],
+      "dominator": [
+        110.81566666666667,
+        79.77005307593899
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        110.81833333333333,
+        79.72272187644919
+      ],
+      "dominator": [
+        110.81833333333333,
+        79.68207568365716
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.04064619279202475,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        110.81866666666667,
+        79.67712375510844
+      ],
+      "dominator": [
+        110.81866666666667,
+        79.61387852984919
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        110.82133333333333,
+        79.56654733035938
+      ],
+      "dominator": [
+        110.82133333333333,
+        79.52590113756736
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.04064619279202475,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        110.82166666666667,
+        79.52094920901862
+      ],
+      "dominator": [
+        110.82166666666667,
+        79.45770398375939
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525923726,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        110.82433333333333,
+        79.41037278426957
+      ],
+      "dominator": [
+        110.82433333333333,
+        79.36972659147756
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.04064619279201054,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        110.82733333333333,
+        79.26037847549719
+      ],
+      "dominator": [
+        110.82733333333333,
+        79.21355204538776
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.04682643010943366,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        110.833,
+        79.01622653712556
+      ],
+      "dominator": [
+        110.833,
+        78.96940010701611
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.04682643010944787,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        110.83866666666667,
+        78.77207459875393
+      ],
+      "dominator": [
+        110.83866666666667,
+        78.72524816864448
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.04682643010944787,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        110.85033333333334,
+        78.37831150505346
+      ],
+      "dominator": [
+        110.85033333333334,
+        78.33148507494401
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.04682643010944787,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "method": "B",
+      "point": [
+        110.864,
+        77.96827855092414
+      ],
+      "dominator": [
+        110.864,
+        77.93673745471992
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.031541096204222185,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        111.24733333333333,
+        83.21139195357937
+      ],
+      "dominator": [
+        111.24733333333333,
+        83.14814672832013
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525923726,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        111.24833333333333,
+        82.98151323826431
+      ],
+      "dominator": [
+        111.24833333333333,
+        82.91826801300506
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        111.25133333333333,
+        82.67812482377715
+      ],
+      "dominator": [
+        111.25133333333333,
+        82.6148795985179
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        111.253,
+        82.44672452311093
+      ],
+      "dominator": [
+        111.253,
+        82.3834792978517
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525923726,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        111.254,
+        82.21684580779588
+      ],
+      "dominator": [
+        111.254,
+        82.15360058253663
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        111.257,
+        81.91345739330872
+      ],
+      "dominator": [
+        111.257,
+        81.85021216804947
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        111.26066666666667,
+        81.59856026868262
+      ],
+      "dominator": [
+        111.26066666666667,
+        81.53531504342337
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        111.26433333333334,
+        81.28366314405652
+      ],
+      "dominator": [
+        111.26433333333334,
+        81.22041791879727
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        111.26766666666667,
+        81.01699464421132
+      ],
+      "dominator": [
+        111.26766666666667,
+        81.01601474792656
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.0009798962847611392,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        111.27366666666667,
+        80.70201504859156
+      ],
+      "dominator": [
+        111.27366666666667,
+        80.66136885579954
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.04064619279202475,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        111.27666666666667,
+        80.54584050250176
+      ],
+      "dominator": [
+        111.27666666666667,
+        80.50519430970974
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.04064619279202475,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        111.27966666666667,
+        80.38966595641195
+      ],
+      "dominator": [
+        111.27966666666667,
+        80.34901976361994
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.04064619279201054,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 202,
+      "method": "B",
+      "point": [
+        111.31933333333333,
+        78.94757172306652
+      ],
+      "dominator": [
+        111.31933333333333,
+        78.9160306268623
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.031541096204222185,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.84566666666666,
+        80.76616352853587
+      ],
+      "dominator": [
+        110.84566666666666,
+        80.73910954509692
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.027053983438946716,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.84866666666666,
+        80.46277511404871
+      ],
+      "dominator": [
+        110.84866666666666,
+        80.43572113060976
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.027053983438946716,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.85033333333332,
+        80.22138768859472
+      ],
+      "dominator": [
+        110.85033333333332,
+        80.20432082994354
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.01706685865117663,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.85133333333333,
+        80.00149609806743
+      ],
+      "dominator": [
+        110.85133333333333,
+        79.97444211462849
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.027053983438946716,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.85433333333333,
+        79.69810768358028
+      ],
+      "dominator": [
+        110.85433333333333,
+        79.67105370014133
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.027053983438946716,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.85766666666666,
+        79.42829260857876
+      ],
+      "dominator": [
+        110.85766666666666,
+        79.40438520029613
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.023907408282624942,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.85799999999999,
+        79.38321055895418
+      ],
+      "dominator": [
+        110.858,
+        79.35615657551523
+      ],
+      "delta_C": 1.4210854715202004e-14,
+      "delta_H": -0.027053983438946716,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.86133333333333,
+        79.11339548395266
+      ],
+      "dominator": [
+        110.86133333333333,
+        79.08948807567003
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.023907408282624942,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.86166666666666,
+        79.06831343432808
+      ],
+      "dominator": [
+        110.86166666666666,
+        79.04125945088913
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.027053983438946716,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.86533333333333,
+        78.72734222254779
+      ],
+      "dominator": [
+        110.86533333333333,
+        78.72636232626303
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.0009798962847611392,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.86566666666666,
+        78.68226017292322
+      ],
+      "dominator": [
+        110.86566666666667,
+        78.61586837250765
+      ],
+      "delta_C": 1.4210854715202004e-14,
+      "delta_H": -0.06639180041557324,
+      "strict_domination": false
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.87166666666667,
+        78.32446770563986
+      ],
+      "dominator": [
+        110.87166666666667,
+        78.30351928032803
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.020948425311829055,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.872,
+        78.2793856560153
+      ],
+      "dominator": [
+        110.872,
+        78.25627055183189
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.0231151041834039,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.87466666666666,
+        78.16829315955006
+      ],
+      "dominator": [
+        110.87466666666666,
+        78.14734473423823
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.020948425311829055,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.875,
+        78.12321110992549
+      ],
+      "dominator": [
+        110.875,
+        78.10009600574209
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.0231151041834039,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "method": "B",
+      "point": [
+        110.91733333333333,
+        76.61283725177842
+      ],
+      "dominator": [
+        110.91733333333333,
+        76.57912947670262
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.03370777507579703,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        111.27366666666667,
+        80.70201504859156
+      ],
+      "dominator": [
+        111.27366666666667,
+        80.66136885579954
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.04064619279202475,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 404,
+      "method": "B",
+      "point": [
+        111.28533333333333,
+        80.1048678252483
+      ],
+      "dominator": [
+        111.28533333333333,
+        80.10119069694655
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.0036771283017600354,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.24733333333333,
+        83.21139195357937
+      ],
+      "dominator": [
+        111.24733333333333,
+        83.14814672832013
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525923726,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.24833333333333,
+        82.98151323826431
+      ],
+      "dominator": [
+        111.24833333333333,
+        82.91826801300506
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.25133333333333,
+        82.67812482377715
+      ],
+      "dominator": [
+        111.25133333333333,
+        82.6148795985179
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.253,
+        82.44672452311093
+      ],
+      "dominator": [
+        111.253,
+        82.3834792978517
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525923726,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.254,
+        82.21684580779588
+      ],
+      "dominator": [
+        111.254,
+        82.15360058253663
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.257,
+        81.91345739330872
+      ],
+      "dominator": [
+        111.257,
+        81.85021216804947
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.26,
+        81.75728284721892
+      ],
+      "dominator": [
+        111.26,
+        81.69403762195967
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.26066666666667,
+        81.59856026868262
+      ],
+      "dominator": [
+        111.26066666666667,
+        81.53531504342337
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.26366666666667,
+        81.44238572259282
+      ],
+      "dominator": [
+        111.26366666666667,
+        81.37914049733357
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.26433333333334,
+        81.28366314405652
+      ],
+      "dominator": [
+        111.26433333333334,
+        81.22041791879727
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525925147,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.268,
+        80.96876601943042
+      ],
+      "dominator": [
+        111.268,
+        80.90552079417118
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.06324522525923726,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.27366666666667,
+        80.70201504859156
+      ],
+      "dominator": [
+        111.27366666666667,
+        80.66136885579954
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.04064619279202475,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.28533333333333,
+        80.1048678252483
+      ],
+      "dominator": [
+        111.28533333333333,
+        80.10119069694655
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.0036771283017600354,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.291,
+        79.86071588687666
+      ],
+      "dominator": [
+        111.291,
+        79.85703875857492
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.0036771283017458245,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.29666666666667,
+        79.65721014129706
+      ],
+      "dominator": [
+        111.29666666666667,
+        79.61288682020327
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.044323321093784784,
+      "strict_domination": true
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "method": "B",
+      "point": [
+        111.30133333333333,
+        79.49413061430407
+      ],
+      "dominator": [
+        111.30133333333333,
+        79.47342134298663
+      ],
+      "delta_C": 0.0,
+      "delta_H": -0.020709271317443267,
+      "strict_domination": true
+    }
+  ],
+  "mechanisms": [
+    "path_dp.objective_front compares exact floats",
+    "framework.dominates uses 1e-9",
+    "B is stored directly after DP materialization/certification; C and method archives pass through ParetoArchive"
+  ]
+}

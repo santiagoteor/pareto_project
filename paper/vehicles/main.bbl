@@ -1,0 +1,266 @@
+\begin{thebibliography}{999}
+
+\bibitem[Savelsbergh and Van~Woensel(2016)]{R6}
+Savelsbergh, M.; Van~Woensel, T.
+\newblock 50th Anniversary Invited Article---City Logistics: Challenges and
+  Opportunities.
+\newblock {\em Transportation Science} {\bf 2016}, {\em 50},~579--590.
+\newblock {\url{https://doi.org/10.1287/trsc.2016.0675}}.
+
+\bibitem[Boysen et~al.(2021)Boysen, Fedtke, and Schwerdfeger]{R7}
+Boysen, N.; Fedtke, S.; Schwerdfeger, S.
+\newblock Last-mile delivery concepts: a survey from an operational research
+  perspective.
+\newblock {\em OR Spectrum} {\bf 2021}, {\em 43},~1--58.
+\newblock {\url{https://doi.org/10.1007/s00291-020-00607-8}}.
+
+\bibitem[Sheth et~al.(2019)Sheth, Butrina, Goodchild, and McCormack]{R1}
+Sheth, M.; Butrina, P.; Goodchild, A.; McCormack, E.
+\newblock Measuring delivery route cost trade-offs between electric-assist
+  cargo bicycles and delivery trucks in dense urban areas.
+\newblock {\em European Transport Research Review} {\bf 2019}, {\em 11}.
+\newblock {\url{https://doi.org/10.1186/s12544-019-0349-5}}.
+
+\bibitem[Allen et~al.(2021)Allen, Piecyk, Piotrowska, Cherrett, McLeod, Oakey,
+  Bates, Friday, Cheliotis, Wise, and Bektas]{R2}
+Allen, J.; Piecyk, M.; Piotrowska, M.; Cherrett, T.; McLeod, F.; Oakey, A.;
+  Bates, O.; Friday, A.; Cheliotis, K.; Wise, S.;  et~al.
+\newblock Combining on-foot porters with vans for last-mile parcel deliveries:
+  Results of a study in central London.
+\newblock {\em World Review of Intermodal Transportation Research} {\bf 2021},
+  {\em 10},~65--85.
+\newblock {\url{https://doi.org/10.1504/WRITR.2021.113491}}.
+
+\bibitem[Narayanan and Antoniou(2022)]{R8}
+Narayanan, S.; Antoniou, C.
+\newblock Electric cargo cycles - A comprehensive review.
+\newblock {\em Transport Policy} {\bf 2022}, {\em 116},~278--303.
+\newblock {\url{https://doi.org/10.1016/j.tranpol.2021.12.011}}.
+
+\bibitem[Fröhlich et~al.(2023)Fröhlich, Gansterer, and Doerner]{R3}
+Fröhlich, G.E.A.; Gansterer, M.; Doerner, K.F.
+\newblock Safe and secure vehicle routing: a survey on minimization of risk
+  exposure.
+\newblock {\em International Transactions in Operational Research} {\bf 2023},
+  {\em 30},~3087--3121.
+\newblock {\url{https://doi.org/10.1111/itor.13130}}.
+
+\bibitem[McDonald et~al.(2019)McDonald, Yuan, and Naumann]{R22}
+McDonald, N.; Yuan, Q.; Naumann, R.B.
+\newblock Urban freight and road safety in the era of e-commerce.
+\newblock {\em Traffic Injury Prevention} {\bf 2019}, {\em 20},~764--770.
+\newblock {\url{https://doi.org/10.1080/15389588.2019.1651930}}.
+
+\bibitem[Gruber et~al.(2014)Gruber, Kihm, and Lenz]{R9}
+Gruber, J.; Kihm, A.; Lenz, B.
+\newblock A new vehicle for urban freight? An ex-ante evaluation of electric
+  cargo bikes in courier services.
+\newblock {\em Research in Transportation Business \& Management} {\bf 2014},
+  {\em 11},~53--62.
+\newblock {\url{https://doi.org/10.1016/j.rtbm.2014.03.004}}.
+
+\bibitem[Browne et~al.(2011)Browne, Allen, and Leonardi]{R10}
+Browne, M.; Allen, J.; Leonardi, J.
+\newblock Evaluating the use of an urban consolidation centre and electric
+  vehicles in central London.
+\newblock {\em IATSS Research} {\bf 2011}, {\em 35},~1--6.
+\newblock {\url{https://doi.org/10.1016/j.iatssr.2011.06.002}}.
+
+\bibitem[Enthoven et~al.(2020)Enthoven, Jargalsaikhan, Roodbergen, uit~het
+  Broek, and Schrotenboer]{R11}
+Enthoven, D.L.J.U.; Jargalsaikhan, B.; Roodbergen, K.J.; uit~het Broek, M.A.J.;
+  Schrotenboer, A.H.
+\newblock The two-echelon vehicle routing problem with covering options: City
+  logistics with cargo bikes and parcel lockers.
+\newblock {\em Computers \& Operations Research} {\bf 2020}, {\em 118}.
+\newblock {\url{https://doi.org/10.1016/j.cor.2020.104919}}.
+
+\bibitem[Dantzig and Ramser(1959)]{R14}
+Dantzig, G.B.; Ramser, J.H.
+\newblock The Truck Dispatching Problem.
+\newblock {\em Management Science} {\bf 1959}, {\em 6},~80--91.
+\newblock {\url{https://doi.org/10.1287/mnsc.6.1.80}}.
+
+\bibitem[Clarke and Wright(1964)]{R15}
+Clarke, G.; Wright, J.W.
+\newblock Scheduling of Vehicles from a Central Depot to a Number of Delivery
+  Points.
+\newblock {\em Operations Research} {\bf 1964}, {\em 12},~568--581.
+\newblock {\url{https://doi.org/10.1287/opre.12.4.568}}.
+
+\bibitem[Garaix et~al.(2010)Garaix, Artigues, Feillet, and Josselin]{R45}
+Garaix, T.; Artigues, C.; Feillet, D.; Josselin, D.
+\newblock Vehicle routing problems with alternative paths: An application to
+  on-demand transportation.
+\newblock {\em European Journal of Operational Research} {\bf 2010}, {\em
+  204},~62--75.
+\newblock {\url{https://doi.org/10.1016/j.ejor.2009.10.002}}.
+
+\bibitem[Lourenço et~al.(2003)Lourenço, Martin, and Stützle]{R16}
+Lourenço, H.R.; Martin, O.C.; Stützle, T.
+\newblock Iterated Local Search. In {\em Handbook of Metaheuristics}; Glover,
+  F.; Kochenberger, G.A., Eds.; Kluwer Academic Publishers / Springer,  2003;
+  Vol.~57, pp. 320--353.
+\newblock {\url{https://doi.org/10.1007/0-306-48056-5_11}}.
+
+\bibitem[Juan et~al.(2011)Juan, Faulin, Jorba, Riera, Masip, and Barrios]{R17}
+Juan, A.A.; Faulin, J.; Jorba, J.; Riera, D.; Masip, D.; Barrios, B.
+\newblock On the use of Monte Carlo simulation, cache and splitting techniques
+  to improve the Clarke and Wright savings heuristics.
+\newblock {\em Journal of the Operational Research Society} {\bf 2011}, {\em
+  62},~1085--1097.
+\newblock {\url{https://doi.org/10.1057/jors.2010.29}}.
+
+\bibitem[Jozefowiez et~al.(2008)Jozefowiez, Semet, and Talbi]{R38}
+Jozefowiez, N.; Semet, F.; Talbi, E.G.
+\newblock Multi-objective vehicle routing problems.
+\newblock {\em European Journal of Operational Research} {\bf 2008}, {\em 189}.
+\newblock {\url{https://doi.org/10.1016/j.ejor.2007.05.055}}.
+
+\bibitem[Zajac and Huber(2021)]{R43}
+Zajac, S.; Huber, S.
+\newblock Objectives and methods in multi-objective routing problems: a survey
+  and classification scheme.
+\newblock {\em European Journal of Operational Research} {\bf 2021}, {\em
+  290},~1--25.
+\newblock {\url{https://doi.org/10.1016/j.ejor.2020.07.005}}.
+
+\bibitem[Salzman et~al.(2023)Salzman, Felner, Hern{\'a}ndez, Zhang, Chan, and
+  Koenig]{R41}
+Salzman, O.; Felner, A.; Hern{\'a}ndez, C.; Zhang, H.; Chan, S.H.; Koenig, S.
+\newblock Heuristic-Search Approaches for the Multi-Objective Shortest-Path
+  Problem: Progress and Research Opportunities.
+\newblock In Proceedings of the Proceedings of the Thirty-Second International
+  Joint Conference on Artificial Intelligence,  2023, pp. 6759--6768.
+\newblock {\url{https://doi.org/10.24963/ijcai.2023/757}}.
+
+\bibitem[Marler and Arora(2004)]{R18}
+Marler, R.T.; Arora, J.S.
+\newblock Survey of multi-objective optimization methods for engineering.
+\newblock {\em Structural and Multidisciplinary Optimization} {\bf 2004}, {\em
+  26},~369--395.
+\newblock {\url{https://doi.org/10.1007/s00158-003-0368-6}}.
+
+\bibitem[Marler and Arora(2010)]{R19}
+Marler, R.T.; Arora, J.S.
+\newblock The weighted sum method for multi-objective optimization: new
+  insights.
+\newblock {\em Structural and Multidisciplinary Optimization} {\bf 2010}, {\em
+  41},~853--862.
+\newblock {\url{https://doi.org/10.1007/s00158-009-0460-7}}.
+
+\bibitem[Mavrotas(2009)]{R5}
+Mavrotas, G.
+\newblock Effective implementation of the $\varepsilon$-constraint method in
+  Multi-Objective Mathematical Programming problems.
+\newblock {\em Applied Mathematics and Computation} {\bf 2009}, {\em
+  213},~455--465.
+\newblock {\url{https://doi.org/10.1016/j.amc.2009.03.037}}.
+
+\bibitem[Lord and Mannering(2010)]{R39}
+Lord, D.; Mannering, F.
+\newblock The statistical analysis of crash-frequency data: A review and
+  assessment of methodological alternatives.
+\newblock {\em Transportation Research Part A: Policy and Practice} {\bf 2010},
+  {\em 44},~291--305.
+\newblock {\url{https://doi.org/10.1016/j.tra.2010.02.001}}.
+
+\bibitem[Hauer et~al.(2002)Hauer, Harwood, Council, and Griffith]{R40}
+Hauer, E.; Harwood, D.W.; Council, F.M.; Griffith, M.S.
+\newblock Estimating Safety by the Empirical Bayes Method: A Tutorial.
+\newblock {\em Transportation Research Record} {\bf 2002}, {\em
+  1784},~126--131.
+\newblock {\url{https://doi.org/10.3141/1784-16}}.
+
+\bibitem[Mahmoud et~al.(2021)Mahmoud, Abdel-Aty, Cai, and Zheng]{R20}
+Mahmoud, N.; Abdel-Aty, M.; Cai, Q.; Zheng, O.
+\newblock Vulnerable road users' crash hotspot identification on multi-lane
+  arterial roads using estimated exposure and considering context
+  classification.
+\newblock {\em Accident Analysis \& Prevention} {\bf 2021}, {\em 159}.
+\newblock {\url{https://doi.org/10.1016/j.aap.2021.106294}}.
+
+\bibitem[Soltani et~al.(2024)Soltani, Harrison, Ryder, Flavel, and Watson]{R4}
+Soltani, A.; Harrison, J.E.; Ryder, C.; Flavel, J.; Watson, A.
+\newblock Police and hospital data linkage for traffic injury surveillance: A
+  systematic review.
+\newblock {\em Accident Analysis \& Prevention} {\bf 2024}, {\em 197}.
+\newblock {\url{https://doi.org/10.1016/j.aap.2023.107426}}.
+
+\bibitem[Silva et~al.(2021)Silva, Andrade, and Ferreira]{R21}
+Silva, P.B.; Andrade, M.; Ferreira, S.
+\newblock Influence of segment length on the fitness of multivariate crash
+  prediction models applied to a Brazilian multilane highway.
+\newblock {\em IATSS Research} {\bf 2021}, {\em 45},~493--502.
+\newblock {\url{https://doi.org/10.1016/j.iatssr.2021.05.001}}.
+
+\bibitem[Xie and Yan(2008)]{R24}
+Xie, Z.; Yan, J.
+\newblock Kernel Density Estimation of traffic accidents in a network space.
+\newblock {\em Computers, Environment and Urban Systems} {\bf 2008}, {\em
+  32},~396--406.
+\newblock {\url{https://doi.org/10.1016/j.compenvurbsys.2008.05.001}}.
+
+\bibitem[Haklay(2010)]{R25}
+Haklay, M.
+\newblock How Good is Volunteered Geographical Information? A Comparative Study
+  of OpenStreetMap and Ordnance Survey Datasets.
+\newblock {\em Environment and Planning B: Planning and Design} {\bf 2010},
+  {\em 37},~682--703.
+\newblock {\url{https://doi.org/10.1068/b35097}}.
+
+\bibitem[Boeing(2017)]{R26}
+Boeing, G.
+\newblock OSMnx: New methods for acquiring, constructing, analyzing, and
+  visualizing complex street networks.
+\newblock {\em Computers, Environment and Urban Systems} {\bf 2017}, {\em
+  65},~126--139.
+\newblock {\url{https://doi.org/10.1016/j.compenvurbsys.2017.05.004}}.
+
+\bibitem[Luxen and Vetter(2011)]{R27}
+Luxen, D.; Vetter, C.
+\newblock Real-time routing with OpenStreetMap data.
+\newblock In Proceedings of the Proceedings of the 19th ACM SIGSPATIAL
+  International Conference on Advances in Geographic Information Systems. ACM,
+  2011.
+\newblock {\url{https://doi.org/10.1145/2093973.2094062}}.
+
+\bibitem[{Ajuntament de Barcelona}({\natexlab{a}})]{R32}
+{Ajuntament de Barcelona}.
+\newblock Vehículos implicados en accidentes gestionados por la Guardia Urbana
+  en la ciudad de Barcelona.
+\newblock Available online:
+  \url{https://opendata-ajuntament.barcelona.cat/data/dataset/accidents-vehicles-gu-bcn}.
+\newblock Municipal series; analysis periods identified in frozen input
+  manifests; publication year not asserted.
+
+\bibitem[{Ajuntament de Barcelona}({\natexlab{b}})]{R33}
+{Ajuntament de Barcelona}.
+\newblock Personas involucradas en accidentes gestionados por la Guardia Urbana
+  en la ciudad de Barcelona.
+\newblock Available online:
+  \url{https://opendata-ajuntament.barcelona.cat/data/dataset/accidents-persones-gu-bcn}.
+\newblock Municipal series; analysis periods identified in frozen input
+  manifests; publication year not asserted.
+
+\bibitem[{Ajuntament de Barcelona}({\natexlab{c}})]{R34}
+{Ajuntament de Barcelona}.
+\newblock Todas las direcciones elementales de la ciudad de Barcelona.
+\newblock Available online:
+  \url{https://opendata-ajuntament.barcelona.cat/data/es/dataset/taula-direle}.
+\newblock Snapshot acquired 18 November 2026; publication year not asserted.
+
+\bibitem[{Ajuntament de Barcelona}({\natexlab{d}})]{R35}
+{Ajuntament de Barcelona}.
+\newblock Límites administrativos de distritos y barrios de Barcelona.
+\newblock Available online:
+  \url{https://opendata-ajuntament.barcelona.cat/data/es/dataset/20170706-districtes-barris}.
+\newblock Snapshot acquired 18 November 2026; publication year not asserted.
+
+\bibitem[{OpenStreetMap contributors}()]{R37}
+{OpenStreetMap contributors}.
+\newblock OpenStreetMap: Copyright and License.
+\newblock Available online: \url{https://www.openstreetmap.org/copyright}.
+\newblock Local extract version identified by hash; undated copyright source.
+
+\end{thebibliography}

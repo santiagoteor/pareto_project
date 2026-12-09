@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="108.0000mm" viewBox="0 0 1100 660">
+<metadata>{&quot;kind&quot;: &quot;Scientific workflow&quot;, &quot;dependency&quot;: &quot;B preserves A grouping and order; C optimizes grouping, order and physical paths&quot;, &quot;new_scientific_results&quot;: false}</metadata>
+<rect width="100%" height="100%" fill="white"/>
+<text x="150.00000" y="33.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="26" fill="#25313b">Barcelona data</text>
+<text x="455.00000" y="33.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="26" fill="#25313b">Construct C and H</text>
+<text x="840.00000" y="33.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="26" fill="#25313b">Planning strategies</text>
+<rect x="30.00000" y="60.00000" width="240.00000" height="420.00000" fill="#f8faf9"/>
+<line x1="30.00000" y1="60.00000" x2="270.00000" y2="60.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="270.00000" y1="60.00000" x2="270.00000" y2="480.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="270.00000" y1="480.00000" x2="30.00000" y2="480.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="30.00000" y1="480.00000" x2="30.00000" y2="60.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<rect x="320.00000" y="60.00000" width="270.00000" height="420.00000" fill="#f8faf9"/>
+<line x1="320.00000" y1="60.00000" x2="590.00000" y2="60.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="590.00000" y1="60.00000" x2="590.00000" y2="480.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="590.00000" y1="480.00000" x2="320.00000" y2="480.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="320.00000" y1="480.00000" x2="320.00000" y2="60.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<text x="150.00000" y="125.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" fill="#25313b">Crash records</text>
+<text x="150.00000" y="157.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">2024–2025</text>
+<text x="150.00000" y="245.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" fill="#25313b">Street network</text>
+<text x="150.00000" y="277.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" fill="#25313b">Physical paths and modes</text>
+<text x="150.00000" y="373.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" fill="#25313b">Delivery instances</text>
+<text x="150.00000" y="405.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="20" fill="#25313b">Customers and parcels</text>
+<text x="455.00000" y="125.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" fill="#25313b">Operating cost C</text>
+<text x="455.00000" y="160.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="20" fill="#25313b">Distance and time costs</text>
+<text x="455.00000" y="245.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">Historical involvement H</text>
+<text x="455.00000" y="280.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="20" fill="#25313b">Travel × corridor rates</text>
+<text x="455.00000" y="312.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="20" fill="#25313b">Visits × intersection rates</text>
+<text x="455.00000" y="397.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="23" fill="#25313b">Shared constraints</text>
+<text x="455.00000" y="431.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="19" fill="#25313b">Capacity · duration · access</text>
+<rect x="660.00000" y="60.00000" width="360.00000" height="104.00000" fill="#f8faf9"/>
+<line x1="660.00000" y1="60.00000" x2="1020.00000" y2="60.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="1020.00000" y1="60.00000" x2="1020.00000" y2="164.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="1020.00000" y1="164.00000" x2="660.00000" y2="164.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="660.00000" y1="164.00000" x2="660.00000" y2="60.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<text x="840.00000" y="92.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" fill="#56646d">A · Economic reference</text>
+<text x="840.00000" y="122.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="21" fill="#25313b">Grouping, order and paths</text>
+<text x="840.00000" y="148.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="21" fill="#25313b">Cost-oriented planning</text>
+<rect x="660.00000" y="218.00000" width="360.00000" height="104.00000" fill="#f8faf9"/>
+<line x1="660.00000" y1="218.00000" x2="1020.00000" y2="218.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="1020.00000" y1="218.00000" x2="1020.00000" y2="322.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="1020.00000" y1="322.00000" x2="660.00000" y2="322.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="660.00000" y1="322.00000" x2="660.00000" y2="218.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<text x="840.00000" y="250.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" fill="#009e73">B · Fixed-plan routing</text>
+<text x="840.00000" y="280.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="21" fill="#25313b">Grouping and order from A</text>
+<text x="840.00000" y="306.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="21" fill="#25313b">Biobjective path selection</text>
+<rect x="660.00000" y="376.00000" width="360.00000" height="104.00000" fill="#f8faf9"/>
+<line x1="660.00000" y1="376.00000" x2="1020.00000" y2="376.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="1020.00000" y1="376.00000" x2="1020.00000" y2="480.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="1020.00000" y1="480.00000" x2="660.00000" y2="480.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="660.00000" y1="480.00000" x2="660.00000" y2="376.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<text x="840.00000" y="408.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="24" fill="#0072b2">C · Integrated planning</text>
+<text x="840.00000" y="438.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="21" fill="#25313b">Grouping, order and paths</text>
+<text x="840.00000" y="464.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="21" fill="#25313b">Biobjective optimization</text>
+<line x1="270.00000" y1="270.00000" x2="320.00000" y2="270.00000" stroke="#586b73" stroke-width="1.4"/>
+<line x1="320.00000" y1="270.00000" x2="311.89598" y2="273.91469" stroke="#586b73" stroke-width="1.4"/>
+<line x1="320.00000" y1="270.00000" x2="311.89598" y2="266.08531" stroke="#586b73" stroke-width="1.4"/>
+<line x1="590.00000" y1="270.00000" x2="620.00000" y2="270.00000" stroke="#586b73" stroke-width="1.4"/>
+<line x1="620.00000" y1="112.00000" x2="620.00000" y2="428.00000" stroke="#586b73" stroke-width="1.4"/>
+<line x1="620.00000" y1="112.00000" x2="660.00000" y2="112.00000" stroke="#586b73" stroke-width="1.4"/>
+<line x1="660.00000" y1="112.00000" x2="651.89598" y2="115.91469" stroke="#586b73" stroke-width="1.4"/>
+<line x1="660.00000" y1="112.00000" x2="651.89598" y2="108.08531" stroke="#586b73" stroke-width="1.4"/>
+<line x1="620.00000" y1="270.00000" x2="660.00000" y2="270.00000" stroke="#586b73" stroke-width="1.4"/>
+<line x1="660.00000" y1="270.00000" x2="651.89598" y2="273.91469" stroke="#586b73" stroke-width="1.4"/>
+<line x1="660.00000" y1="270.00000" x2="651.89598" y2="266.08531" stroke="#586b73" stroke-width="1.4"/>
+<line x1="620.00000" y1="428.00000" x2="660.00000" y2="428.00000" stroke="#586b73" stroke-width="1.4"/>
+<line x1="660.00000" y1="428.00000" x2="651.89598" y2="431.91469" stroke="#586b73" stroke-width="1.4"/>
+<line x1="660.00000" y1="428.00000" x2="651.89598" y2="424.08531" stroke="#586b73" stroke-width="1.4"/>
+<line x1="840.00000" y1="164.00000" x2="840.00000" y2="218.00000" stroke="#586b73" stroke-width="1.4"/>
+<line x1="840.00000" y1="218.00000" x2="836.08531" y2="209.89598" stroke="#586b73" stroke-width="1.4"/>
+<line x1="840.00000" y1="218.00000" x2="843.91469" y2="209.89598" stroke="#586b73" stroke-width="1.4"/>
+<text x="825.00000" y="196.00000" text-anchor="end" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="17" fill="#25313b">Groups and order</text>
+<line x1="1020.00000" y1="112.00000" x2="1060.00000" y2="112.00000" stroke="#586b73" stroke-width="1.4"/>
+<line x1="1020.00000" y1="270.00000" x2="1060.00000" y2="270.00000" stroke="#586b73" stroke-width="1.4"/>
+<line x1="1020.00000" y1="428.00000" x2="1060.00000" y2="428.00000" stroke="#586b73" stroke-width="1.4"/>
+<line x1="1060.00000" y1="112.00000" x2="1060.00000" y2="575.00000" stroke="#586b73" stroke-width="1.4"/>
+<line x1="1060.00000" y1="575.00000" x2="1020.00000" y2="575.00000" stroke="#586b73" stroke-width="1.4"/>
+<line x1="1020.00000" y1="575.00000" x2="1028.10402" y2="571.08531" stroke="#586b73" stroke-width="1.4"/>
+<line x1="1020.00000" y1="575.00000" x2="1028.10402" y2="578.91469" stroke="#586b73" stroke-width="1.4"/>
+<rect x="320.00000" y="530.00000" width="700.00000" height="110.00000" fill="#f8faf9"/>
+<line x1="320.00000" y1="530.00000" x2="1020.00000" y2="530.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="1020.00000" y1="530.00000" x2="1020.00000" y2="640.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="1020.00000" y1="640.00000" x2="320.00000" y2="640.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<line x1="320.00000" y1="640.00000" x2="320.00000" y2="530.00000" stroke="#9aa8ad" stroke-width="1.2"/>
+<text x="670.00000" y="565.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="26" fill="#25313b">Compare results</text>
+<text x="670.00000" y="597.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="22" fill="#25313b">Cost–H alternatives · cost allowances · exact reference</text>
+<text x="670.00000" y="625.00000" text-anchor="middle" font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="20" fill="#25313b">Neighborhoods · modes · instance sizes</text>
+</svg>

@@ -1,0 +1,9 @@
+{
+  "clean_root": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\cache\\handoff-validation-20261208\\checkout",
+  "base_archive_verified": true,
+  "prepared_case": "N8-B10-driving",
+  "no_search_results_or_checkpoints_copied": true,
+  "external_functions_pinned": true,
+  "native_Glims_routing_file_bytes_not_equal_pinned_helpers": true,
+  "pinned_helpers_source": "cache/distribution-clean/external/glims-sources"
+}

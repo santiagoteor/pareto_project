@@ -1,0 +1,22 @@
+\section*{Supplementary methodological and validation detail}
+The complete coefficient estimates, production model metadata, source identities and case-level validation tables accompany the study. The following estimation definitions are retained from the original formulation.
+\subsection*{Statistical coefficient construction}
+The supplied corridor count model uses an NB2 safety performance function,
+\begin{equation}
+ \log\mu_e=\log T+\beta_0+\beta_L\log L_e+\boldsymbol{\beta}^{\mathsf T}\mathbf{x}_e,
+\end{equation}
+where $T=2$ years, $L_e$ is the corrected corridor length in kilometers and the retained covariates describe road type, direction and cycling infrastructure. The length elasticity $\beta_L$ is estimated. Robust sandwich standard errors accompany the fractional-count quasi-likelihood interpretation. For a fitted expected count $\mu$, observed assigned count $N$ and NB2 dispersion $k$, the supplied Empirical Bayes calculation is
+\begin{equation}
+ w=(1+k\mu)^{-1},\qquad N_{\rm EB}=w\mu+(1-w)N,\qquad r_{\rm EB}=N_{\rm EB}/E.
+\end{equation}
+The normalizer $E$ is reference corridor length times years for corridors and years for intersections. It is not a measured traffic-exposure denominator. Physical intersection grouping and branch descriptors supply the corresponding nodal model. The six modal model metadata tables and complete parameter estimates are supplied without refitting.
+
+\subsection*{Validation and numerical interpretation}
+The source validation reports favor the fitted functions against null comparisons in twelve temporal/spatial tests by the reported likelihood criterion. Empirical Bayes improves the likelihood comparison against raw history, while raw history has lower MAE in all six temporal comparisons. Fractional assignments imply a quasi-likelihood interpretation; paired intervals do not account for spatial dependence, and SPF calibration is not a measured calibration of the posterior rates. These results qualify a historical planning index rather than validate future route-level crash prediction.
+
+The maximum raw C-versus-B budget shortfall is $1.58\times10^{-9}$ H units. Original objective values and physical identities are retained; a $10^{-9}$ comparison tolerance is reported separately. The six unavailable C zero-premium selections have economic gaps of approximately EUR~0.018--0.395 above A. Full original targets, admissibility records and retained external witnesses remain separate from individual discovery archives.
+
+The original nine-panel N50 budget figure is retained in the supplementary figure directory. The main article reports the simpler size-level summary without replacing any case-level observations.
+
+\subsection*{Computational accounting}
+The sum of sealed per-cell wall times is 37,794.10 s (10.50 h), excluding some loading and preparation; it is not elapsed campaign duration. The accompanying \nolinkurl{RUN_BASES_AND_METRICS.csv} retains execution-level evaluation counts, search and nested DP timings, certification/storage costs, cache context and memory records. Nested component timings should not be added again to inclusive totals. A and each independent C optimizer have an allowance of up to 2,400 distinct queried plans, including initialization. The C union consequently receives more total search effort than A. Deterministic cache reuse changes computational cost, not the permitted search effort. These records document the reported executions, rather than establish general speed superiority.

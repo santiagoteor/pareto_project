@@ -1,0 +1,19 @@
+/* Unified application shell. Approved g panels and chart/map styling remain unchanged. */
+.app-navigation{gap:10px!important;align-items:center}.app-navigation a{padding:7px 10px;border-radius:7px}.app-navigation a[aria-current=page]{background:#e2eee8;color:#14594d;font-weight:700}.app-panel[hidden]{display:none!important}.app-panel{padding-top:10px}.app-panel .hero{padding-top:20px!important}.app-panel .hero h1{font-size:clamp(27px,3vw,40px)}.source-workspace{border:1px solid var(--line);border-radius:13px;background:var(--panel);padding:16px;margin:18px 0}.source-workspace>label{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:650;flex-wrap:wrap}.source-workspace iframe{width:100%;height:720px;height:clamp(520px,calc(100dvh - 220px),880px);border:0;display:block;margin-top:12px;background:white}.source-workspace select{max-width:100%}.source-workspace .hint{margin:8px 0}.app-panel>p.downloads{padding-bottom:20px}.top .logo{white-space:nowrap}@media(max-width:850px){.top{gap:10px}.app-navigation{width:100%;flex-wrap:nowrap!important;overflow-x:auto;padding-bottom:5px;font-size:13px!important}.app-navigation a{white-space:nowrap}.source-workspace{padding:10px}.source-workspace iframe{height:650px}.app-panel .section{padding-top:20px!important}.app-navigation{max-width:100%}}
+
+.source-workspace[hidden]{display:none!important}
+
+.publication-controls{padding:12px 0;font-size:14px}.publication-controls button{margin:4px;padding:6px 10px}.publication-layers{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}.publication-layers label{display:flex;gap:5px;align-items:center}#pub-metrics{font-weight:600;line-height:1.6}#pareto{background:#fff}
+
+.publication-context,.publication-controls #pub-advanced{margin:10px 0;padding:10px 12px;border:1px solid var(--border,#d8e2de);border-radius:8px}.publication-controls summary{cursor:pointer;font-size:14px;font-weight:600}.publication-toolbar{display:flex;flex-wrap:wrap;gap:4px}#pub-status{font-size:14px;line-height:1.55}.publication-controls .hint{max-width:75ch}
+
+/* One solution selection, scoped to the consolidated map. Player stays unchanged. */
+#mapviewer .route-front-choice,#mapviewer .route-reps,#mapviewer [data-control="solution"],#mapviewer .route-visibility {display:none!important}
+#mapviewer label:has(>[data-control="solution"]) {display:none!important}
+#solution-picker-label {display:block;margin:12px 0;max-width:100%}
+#map-solution {width:100%;max-width:100%}
+.strategy[hidden],.analysis-bar label[hidden] {display:none!important}
+
+.publication-controls label[hidden] {display:none!important}
+
+#epsilon-empty-status[hidden] {display:none!important}

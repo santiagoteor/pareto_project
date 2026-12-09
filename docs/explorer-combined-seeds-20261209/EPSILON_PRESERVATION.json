@@ -1,0 +1,1492 @@
+{
+  "passed": true,
+  "cells": 135,
+  "unchanged_original_targets": true,
+  "checks": [
+    {
+      "case": "N8-B10-driving",
+      "seed": 101,
+      "targets": [
+        116.63825870314811,
+        120.78514341962918,
+        124.93202813611025
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-driving\\101\\resolved-config.json",
+      "sha256": "1b7b5b05efe86d873683b99548b8dd7a23b373f60b3d2f67c2a445f0744d4fac"
+    },
+    {
+      "case": "N8-B10-driving",
+      "seed": 202,
+      "targets": [
+        116.63825870314811,
+        120.78514341962918,
+        124.93202813611025
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-driving\\202\\resolved-config.json",
+      "sha256": "1b7b5b05efe86d873683b99548b8dd7a23b373f60b3d2f67c2a445f0744d4fac"
+    },
+    {
+      "case": "N8-B10-driving",
+      "seed": 303,
+      "targets": [
+        116.63825870314811,
+        120.78514341962918,
+        124.93202813611025
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-driving\\303\\resolved-config.json",
+      "sha256": "1b7b5b05efe86d873683b99548b8dd7a23b373f60b3d2f67c2a445f0744d4fac"
+    },
+    {
+      "case": "N8-B10-driving",
+      "seed": 404,
+      "targets": [
+        116.63825870314811,
+        120.78514341962918,
+        124.93202813611025
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-driving\\404\\resolved-config.json",
+      "sha256": "1b7b5b05efe86d873683b99548b8dd7a23b373f60b3d2f67c2a445f0744d4fac"
+    },
+    {
+      "case": "N8-B10-driving",
+      "seed": 505,
+      "targets": [
+        116.63825870314811,
+        120.78514341962918,
+        124.93202813611025
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-driving\\505\\resolved-config.json",
+      "sha256": "1b7b5b05efe86d873683b99548b8dd7a23b373f60b3d2f67c2a445f0744d4fac"
+    },
+    {
+      "case": "N8-B10-cycling",
+      "seed": 101,
+      "targets": [
+        13.881391748202354,
+        15.686496722811773,
+        17.491601697421192
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-cycling\\101\\resolved-config.json",
+      "sha256": "cb64912c1256f85854dd3e6c9eff832dc936d6d14c423ca49ff21ba3ea0ac8ac"
+    },
+    {
+      "case": "N8-B10-cycling",
+      "seed": 202,
+      "targets": [
+        13.881391748202354,
+        15.686496722811773,
+        17.491601697421192
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-cycling\\202\\resolved-config.json",
+      "sha256": "cb64912c1256f85854dd3e6c9eff832dc936d6d14c423ca49ff21ba3ea0ac8ac"
+    },
+    {
+      "case": "N8-B10-cycling",
+      "seed": 303,
+      "targets": [
+        13.881391748202354,
+        15.686496722811773,
+        17.491601697421192
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-cycling\\303\\resolved-config.json",
+      "sha256": "cb64912c1256f85854dd3e6c9eff832dc936d6d14c423ca49ff21ba3ea0ac8ac"
+    },
+    {
+      "case": "N8-B10-cycling",
+      "seed": 404,
+      "targets": [
+        13.881391748202354,
+        15.686496722811773,
+        17.491601697421192
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-cycling\\404\\resolved-config.json",
+      "sha256": "cb64912c1256f85854dd3e6c9eff832dc936d6d14c423ca49ff21ba3ea0ac8ac"
+    },
+    {
+      "case": "N8-B10-cycling",
+      "seed": 505,
+      "targets": [
+        13.881391748202354,
+        15.686496722811773,
+        17.491601697421192
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-cycling\\505\\resolved-config.json",
+      "sha256": "cb64912c1256f85854dd3e6c9eff832dc936d6d14c423ca49ff21ba3ea0ac8ac"
+    },
+    {
+      "case": "N8-B10-walking",
+      "seed": 101,
+      "targets": [
+        30.82623674343792,
+        32.61929917961014,
+        34.41236161578236
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-walking\\101\\resolved-config.json",
+      "sha256": "8c51fe8848689350c7511e9682414bfe39fe06351e9c307ff284307c1d03b431"
+    },
+    {
+      "case": "N8-B10-walking",
+      "seed": 202,
+      "targets": [
+        30.82623674343792,
+        32.61929917961014,
+        34.41236161578236
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-walking\\202\\resolved-config.json",
+      "sha256": "8c51fe8848689350c7511e9682414bfe39fe06351e9c307ff284307c1d03b431"
+    },
+    {
+      "case": "N8-B10-walking",
+      "seed": 303,
+      "targets": [
+        30.82623674343792,
+        32.61929917961014,
+        34.41236161578236
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-walking\\303\\resolved-config.json",
+      "sha256": "8c51fe8848689350c7511e9682414bfe39fe06351e9c307ff284307c1d03b431"
+    },
+    {
+      "case": "N8-B10-walking",
+      "seed": 404,
+      "targets": [
+        30.82623674343792,
+        32.61929917961014,
+        34.41236161578236
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-walking\\404\\resolved-config.json",
+      "sha256": "8c51fe8848689350c7511e9682414bfe39fe06351e9c307ff284307c1d03b431"
+    },
+    {
+      "case": "N8-B10-walking",
+      "seed": 505,
+      "targets": [
+        30.82623674343792,
+        32.61929917961014,
+        34.41236161578236
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B10-walking\\505\\resolved-config.json",
+      "sha256": "8c51fe8848689350c7511e9682414bfe39fe06351e9c307ff284307c1d03b431"
+    },
+    {
+      "case": "N8-B04-driving",
+      "seed": 101,
+      "targets": [
+        35.46000887865204,
+        35.941506315051996,
+        36.423003751451944
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-driving\\101\\resolved-config.json",
+      "sha256": "e6bcd763b03a026a1f797a5d9b34a91cd383777ae63a3b834deef79e5c3a22d9"
+    },
+    {
+      "case": "N8-B04-driving",
+      "seed": 202,
+      "targets": [
+        35.46000887865204,
+        35.941506315051996,
+        36.423003751451944
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-driving\\202\\resolved-config.json",
+      "sha256": "e6bcd763b03a026a1f797a5d9b34a91cd383777ae63a3b834deef79e5c3a22d9"
+    },
+    {
+      "case": "N8-B04-driving",
+      "seed": 303,
+      "targets": [
+        35.46000887865204,
+        35.941506315051996,
+        36.423003751451944
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-driving\\303\\resolved-config.json",
+      "sha256": "e6bcd763b03a026a1f797a5d9b34a91cd383777ae63a3b834deef79e5c3a22d9"
+    },
+    {
+      "case": "N8-B04-driving",
+      "seed": 404,
+      "targets": [
+        35.46000887865204,
+        35.941506315051996,
+        36.423003751451944
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-driving\\404\\resolved-config.json",
+      "sha256": "e6bcd763b03a026a1f797a5d9b34a91cd383777ae63a3b834deef79e5c3a22d9"
+    },
+    {
+      "case": "N8-B04-driving",
+      "seed": 505,
+      "targets": [
+        35.46000887865204,
+        35.941506315051996,
+        36.423003751451944
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-driving\\505\\resolved-config.json",
+      "sha256": "e6bcd763b03a026a1f797a5d9b34a91cd383777ae63a3b834deef79e5c3a22d9"
+    },
+    {
+      "case": "N8-B04-cycling",
+      "seed": 101,
+      "targets": [
+        2.121021070114483,
+        2.3973180886698264,
+        2.6736151072251704
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-cycling\\101\\resolved-config.json",
+      "sha256": "d58b22e976b027e26826996ac3bc923ccf8db6f2b8926c4e414dfa97f59400ac"
+    },
+    {
+      "case": "N8-B04-cycling",
+      "seed": 202,
+      "targets": [
+        2.121021070114483,
+        2.3973180886698264,
+        2.6736151072251704
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-cycling\\202\\resolved-config.json",
+      "sha256": "d58b22e976b027e26826996ac3bc923ccf8db6f2b8926c4e414dfa97f59400ac"
+    },
+    {
+      "case": "N8-B04-cycling",
+      "seed": 303,
+      "targets": [
+        2.121021070114483,
+        2.3973180886698264,
+        2.6736151072251704
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-cycling\\303\\resolved-config.json",
+      "sha256": "d58b22e976b027e26826996ac3bc923ccf8db6f2b8926c4e414dfa97f59400ac"
+    },
+    {
+      "case": "N8-B04-cycling",
+      "seed": 404,
+      "targets": [
+        2.121021070114483,
+        2.3973180886698264,
+        2.6736151072251704
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-cycling\\404\\resolved-config.json",
+      "sha256": "d58b22e976b027e26826996ac3bc923ccf8db6f2b8926c4e414dfa97f59400ac"
+    },
+    {
+      "case": "N8-B04-cycling",
+      "seed": 505,
+      "targets": [
+        2.121021070114483,
+        2.3973180886698264,
+        2.6736151072251704
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-cycling\\505\\resolved-config.json",
+      "sha256": "d58b22e976b027e26826996ac3bc923ccf8db6f2b8926c4e414dfa97f59400ac"
+    },
+    {
+      "case": "N8-B04-walking",
+      "seed": 101,
+      "targets": [
+        6.170813846050905,
+        6.321314570063409,
+        6.471815294075913
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-walking\\101\\resolved-config.json",
+      "sha256": "3b2393537ac36fd56b87ea2c593b0d96876dcb0e92d906755c6b045e11f55575"
+    },
+    {
+      "case": "N8-B04-walking",
+      "seed": 202,
+      "targets": [
+        6.170813846050905,
+        6.321314570063409,
+        6.471815294075913
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-walking\\202\\resolved-config.json",
+      "sha256": "3b2393537ac36fd56b87ea2c593b0d96876dcb0e92d906755c6b045e11f55575"
+    },
+    {
+      "case": "N8-B04-walking",
+      "seed": 303,
+      "targets": [
+        6.170813846050905,
+        6.321314570063409,
+        6.471815294075913
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-walking\\303\\resolved-config.json",
+      "sha256": "3b2393537ac36fd56b87ea2c593b0d96876dcb0e92d906755c6b045e11f55575"
+    },
+    {
+      "case": "N8-B04-walking",
+      "seed": 404,
+      "targets": [
+        6.170813846050905,
+        6.321314570063409,
+        6.471815294075913
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-walking\\404\\resolved-config.json",
+      "sha256": "3b2393537ac36fd56b87ea2c593b0d96876dcb0e92d906755c6b045e11f55575"
+    },
+    {
+      "case": "N8-B04-walking",
+      "seed": 505,
+      "targets": [
+        6.170813846050905,
+        6.321314570063409,
+        6.471815294075913
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B04-walking\\505\\resolved-config.json",
+      "sha256": "3b2393537ac36fd56b87ea2c593b0d96876dcb0e92d906755c6b045e11f55575"
+    },
+    {
+      "case": "N8-B08-driving",
+      "seed": 101,
+      "targets": [
+        160.76259834582785,
+        160.76259834582785,
+        160.76259834582785
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-driving\\101\\resolved-config.json",
+      "sha256": "5977bf8e350752021e3c034cfa3af199d2a97f6b4a6cc3f16963f474c98371ad"
+    },
+    {
+      "case": "N8-B08-driving",
+      "seed": 202,
+      "targets": [
+        160.76259834582785,
+        160.76259834582785,
+        160.76259834582785
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-driving\\202\\resolved-config.json",
+      "sha256": "5977bf8e350752021e3c034cfa3af199d2a97f6b4a6cc3f16963f474c98371ad"
+    },
+    {
+      "case": "N8-B08-driving",
+      "seed": 303,
+      "targets": [
+        160.76259834582785,
+        160.76259834582785,
+        160.76259834582785
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-driving\\303\\resolved-config.json",
+      "sha256": "5977bf8e350752021e3c034cfa3af199d2a97f6b4a6cc3f16963f474c98371ad"
+    },
+    {
+      "case": "N8-B08-driving",
+      "seed": 404,
+      "targets": [
+        160.76259834582785,
+        160.76259834582785,
+        160.76259834582785
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-driving\\404\\resolved-config.json",
+      "sha256": "5977bf8e350752021e3c034cfa3af199d2a97f6b4a6cc3f16963f474c98371ad"
+    },
+    {
+      "case": "N8-B08-driving",
+      "seed": 505,
+      "targets": [
+        160.76259834582785,
+        160.76259834582785,
+        160.76259834582785
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-driving\\505\\resolved-config.json",
+      "sha256": "5977bf8e350752021e3c034cfa3af199d2a97f6b4a6cc3f16963f474c98371ad"
+    },
+    {
+      "case": "N8-B08-cycling",
+      "seed": 101,
+      "targets": [
+        12.566909022084394,
+        13.270853236090694,
+        13.974797450096997
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-cycling\\101\\resolved-config.json",
+      "sha256": "2a6e44e5449b1965c25fe7f453b26f65aa4dce7ee66d3caac69ab9952ea49d8e"
+    },
+    {
+      "case": "N8-B08-cycling",
+      "seed": 202,
+      "targets": [
+        12.566909022084394,
+        13.270853236090694,
+        13.974797450096997
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-cycling\\202\\resolved-config.json",
+      "sha256": "2a6e44e5449b1965c25fe7f453b26f65aa4dce7ee66d3caac69ab9952ea49d8e"
+    },
+    {
+      "case": "N8-B08-cycling",
+      "seed": 303,
+      "targets": [
+        12.566909022084394,
+        13.270853236090694,
+        13.974797450096997
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-cycling\\303\\resolved-config.json",
+      "sha256": "2a6e44e5449b1965c25fe7f453b26f65aa4dce7ee66d3caac69ab9952ea49d8e"
+    },
+    {
+      "case": "N8-B08-cycling",
+      "seed": 404,
+      "targets": [
+        12.566909022084394,
+        13.270853236090694,
+        13.974797450096997
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-cycling\\404\\resolved-config.json",
+      "sha256": "2a6e44e5449b1965c25fe7f453b26f65aa4dce7ee66d3caac69ab9952ea49d8e"
+    },
+    {
+      "case": "N8-B08-cycling",
+      "seed": 505,
+      "targets": [
+        12.566909022084394,
+        13.270853236090694,
+        13.974797450096997
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-cycling\\505\\resolved-config.json",
+      "sha256": "2a6e44e5449b1965c25fe7f453b26f65aa4dce7ee66d3caac69ab9952ea49d8e"
+    },
+    {
+      "case": "N8-B08-walking",
+      "seed": 101,
+      "targets": [
+        15.615657383317249,
+        16.026167891697234,
+        16.436678400077216
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-walking\\101\\resolved-config.json",
+      "sha256": "aa7d6896c3250fdc824ad45f89eb54e3395381676e3a343565dad73d39443606"
+    },
+    {
+      "case": "N8-B08-walking",
+      "seed": 202,
+      "targets": [
+        15.615657383317249,
+        16.026167891697234,
+        16.436678400077216
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-walking\\202\\resolved-config.json",
+      "sha256": "aa7d6896c3250fdc824ad45f89eb54e3395381676e3a343565dad73d39443606"
+    },
+    {
+      "case": "N8-B08-walking",
+      "seed": 303,
+      "targets": [
+        15.615657383317249,
+        16.026167891697234,
+        16.436678400077216
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-walking\\303\\resolved-config.json",
+      "sha256": "aa7d6896c3250fdc824ad45f89eb54e3395381676e3a343565dad73d39443606"
+    },
+    {
+      "case": "N8-B08-walking",
+      "seed": 404,
+      "targets": [
+        15.615657383317249,
+        16.026167891697234,
+        16.436678400077216
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-walking\\404\\resolved-config.json",
+      "sha256": "aa7d6896c3250fdc824ad45f89eb54e3395381676e3a343565dad73d39443606"
+    },
+    {
+      "case": "N8-B08-walking",
+      "seed": 505,
+      "targets": [
+        15.615657383317249,
+        16.026167891697234,
+        16.436678400077216
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N8-B08-walking\\505\\resolved-config.json",
+      "sha256": "aa7d6896c3250fdc824ad45f89eb54e3395381676e3a343565dad73d39443606"
+    },
+    {
+      "case": "N20-B10-driving",
+      "seed": 101,
+      "targets": [
+        150.6328426057242,
+        151.53865499604703,
+        152.44446738636987
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-driving\\101\\resolved-config.json",
+      "sha256": "21db21f7b3d5efb9b795515ff804991da9548ffdced25beadde3719d2b1e4621"
+    },
+    {
+      "case": "N20-B10-driving",
+      "seed": 202,
+      "targets": [
+        150.6328426057242,
+        151.53865499604703,
+        152.44446738636987
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-driving\\202\\resolved-config.json",
+      "sha256": "21db21f7b3d5efb9b795515ff804991da9548ffdced25beadde3719d2b1e4621"
+    },
+    {
+      "case": "N20-B10-driving",
+      "seed": 303,
+      "targets": [
+        150.6328426057242,
+        151.53865499604703,
+        152.44446738636987
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-driving\\303\\resolved-config.json",
+      "sha256": "21db21f7b3d5efb9b795515ff804991da9548ffdced25beadde3719d2b1e4621"
+    },
+    {
+      "case": "N20-B10-driving",
+      "seed": 404,
+      "targets": [
+        150.6328426057242,
+        151.53865499604703,
+        152.44446738636987
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-driving\\404\\resolved-config.json",
+      "sha256": "21db21f7b3d5efb9b795515ff804991da9548ffdced25beadde3719d2b1e4621"
+    },
+    {
+      "case": "N20-B10-driving",
+      "seed": 505,
+      "targets": [
+        150.6328426057242,
+        151.53865499604703,
+        152.44446738636987
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-driving\\505\\resolved-config.json",
+      "sha256": "21db21f7b3d5efb9b795515ff804991da9548ffdced25beadde3719d2b1e4621"
+    },
+    {
+      "case": "N20-B10-cycling",
+      "seed": 101,
+      "targets": [
+        35.01500217976426,
+        38.02409603835606,
+        41.033189896947874
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-cycling\\101\\resolved-config.json",
+      "sha256": "d624bd71a802c2bb9561935d89725a9400eebd565fab5a5569600b1ed74e68e0"
+    },
+    {
+      "case": "N20-B10-cycling",
+      "seed": 202,
+      "targets": [
+        35.01500217976426,
+        38.02409603835606,
+        41.033189896947874
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-cycling\\202\\resolved-config.json",
+      "sha256": "d624bd71a802c2bb9561935d89725a9400eebd565fab5a5569600b1ed74e68e0"
+    },
+    {
+      "case": "N20-B10-cycling",
+      "seed": 303,
+      "targets": [
+        35.01500217976426,
+        38.02409603835606,
+        41.033189896947874
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-cycling\\303\\resolved-config.json",
+      "sha256": "d624bd71a802c2bb9561935d89725a9400eebd565fab5a5569600b1ed74e68e0"
+    },
+    {
+      "case": "N20-B10-cycling",
+      "seed": 404,
+      "targets": [
+        35.01500217976426,
+        38.02409603835606,
+        41.033189896947874
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-cycling\\404\\resolved-config.json",
+      "sha256": "d624bd71a802c2bb9561935d89725a9400eebd565fab5a5569600b1ed74e68e0"
+    },
+    {
+      "case": "N20-B10-cycling",
+      "seed": 505,
+      "targets": [
+        35.01500217976426,
+        38.02409603835606,
+        41.033189896947874
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-cycling\\505\\resolved-config.json",
+      "sha256": "d624bd71a802c2bb9561935d89725a9400eebd565fab5a5569600b1ed74e68e0"
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 101,
+      "targets": [
+        68.81855500359737,
+        70.69966347261396,
+        72.58077194163056
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-walking\\101\\resolved-config.json",
+      "sha256": "ee934bf6943b636db902b3024c9b892352ef52429e8b68216c3d81c4c3ebb456"
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 202,
+      "targets": [
+        68.81855500359737,
+        70.69966347261396,
+        72.58077194163056
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-walking\\202\\resolved-config.json",
+      "sha256": "ee934bf6943b636db902b3024c9b892352ef52429e8b68216c3d81c4c3ebb456"
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 303,
+      "targets": [
+        68.81855500359737,
+        70.69966347261396,
+        72.58077194163056
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-walking\\303\\resolved-config.json",
+      "sha256": "ee934bf6943b636db902b3024c9b892352ef52429e8b68216c3d81c4c3ebb456"
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 404,
+      "targets": [
+        68.81855500359737,
+        70.69966347261396,
+        72.58077194163056
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-walking\\404\\resolved-config.json",
+      "sha256": "ee934bf6943b636db902b3024c9b892352ef52429e8b68216c3d81c4c3ebb456"
+    },
+    {
+      "case": "N20-B10-walking",
+      "seed": 505,
+      "targets": [
+        68.81855500359737,
+        70.69966347261396,
+        72.58077194163056
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B10-walking\\505\\resolved-config.json",
+      "sha256": "ee934bf6943b636db902b3024c9b892352ef52429e8b68216c3d81c4c3ebb456"
+    },
+    {
+      "case": "N20-B04-driving",
+      "seed": 101,
+      "targets": [
+        70.8459478862698,
+        71.88620928996195,
+        72.92647069365411
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-driving\\101\\resolved-config.json",
+      "sha256": "127365e25b1705aff56c09a1d98cb81d05c100bb399f18508367eb3d996dacf4"
+    },
+    {
+      "case": "N20-B04-driving",
+      "seed": 202,
+      "targets": [
+        70.8459478862698,
+        71.88620928996195,
+        72.92647069365411
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-driving\\202\\resolved-config.json",
+      "sha256": "127365e25b1705aff56c09a1d98cb81d05c100bb399f18508367eb3d996dacf4"
+    },
+    {
+      "case": "N20-B04-driving",
+      "seed": 303,
+      "targets": [
+        70.8459478862698,
+        71.88620928996195,
+        72.92647069365411
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-driving\\303\\resolved-config.json",
+      "sha256": "127365e25b1705aff56c09a1d98cb81d05c100bb399f18508367eb3d996dacf4"
+    },
+    {
+      "case": "N20-B04-driving",
+      "seed": 404,
+      "targets": [
+        70.8459478862698,
+        71.88620928996195,
+        72.92647069365411
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-driving\\404\\resolved-config.json",
+      "sha256": "127365e25b1705aff56c09a1d98cb81d05c100bb399f18508367eb3d996dacf4"
+    },
+    {
+      "case": "N20-B04-driving",
+      "seed": 505,
+      "targets": [
+        70.8459478862698,
+        71.88620928996195,
+        72.92647069365411
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-driving\\505\\resolved-config.json",
+      "sha256": "127365e25b1705aff56c09a1d98cb81d05c100bb399f18508367eb3d996dacf4"
+    },
+    {
+      "case": "N20-B04-cycling",
+      "seed": 101,
+      "targets": [
+        5.787318691486091,
+        6.7896756513650605,
+        7.792032611244031
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-cycling\\101\\resolved-config.json",
+      "sha256": "1cb5db2cc0d34b335b33fa67675034870eeacbc5eda885315283b263e04a4b56"
+    },
+    {
+      "case": "N20-B04-cycling",
+      "seed": 202,
+      "targets": [
+        5.787318691486091,
+        6.7896756513650605,
+        7.792032611244031
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-cycling\\202\\resolved-config.json",
+      "sha256": "1cb5db2cc0d34b335b33fa67675034870eeacbc5eda885315283b263e04a4b56"
+    },
+    {
+      "case": "N20-B04-cycling",
+      "seed": 303,
+      "targets": [
+        5.787318691486091,
+        6.7896756513650605,
+        7.792032611244031
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-cycling\\303\\resolved-config.json",
+      "sha256": "1cb5db2cc0d34b335b33fa67675034870eeacbc5eda885315283b263e04a4b56"
+    },
+    {
+      "case": "N20-B04-cycling",
+      "seed": 404,
+      "targets": [
+        5.787318691486091,
+        6.7896756513650605,
+        7.792032611244031
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-cycling\\404\\resolved-config.json",
+      "sha256": "1cb5db2cc0d34b335b33fa67675034870eeacbc5eda885315283b263e04a4b56"
+    },
+    {
+      "case": "N20-B04-cycling",
+      "seed": 505,
+      "targets": [
+        5.787318691486091,
+        6.7896756513650605,
+        7.792032611244031
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-cycling\\505\\resolved-config.json",
+      "sha256": "1cb5db2cc0d34b335b33fa67675034870eeacbc5eda885315283b263e04a4b56"
+    },
+    {
+      "case": "N20-B04-walking",
+      "seed": 101,
+      "targets": [
+        16.200771113567512,
+        16.355151321156164,
+        16.509531528744816
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-walking\\101\\resolved-config.json",
+      "sha256": "dcc66e9fca6aa6b8d4260f5fbe9c5094a2bb18fd4d0920daa00b2cc324b62ab0"
+    },
+    {
+      "case": "N20-B04-walking",
+      "seed": 202,
+      "targets": [
+        16.200771113567512,
+        16.355151321156164,
+        16.509531528744816
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-walking\\202\\resolved-config.json",
+      "sha256": "dcc66e9fca6aa6b8d4260f5fbe9c5094a2bb18fd4d0920daa00b2cc324b62ab0"
+    },
+    {
+      "case": "N20-B04-walking",
+      "seed": 303,
+      "targets": [
+        16.200771113567512,
+        16.355151321156164,
+        16.509531528744816
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-walking\\303\\resolved-config.json",
+      "sha256": "dcc66e9fca6aa6b8d4260f5fbe9c5094a2bb18fd4d0920daa00b2cc324b62ab0"
+    },
+    {
+      "case": "N20-B04-walking",
+      "seed": 404,
+      "targets": [
+        16.200771113567512,
+        16.355151321156164,
+        16.509531528744816
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-walking\\404\\resolved-config.json",
+      "sha256": "dcc66e9fca6aa6b8d4260f5fbe9c5094a2bb18fd4d0920daa00b2cc324b62ab0"
+    },
+    {
+      "case": "N20-B04-walking",
+      "seed": 505,
+      "targets": [
+        16.200771113567512,
+        16.355151321156164,
+        16.509531528744816
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B04-walking\\505\\resolved-config.json",
+      "sha256": "dcc66e9fca6aa6b8d4260f5fbe9c5094a2bb18fd4d0920daa00b2cc324b62ab0"
+    },
+    {
+      "case": "N20-B08-driving",
+      "seed": 101,
+      "targets": [
+        235.149741543006,
+        238.21602593524102,
+        241.282310327476
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-driving\\101\\resolved-config.json",
+      "sha256": "1cbc1df5ba37264b658d03c32749b889d929ce811fdad94572d28ce118225b4e"
+    },
+    {
+      "case": "N20-B08-driving",
+      "seed": 202,
+      "targets": [
+        235.149741543006,
+        238.21602593524102,
+        241.282310327476
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-driving\\202\\resolved-config.json",
+      "sha256": "1cbc1df5ba37264b658d03c32749b889d929ce811fdad94572d28ce118225b4e"
+    },
+    {
+      "case": "N20-B08-driving",
+      "seed": 303,
+      "targets": [
+        235.149741543006,
+        238.21602593524102,
+        241.282310327476
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-driving\\303\\resolved-config.json",
+      "sha256": "1cbc1df5ba37264b658d03c32749b889d929ce811fdad94572d28ce118225b4e"
+    },
+    {
+      "case": "N20-B08-driving",
+      "seed": 404,
+      "targets": [
+        235.149741543006,
+        238.21602593524102,
+        241.282310327476
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-driving\\404\\resolved-config.json",
+      "sha256": "1cbc1df5ba37264b658d03c32749b889d929ce811fdad94572d28ce118225b4e"
+    },
+    {
+      "case": "N20-B08-driving",
+      "seed": 505,
+      "targets": [
+        235.149741543006,
+        238.21602593524102,
+        241.282310327476
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-driving\\505\\resolved-config.json",
+      "sha256": "1cbc1df5ba37264b658d03c32749b889d929ce811fdad94572d28ce118225b4e"
+    },
+    {
+      "case": "N20-B08-cycling",
+      "seed": 101,
+      "targets": [
+        25.845071686901246,
+        31.091310092705385,
+        36.33754849850953
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-cycling\\101\\resolved-config.json",
+      "sha256": "87842b1272b1a5897fed740b679ba85235a549761006c07c6498449f71fee519"
+    },
+    {
+      "case": "N20-B08-cycling",
+      "seed": 202,
+      "targets": [
+        25.845071686901246,
+        31.091310092705385,
+        36.33754849850953
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-cycling\\202\\resolved-config.json",
+      "sha256": "87842b1272b1a5897fed740b679ba85235a549761006c07c6498449f71fee519"
+    },
+    {
+      "case": "N20-B08-cycling",
+      "seed": 303,
+      "targets": [
+        25.845071686901246,
+        31.091310092705385,
+        36.33754849850953
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-cycling\\303\\resolved-config.json",
+      "sha256": "87842b1272b1a5897fed740b679ba85235a549761006c07c6498449f71fee519"
+    },
+    {
+      "case": "N20-B08-cycling",
+      "seed": 404,
+      "targets": [
+        25.845071686901246,
+        31.091310092705385,
+        36.33754849850953
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-cycling\\404\\resolved-config.json",
+      "sha256": "87842b1272b1a5897fed740b679ba85235a549761006c07c6498449f71fee519"
+    },
+    {
+      "case": "N20-B08-cycling",
+      "seed": 505,
+      "targets": [
+        25.845071686901246,
+        31.091310092705385,
+        36.33754849850953
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-cycling\\505\\resolved-config.json",
+      "sha256": "87842b1272b1a5897fed740b679ba85235a549761006c07c6498449f71fee519"
+    },
+    {
+      "case": "N20-B08-walking",
+      "seed": 101,
+      "targets": [
+        33.92298066523779,
+        34.649006604755556,
+        35.375032544273324
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-walking\\101\\resolved-config.json",
+      "sha256": "b8fcbe06575429343e4ecde0c5a20ae0f6bf5a66c3326865f50c2e0be9e18f97"
+    },
+    {
+      "case": "N20-B08-walking",
+      "seed": 202,
+      "targets": [
+        33.92298066523779,
+        34.649006604755556,
+        35.375032544273324
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-walking\\202\\resolved-config.json",
+      "sha256": "b8fcbe06575429343e4ecde0c5a20ae0f6bf5a66c3326865f50c2e0be9e18f97"
+    },
+    {
+      "case": "N20-B08-walking",
+      "seed": 303,
+      "targets": [
+        33.92298066523779,
+        34.649006604755556,
+        35.375032544273324
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-walking\\303\\resolved-config.json",
+      "sha256": "b8fcbe06575429343e4ecde0c5a20ae0f6bf5a66c3326865f50c2e0be9e18f97"
+    },
+    {
+      "case": "N20-B08-walking",
+      "seed": 404,
+      "targets": [
+        33.92298066523779,
+        34.649006604755556,
+        35.375032544273324
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-walking\\404\\resolved-config.json",
+      "sha256": "b8fcbe06575429343e4ecde0c5a20ae0f6bf5a66c3326865f50c2e0be9e18f97"
+    },
+    {
+      "case": "N20-B08-walking",
+      "seed": 505,
+      "targets": [
+        33.92298066523779,
+        34.649006604755556,
+        35.375032544273324
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N20-B08-walking\\505\\resolved-config.json",
+      "sha256": "b8fcbe06575429343e4ecde0c5a20ae0f6bf5a66c3326865f50c2e0be9e18f97"
+    },
+    {
+      "case": "N50-B10-driving",
+      "seed": 101,
+      "targets": [
+        260.001701688033,
+        260.65625605336396,
+        261.3108104186949
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-driving\\101\\resolved-config.json",
+      "sha256": "1a525d1de30f1dc940323725f2df53ab9a639b5c3c1b8a8871565315ea01eba1"
+    },
+    {
+      "case": "N50-B10-driving",
+      "seed": 202,
+      "targets": [
+        260.001701688033,
+        260.65625605336396,
+        261.3108104186949
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-driving\\202\\resolved-config.json",
+      "sha256": "1a525d1de30f1dc940323725f2df53ab9a639b5c3c1b8a8871565315ea01eba1"
+    },
+    {
+      "case": "N50-B10-driving",
+      "seed": 303,
+      "targets": [
+        260.001701688033,
+        260.65625605336396,
+        261.3108104186949
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-driving\\303\\resolved-config.json",
+      "sha256": "1a525d1de30f1dc940323725f2df53ab9a639b5c3c1b8a8871565315ea01eba1"
+    },
+    {
+      "case": "N50-B10-driving",
+      "seed": 404,
+      "targets": [
+        260.001701688033,
+        260.65625605336396,
+        261.3108104186949
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-driving\\404\\resolved-config.json",
+      "sha256": "1a525d1de30f1dc940323725f2df53ab9a639b5c3c1b8a8871565315ea01eba1"
+    },
+    {
+      "case": "N50-B10-driving",
+      "seed": 505,
+      "targets": [
+        260.001701688033,
+        260.65625605336396,
+        261.3108104186949
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-driving\\505\\resolved-config.json",
+      "sha256": "1a525d1de30f1dc940323725f2df53ab9a639b5c3c1b8a8871565315ea01eba1"
+    },
+    {
+      "case": "N50-B10-cycling",
+      "seed": 101,
+      "targets": [
+        73.86585890283506,
+        79.46670213178524,
+        85.06754536073541
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-cycling\\101\\resolved-config.json",
+      "sha256": "3faf2884ff9cadcc6bf5d3941aab810f634597bd72fde3c65590f3c1e888cce2"
+    },
+    {
+      "case": "N50-B10-cycling",
+      "seed": 202,
+      "targets": [
+        73.86585890283506,
+        79.46670213178524,
+        85.06754536073541
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-cycling\\202\\resolved-config.json",
+      "sha256": "3faf2884ff9cadcc6bf5d3941aab810f634597bd72fde3c65590f3c1e888cce2"
+    },
+    {
+      "case": "N50-B10-cycling",
+      "seed": 303,
+      "targets": [
+        73.86585890283506,
+        79.46670213178524,
+        85.06754536073541
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-cycling\\303\\resolved-config.json",
+      "sha256": "3faf2884ff9cadcc6bf5d3941aab810f634597bd72fde3c65590f3c1e888cce2"
+    },
+    {
+      "case": "N50-B10-cycling",
+      "seed": 404,
+      "targets": [
+        73.86585890283506,
+        79.46670213178524,
+        85.06754536073541
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-cycling\\404\\resolved-config.json",
+      "sha256": "3faf2884ff9cadcc6bf5d3941aab810f634597bd72fde3c65590f3c1e888cce2"
+    },
+    {
+      "case": "N50-B10-cycling",
+      "seed": 505,
+      "targets": [
+        73.86585890283506,
+        79.46670213178524,
+        85.06754536073541
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B10-cycling\\505\\resolved-config.json",
+      "sha256": "3faf2884ff9cadcc6bf5d3941aab810f634597bd72fde3c65590f3c1e888cce2"
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 101,
+      "targets": [
+        166.81239100286666,
+        171.15341392143236,
+        175.49443683999806
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B10-walking\\101\\resolved-config.json",
+      "sha256": "2c3097032c3f47dd831649591f3aab2216f65b6927058fb5ec50cd7807420c0a"
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 202,
+      "targets": [
+        166.81239100286666,
+        171.15341392143236,
+        175.49443683999806
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B10-walking\\202\\resolved-config.json",
+      "sha256": "2c3097032c3f47dd831649591f3aab2216f65b6927058fb5ec50cd7807420c0a"
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 303,
+      "targets": [
+        166.81239100286666,
+        171.15341392143236,
+        175.49443683999806
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B10-walking\\303\\resolved-config.json",
+      "sha256": "2c3097032c3f47dd831649591f3aab2216f65b6927058fb5ec50cd7807420c0a"
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 404,
+      "targets": [
+        166.81239100286666,
+        171.15341392143236,
+        175.49443683999806
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B10-walking\\404\\resolved-config.json",
+      "sha256": "2c3097032c3f47dd831649591f3aab2216f65b6927058fb5ec50cd7807420c0a"
+    },
+    {
+      "case": "N50-B10-walking",
+      "seed": 505,
+      "targets": [
+        166.81239100286666,
+        171.15341392143236,
+        175.49443683999806
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B10-walking\\505\\resolved-config.json",
+      "sha256": "2c3097032c3f47dd831649591f3aab2216f65b6927058fb5ec50cd7807420c0a"
+    },
+    {
+      "case": "N50-B04-driving",
+      "seed": 101,
+      "targets": [
+        125.29302043839674,
+        126.12294408880345,
+        126.95286773921015
+      ],
+      "config": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\101\\resolved-config.json",
+      "sha256": "52b68bab93f141267d2e76dbdc8b123f704e15182f2a728c5ad3c4ff23026f57"
+    },
+    {
+      "case": "N50-B04-driving",
+      "seed": 202,
+      "targets": [
+        125.29302043839674,
+        126.12294408880345,
+        126.95286773921015
+      ],
+      "config": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\202\\resolved-config.json",
+      "sha256": "52b68bab93f141267d2e76dbdc8b123f704e15182f2a728c5ad3c4ff23026f57"
+    },
+    {
+      "case": "N50-B04-driving",
+      "seed": 303,
+      "targets": [
+        125.29302043839674,
+        126.12294408880345,
+        126.95286773921015
+      ],
+      "config": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\303\\resolved-config.json",
+      "sha256": "52b68bab93f141267d2e76dbdc8b123f704e15182f2a728c5ad3c4ff23026f57"
+    },
+    {
+      "case": "N50-B04-driving",
+      "seed": 404,
+      "targets": [
+        125.29302043839674,
+        126.12294408880345,
+        126.95286773921015
+      ],
+      "config": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\404\\resolved-config.json",
+      "sha256": "52b68bab93f141267d2e76dbdc8b123f704e15182f2a728c5ad3c4ff23026f57"
+    },
+    {
+      "case": "N50-B04-driving",
+      "seed": 505,
+      "targets": [
+        125.29302043839674,
+        126.12294408880345,
+        126.95286773921015
+      ],
+      "config": "outputs\\arc\\scientific-final-20261206-logical-od-recovery-r7\\cases\\N50-B04-driving\\505\\resolved-config.json",
+      "sha256": "52b68bab93f141267d2e76dbdc8b123f704e15182f2a728c5ad3c4ff23026f57"
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 101,
+      "targets": [
+        15.875139821329975,
+        16.815922367525477,
+        17.75670491372098
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B04-cycling\\101\\resolved-config.json",
+      "sha256": "cd146f76a019a0b33b409aabf727aa19e1ae7a90c32a49b2d363fd264255274f"
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 202,
+      "targets": [
+        15.875139821329975,
+        16.815922367525477,
+        17.75670491372098
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B04-cycling\\202\\resolved-config.json",
+      "sha256": "cd146f76a019a0b33b409aabf727aa19e1ae7a90c32a49b2d363fd264255274f"
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 303,
+      "targets": [
+        15.875139821329975,
+        16.815922367525477,
+        17.75670491372098
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B04-cycling\\303\\resolved-config.json",
+      "sha256": "cd146f76a019a0b33b409aabf727aa19e1ae7a90c32a49b2d363fd264255274f"
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 404,
+      "targets": [
+        15.875139821329975,
+        16.815922367525477,
+        17.75670491372098
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B04-cycling\\404\\resolved-config.json",
+      "sha256": "cd146f76a019a0b33b409aabf727aa19e1ae7a90c32a49b2d363fd264255274f"
+    },
+    {
+      "case": "N50-B04-cycling",
+      "seed": 505,
+      "targets": [
+        15.875139821329975,
+        16.815922367525477,
+        17.75670491372098
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-pending-recovery-r4\\cases\\N50-B04-cycling\\505\\resolved-config.json",
+      "sha256": "cd146f76a019a0b33b409aabf727aa19e1ae7a90c32a49b2d363fd264255274f"
+    },
+    {
+      "case": "N50-B04-walking",
+      "seed": 101,
+      "targets": [
+        34.346876197344606,
+        34.78338862897606,
+        35.21990106060752
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-b04-recovery\\cases\\N50-B04-walking\\101\\resolved-config.json",
+      "sha256": "011a561e247b5a471944d80ec76a650a882efac7c18d7a5cb729950efc6c49e6"
+    },
+    {
+      "case": "N50-B04-walking",
+      "seed": 202,
+      "targets": [
+        34.346876197344606,
+        34.78338862897606,
+        35.21990106060752
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-b04-recovery\\cases\\N50-B04-walking\\202\\resolved-config.json",
+      "sha256": "011a561e247b5a471944d80ec76a650a882efac7c18d7a5cb729950efc6c49e6"
+    },
+    {
+      "case": "N50-B04-walking",
+      "seed": 303,
+      "targets": [
+        34.346876197344606,
+        34.78338862897606,
+        35.21990106060752
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-b04-recovery\\cases\\N50-B04-walking\\303\\resolved-config.json",
+      "sha256": "011a561e247b5a471944d80ec76a650a882efac7c18d7a5cb729950efc6c49e6"
+    },
+    {
+      "case": "N50-B04-walking",
+      "seed": 404,
+      "targets": [
+        34.346876197344606,
+        34.78338862897606,
+        35.21990106060752
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-b04-recovery\\cases\\N50-B04-walking\\404\\resolved-config.json",
+      "sha256": "011a561e247b5a471944d80ec76a650a882efac7c18d7a5cb729950efc6c49e6"
+    },
+    {
+      "case": "N50-B04-walking",
+      "seed": 505,
+      "targets": [
+        34.346876197344606,
+        34.78338862897606,
+        35.21990106060752
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-b04-recovery\\cases\\N50-B04-walking\\505\\resolved-config.json",
+      "sha256": "011a561e247b5a471944d80ec76a650a882efac7c18d7a5cb729950efc6c49e6"
+    },
+    {
+      "case": "N50-B08-driving",
+      "seed": 101,
+      "targets": [
+        329.56151305367183,
+        337.7730069976957,
+        345.9845009417195
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-driving\\101\\resolved-config.json",
+      "sha256": "3a1db9e0bcf2b3dbe18bb59ef19a05defabe5aac2cc0cb1dd147a36f03d397f2"
+    },
+    {
+      "case": "N50-B08-driving",
+      "seed": 202,
+      "targets": [
+        329.56151305367183,
+        337.7730069976957,
+        345.9845009417195
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-driving\\202\\resolved-config.json",
+      "sha256": "3a1db9e0bcf2b3dbe18bb59ef19a05defabe5aac2cc0cb1dd147a36f03d397f2"
+    },
+    {
+      "case": "N50-B08-driving",
+      "seed": 303,
+      "targets": [
+        329.56151305367183,
+        337.7730069976957,
+        345.9845009417195
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-driving\\303\\resolved-config.json",
+      "sha256": "3a1db9e0bcf2b3dbe18bb59ef19a05defabe5aac2cc0cb1dd147a36f03d397f2"
+    },
+    {
+      "case": "N50-B08-driving",
+      "seed": 404,
+      "targets": [
+        329.56151305367183,
+        337.7730069976957,
+        345.9845009417195
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-driving\\404\\resolved-config.json",
+      "sha256": "3a1db9e0bcf2b3dbe18bb59ef19a05defabe5aac2cc0cb1dd147a36f03d397f2"
+    },
+    {
+      "case": "N50-B08-driving",
+      "seed": 505,
+      "targets": [
+        329.56151305367183,
+        337.7730069976957,
+        345.9845009417195
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-driving\\505\\resolved-config.json",
+      "sha256": "3a1db9e0bcf2b3dbe18bb59ef19a05defabe5aac2cc0cb1dd147a36f03d397f2"
+    },
+    {
+      "case": "N50-B08-cycling",
+      "seed": 101,
+      "targets": [
+        45.78007237180947,
+        50.7971938065164,
+        55.814315241223326
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-cycling\\101\\resolved-config.json",
+      "sha256": "e00709adf46756ac6d050711857eb424c4cc8e70b6d073bf0efc9d0a1de24c3e"
+    },
+    {
+      "case": "N50-B08-cycling",
+      "seed": 202,
+      "targets": [
+        45.78007237180947,
+        50.7971938065164,
+        55.814315241223326
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-cycling\\202\\resolved-config.json",
+      "sha256": "e00709adf46756ac6d050711857eb424c4cc8e70b6d073bf0efc9d0a1de24c3e"
+    },
+    {
+      "case": "N50-B08-cycling",
+      "seed": 303,
+      "targets": [
+        45.78007237180947,
+        50.7971938065164,
+        55.814315241223326
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-cycling\\303\\resolved-config.json",
+      "sha256": "e00709adf46756ac6d050711857eb424c4cc8e70b6d073bf0efc9d0a1de24c3e"
+    },
+    {
+      "case": "N50-B08-cycling",
+      "seed": 404,
+      "targets": [
+        45.78007237180947,
+        50.7971938065164,
+        55.814315241223326
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-cycling\\404\\resolved-config.json",
+      "sha256": "e00709adf46756ac6d050711857eb424c4cc8e70b6d073bf0efc9d0a1de24c3e"
+    },
+    {
+      "case": "N50-B08-cycling",
+      "seed": 505,
+      "targets": [
+        45.78007237180947,
+        50.7971938065164,
+        55.814315241223326
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-cycling\\505\\resolved-config.json",
+      "sha256": "e00709adf46756ac6d050711857eb424c4cc8e70b6d073bf0efc9d0a1de24c3e"
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 101,
+      "targets": [
+        77.26969672096168,
+        79.34263761310464,
+        81.41557850524761
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-walking\\101\\resolved-config.json",
+      "sha256": "2079e45a82a9b270d279948990cc9271a960470030a38308ee5cd14761848e5e"
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 202,
+      "targets": [
+        77.26969672096168,
+        79.34263761310464,
+        81.41557850524761
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-walking\\202\\resolved-config.json",
+      "sha256": "2079e45a82a9b270d279948990cc9271a960470030a38308ee5cd14761848e5e"
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 303,
+      "targets": [
+        77.26969672096168,
+        79.34263761310464,
+        81.41557850524761
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-walking\\303\\resolved-config.json",
+      "sha256": "2079e45a82a9b270d279948990cc9271a960470030a38308ee5cd14761848e5e"
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 404,
+      "targets": [
+        77.26969672096168,
+        79.34263761310464,
+        81.41557850524761
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-walking\\404\\resolved-config.json",
+      "sha256": "2079e45a82a9b270d279948990cc9271a960470030a38308ee5cd14761848e5e"
+    },
+    {
+      "case": "N50-B08-walking",
+      "seed": 505,
+      "targets": [
+        77.26969672096168,
+        79.34263761310464,
+        81.41557850524761
+      ],
+      "config": "outputs\\arc\\scientific-final-20261205-unified-r3\\cases\\N50-B08-walking\\505\\resolved-config.json",
+      "sha256": "2079e45a82a9b270d279948990cc9271a960470030a38308ee5cd14761848e5e"
+    }
+  ]
+}

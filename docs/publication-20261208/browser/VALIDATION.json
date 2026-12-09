@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "checks": [
+    "N50-B10-driving-101 epsilon lines",
+    "N50-B10-driving-101 preserved map",
+    "N50 empty stays zero",
+    "external witness does not alter own HV",
+    "N8-B10-driving-101 epsilon lines",
+    "N8-B10-driving-101 preserved map",
+    "N8 targets attained",
+    "own point geometry remains selectable",
+    "N20-B04-driving-101 epsilon lines",
+    "N20-B04-driving-101 preserved map",
+    "N8-B10-driving-101 epsilon lines",
+    "N8-B10-driving-101 preserved map",
+    "N8 targets attained",
+    "own point geometry remains selectable",
+    "N8-B04-driving-101 epsilon lines",
+    "N8-B04-driving-101 preserved map",
+    "N8 targets attained",
+    "singleton B remains a point with HV",
+    "zoom preserves archived objectives",
+    "individual tours",
+    "repeated playback",
+    "no overflow 1366",
+    "no overflow 1920",
+    "SVG and high-resolution PNG downloaded",
+    "direct local file loading",
+    "no browser exceptions"
+  ],
+  "errors": [],
+  "local_entry": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\research-explorer\\index.html"
+}

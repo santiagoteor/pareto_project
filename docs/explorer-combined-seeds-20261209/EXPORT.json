@@ -1,0 +1,1256 @@
+{
+  "cases": 27,
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "projection": "strict raw objectives; exact ties retain all seed/method/physical provenances",
+  "receipts": [
+    {
+      "case": "N20-B04-cycling",
+      "identity": "40e4c5a7181a483d2bb23fe0fdf17f3772e997f7dc3a22f9a166244205088a10",
+      "identity_bytes": 33900,
+      "front_bytes": 126156,
+      "counts": {
+        "A": {
+          "own_physical": 2,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "B": {
+          "own_physical": 47,
+          "own_records": 116,
+          "front_physical": 25,
+          "front_vectors": 25
+        },
+        "weighted_sum": {
+          "own_physical": 741,
+          "own_records": 1180,
+          "front_physical": 248,
+          "front_vectors": 248
+        },
+        "epsilon_constraint": {
+          "own_physical": 812,
+          "own_records": 1156,
+          "front_physical": 241,
+          "front_vectors": 241
+        },
+        "both": {
+          "own_physical": 1187,
+          "own_records": 2336,
+          "front_physical": 248,
+          "front_vectors": 248
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 1,
+        "B": 25,
+        "weighted_sum": 248,
+        "epsilon_constraint": 241,
+        "both": 248
+      }
+    },
+    {
+      "case": "N20-B04-driving",
+      "identity": "509f32863dce9f34d9826e72176b9b05fb7c7773072c26511152890f2185e1f2",
+      "identity_bytes": 11968,
+      "front_bytes": 3112,
+      "counts": {
+        "A": {
+          "own_physical": 5,
+          "own_records": 5,
+          "front_physical": 3,
+          "front_vectors": 2
+        },
+        "B": {
+          "own_physical": 10,
+          "own_records": 10,
+          "front_physical": 5,
+          "front_vectors": 4
+        },
+        "weighted_sum": {
+          "own_physical": 43,
+          "own_records": 43,
+          "front_physical": 12,
+          "front_vectors": 6
+        },
+        "epsilon_constraint": {
+          "own_physical": 2,
+          "own_records": 2,
+          "front_physical": 2,
+          "front_vectors": 2
+        },
+        "both": {
+          "own_physical": 45,
+          "own_records": 45,
+          "front_physical": 12,
+          "front_vectors": 6
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 2,
+        "B": 4,
+        "weighted_sum": 6,
+        "epsilon_constraint": 2,
+        "both": 6
+      }
+    },
+    {
+      "case": "N20-B04-walking",
+      "identity": "134b1ef15b0df7e4b297fd7275b7be2f82d9b140bbf202a0adcb656976d822d3",
+      "identity_bytes": 12268,
+      "front_bytes": 3976,
+      "counts": {
+        "A": {
+          "own_physical": 4,
+          "own_records": 5,
+          "front_physical": 4,
+          "front_vectors": 2
+        },
+        "B": {
+          "own_physical": 8,
+          "own_records": 10,
+          "front_physical": 8,
+          "front_vectors": 4
+        },
+        "weighted_sum": {
+          "own_physical": 917,
+          "own_records": 1113,
+          "front_physical": 486,
+          "front_vectors": 6
+        },
+        "epsilon_constraint": {
+          "own_physical": 350,
+          "own_records": 422,
+          "front_physical": 295,
+          "front_vectors": 5
+        },
+        "both": {
+          "own_physical": 1030,
+          "own_records": 1535,
+          "front_physical": 494,
+          "front_vectors": 6
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 2,
+        "B": 4,
+        "weighted_sum": 6,
+        "epsilon_constraint": 5,
+        "both": 6
+      }
+    },
+    {
+      "case": "N20-B08-cycling",
+      "identity": "cf093ab43aacebf628194ccb90429b5ed9c81e74b95f2e36e894228660f2b6a4",
+      "identity_bytes": 27636,
+      "front_bytes": 82340,
+      "counts": {
+        "A": {
+          "own_physical": 4,
+          "own_records": 5,
+          "front_physical": 3,
+          "front_vectors": 3
+        },
+        "B": {
+          "own_physical": 143,
+          "own_records": 165,
+          "front_physical": 56,
+          "front_vectors": 56
+        },
+        "weighted_sum": {
+          "own_physical": 653,
+          "own_records": 1003,
+          "front_physical": 214,
+          "front_vectors": 140
+        },
+        "epsilon_constraint": {
+          "own_physical": 610,
+          "own_records": 845,
+          "front_physical": 190,
+          "front_vectors": 143
+        },
+        "both": {
+          "own_physical": 934,
+          "own_records": 1848,
+          "front_physical": 223,
+          "front_vectors": 140
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 3,
+        "B": 56,
+        "weighted_sum": 140,
+        "epsilon_constraint": 143,
+        "both": 140
+      }
+    },
+    {
+      "case": "N20-B08-driving",
+      "identity": "4247397bebf08da93859e8fe567d20c28263b589850be2fe4fc5a74d1a1cd498",
+      "identity_bytes": 11980,
+      "front_bytes": 2652,
+      "counts": {
+        "A": {
+          "own_physical": 5,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "B": {
+          "own_physical": 10,
+          "own_records": 10,
+          "front_physical": 2,
+          "front_vectors": 2
+        },
+        "weighted_sum": {
+          "own_physical": 17,
+          "own_records": 20,
+          "front_physical": 5,
+          "front_vectors": 5
+        },
+        "epsilon_constraint": {
+          "own_physical": 11,
+          "own_records": 16,
+          "front_physical": 5,
+          "front_vectors": 5
+        },
+        "both": {
+          "own_physical": 23,
+          "own_records": 36,
+          "front_physical": 5,
+          "front_vectors": 5
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 1,
+        "B": 2,
+        "weighted_sum": 5,
+        "epsilon_constraint": 5,
+        "both": 5
+      }
+    },
+    {
+      "case": "N20-B08-walking",
+      "identity": "3b0e46f7f16c776bd79ee32680cbc4d6e859992cef839474bd6a06837aab31bc",
+      "identity_bytes": 16976,
+      "front_bytes": 46460,
+      "counts": {
+        "A": {
+          "own_physical": 5,
+          "own_records": 5,
+          "front_physical": 5,
+          "front_vectors": 3
+        },
+        "B": {
+          "own_physical": 161,
+          "own_records": 161,
+          "front_physical": 97,
+          "front_vectors": 68
+        },
+        "weighted_sum": {
+          "own_physical": 6890,
+          "own_records": 11987,
+          "front_physical": 3590,
+          "front_vectors": 74
+        },
+        "epsilon_constraint": {
+          "own_physical": 5695,
+          "own_records": 9808,
+          "front_physical": 2349,
+          "front_vectors": 49
+        },
+        "both": {
+          "own_physical": 8181,
+          "own_records": 21795,
+          "front_physical": 3904,
+          "front_vectors": 74
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 3,
+        "B": 68,
+        "weighted_sum": 74,
+        "epsilon_constraint": 49,
+        "both": 74
+      }
+    },
+    {
+      "case": "N20-B10-cycling",
+      "identity": "939d447dd00e149b1df366f418d4bb8f0933bf4ea78c3936e59164bc5488fe14",
+      "identity_bytes": 32264,
+      "front_bytes": 122704,
+      "counts": {
+        "A": {
+          "own_physical": 4,
+          "own_records": 5,
+          "front_physical": 3,
+          "front_vectors": 3
+        },
+        "B": {
+          "own_physical": 210,
+          "own_records": 254,
+          "front_physical": 64,
+          "front_vectors": 64
+        },
+        "weighted_sum": {
+          "own_physical": 868,
+          "own_records": 1086,
+          "front_physical": 225,
+          "front_vectors": 225
+        },
+        "epsilon_constraint": {
+          "own_physical": 943,
+          "own_records": 1148,
+          "front_physical": 237,
+          "front_vectors": 237
+        },
+        "both": {
+          "own_physical": 1455,
+          "own_records": 2234,
+          "front_physical": 225,
+          "front_vectors": 225
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 3,
+        "B": 64,
+        "weighted_sum": 225,
+        "epsilon_constraint": 237,
+        "both": 225
+      }
+    },
+    {
+      "case": "N20-B10-driving",
+      "identity": "1efe5fac7099f1d5d8635f7a8be7658d44dbbd98d22330d35734f3efe032465c",
+      "identity_bytes": 12112,
+      "front_bytes": 3876,
+      "counts": {
+        "A": {
+          "own_physical": 4,
+          "own_records": 5,
+          "front_physical": 3,
+          "front_vectors": 3
+        },
+        "B": {
+          "own_physical": 8,
+          "own_records": 10,
+          "front_physical": 5,
+          "front_vectors": 5
+        },
+        "weighted_sum": {
+          "own_physical": 37,
+          "own_records": 39,
+          "front_physical": 9,
+          "front_vectors": 9
+        },
+        "epsilon_constraint": {
+          "own_physical": 23,
+          "own_records": 23,
+          "front_physical": 6,
+          "front_vectors": 6
+        },
+        "both": {
+          "own_physical": 47,
+          "own_records": 62,
+          "front_physical": 9,
+          "front_vectors": 9
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 3,
+        "B": 5,
+        "weighted_sum": 9,
+        "epsilon_constraint": 6,
+        "both": 9
+      }
+    },
+    {
+      "case": "N20-B10-walking",
+      "identity": "8e6f161151a0ccdba330fd41dec3c211beb3686e3f8540cf5ed1b871ee3709a1",
+      "identity_bytes": 55200,
+      "front_bytes": 179068,
+      "counts": {
+        "A": {
+          "own_physical": 4,
+          "own_records": 5,
+          "front_physical": 4,
+          "front_vectors": 1
+        },
+        "B": {
+          "own_physical": 838,
+          "own_records": 1041,
+          "front_physical": 654,
+          "front_vectors": 198
+        },
+        "weighted_sum": {
+          "own_physical": 38539,
+          "own_records": 52943,
+          "front_physical": 25073,
+          "front_vectors": 283
+        },
+        "epsilon_constraint": {
+          "own_physical": 31099,
+          "own_records": 45063,
+          "front_physical": 20627,
+          "front_vectors": 286
+        },
+        "both": {
+          "own_physical": 43742,
+          "own_records": 98006,
+          "front_physical": 28315,
+          "front_vectors": 287
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 1,
+        "B": 198,
+        "weighted_sum": 283,
+        "epsilon_constraint": 286,
+        "both": 287
+      }
+    },
+    {
+      "case": "N50-B04-cycling",
+      "identity": "4b036fa9d7d07a3f3ec305b81a25c3f89c04cd85992e033534841e0bc6efb7e6",
+      "identity_bytes": 31568,
+      "front_bytes": 161264,
+      "counts": {
+        "A": {
+          "own_physical": 5,
+          "own_records": 5,
+          "front_physical": 2,
+          "front_vectors": 2
+        },
+        "B": {
+          "own_physical": 828,
+          "own_records": 828,
+          "front_physical": 249,
+          "front_vectors": 249
+        },
+        "weighted_sum": {
+          "own_physical": 1841,
+          "own_records": 1841,
+          "front_physical": 283,
+          "front_vectors": 266
+        },
+        "epsilon_constraint": {
+          "own_physical": 1355,
+          "own_records": 1355,
+          "front_physical": 266,
+          "front_vectors": 249
+        },
+        "both": {
+          "own_physical": 1841,
+          "own_records": 3196,
+          "front_physical": 283,
+          "front_vectors": 266
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 2,
+        "B": 249,
+        "weighted_sum": 266,
+        "epsilon_constraint": 249,
+        "both": 266
+      }
+    },
+    {
+      "case": "N50-B04-driving",
+      "identity": "32b86e31c30c541aa2d8177bc8bc7b3120fa26e4a847d74a44a3a28691e04a6f",
+      "identity_bytes": 12936,
+      "front_bytes": 2644,
+      "counts": {
+        "A": {
+          "own_physical": 5,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "B": {
+          "own_physical": 14,
+          "own_records": 14,
+          "front_physical": 3,
+          "front_vectors": 3
+        },
+        "weighted_sum": {
+          "own_physical": 50,
+          "own_records": 50,
+          "front_physical": 8,
+          "front_vectors": 6
+        },
+        "epsilon_constraint": {
+          "own_physical": 50,
+          "own_records": 50,
+          "front_physical": 8,
+          "front_vectors": 6
+        },
+        "both": {
+          "own_physical": 50,
+          "own_records": 100,
+          "front_physical": 8,
+          "front_vectors": 6
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 1,
+        "B": 3,
+        "weighted_sum": 6,
+        "epsilon_constraint": 6,
+        "both": 6
+      }
+    },
+    {
+      "case": "N50-B04-walking",
+      "identity": "d166fae93458da9ed7f73d122bf4d17a13c23f5b3c02dd9b057fdd223f1b3ce3",
+      "identity_bytes": 28464,
+      "front_bytes": 52664,
+      "counts": {
+        "A": {
+          "own_physical": 5,
+          "own_records": 5,
+          "front_physical": 2,
+          "front_vectors": 2
+        },
+        "B": {
+          "own_physical": 75,
+          "own_records": 75,
+          "front_physical": 26,
+          "front_vectors": 23
+        },
+        "weighted_sum": {
+          "own_physical": 5804,
+          "own_records": 5804,
+          "front_physical": 2315,
+          "front_vectors": 119
+        },
+        "epsilon_constraint": {
+          "own_physical": 2258,
+          "own_records": 2258,
+          "front_physical": 1185,
+          "front_vectors": 48
+        },
+        "both": {
+          "own_physical": 7637,
+          "own_records": 8062,
+          "front_physical": 2885,
+          "front_vectors": 118
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 2,
+        "B": 23,
+        "weighted_sum": 119,
+        "epsilon_constraint": 48,
+        "both": 118
+      }
+    },
+    {
+      "case": "N50-B08-cycling",
+      "identity": "bd42accfbd525370914a17d28b86f7e5a18115d9fdd2bef8f724cd4c2a3a2b25",
+      "identity_bytes": 45484,
+      "front_bytes": 240368,
+      "counts": {
+        "A": {
+          "own_physical": 5,
+          "own_records": 5,
+          "front_physical": 2,
+          "front_vectors": 2
+        },
+        "B": {
+          "own_physical": 580,
+          "own_records": 580,
+          "front_physical": 160,
+          "front_vectors": 160
+        },
+        "weighted_sum": {
+          "own_physical": 2431,
+          "own_records": 2431,
+          "front_physical": 540,
+          "front_vectors": 466
+        },
+        "epsilon_constraint": {
+          "own_physical": 2344,
+          "own_records": 2366,
+          "front_physical": 495,
+          "front_vectors": 484
+        },
+        "both": {
+          "own_physical": 3642,
+          "own_records": 4797,
+          "front_physical": 499,
+          "front_vectors": 451
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 2,
+        "B": 160,
+        "weighted_sum": 466,
+        "epsilon_constraint": 484,
+        "both": 451
+      }
+    },
+    {
+      "case": "N50-B08-driving",
+      "identity": "f34b9c4f21f5a160f4d296f75d81ff8b0f729fdc48a6f1159fb0b84a3078942c",
+      "identity_bytes": 12484,
+      "front_bytes": 3708,
+      "counts": {
+        "A": {
+          "own_physical": 5,
+          "own_records": 5,
+          "front_physical": 2,
+          "front_vectors": 2
+        },
+        "B": {
+          "own_physical": 15,
+          "own_records": 15,
+          "front_physical": 7,
+          "front_vectors": 7
+        },
+        "weighted_sum": {
+          "own_physical": 43,
+          "own_records": 43,
+          "front_physical": 11,
+          "front_vectors": 11
+        },
+        "epsilon_constraint": {
+          "own_physical": 45,
+          "own_records": 45,
+          "front_physical": 8,
+          "front_vectors": 8
+        },
+        "both": {
+          "own_physical": 75,
+          "own_records": 88,
+          "front_physical": 11,
+          "front_vectors": 11
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 2,
+        "B": 7,
+        "weighted_sum": 11,
+        "epsilon_constraint": 8,
+        "both": 11
+      }
+    },
+    {
+      "case": "N50-B08-walking",
+      "identity": "2c9de84eb55d1996a338615480e6b00d16cd6539e0468ed022c6fd2fa9e46c42",
+      "identity_bytes": 34468,
+      "front_bytes": 143988,
+      "counts": {
+        "A": {
+          "own_physical": 5,
+          "own_records": 5,
+          "front_physical": 2,
+          "front_vectors": 2
+        },
+        "B": {
+          "own_physical": 603,
+          "own_records": 603,
+          "front_physical": 153,
+          "front_vectors": 152
+        },
+        "weighted_sum": {
+          "own_physical": 20331,
+          "own_records": 20331,
+          "front_physical": 5830,
+          "front_vectors": 246
+        },
+        "epsilon_constraint": {
+          "own_physical": 12534,
+          "own_records": 12534,
+          "front_physical": 4859,
+          "front_vectors": 227
+        },
+        "both": {
+          "own_physical": 28106,
+          "own_records": 32865,
+          "front_physical": 7372,
+          "front_vectors": 246
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 2,
+        "B": 152,
+        "weighted_sum": 246,
+        "epsilon_constraint": 227,
+        "both": 246
+      }
+    },
+    {
+      "case": "N50-B10-cycling",
+      "identity": "f7fd814f77b94f91e14093d003f51b77d90a61fefa74bdff4c8bac9e381c7fa8",
+      "identity_bytes": 72108,
+      "front_bytes": 320628,
+      "counts": {
+        "A": {
+          "own_physical": 5,
+          "own_records": 5,
+          "front_physical": 3,
+          "front_vectors": 3
+        },
+        "B": {
+          "own_physical": 482,
+          "own_records": 482,
+          "front_physical": 107,
+          "front_vectors": 107
+        },
+        "weighted_sum": {
+          "own_physical": 3177,
+          "own_records": 3177,
+          "front_physical": 840,
+          "front_vectors": 801
+        },
+        "epsilon_constraint": {
+          "own_physical": 2767,
+          "own_records": 2767,
+          "front_physical": 636,
+          "front_vectors": 512
+        },
+        "both": {
+          "own_physical": 4561,
+          "own_records": 5944,
+          "front_physical": 811,
+          "front_vectors": 677
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 3,
+        "B": 107,
+        "weighted_sum": 801,
+        "epsilon_constraint": 512,
+        "both": 677
+      }
+    },
+    {
+      "case": "N50-B10-driving",
+      "identity": "dbbb53f1d66f72b61af430966ac2a26d297b0220dfc273d01765b73be799bab6",
+      "identity_bytes": 11956,
+      "front_bytes": 2992,
+      "counts": {
+        "A": {
+          "own_physical": 5,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "B": {
+          "own_physical": 7,
+          "own_records": 7,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "weighted_sum": {
+          "own_physical": 26,
+          "own_records": 26,
+          "front_physical": 7,
+          "front_vectors": 7
+        },
+        "epsilon_constraint": {
+          "own_physical": 5,
+          "own_records": 5,
+          "front_physical": 5,
+          "front_vectors": 5
+        },
+        "both": {
+          "own_physical": 28,
+          "own_records": 31,
+          "front_physical": 8,
+          "front_vectors": 8
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 1,
+        "B": 1,
+        "weighted_sum": 7,
+        "epsilon_constraint": 5,
+        "both": 8
+      }
+    },
+    {
+      "case": "N50-B10-walking",
+      "identity": "1f98dc577420fd401981233039a6f365801efd7f9e045945fad049812ec691e1",
+      "identity_bytes": 198336,
+      "front_bytes": 691564,
+      "counts": {
+        "A": {
+          "own_physical": 5,
+          "own_records": 5,
+          "front_physical": 2,
+          "front_vectors": 2
+        },
+        "B": {
+          "own_physical": 3489,
+          "own_records": 3489,
+          "front_physical": 771,
+          "front_vectors": 620
+        },
+        "weighted_sum": {
+          "own_physical": 53596,
+          "own_records": 53596,
+          "front_physical": 13518,
+          "front_vectors": 1222
+        },
+        "epsilon_constraint": {
+          "own_physical": 92212,
+          "own_records": 92212,
+          "front_physical": 25396,
+          "front_vectors": 1198
+        },
+        "both": {
+          "own_physical": 134347,
+          "own_records": 145808,
+          "front_physical": 30321,
+          "front_vectors": 1225
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 2,
+        "B": 620,
+        "weighted_sum": 1222,
+        "epsilon_constraint": 1198,
+        "both": 1225
+      }
+    },
+    {
+      "case": "N8-B04-cycling",
+      "identity": "1641f08c6c8960b7a2f465ffeed25606b94753cbdbd7bb89446370b9acab2a77",
+      "identity_bytes": 13974,
+      "front_bytes": 3810,
+      "counts": {
+        "A": {
+          "own_physical": 1,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "B": {
+          "own_physical": 4,
+          "own_records": 20,
+          "front_physical": 4,
+          "front_vectors": 4
+        },
+        "weighted_sum": {
+          "own_physical": 11,
+          "own_records": 55,
+          "front_physical": 11,
+          "front_vectors": 11
+        },
+        "epsilon_constraint": {
+          "own_physical": 9,
+          "own_records": 45,
+          "front_physical": 9,
+          "front_vectors": 9
+        },
+        "both": {
+          "own_physical": 11,
+          "own_records": 100,
+          "front_physical": 11,
+          "front_vectors": 11
+        }
+      },
+      "exact_identity_equal": false,
+      "display_vectors": {
+        "A": 1,
+        "B": 4,
+        "weighted_sum": 11,
+        "epsilon_constraint": 9,
+        "both": 11
+      }
+    },
+    {
+      "case": "N8-B04-driving",
+      "identity": "464910a24580a4d0e1f966662bfef12d78f9c0fcd7ff2b1866c9f43c00e6736a",
+      "identity_bytes": 13458,
+      "front_bytes": 2082,
+      "counts": {
+        "A": {
+          "own_physical": 1,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "B": {
+          "own_physical": 1,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "weighted_sum": {
+          "own_physical": 4,
+          "own_records": 20,
+          "front_physical": 4,
+          "front_vectors": 3
+        },
+        "epsilon_constraint": {
+          "own_physical": 2,
+          "own_records": 10,
+          "front_physical": 2,
+          "front_vectors": 2
+        },
+        "both": {
+          "own_physical": 4,
+          "own_records": 30,
+          "front_physical": 4,
+          "front_vectors": 3
+        }
+      },
+      "exact_identity_equal": false,
+      "display_vectors": {
+        "A": 1,
+        "B": 1,
+        "weighted_sum": 3,
+        "epsilon_constraint": 2,
+        "both": 3
+      }
+    },
+    {
+      "case": "N8-B04-walking",
+      "identity": "c76141e2c35826b2f519dfcfa114f0b1883939ae659cc9f171904254c33e8317",
+      "identity_bytes": 12998,
+      "front_bytes": 6482,
+      "counts": {
+        "A": {
+          "own_physical": 1,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "B": {
+          "own_physical": 4,
+          "own_records": 20,
+          "front_physical": 4,
+          "front_vectors": 4
+        },
+        "weighted_sum": {
+          "own_physical": 126,
+          "own_records": 627,
+          "front_physical": 86,
+          "front_vectors": 16
+        },
+        "epsilon_constraint": {
+          "own_physical": 94,
+          "own_records": 470,
+          "front_physical": 60,
+          "front_vectors": 12
+        },
+        "both": {
+          "own_physical": 126,
+          "own_records": 1097,
+          "front_physical": 86,
+          "front_vectors": 16
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 1,
+        "B": 4,
+        "weighted_sum": 16,
+        "epsilon_constraint": 12,
+        "both": 16
+      }
+    },
+    {
+      "case": "N8-B08-cycling",
+      "identity": "ccc420ba4c9cd836c05a9b2cd0c4c48fad7988b776d79269ed3213bb3a9d9da1",
+      "identity_bytes": 16110,
+      "front_bytes": 31834,
+      "counts": {
+        "A": {
+          "own_physical": 1,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "B": {
+          "own_physical": 40,
+          "own_records": 200,
+          "front_physical": 40,
+          "front_vectors": 40
+        },
+        "weighted_sum": {
+          "own_physical": 48,
+          "own_records": 240,
+          "front_physical": 48,
+          "front_vectors": 48
+        },
+        "epsilon_constraint": {
+          "own_physical": 37,
+          "own_records": 185,
+          "front_physical": 37,
+          "front_vectors": 37
+        },
+        "both": {
+          "own_physical": 48,
+          "own_records": 425,
+          "front_physical": 48,
+          "front_vectors": 48
+        }
+      },
+      "exact_identity_equal": false,
+      "display_vectors": {
+        "A": 1,
+        "B": 40,
+        "weighted_sum": 48,
+        "epsilon_constraint": 37,
+        "both": 48
+      }
+    },
+    {
+      "case": "N8-B08-driving",
+      "identity": "9cbea3872eca8c8806046472c1a61c37c6c005d1dd28e2ff0a6c5a3079a2e867",
+      "identity_bytes": 13350,
+      "front_bytes": 1518,
+      "counts": {
+        "A": {
+          "own_physical": 1,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "B": {
+          "own_physical": 1,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "weighted_sum": {
+          "own_physical": 2,
+          "own_records": 10,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "epsilon_constraint": {
+          "own_physical": 2,
+          "own_records": 10,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "both": {
+          "own_physical": 2,
+          "own_records": 20,
+          "front_physical": 1,
+          "front_vectors": 1
+        }
+      },
+      "exact_identity_equal": false,
+      "display_vectors": {
+        "A": 1,
+        "B": 1,
+        "weighted_sum": 1,
+        "epsilon_constraint": 1,
+        "both": 1
+      }
+    },
+    {
+      "case": "N8-B08-walking",
+      "identity": "1b167cd90f16cf373cd17874842d8919f350e508541b3da704693d3e836d622f",
+      "identity_bytes": 12878,
+      "front_bytes": 7070,
+      "counts": {
+        "A": {
+          "own_physical": 1,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "B": {
+          "own_physical": 14,
+          "own_records": 70,
+          "front_physical": 14,
+          "front_vectors": 14
+        },
+        "weighted_sum": {
+          "own_physical": 104,
+          "own_records": 520,
+          "front_physical": 64,
+          "front_vectors": 14
+        },
+        "epsilon_constraint": {
+          "own_physical": 88,
+          "own_records": 440,
+          "front_physical": 54,
+          "front_vectors": 12
+        },
+        "both": {
+          "own_physical": 104,
+          "own_records": 960,
+          "front_physical": 64,
+          "front_vectors": 14
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 1,
+        "B": 14,
+        "weighted_sum": 14,
+        "epsilon_constraint": 12,
+        "both": 14
+      }
+    },
+    {
+      "case": "N8-B10-cycling",
+      "identity": "60d17921148e242e0d66e9a83063e9a262e16e255b441b249e1419945fe5a599",
+      "identity_bytes": 15910,
+      "front_bytes": 28326,
+      "counts": {
+        "A": {
+          "own_physical": 1,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "B": {
+          "own_physical": 26,
+          "own_records": 130,
+          "front_physical": 26,
+          "front_vectors": 26
+        },
+        "weighted_sum": {
+          "own_physical": 45,
+          "own_records": 225,
+          "front_physical": 45,
+          "front_vectors": 45
+        },
+        "epsilon_constraint": {
+          "own_physical": 43,
+          "own_records": 215,
+          "front_physical": 43,
+          "front_vectors": 43
+        },
+        "both": {
+          "own_physical": 45,
+          "own_records": 440,
+          "front_physical": 45,
+          "front_vectors": 45
+        }
+      },
+      "exact_identity_equal": false,
+      "display_vectors": {
+        "A": 1,
+        "B": 26,
+        "weighted_sum": 45,
+        "epsilon_constraint": 43,
+        "both": 45
+      }
+    },
+    {
+      "case": "N8-B10-driving",
+      "identity": "dd9d23fabcb6b3d125a1c22f40ac48d4b040b6c52986097a6e5294c2b14ec315",
+      "identity_bytes": 11890,
+      "front_bytes": 4390,
+      "counts": {
+        "A": {
+          "own_physical": 1,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "B": {
+          "own_physical": 2,
+          "own_records": 10,
+          "front_physical": 2,
+          "front_vectors": 2
+        },
+        "weighted_sum": {
+          "own_physical": 6,
+          "own_records": 30,
+          "front_physical": 6,
+          "front_vectors": 5
+        },
+        "epsilon_constraint": {
+          "own_physical": 5,
+          "own_records": 25,
+          "front_physical": 5,
+          "front_vectors": 4
+        },
+        "both": {
+          "own_physical": 6,
+          "own_records": 55,
+          "front_physical": 6,
+          "front_vectors": 5
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 1,
+        "B": 2,
+        "weighted_sum": 5,
+        "epsilon_constraint": 4,
+        "both": 5
+      }
+    },
+    {
+      "case": "N8-B10-walking",
+      "identity": "79df3e5a3f3fd57141b039e254ddea2a9b437168aedc16bf91022199212c5a40",
+      "identity_bytes": 15718,
+      "front_bytes": 43166,
+      "counts": {
+        "A": {
+          "own_physical": 1,
+          "own_records": 5,
+          "front_physical": 1,
+          "front_vectors": 1
+        },
+        "B": {
+          "own_physical": 63,
+          "own_records": 315,
+          "front_physical": 63,
+          "front_vectors": 63
+        },
+        "weighted_sum": {
+          "own_physical": 466,
+          "own_records": 2330,
+          "front_physical": 383,
+          "front_vectors": 64
+        },
+        "epsilon_constraint": {
+          "own_physical": 390,
+          "own_records": 1950,
+          "front_physical": 325,
+          "front_vectors": 53
+        },
+        "both": {
+          "own_physical": 466,
+          "own_records": 4280,
+          "front_physical": 383,
+          "front_vectors": 64
+        }
+      },
+      "exact_identity_equal": true,
+      "display_vectors": {
+        "A": 1,
+        "B": 63,
+        "weighted_sum": 64,
+        "epsilon_constraint": 53,
+        "both": 64
+      }
+    }
+  ],
+  "loading": "One representative per exact vector; all physical/seed/method ties in lazy vector-specific files. One geometry archive and one alias file at a time."
+}

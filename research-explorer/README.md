@@ -1,3 +1,51 @@
+# Vehicles ? Research Explorer consolidado
+
+Entrada oficial: **`index.html`**. Puede abrirse directamente; todos sus archivos relativos deben conservarse. No requiere backend, npm ni servicios cient?ficos. La aplicaci?n conserva el dise?o aprobado y ofrece seis ?reas: estudio, datos y metodolog?a, explorador, an?lisis, validaci?n y archivo.
+
+## Estado de subproblemas ε
+
+La vista exclusiva de ε distingue un frente vacío de la ausencia general de datos. El detalle de tres casos verificados se mantiene en `epsilon-status.js`; procede de `export_epsilon_status.py`, que solo lee archivos archivados y valida sus hashes. Para actualizar esa metadata y después la presentación:
+
+```powershell
+.\.venv\Scripts\python.exe -B research-explorer/export_epsilon_status.py
+.\.venv\Scripts\python.exe -B research-explorer/build.py --reuse-data
+```
+
+Diagnóstico y pruebas: `qa/epsilon-status/DIAGNOSTICO.md`. No se atribuyen a ε las soluciones de B o de suma ponderada.
+
+
+## Fuentes y actualizaci?n
+
+- `application.template.html`, `application.css`, `application.js`: estructura y navegaci?n comunes.
+- `explorer.js`, `explorer.css`: gr?ficos, estad?sticas y controles aprobados.
+- `route-explorer.js`, `route-explorer.css`: reproductor aprobado; no reemplazar por una copia hist?rica.
+- `template.html`, `content.js`, `app.js`: contenido cient?fico original, integrado mediante `embedded-page.js`.
+- `archivo-experimental.html`: archivo cient?fico accesible desde la navegaci?n com?n.
+- `final/`, `aggregates.*`, `geography-context.js`: datos ya exportados; esta consolidaci?n no los recalcula.
+- `build.py`: genera la aplicaci?n y sus m?dulos con hashes autom?ticos de recursos. `final.html` redirige a la entrada oficial.
+
+Desde la ra?z del repositorio, PowerShell:
+
+```powershell
+.\.venv\Scripts\python.exe -B research-explorer/build.py --reuse-data
+.\.venv\Scripts\python.exe -B -m unittest discover -s research-explorer/tests -p "test_*.py"
+.\.venv\Scripts\python.exe -B research-explorer/tests/browser_consolidation.py --label after
+Start-Process research-explorer/index.html
+# Servidor opcional para revisi?n:
+.\.venv\Scripts\python.exe -m http.server 8765 --bind 127.0.0.1
+# http://127.0.0.1:8765/research-explorer/
+```
+
+Para publicar, copiar la carpeta completa a un alojamiento est?tico autorizado. Esta tarea no realiza ning?n despliegue. Mantener las rutas relativas y los datos junto al HTML. Las fuentes HTML/CSS/JavaScript son editables sin framework, tambi?n por otros asistentes.
+
+**`--reuse-data` es el comando editorial ordinario**: no ejecuta experimentos ni actualiza datos cient?ficos. No ejecutar exportadores ni `statistical_tests.py` para un cambio de presentaci?n. La documentaci?n anterior se conserva abajo como historia; sus fechas, alcance de datos y comandos no describen la entrada actual.
+
+V?ase `CONSOLIDATION.md` para preservaci?n, mediciones, pruebas y l?mites; `qa/consolidation/` contiene resultados y capturas. `tests/approved-source.json` protege los datos y el reproductor aprobados mediante SHA256.
+
+---
+
+## Documentaci?n anterior conservada (hist?rica)
+
 # Current scientific viewer — 3 December 2026
 
 Open `index.html` locally. The main page now selects replay-certified combined-H pilot results automatically by neighborhood, mode and size, using an explicit common-instance cohort. N8 shows its exact acquired-domain reference when available, with optional weighted-sum/epsilon overlays from actual archived provenance. No exact/heuristic union is invented. Pilots, incomplete comparisons and missing configurations are labeled explicitly. Full route geometry, individual tours, repeated playback, cost budget, CSV and SVG/PNG controls reuse the existing shared player/plot.
@@ -198,3 +246,8 @@ See [Explorer recovery handover](../docs/explorer-recovery/HANDOVER.md).
 The shared PR11 plot and exact references coexist with PR14 combined archives.
 Use `python -B scripts/check_explorer_recovery.py` for focused offline UI checks.
 No old partial-index result is converted into the combined indicator.
+
+
+## Vista combinada de semillas (9 diciembre 2026)
+
+El selector «Vista» distingue una ejecución individual de la unión estrictamente no dominada de 101/202/303/404/505. Las referencias certificadas permanecen separadas. Identidades completas, métricas históricas y cargas diferidas por vector se documentan en `docs/explorer-combined-seeds-20261209/README.md`, en la raíz del proyecto. Generación: `python -B scripts/export_seed_sets.py`, seguida de `python -B research-explorer/build.py --reuse-data`. No se ejecutan simulaciones.

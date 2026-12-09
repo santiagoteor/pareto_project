@@ -1,0 +1,15 @@
+{
+  "compiled": true,
+  "compiler": "Tectonic 0.17.0 / XeTeX / BibTeX",
+  "cited_keys": 34,
+  "undefined_keys": [],
+  "broken_cross_references": [],
+  "overfull_boxes": 0,
+  "missing_glyphs": 0,
+  "remaining_warnings": [
+    "Upstream lineno encoding warning; no replacement characters in rendered PDF",
+    "One underfull hbox in explanatory paragraph"
+  ],
+  "publication_ready": false,
+  "template_class_unchanged": true
+}

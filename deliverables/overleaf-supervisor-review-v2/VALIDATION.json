@@ -1,0 +1,113 @@
+{
+  "status": "COMPILED_AND_CHECKED_REVIEW_V2",
+  "branch": "review/vehicles-supervisor-v2-20261209",
+  "base_commit": "d73c977905327be0b1dbff3d2006574985ed0099",
+  "v1_files_verified_unchanged": 75,
+  "E1_protected_hashes_unchanged": true,
+  "original_CSVs_and_figures_unchanged": true,
+  "formal_supplementary_tables": {
+    "audit": "S1",
+    "domains": "S2",
+    "modelmeta": "S3",
+    "coefficients": "S4",
+    "temporal": "S5",
+    "epsilonattainment": "S6",
+    "epsilonmisses": "S7",
+    "endpoints": "S8",
+    "sizes": "S9",
+    "domaincontrast": "S10",
+    "components": "S11",
+    "operations": "S12",
+    "effort": "S13",
+    "artifacts": "S14",
+    "bounds": "S15",
+    "initialization": "S16",
+    "jobs": "S17",
+    "epsilondetail": "S18",
+    "endpointdata": "S19",
+    "budgetdata": "S20",
+    "domainpairs": "S21",
+    "componentdata": "S22",
+    "validationdata": "S23"
+  },
+  "secondary_analysis": {
+    "primary_estimator": "median over 27 within-domain seed-median paired C-minus-B reductions, percentage points",
+    "seed_level_official_median_pp": 4.270355635687209,
+    "wilcoxon": {
+      "W_plus": 276.0,
+      "W_minus": 0.0,
+      "W_min": 0.0,
+      "p_two_sided_exact_conditional": 2.384185791015625e-07,
+      "rank_biserial": 1.0,
+      "nonzero": 23,
+      "zeros": 4,
+      "positive": 23,
+      "negative": 0
+    },
+    "bootstrap": {
+      "repetitions": 20000,
+      "seed": 20261209,
+      "unit": "domain; five seeds kept together",
+      "estimates": {
+        "B_reduction_pp": {
+          "median": 6.16130923814685,
+          "percentile_95_low": 1.03734970734219,
+          "percentile_95_high": 9.7466826213104
+        },
+        "C_reduction_pp": {
+          "median": 9.9316212916707,
+          "percentile_95_low": 7.58434390552853,
+          "percentile_95_high": 17.705919899402
+        },
+        "C_minus_B_pp": {
+          "median": 4.1448915134913396,
+          "percentile_95_low": 2.0140636834162216,
+          "percentile_95_high": 8.053169295461139
+        }
+      }
+    },
+    "minimum_domain_difference_pp": 0.0,
+    "maximum_domain_difference_pp": 21.225496836913486,
+    "source_sha256": "0fc7e6b02833a63b03306cf117eabfeea9998493ee86758e36c98901ae56f289"
+  },
+  "documents": {
+    "main": {
+      "pages": 14,
+      "sha256": "63abeaf839aa8bd234c0eed48b3a09bebd3c89d8824ef38ce65c2baf282e60c8",
+      "errors_undefined_references_overfull": [],
+      "visual_review": "All pages inspected in contact sheets, with detailed review of temporal-validation and paired-result pages."
+    },
+    "supplementary": {
+      "pages": 10,
+      "sha256": "d17b54b6a5a227f743a411b575ae749c1d7163c613931bcba2932a81708d2c57",
+      "errors_undefined_references_overfull": [],
+      "visual_review": "All pages inspected in contact sheets, with detailed review of temporal-validation and paired-result pages."
+    }
+  },
+  "overleaf_cloud_import": "NOT_TESTED; local XeTeX/Tectonic compilation passed",
+  "no_optimization_OSRM_refitting_recertification": true,
+  "warnings": [
+    "Existing upstream lineno.sty UTF-8 diagnostic",
+    "Existing PDF 1.7 figure versus output 1.5 warning",
+    "One underfull paragraph in section 06; no clipping or overfull boxes",
+    "Inferential interpretation, access-approximation scope and monetary-input provenance require human review"
+  ],
+  "canonical_editorial_sources_updated": [
+    "main.tex",
+    "sections/03.tex",
+    "sections/05.tex",
+    "sections/06.tex",
+    "sections/07.tex",
+    "sections/08.tex",
+    "references.bib",
+    "supplementary.tex",
+    "supplementary/expanded-e1.tex"
+  ],
+  "zip": {
+    "filename": "Vehicles_Overleaf_Supervisor_Review_v2.zip",
+    "bytes": 1253207,
+    "files": 63,
+    "sha256": "c6e53f4b4b8c905985652eeb8a9abbb466661c196bef0e616c5087fe928e0fc5",
+    "CRC_and_content_hashes_verified": true
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "C_samples_with_known_method": 3917,
+  "unresolved": [],
+  "rule": "Explicit physical identity in archived method fronts; no membership inferred from objectives",
+  "evidence_sha256": "f7af56a1c96efea1e8dcb708c091e555c26f70b68ded02bee2a0289e29268772"
+}

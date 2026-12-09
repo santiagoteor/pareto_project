@@ -1,0 +1,14 @@
+{
+  "n_scenarios": 27,
+  "n_seeds_per_scenario": 5,
+  "n_paired_runs": 135,
+  "n_budget_rows": 540,
+  "budget_5pct": {
+    "B_median_pct": 5.952944617575908,
+    "C_median_pct": 9.746682621310404,
+    "paired_C_minus_B_median_pp": 4.27035563568721
+  },
+  "sign_test_family": "81 comparisons per budget; exploratory only, no population inference",
+  "p_min_two_sided_five_nonzero_seeds": 0.0625,
+  "significant_holm_005": 0
+}
