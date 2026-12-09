@@ -1,0 +1,31 @@
+{
+  "cases": 45,
+  "sparse_counts": {
+    "multiple": 41,
+    "zero": 3,
+    "one": 1
+  },
+  "target": {
+    "physical": "d7e9f2f4b94aab80aefd919f7c037db821307f06994fdcb3111e349b0aae1983",
+    "id": "6c1bc90d9ac86a0b0f3eaaf4b1ae704c6ab42abec57654e04849460a1f69b6f2",
+    "objectives": [
+      63.93985000000002,
+      259.34714732270197
+    ],
+    "origin_seed": "42",
+    "origin_stage": "A-cost",
+    "availability": "First certification origin retained; exact discovery time not recorded",
+    "certificate_source": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\cache\\arc\\scientific-final\\certificates\\dbbb53f1d66f72b61af430966ac2a26d297b0220dfc273d01765b73be799bab6.sqlite"
+  },
+  "epsilon": [
+    260.001701688033,
+    260.65625605336396,
+    261.3108104186949
+  ],
+  "target_admissible": [
+    true,
+    true,
+    true
+  ],
+  "compatibility_evidence": "scripts/publication_results.py verifies certificate-store metadata identity against COMPLETE.cache_domain and each archived certification before export. Existing domain payloads retain provenance; no recertification or altered exports."
+}

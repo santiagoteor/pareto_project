@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "checks": [
+    "N50-B10-driving-101 default references",
+    "N50-B10-driving-101 own count unchanged",
+    "N50-B10-driving-101 only ND references",
+    "N50-B10-driving-101 original three epsilon lines",
+    "N50-B10-driving-101 distinct reference guide",
+    "N50-B10-driving-101 legend explicitly external",
+    "N50-B10-driving-101 own route selector isolated",
+    "N50-B10-driving-101 separate domain HV",
+    "specified witness retained with exact values",
+    "zero own HV remains zero",
+    "reference details retain exact provenance",
+    "N50-B10-driving-101 toggling never changes own HV",
+    "N50-B10-driving-202 default references",
+    "N50-B10-driving-202 own count unchanged",
+    "N50-B10-driving-202 only ND references",
+    "N50-B10-driving-202 original three epsilon lines",
+    "N50-B10-driving-202 distinct reference guide",
+    "N50-B10-driving-202 legend explicitly external",
+    "N50-B10-driving-202 own route selector isolated",
+    "N50-B10-driving-202 separate domain HV",
+    "N50-B10-driving-202 toggling never changes own HV",
+    "own singleton remains highlighted",
+    "N50-B10-driving-303 default references",
+    "N50-B10-driving-303 own count unchanged",
+    "N50-B10-driving-303 only ND references",
+    "N50-B10-driving-303 original three epsilon lines",
+    "N50-B10-driving-303 distinct reference guide",
+    "N50-B10-driving-303 legend explicitly external",
+    "N50-B10-driving-303 own route selector isolated",
+    "N50-B10-driving-303 separate domain HV",
+    "N50-B10-driving-303 toggling never changes own HV",
+    "N50-B10-driving-404 default references",
+    "N50-B10-driving-404 own count unchanged",
+    "N50-B10-driving-404 only ND references",
+    "N50-B10-driving-404 original three epsilon lines",
+    "N50-B10-driving-404 distinct reference guide",
+    "N50-B10-driving-404 legend explicitly external",
+    "N50-B10-driving-404 own route selector isolated",
+    "N50-B10-driving-404 separate domain HV",
+    "N50-B10-driving-404 toggling never changes own HV",
+    "N8-B10-driving-101 multi-point no automatic reference load",
+    "N8-B10-driving-101 physical route intact",
+    "N20-B10-walking-101 multi-point no automatic reference load",
+    "N20-B10-walking-101 physical route intact",
+    "N50-B10-walking-101 multi-point no automatic reference load",
+    "N50-B10-walking-101 physical route intact",
+    "negative incompatible domain",
+    "negative empty reference set",
+    "strict projection does not round objectives",
+    "empty reference archive has informative message",
+    "incompatible references not displayed or credited",
+    "route playback preserved",
+    "no browser exceptions"
+  ],
+  "timings": [
+    {
+      "case": "N50-B10-driving-101",
+      "seconds": 0.3279999999995198
+    },
+    {
+      "case": "N50-B10-driving-202",
+      "seconds": 0.17199999999957072
+    },
+    {
+      "case": "N50-B10-driving-303",
+      "seconds": 0.10999999999967258
+    },
+    {
+      "case": "N50-B10-driving-404",
+      "seconds": 0.10900000000037835
+    },
+    {
+      "case": "N8-B10-driving-101",
+      "seconds": 0.18699999999989814
+    },
+    {
+      "case": "N20-B10-walking-101",
+      "seconds": 6.844000000000051
+    },
+    {
+      "case": "N50-B10-walking-101",
+      "seconds": 7.766000000000531
+    }
+  ],
+  "memory": {
+    "JSHeapUsedSize": 579764684,
+    "JSHeapTotalSize": 645947392
+  },
+  "errors": []
+}
