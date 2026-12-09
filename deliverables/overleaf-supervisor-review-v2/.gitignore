@@ -1,0 +1,8 @@
+project/
+compiled/
+before-canonical/
+*.png
+analyze_evidence.py
+revise_editorial.py
+finalize_v2.py
+PRESERVATION.json

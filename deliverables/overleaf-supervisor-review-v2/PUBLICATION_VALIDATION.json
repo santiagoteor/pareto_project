@@ -1,0 +1,98 @@
+{
+  "isolation": "Only intended review inputs and original tracked compact E1 evidence; no original outputs/rates/resources/caches in copy",
+  "python_isolation_flag": "-I -B; existing interpreter and installed dependencies, not a newly installed PC environment",
+  "reproduced": {
+    "integrity": {
+      "checked_input_files": 5,
+      "original_E1_budget_and_size_hashes": true,
+      "original_final_results_hash": true,
+      "lossless_E1_evidence_hash": true,
+      "scope": "Integrity of published inputs and summaries, not a new physical certification or verification of absent external databases"
+    },
+    "statistics": {
+      "seed_level_official_median_pp": 4.270355635687209,
+      "wilcoxon": {
+        "W_plus": 276.0,
+        "W_minus": 0.0,
+        "W_min": 0.0,
+        "p_two_sided_exact_conditional": 2.384185791015625e-07,
+        "rank_biserial": 1.0,
+        "nonzero": 23,
+        "zeros": 4,
+        "positive": 23,
+        "negative": 0
+      },
+      "bootstrap": {
+        "repetitions": 20000,
+        "seed": 20261209,
+        "unit": "domain; five seeds kept together",
+        "estimates": {
+          "B_reduction_pp": {
+            "median": 6.16130923814685,
+            "percentile_95_low": 1.0373497073421973,
+            "percentile_95_high": 9.746682621310404
+          },
+          "C_reduction_pp": {
+            "median": 9.931621291670702,
+            "percentile_95_low": 7.584343905528532,
+            "percentile_95_high": 17.705919899402
+          },
+          "C_minus_B_pp": {
+            "median": 4.144891513491341,
+            "percentile_95_low": 2.014063683416218,
+            "percentile_95_high": 8.05316929546114
+          }
+        }
+      }
+    },
+    "selected_component_rows": 270,
+    "max_H_sum_residual": 1.4210854715202004e-13,
+    "agreement_tolerance_pp": 1e-10,
+    "agrees_with_archived_v2": true,
+    "python": "3.12.2",
+    "numpy": "1.26.2"
+  },
+  "reproduction_wall_seconds": 5.970389400001295,
+  "corrupt_copy_hash_guard": "PASS: explicit input hash mismatch; disposable input restored",
+  "absolute_original_source_paths_required": false,
+  "isolated_compilation": {
+    "engine": "Tectonic 0.17.0, XeTeX/LaTeX",
+    "standalone_xelatex_available": false,
+    "overleaf_cloud_import_tested": false,
+    "documents": {
+      "main": {
+        "pages": 14,
+        "published_sha256": "63abeaf839aa8bd234c0eed48b3a09bebd3c89d8824ef38ce65c2baf282e60c8",
+        "isolated_recompile_sha256": "ff4df3746f5edcf1da40b8989b417aa7b547b5bff06ef235240beed1ff1c38c2",
+        "byte_identical": false,
+        "all_pages_text_identical": true,
+        "errors_or_undefined_references": [],
+        "all_pages_render_pixel_identical_72dpi": true
+      },
+      "supplementary": {
+        "pages": 10,
+        "published_sha256": "d17b54b6a5a227f743a411b575ae749c1d7163c613931bcba2932a81708d2c57",
+        "isolated_recompile_sha256": "69f386a65e0b7cd225d41521e826b72fd7beda7927df22897d9469c625307db5",
+        "byte_identical": false,
+        "all_pages_text_identical": true,
+        "errors_or_undefined_references": [],
+        "all_pages_render_pixel_identical_72dpi": true
+      }
+    }
+  },
+  "v1_and_E1_preservation": true,
+  "Overleaf_ZIP": {
+    "sha256": "c6e53f4b4b8c905985652eeb8a9abbb466661c196bef0e616c5087fe928e0fc5",
+    "CRC_passed": true,
+    "entries": 63,
+    "sources_and_dependencies_present": true
+  },
+  "publication_scan": {
+    "files": 71,
+    "largest_bytes": 1253207,
+    "known_secret_patterns_found": false,
+    "relative_links_checked": true,
+    "excluded_other_work": true,
+    "scan_note": "A substring inside an existing publisher URL was a false positive; token boundary checking resolves it without changing bibliography."
+  }
+}

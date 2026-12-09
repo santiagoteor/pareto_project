@@ -2,7 +2,21 @@
 \subsection{Data and spatial representation}
 Official municipal vehicle- and person-involvement records for 2024--2025 provide historical crash participation \cite{R32,R33}. A crash keeps its year--identifier identity when several participant rows describe it. Motorized, cycling and pedestrian groups can overlap; their presence describes involvement rather than the precise road installation or the allocation of injuries. Official addresses and neighborhood boundaries support the benchmark instances \cite{R34,R35}. Street-network provenance and modal routing profiles define the physical-path domain \cite{R27,R37}.
 
-Historical information is represented by corridors between intersections and grouped physical intersection units. Corrected corridor lengths provide the linear statistical denominators. Mode-specific safety performance functions estimate length elasticity, and Empirical Bayes estimation combines modeled expectations and assigned historical observations \cite{R39,R40}. Unknown coefficients remain explicit. Short service-access fragments can use the approved mode-specific contextual association to an adjacent supported corridor within a 50 m bound. Direct and approximated contributions remain identifiable; physical distance and duration are preserved.
+An assigned crash carries total mass one. Confirmed allocations are retained; eligible ambiguous records are shared uniformly among candidate intersections, or among corridors if no intersection candidate exists. Outside, unassignable and unresolved level-conflict records remain excluded. This cascade retains 3,099 of 4,013 unique events, including 1,534 recovered fractional allocations. Participant groups can overlap without duplication within a group.
+
+Historical information is represented by corridors between intersections and grouped physical intersection units. Corrected corridor lengths provide the linear statistical denominators. Physical intersections join nodes transitively at less than 15 m, with a shared roadway way and equal literal level signatures. External roadway ends define branches; internal links and area contours do not. Mode-specific negative-binomial safety performance functions (SPFs) estimate historical count means \cite{R39}. The corridor model is
+\begin{equation}\label{eq:spf}
+\log\mu_{eg}=\log T+\beta_{0g}+\beta_{Lg}\log L_e+\boldsymbol{\gamma}_g^{\mathsf T}\mathbf{x}_e,
+\end{equation}
+where \(T=2\) years, \(L_e\) is corrected corridor length in kilometers and \(\mathbf{x}_e\) includes road-class indicators (local as reference), one-way status and a cycling-facility indicator. Length elasticity is estimated rather than fixed at one. Intersection models use road class, an indicator for at least four external branches relative to three, and traffic-signal presence, with a year offset. The NB2 variance is \(\mu+k\mu^2\); fractional counts receive the supplied quasi-likelihood interpretation and HC0 sandwich standard errors.
+
+Empirical Bayes (EB) combines each fitted count with assigned observations N \cite{R40}:
+\begin{equation}\label{eq:eb}
+w=(1+k\mu)^{-1},\qquad N_{\rm EB}=w\mu+(1-w)N.
+\end{equation}
+Dividing by \(TL_e\) gives the annual corridor coefficient per kilometer; dividing by T gives the annual intersection coefficient. These are spatial and temporal normalizers, not measured traffic exposure. Production corridor dispersion k is 0.7408, 0.4908 and approximately 0.000493 for the motorized, cycling and pedestrian groups; the intersection values are 2.1093, 1.6787 and 1.1041. Full estimates appear in \suppref{Table~S4}. The 54 intersections excluded from fitting receive three-branch-reference SPF predictions without an EB count update. No production corridor coefficient was imputed; unknown values remain explicit.
+
+Bounded contextual association can map otherwise unsupported pieces of an existing modal path to an adjacent supported statistical unit within 50 m. This is a spatial approximation, not confirmed installation identity. The bound limits lateral association; longer parallel pieces may qualify under the applicable name, evidence and alignment tests. Some short access categories have explicit level-signature exceptions. Existing path distance and duration are preserved; the conditions and limitations appear in \suppref{Section~S9}.
 
 \subsection{Objectives and operational constraints}
 A feasible solution S groups customers into tours, orders their visits and selects one acquired physical path for every directed service transition. Its historical objective is
@@ -12,7 +26,7 @@ A feasible solution S groups customers into tours, orders their visits and selec
 \end{equation}
 Here $d_e$ is traveled corridor distance in kilometers, $\lambda_e$ is its annual modal historical coefficient per kilometer, $v_j$ is the number of genuine visits to physical intersection j, and $\rho_j$ is its annual historical coefficient. The unit of H is annual historical-involvement equivalents. Repeated travel and genuine reentries contribute repeatedly. Consecutive path fragments forming one continuous intersection visit are composed through their boundary state. The spatial partition distinguishes corridor and intersection contributions, which remain separately reportable.
 
-H summarizes historical involvement associated with a modeled itinerary. Traffic-exposure denominators are not incorporated, so H is neither an individual accident probability nor an estimate of crashes avoided. The statistical and spatial definitions, including annualization, are detailed in \suppref{Section~S3}; complete estimates are provided in \nolinkurl{MODEL_PARAMETERS.csv} and \nolinkurl{MODEL_METADATA.csv}.
+H summarizes historical involvement associated with a modeled itinerary. Traffic-exposure denominators are not incorporated, so H is neither an individual accident probability nor an estimate of crashes avoided. The statistical and spatial definitions, including annualization, are detailed in \suppref{Section~S3}; complete estimates are provided in \suppref{Table~S4} and \suppref{Table~S3}.
 
 Operating cost, in euros, is
 \begin{equation}\label{eq:C}
@@ -25,3 +39,8 @@ The multi-objective problem minimizes $(C(S),H(S))$ over feasible plans. Every c
  \sum_{i\in t}q_i\leq Q_m,\qquad T_t(S)\leq T_m^{\max}
 \end{equation}
 for every tour t. Physical continuations must also be admissible. Multiple tours are allowed without an additional fixed-fleet or single-courier restriction. Customers at coincident coordinates retain their individual demands and service operations; stationary transitions add no artificial travel or intersection visits. A solution dominates another when it is no worse in both objectives and strictly better in at least one. Physical witnesses and objective vectors retain distinct identities.
+
+\subsection{Validation of historical coefficients}
+The supplied temporal check fits 2024 and evaluates 2025 for six combinations of spatial unit and participant group. EB has higher mean log-likelihood than raw history in all six under both supplied zero-mean floors (0.01 and 0.5), while raw history has lower MAE in all six. For motorized corridors, for example, MAE is 0.2918 for EB and 0.2710 for raw history, but mean log-likelihood is -0.4940 and -0.6882, respectively, with floor 0.01. Raw-history MAE uses unmodified counts. The criteria therefore support different conclusions. Complete scores appear in \suppref{Table~S5}.
+
+Spatial validation uses five folds of 500 m blocks. The supplied paired likelihood intervals ignore spatial dependence, and calibration checks concern SPF rather than posterior EB rates. This evidence supports a smoothed historical planning representation under the likelihood criterion; it does not demonstrate uniformly better prediction or future route-level safety calibration.

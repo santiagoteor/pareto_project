@@ -1,11 +1,19 @@
 \documentclass[11pt,a4paper]{article}
-\usepackage[margin=20mm]{geometry}
-\usepackage{amsmath,amssymb,graphicx}
-\title{Supplementary Material}
-\date{}
+\usepackage[margin=22mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx,booktabs,longtable,tabularx,array,placeins,xurl}
+\usepackage[hidelinks]{hyperref}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\ifdefined\XeTeXversion\special{pdf:minorversion 7}\else\pdfminorversion=7\fi
+\title{Supplementary Material\\[5mm]\large Integrating Road Safety into Last-Mile Distribution Planning: A Multi-Objective Optimization Approach Using Open Data from Barcelona}
+\author{Santiago Tejada, Mario Soto, Angel A. Juan and Elena Perez-Bernabeu}
+\date{Second integrated supervisor-review version --- 9 December 2026}
 \begin{document}\maketitle
-\input{supplementary/statistical-and-validation-notes.tex}
-\clearpage\section*{N50 detail by neighborhood and mode}
-\includegraphics[width=\linewidth]{supplementary/figures/N50-budget-robustness.pdf}
-The original neighborhood--mode detail is retained. The principal manuscript instead uses a size-level summary with larger labels. Both figures derive from the same archived budget-conditioned observations.
+\noindent This integrated package is for supervisor review and is not an approved journal submission.
+\input{supplementary/expanded-e1.tex}
 \end{document}

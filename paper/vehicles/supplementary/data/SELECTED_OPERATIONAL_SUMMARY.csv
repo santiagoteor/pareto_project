@@ -1,0 +1,7 @@
+mode,strategy,cases,tours_median,distance_km_median,duration_min_median
+cycling,B,45,3.0,7.2492,188.2866666666667
+cycling,C,45,3.0,7.4865,192.84
+driving,B,45,1.0,9.4521,144.8933333333333
+driving,C,45,1.0,9.6898,145.2
+walking,B,45,8.0,13.992899999999999,308.275
+walking,C,45,8.0,14.498299999999999,314.38166666666666

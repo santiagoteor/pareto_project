@@ -1,7 +1,9 @@
-# Vehicles review manuscript
+# Vehicles — fuentes canónicas de la revisión v2
 
-Compile main.tex with XeLaTeX and BibTeX, or the existing Tectonic runtime. Compile supplementary.tex for the two-page methodological and validation supplement. The official publisher class remains unchanged. All figure resources are local; no routing, statistical or optimization service is needed.
+Versión para revisión de supervisores, 9 de diciembre de 2026; no aprobada para envío. Entrada: [README_SUPERVISORES.md](../../README_SUPERVISORES.md).
 
-The main manuscript uses the supervisor's approved title and the unchanged 27-domain, 135-comparison results. Four main figures show the workflow, A/B/C planning, method overlap with the exact acquired-domain reference, and budget sensitivity by size. Full N50 detail is retained in the supplement.
+Compilar main.tex para el artículo y supplementary.tex para el suplemento ampliado S1–S9/Figura S1. Se mantienen la plantilla oficial MDPI y el título aprobado. Seleccionar XeLaTeX en Overleaf; la comprobación local usa Tectonic 0.17.0 (XeTeX/LaTeX). No se requiere OSRM ni optimización para compilar.
 
-Import vehicles-overleaf.zip into a new Overleaf project, choose main.tex and XeLaTeX. No existing remote project has been connected or overwritten. Author metadata, declarations and scientific sign-off remain for supervisor review. The previous manuscript package and its provenance remain preserved outside this import project.
+[ZIP v2 y PDF](../../deliverables/overleaf-supervisor-review-v2/), [reproducción secundaria](../../deliverables/overleaf-supervisor-review-v2/REPRODUCIBILIDAD.md) y [auditoría](../../deliverables/overleaf-supervisor-review-v2/AUDITORIA_FASE1.md). Las tablas electrónicas formalmente identificadas se encuentran en supplementary/data/. Las tablas antiguas en supplementary/ se conservan como evidencia; no se borran.
+
+Los archivos PDF y ZIP históricos y sus procedencias se preservan. No utilizar vehicles-overleaf.zip antiguo como fuente de esta revisión. La aprobación científica, la autoría y las declaraciones finales siguen pendientes.

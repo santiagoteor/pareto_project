@@ -1,0 +1,10 @@
+{
+  "files": {
+    "paper/vehicles/supplementary/data/RESULTADOS_PRESUPUESTOS.csv": "0fc7e6b02833a63b03306cf117eabfeea9998493ee86758e36c98901ae56f289",
+    "paper/vehicles/supplementary/data/BY_SIZE.csv": "27ce8d0167c4e08f926fd93cbdfc813952c05eebf268ac3c9d80fb5695ffe2ca",
+    "docs/scientific-final/analysis/MANIFEST.json": "157316cf4b204ee81f1e5af475309d418b884b82e20fdf9d16846c2980d31179",
+    "docs/scientific-final/source/FINAL_RESULTS_135.csv": "f10668808038018fa244f4b7208a382d172ced4250c0011687ecc7bd4fece103",
+    "docs/scientific-final/source/FINAL_STATUS.json": "f2acd75f9d815c22912accc3ff63986a1e53292c1744f93ac8f4e47c2dd135da"
+  },
+  "original_hash_authority": "Existing E1 analysis/MANIFEST.json and FINAL_STATUS.json; no scientific fingerprint regenerated"
+}

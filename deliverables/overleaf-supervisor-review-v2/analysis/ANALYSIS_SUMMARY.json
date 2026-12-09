@@ -1,0 +1,47 @@
+{
+  "statistics": {
+    "primary_estimator": "median over 27 within-domain seed-median paired C-minus-B reductions, percentage points",
+    "seed_level_official_median_pp": 4.270355635687209,
+    "wilcoxon": {
+      "W_plus": 276.0,
+      "W_minus": 0.0,
+      "W_min": 0.0,
+      "p_two_sided_exact_conditional": 2.384185791015625e-07,
+      "rank_biserial": 1.0,
+      "nonzero": 23,
+      "zeros": 4,
+      "positive": 23,
+      "negative": 0
+    },
+    "bootstrap": {
+      "repetitions": 20000,
+      "seed": 20261209,
+      "unit": "domain; five seeds kept together",
+      "estimates": {
+        "B_reduction_pp": {
+          "median": 6.16130923814685,
+          "percentile_95_low": 1.03734970734219,
+          "percentile_95_high": 9.7466826213104
+        },
+        "C_reduction_pp": {
+          "median": 9.9316212916707,
+          "percentile_95_low": 7.58434390552853,
+          "percentile_95_high": 17.705919899402
+        },
+        "C_minus_B_pp": {
+          "median": 4.1448915134913396,
+          "percentile_95_low": 2.0140636834162216,
+          "percentile_95_high": 8.053169295461139
+        }
+      }
+    },
+    "minimum_domain_difference_pp": 0.0,
+    "maximum_domain_difference_pp": 21.225496836913486,
+    "source_sha256": "0fc7e6b02833a63b03306cf117eabfeea9998493ee86758e36c98901ae56f289"
+  },
+  "H_split_rows": 270,
+  "H_split_max_absolute_residual": 1.4210854715202004e-13,
+  "temporal_comparisons": 6,
+  "coefficient_rows_verified": 45,
+  "access_domains": 27
+}
