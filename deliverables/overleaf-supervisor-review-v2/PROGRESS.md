@@ -11,3 +11,6 @@ Análisis secundario: script analyze_evidence.py, plan y CSV/JSON en analysis/. 
 No se debe ejecutar de nuevo optimización, ajuste de tasas, OSRM o certificación para completar esta entrega. No repetir los scripts sobre las salidas existentes: contienen protecciones contra sobrescritura y actualizaciones canónicas ya aplicadas. Para cambios posteriores editar únicamente las fuentes de revisión y volver a compilar/validar en una carpeta nueva.
 
 Pendientes humanos: interpretación del contraste y bootstrap; alcance/excepciones de aproximación espacial 50 m; fuente/año de precios y costes; aprobación de explicación SPF/EB y LL/MAE; revisión final de tablas electrónicas, bibliografía y autoría. La subida real a Overleaf no se ha probado ni autorizado externamente.
+
+## Publicación técnica cerrada
+Rama v2 publicada; primer push verificado en 72f5282b1270de5fae7959d70ccc3adfdf405c15. Siete enlaces principales HTTP 200. PR automática rechazada por permisos de integración (403); apertura manual y mensaje para colaboradores en VALIDACION_PUBLICACION.md. Sin merge ni release. Ciencia y v1 preservadas.

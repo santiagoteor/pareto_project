@@ -1,6 +1,6 @@
-# Archivos de la publicaci?n v2
+# Archivos de la publicación v2
 
-Lista expl?cita revisada antes del push. No incluye E2/E3, Research Explorer, bases de datos, caches, vistas PNG, project/, compiled/, copias before-canonical/ ni scripts de preparaci?n dependientes de recursos locales. Los originales E1 y v1 no se modifican.
+Lista explícita revisada antes del push. Excluye E2/E3, Research Explorer, bases de datos, cachés, vistas PNG, project/, compiled/, before-canonical/ y scripts de preparación dependientes de recursos locales. Los originales E1 y v1 no se modifican.
 
 - `README.md`
 - `README_SUPERVISORES.md`
