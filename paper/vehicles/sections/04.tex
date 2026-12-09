@@ -1,6 +1,8 @@
 \section{Solution Methodology}
 \subsection{Physical paths and fixed-plan evaluation}
-A shared directed multigraph stores acquired modal paths with their physical geometries, distances and durations. Economic and historical acquisition preferences identify candidate paths; the preference weights do not replace travel time or operating cost. Complete-tour evaluation uses Equation~\ref{eq:H}, including episode-based intersection visits.
+The Open Source Routing Machine (OSRM) acquires candidate paths over OpenStreetMap using the available modal routing profiles \cite{R27,R37}. These paths form a shared directed multigraph whose alternatives retain their geometries, physical distances and durations. Acquisition precedes optimization: the optimizer selects among stored paths rather than asking OSRM to solve the vehicle-routing problem.
+
+Economic and approximate historical acquisition preferences guide which physical paths enter the catalogue. Their weights affect path selection, not the physical travel quantities used in operating cost. The historical coefficients come from the separate statistical and spatial construction in Section~3; definitive H is evaluated on complete tours through Equation~\ref{eq:H}, including episode-based intersection visits and boundary-state composition. Thus OSRM acquisition, logistical optimization and historical evaluation have distinct roles. Acquisition settings and fixed-plan evaluation are documented in \suppref{Section~S4}.
 
 For fixed customer groups and visit orders, biobjective dynamic programming retains the complete nondominated front of feasible physical-path combinations. Resource and boundary states maintain valid continuation. Thus one logistical plan may produce several cost--H alternatives. Reported solutions retain their selected paths and have archived independent physical certification.
 
