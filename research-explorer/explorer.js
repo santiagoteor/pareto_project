@@ -95,7 +95,7 @@ async function load(){const seq=++serial,key=cell()+'-'+($('seed').value==='all'
  document.head.appendChild(script);
 });if(seq!==serial){if(!recentChunks.includes(key))delete window.FINAL_ROUTES[key];return}recentChunks.splice(0,recentChunks.length,...recentChunks.filter(k=>k!==key),key);while(recentChunks.length>1)delete window.FINAL_ROUTES[recentChunks.shift()];const d=window.FINAL_ROUTES[key];current={case:c,fronts:d.fronts};archive.fronts.splice(0,archive.fronts.length,...d.fronts);archive.paths=d.paths;archive.instances=d.instances;archive.roads=window.VEHICLES_GEOGRAPHY?.[c.case.split('-')[1]]?.roads||d.roads||[];archive.boundaries=Object.fromEntries(Object.entries(window.VEHICLES_GEOGRAPHY||{}).map(([k,v])=>[k,v.boundary]));for(const inst of Object.values(archive.instances))inst.depot.name=c.case.includes('-B04-')?'Origen logístico · Estació de França':'Origen logístico · Mercat del Ninot';const scope=viewer.q('[data-control=scope]');scope.replaceChildren(...archive.fronts.map(f=>new Option(f.field,f.kind)));const sizes=viewer.q('[data-control=size]');if(![...sizes.options].some(o=>o.value==='50'))sizes.add(new Option('50','50'));draw();
  const initial=archive.fronts.find(f=>f.key.endsWith('/A'))||archive.fronts.find(f=>f.points?.length);
- if(initial?.points?.length){
+ if(!window.VehiclesSelection&&initial?.points?.length){
    const p=initial.points[0];
    if(viewer.select(initial.key,p.id)){
      viewer.hidden=false;

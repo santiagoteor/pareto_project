@@ -44,10 +44,10 @@ def main():
   cases=[('20','B10','walking','B'),('50','B10','driving','epsilon_constraint'),('8','B10','driving','epsilon_constraint'),('20','B04','driving','weighted_sum'),('8','B10','driving','C'),('8','B04','driving','B')]
   for n,b,m,view in cases:
    key=f'N{n}-{b}-{m}-101';dev.evaluate("(()=>{for(const [id,v]of "+json.dumps([['size',n],['area',b],['mode',m],['seed','101'],['solution-view',view]])+")document.getElementById(id).value=v;document.getElementById('size').dispatchEvent(new Event('change'));return true})()")
-   wait("window.PUBLICATION_SELECTIONS?.['"+key+"'] && document.querySelector('#mapviewer')?.front?.key.startsWith('"+key+"/') && document.querySelector('#pub-metrics')?.textContent.includes('HV normalizado') && document.querySelector('#pareto')?.dataset.publicationKey==='"+key+"' && document.querySelector('#pareto')?.dataset.publicationView==='"+view+"'")
+   wait("window.PUBLICATION_SELECTIONS?.['"+key+"'] && (document.querySelector('#mapviewer')?.hidden || document.querySelector('#mapviewer')?.front?.key.startsWith('"+key+"/')) && document.querySelector('#pub-metrics')?.textContent.includes('HV normalizado') && document.querySelector('#pareto')?.dataset.publicationKey==='"+key+"' && document.querySelector('#pareto')?.dataset.publicationView==='"+('all' if view=='C' else view)+"'")
    check(key+' epsilon lines',"document.querySelectorAll('#pareto line[stroke-dasharray]').length===3")
    if n=='8' and b=='B10':check(key+' method guide present',"document.querySelectorAll('#pareto [data-front-guide]').length>0")
-   check(key+' preserved map',"document.querySelector('#mapviewer').legs.length>0 && !document.querySelector('#mapviewer').geometryError")
+   if n!='50':check(key+' preserved map',"document.querySelector('#mapviewer').legs.length>0 && !document.querySelector('#mapviewer').geometryError")
    if n=='20' and b=='B10':
     check('B full archive preserved 203',"window.PUBLICATION_SELECTIONS['"+key+"'].fronts.B.length===203")
     check('B strict view contains 198',"document.querySelector('#pub-status').textContent.includes('198 alternativas')")

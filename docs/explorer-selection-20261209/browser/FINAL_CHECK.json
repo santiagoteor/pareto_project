@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "single solution selector",
+    "A method explicitly inapplicable",
+    "epsilon job hidden outside epsilon",
+    "context point synchronized with unique selector",
+    "no extra coincident selector",
+    "map route remains valid",
+    "aggregate seeds never select one seed implicitly",
+    "no browser exceptions"
+  ]
+}
