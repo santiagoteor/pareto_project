@@ -10,7 +10,7 @@ V2 para revisión de supervisores, 9 de diciembre de 2026. Estos comandos **no e
 
 ## Entorno y copia limpia
 
-Verificado con Python 3.12.2, NumPy 1.26.2 y SciPy 1.13.0. El script portable no requiere pandas, GLIMS ni módulos científicos del proyecto. Las versiones quedan fijadas en [requirements-reproduction.txt](requirements-reproduction.txt). La comprobación aislada usa el intérprete existente; no equivale a certificar la instalación en el PC de Mario.
+Verificado con Python 3.12.2, NumPy 1.26.2 y SciPy 1.13.0. El script portable no requiere pandas, GLIMS ni módulos científicos del proyecto. Se comprobó también desde un clon Git limpio del commit cdc0f9fd4bc4c85c99564f5efa1cacb03e8095af; las estadísticas y los hashes concordaron usando únicamente archivos comprometidos. Las versiones quedan fijadas en [requirements-reproduction.txt](requirements-reproduction.txt). La comprobación aislada usa el intérprete existente; no equivale a certificar la instalación en el PC de Mario.
 
 Desde PowerShell, con Git y Python 3.12 disponibles:
 

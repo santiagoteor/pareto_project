@@ -4,6 +4,7 @@
 La entrega es navegable y reproduce sus an?lisis secundarios desde una copia aislada de las entradas publicables. No est? aprobada por Mario ni para env?o a la revista.
 
 ### Comprobado
+- Clon Git limpio del commit `cdc0f9fd4bc4c85c99564f5efa1cacb03e8095af`: reproducción portable e integridad aprobadas usando solo archivos comprometidos. Clonación y comprobación duraron aproximadamente 121 s en este equipo; no es una estimación universal.
 - Copia aislada sin outputs/, rates/, resources/ ni cach?s del proyecto original. Se us? Python 3.12.2 con `-I -B`, NumPy 1.26.2 y SciPy 1.13.0 ya instalados; no se instal? un nuevo entorno.
 - Reproducci?n de los 135 pares y 27 agregados con el nuevo script portable. Concordancia de las medianas, bootstrap, Wilcoxon y tama?o del efecto dentro de 1e-10 puntos porcentuales.
 - 270 componentes H conservados, residual m?ximo 1,4210854715202004e-13. Sin reevaluaci?n espacial.

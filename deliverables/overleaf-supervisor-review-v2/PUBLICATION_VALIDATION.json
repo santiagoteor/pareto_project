@@ -94,5 +94,12 @@
     "relative_links_checked": true,
     "excluded_other_work": true,
     "scan_note": "A substring inside an existing publisher URL was a false positive; token boundary checking resolves it without changing bibliography."
+  },
+  "clean_git_clone": {
+    "commit": "cdc0f9fd4bc4c85c99564f5efa1cacb03e8095af",
+    "portable_reproduction": "PASS",
+    "original_inputs_hashes": "PASS",
+    "uses_only_committed_files": true,
+    "environment": "Existing Python interpreter; -I -B; not a new pip installation or another PC"
   }
 }
