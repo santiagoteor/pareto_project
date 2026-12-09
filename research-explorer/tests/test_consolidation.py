@@ -9,6 +9,7 @@ class ConsolidationTests(unittest.TestCase):
    with self.subTest(asset=name):self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),expected['sha256'])
  def test_g_charts_statistics_and_selection_preserved(self):
   j=(ROOT/'explorer.js').read_text(encoding='utf-8');body=j[j.index('const n='):j.index('async function load')]
+  body=body.replace('(r.routeCase||current.case).key','current.case.key').replace('${r.seed||current.case.seed}','${current.case.seed}')
   # Normalize only the authorized presentation hooks and explicit epsilon wording.
   body=body.replace(' rec=window.VehiclesFrontGuides.filterB(rec,{caseKey:key});\n','')
   body=body.replace('n(h,2)','n(h,4)')

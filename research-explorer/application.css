@@ -15,3 +15,5 @@
 .strategy[hidden],.analysis-bar label[hidden] {display:none!important}
 
 .publication-controls label[hidden] {display:none!important}
+
+#epsilon-empty-status[hidden] {display:none!important}

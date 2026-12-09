@@ -246,3 +246,8 @@ See [Explorer recovery handover](../docs/explorer-recovery/HANDOVER.md).
 The shared PR11 plot and exact references coexist with PR14 combined archives.
 Use `python -B scripts/check_explorer_recovery.py` for focused offline UI checks.
 No old partial-index result is converted into the combined indicator.
+
+
+## Vista combinada de semillas (9 diciembre 2026)
+
+El selector «Vista» distingue una ejecución individual de la unión estrictamente no dominada de 101/202/303/404/505. Las referencias certificadas permanecen separadas. Identidades completas, métricas históricas y cargas diferidas por vector se documentan en `docs/explorer-combined-seeds-20261209/README.md`, en la raíz del proyecto. Generación: `python -B scripts/export_seed_sets.py`, seguida de `python -B research-explorer/build.py --reuse-data`. No se ejecutan simulaciones.

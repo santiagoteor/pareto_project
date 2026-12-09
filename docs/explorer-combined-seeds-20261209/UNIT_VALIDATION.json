@@ -1,0 +1,11 @@
+{
+  "portfolio_tests": 3,
+  "portfolio_tests_passed": true,
+  "domains_checked": 27,
+  "original_cells_checked": 135,
+  "exact_coordinate_fronts_and_all_aliases_checked": true,
+  "portfolio_test_seconds": 175.314,
+  "conservation_generation_tests": 5,
+  "conservation_generation_tests_passed": true,
+  "scientific_modules_not_imported": true
+}
