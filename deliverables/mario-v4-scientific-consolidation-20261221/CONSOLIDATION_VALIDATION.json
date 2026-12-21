@@ -1,0 +1,73 @@
+{
+  "status": "PASSED",
+  "protected_hashes": {
+    "docs/scientific-final/evidence.json": true,
+    "docs/scientific-final/analysis/MANIFEST.json": true,
+    "docs/scientific-final/source/FINAL_RESULTS_135.csv": true,
+    "paper/vehicles/main.tex": true,
+    "deliverables/overleaf-supervisor-review-v2/Vehicles_Overleaf_Supervisor_Review_v2.zip": true
+  },
+  "unrelated_staged_files_preserved": 19,
+  "explorer_unchanged": true,
+  "table_matches": 22,
+  "dp_synthetic_comparisons": 24,
+  "s25_original_vs_secondary": "separated; original epsilon successes unchanged",
+  "bibliography_entries": 10,
+  "bibliography_check": "balanced entry syntax, mandatory fields, unique keys/DOIs, reading-status table; no LaTeX bibliography compilation",
+  "links_checked": [
+    {
+      "source": "docs/others/mario-v4-review-20261221/README.md",
+      "target": "../../../deliverables/mario-v4-scientific-consolidation-20261221/LEEME_MARIO.md",
+      "exists": true
+    },
+    {
+      "source": "deliverables/mario-v4-scientific-consolidation-20261221/LEEME_MARIO.md",
+      "target": "RESUMEN_EJECUTIVO.md",
+      "exists": true
+    },
+    {
+      "source": "deliverables/mario-v4-scientific-consolidation-20261221/LEEME_MARIO.md",
+      "target": "PROPUESTAS_CAMBIOS_V4.md",
+      "exists": true
+    },
+    {
+      "source": "deliverables/mario-v4-scientific-consolidation-20261221/LEEME_MARIO.md",
+      "target": "../../docs/others/mario-v4-review-20261221/RESPUESTA_A_MARIO_20261221.md",
+      "exists": true
+    },
+    {
+      "source": "deliverables/mario-v4-scientific-consolidation-20261221/LEEME_MARIO.md",
+      "target": "../../docs/others/mario-v4-review-20261221/AUDITORIA_PROGRAMACION_DINAMICA.md",
+      "exists": true
+    },
+    {
+      "source": "deliverables/mario-v4-scientific-consolidation-20261221/LEEME_MARIO.md",
+      "target": "../../docs/others/mario-v4-review-20261221/BIBLIOGRAFIA_2025_2026.md",
+      "exists": true
+    },
+    {
+      "source": "deliverables/mario-v4-scientific-consolidation-20261221/LEEME_MARIO.md",
+      "target": "GUIA_REPRODUCCION_MARIO.md",
+      "exists": true
+    },
+    {
+      "source": "deliverables/mario-v4-scientific-consolidation-20261221/LEEME_MARIO.md",
+      "target": "CONSOLIDATION_VALIDATION.json",
+      "exists": true
+    },
+    {
+      "source": "deliverables/mario-v4-scientific-consolidation-20261221/LEEME_MARIO.md",
+      "target": "PENDIENTES_HUMANOS.md",
+      "exists": true
+    }
+  ],
+  "clean_environment": "New venv without pip/site packages; python -I CSV and S25 succeeded using existing local inputs",
+  "dp_environment": "Existing scientific venv; full clean DP installation on another PC NOT VERIFIED",
+  "browser": "NOT VERIFIED",
+  "hardware_historical_identity": "NOT VERIFIED",
+  "visibility": "public; only original audit documents/scripts/derived values authorized by researcher",
+  "external_payloads_included": false,
+  "independent_full_reproduction": "NOT VERIFIED: requires frozen runtimes, heavy input archives and selected experimental resources",
+  "new_optimization": false,
+  "new_OSRM": false
+}

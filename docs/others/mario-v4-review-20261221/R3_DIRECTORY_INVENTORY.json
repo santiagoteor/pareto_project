@@ -1,0 +1,48 @@
+{
+  "path": "E:\\UPV\\Proyectos\\Vehicles\\pareto_project\\outputs\\arc\\scientific-final-20261205-unified-r3",
+  "total_files": 6069,
+  "total_bytes": 19822799320,
+  "categories": {
+    "(root)": {
+      "files": 7,
+      "bytes": 163024
+    },
+    "audit": {
+      "files": 16,
+      "bytes": 4112472
+    },
+    "cases": {
+      "files": 5258,
+      "bytes": 3361532590
+    },
+    "domains": {
+      "files": 303,
+      "bytes": 9840018664
+    },
+    "failures": {
+      "files": 4,
+      "bytes": 12142
+    },
+    "inputs": {
+      "files": 8,
+      "bytes": 3339523
+    },
+    "instances": {
+      "files": 6,
+      "bytes": 219378
+    },
+    "logs": {
+      "files": 226,
+      "bytes": 13260
+    },
+    "preparation": {
+      "files": 14,
+      "bytes": 6048513010
+    },
+    "references": {
+      "files": 227,
+      "bytes": 564875257
+    }
+  },
+  "method": "metadata inventory only; no payload copies or optimization"
+}

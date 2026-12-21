@@ -1,0 +1,18 @@
+﻿{
+    "observed_at":  "2026-12-21T10:57:31.8248821+01:00",
+    "cpu":  {
+                "Name":  "AMD Ryzen 5 3450U with Radeon Vega Mobile Gfx  ",
+                "NumberOfCores":  4,
+                "NumberOfLogicalProcessors":  8
+            },
+    "computer":  {
+                     "Manufacturer":  "HP",
+                     "Model":  "HP Laptop 15-gw0xxx",
+                     "TotalPhysicalMemory":  19267399680
+                 },
+    "os":  {
+               "Caption":  "Microsoft Windows 11 Home Single Language",
+               "Version":  "10.0.26300"
+           },
+    "scope":  "Current machine; historical identity must be confirmed from campaign records"
+}

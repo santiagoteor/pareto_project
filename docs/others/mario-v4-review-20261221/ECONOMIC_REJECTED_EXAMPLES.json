@@ -1,0 +1,134 @@
+[
+  {
+    "case": "N50-B10-cycling",
+    "path_id": "50e31f574f381cda464f40b564dc9e6550d719f0705e59cadea065e2b1af13aa",
+    "distance_m": 1821.7,
+    "reason": "unresolved spatial support: 52.08738500203995 m",
+    "origin": 0,
+    "destination": 15,
+    "preferences": [
+      "economic_priority"
+    ]
+  },
+  {
+    "case": "N50-B10-cycling",
+    "path_id": "b561df4c9e5abe466f02b9b9f43791ee2f484afb15995ef00ab97af76b94dfb0",
+    "distance_m": 1750.9,
+    "reason": "unresolved spatial support: 52.08738500203995 m",
+    "origin": 0,
+    "destination": 19,
+    "preferences": [
+      "economic_priority"
+    ]
+  },
+  {
+    "case": "N50-B10-cycling",
+    "path_id": "69f16a92bd46846f9fedae36d2c5ccd4e6b936699f37ebcc12eabba529e7f25e",
+    "distance_m": 2034.4,
+    "reason": "unresolved spatial support: 163.29206600000003 m",
+    "origin": 0,
+    "destination": 23,
+    "preferences": [
+      "economic_priority"
+    ]
+  },
+  {
+    "case": "N50-B10-cycling",
+    "path_id": "e80984abed3a6d42f26cd2b94b740443a8b5635164f49e9dce8afd15fc380b03",
+    "distance_m": 1765.3,
+    "reason": "unresolved spatial support: 52.08738500203995 m",
+    "origin": 0,
+    "destination": 27,
+    "preferences": [
+      "economic_priority"
+    ]
+  },
+  {
+    "case": "N50-B10-cycling",
+    "path_id": "f1d6f6e21e8a30a57c68c4f52b01749f6446a94eacdcb0f514bb35ed05eb5740",
+    "distance_m": 1969.9,
+    "reason": "unresolved spatial support: 52.08738500203995 m",
+    "origin": 0,
+    "destination": 37,
+    "preferences": [
+      "economic_priority"
+    ]
+  },
+  {
+    "case": "N50-B10-cycling",
+    "path_id": "273fc90323ea9c4bf747a5be74817df678f41baad820cc90181a1bae3d6c226a",
+    "distance_m": 1734.9,
+    "reason": "unresolved spatial support: 52.08738500203995 m",
+    "origin": 0,
+    "destination": 50,
+    "preferences": [
+      "economic_priority"
+    ]
+  },
+  {
+    "case": "N50-B10-cycling",
+    "path_id": "5c39d5e995688f1b55ee3428165d8d1133f872dbdc4667879f72b05d0cab64aa",
+    "distance_m": 983,
+    "reason": "unresolved spatial support: 52.08738500203995 m",
+    "origin": 1,
+    "destination": 15,
+    "preferences": [
+      "economic_priority"
+    ]
+  },
+  {
+    "case": "N50-B10-cycling",
+    "path_id": "e8a6b6efbcb14dab028ae1abf9dcad71139158ef519312ccf288d47849b95462",
+    "distance_m": 912.2,
+    "reason": "unresolved spatial support: 52.08738500203995 m",
+    "origin": 1,
+    "destination": 19,
+    "preferences": [
+      "economic_priority"
+    ]
+  },
+  {
+    "case": "N50-B10-cycling",
+    "path_id": "b2cb844c6ad8b1e3cd3fd004baecb0c03afe7ae67fe781b883df8b63649dd9a7",
+    "distance_m": 1286.8,
+    "reason": "unresolved spatial support: 163.29206600000003 m",
+    "origin": 1,
+    "destination": 23,
+    "preferences": [
+      "economic_priority"
+    ]
+  },
+  {
+    "case": "N50-B10-cycling",
+    "path_id": "3bf3799de9327967e4cfee8b616c4cf6b82a197dde95f24cf9fc4be6a75baccc",
+    "distance_m": 926.6,
+    "reason": "unresolved spatial support: 52.08738500203995 m",
+    "origin": 1,
+    "destination": 27,
+    "preferences": [
+      "economic_priority"
+    ]
+  },
+  {
+    "case": "N50-B10-cycling",
+    "path_id": "bafb43c845068a1402566e4e97d88cb23aac095e6b525e1c50da12769ea8666e",
+    "distance_m": 1131.1,
+    "reason": "unresolved spatial support: 52.08738500203995 m",
+    "origin": 1,
+    "destination": 37,
+    "preferences": [
+      "economic_priority"
+    ]
+  },
+  {
+    "case": "N50-B10-cycling",
+    "path_id": "63199c632a5d3900220f7851789debc16541733f833ec72448616cea408530f9",
+    "distance_m": 896.1,
+    "reason": "unresolved spatial support: 52.08738500203995 m",
+    "origin": 1,
+    "destination": 50,
+    "preferences": [
+      "economic_priority"
+    ]
+  }
+]

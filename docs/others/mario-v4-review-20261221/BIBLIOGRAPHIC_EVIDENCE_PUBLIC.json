@@ -1,0 +1,431 @@
+[
+  {
+    "doi": "10.1016/j.artint.2024.104260",
+    "title": [
+      "EMOA*: A framework for search-based multi-objective path planning"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-2880-8653",
+        "authenticated-orcid": false,
+        "given": "Zhongqiang",
+        "family": "Ren",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7947-3684",
+        "authenticated-orcid": false,
+        "given": "Carlos",
+        "family": "Hernández",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Maxim",
+        "family": "Likhachev",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ariel",
+        "family": "Felner",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5458-094X",
+        "authenticated-orcid": false,
+        "given": "Sven",
+        "family": "Koenig",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4541-8219",
+        "authenticated-orcid": false,
+        "given": "Oren",
+        "family": "Salzman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9223-7456",
+        "authenticated-orcid": false,
+        "given": "Sivakumar",
+        "family": "Rathinam",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Howie",
+        "family": "Choset",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Artificial Intelligence"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          2
+        ]
+      ]
+    },
+    "type": "journal-article",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.artint.2024.104260",
+    "reading_status": "metadata/abstract or selected sections; not full reading"
+  },
+  {
+    "doi": "10.1007/s10479-026-07457-7",
+    "title": [
+      "Learning Dominant States in Elementary Resource Constrained Shortest Path Problems"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-9533-9530",
+        "authenticated-orcid": false,
+        "given": "Saverio",
+        "family": "Basso",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0004-1551-4714",
+        "authenticated-orcid": false,
+        "given": "Alessandro",
+        "family": "Minoli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2809-4347",
+        "authenticated-orcid": false,
+        "given": "Matteo",
+        "family": "Salani",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Annals of Operations Research"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          23
+        ]
+      ]
+    },
+    "type": "journal-article",
+    "source": "https://api.crossref.org/works/10.1007%2Fs10479-026-07457-7",
+    "reading_status": "metadata/abstract or selected sections; not full reading"
+  },
+  {
+    "doi": "10.1016/j.compenvurbsys.2025.102271",
+    "title": [
+      "Quantify relationships between bike network connectivity and bike safety: A comparative analysis of connectivity metrics conducted in two California cities"
+    ],
+    "authors": [
+      {
+        "given": "Jiahua",
+        "family": "Chen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Peter",
+        "family": "Kedron",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Trisalyn",
+        "family": "Nelson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dan",
+        "family": "Willett",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Achituv",
+        "family": "Cohen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Colin",
+        "family": "Ferster",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Computers, Environment and Urban Systems"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          7
+        ]
+      ]
+    },
+    "type": "journal-article",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.compenvurbsys.2025.102271",
+    "reading_status": "metadata/abstract or selected sections; not full reading"
+  },
+  {
+    "doi": "10.1016/j.displa.2025.103088",
+    "title": [
+      "A multi-objective route-searching strategy balancing fuel consumption and crash risks"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0009-0001-7928-1874",
+        "authenticated-orcid": false,
+        "given": "Tianren",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yajie",
+        "family": "Zou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yangyang",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Siyang",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yue",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Amin",
+        "family": "Moeinaddini",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Displays"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          12
+        ]
+      ]
+    },
+    "type": "journal-article",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.displa.2025.103088",
+    "reading_status": "metadata/abstract or selected sections; not full reading"
+  },
+  {
+    "doi": "10.1007/s13675-014-0030-7",
+    "title": [
+      "A survey on matheuristics for routing problems"
+    ],
+    "authors": [
+      {
+        "given": "Claudia",
+        "family": "Archetti",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M.Grazia",
+        "family": "Speranza",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "EURO Journal on Computational Optimization"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2014,
+          11
+        ]
+      ]
+    },
+    "type": "journal-article",
+    "source": "https://api.crossref.org/works/10.1007%2Fs13675-014-0030-7",
+    "reading_status": "metadata/abstract or selected sections; not full reading"
+  }
+]

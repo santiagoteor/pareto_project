@@ -1,0 +1,137 @@
+[
+  {
+    "url": "route-explorer.css?v=4b5fc8621de2",
+    "path": "explorer/route-explorer.css",
+    "present_in_tree": true
+  },
+  {
+    "url": "pareto-plot.css?v=88dde9817503",
+    "path": "explorer/pareto-plot.css",
+    "present_in_tree": true
+  },
+  {
+    "url": "explorer.css?v=3e52d9883ab0",
+    "path": "explorer/explorer.css",
+    "present_in_tree": true
+  },
+  {
+    "url": "application.css?v=fe14cb21cdfb",
+    "path": "explorer/application.css",
+    "present_in_tree": true
+  },
+  {
+    "url": "assets/study_area.png",
+    "path": "explorer/assets/study_area.png",
+    "present_in_tree": true
+  },
+  {
+    "url": "../docs/S03-crash-indicator.md",
+    "path": "docs/S03-crash-indicator.md",
+    "present_in_tree": true
+  },
+  {
+    "url": "../docs/S04-strategies-and-search.md",
+    "path": "docs/S04-strategies-and-search.md",
+    "present_in_tree": true
+  },
+  {
+    "url": "../docs/S02-domains-and-inputs.md",
+    "path": "docs/S02-domains-and-inputs.md",
+    "present_in_tree": true
+  },
+  {
+    "url": "assets/domains27.png",
+    "path": "explorer/assets/domains27.png",
+    "present_in_tree": true
+  },
+  {
+    "url": "budget_results.csv",
+    "path": "explorer/budget_results.csv",
+    "present_in_tree": true
+  },
+  {
+    "url": "aggregates.json",
+    "path": "explorer/aggregates.json",
+    "present_in_tree": true
+  },
+  {
+    "url": "../README.md",
+    "path": "README.md",
+    "present_in_tree": true
+  },
+  {
+    "url": "../docs/S05-epsilon-targets.md",
+    "path": "docs/S05-epsilon-targets.md",
+    "present_in_tree": true
+  },
+  {
+    "url": "../docs/S10-robustness.md",
+    "path": "docs/S10-robustness.md",
+    "present_in_tree": true
+  },
+  {
+    "url": "../data/",
+    "path": "data",
+    "present_in_tree": true
+  },
+  {
+    "url": "aggregates.js?v=b2be51201165",
+    "path": "explorer/aggregates.js",
+    "present_in_tree": true
+  },
+  {
+    "url": "final/index.js?v=99ef471da48b",
+    "path": "explorer/final/index.js",
+    "present_in_tree": true
+  },
+  {
+    "url": "geography-context.js?v=3b3f3d2ba032",
+    "path": "explorer/geography-context.js",
+    "present_in_tree": true
+  },
+  {
+    "url": "route-explorer.js?v=4a4efc7c57eb",
+    "path": "explorer/route-explorer.js",
+    "present_in_tree": true
+  },
+  {
+    "url": "epsilon-status.js?v=5766da50ca03",
+    "path": "explorer/epsilon-status.js",
+    "present_in_tree": true
+  },
+  {
+    "url": "epsilon-empty-state.js?v=033d5051175e",
+    "path": "explorer/epsilon-empty-state.js",
+    "present_in_tree": true
+  },
+  {
+    "url": "front-guides.js?v=1fa10088bebf",
+    "path": "explorer/front-guides.js",
+    "present_in_tree": true
+  },
+  {
+    "url": "publication-view.js?v=25c82d8a6de1",
+    "path": "explorer/publication-view.js",
+    "present_in_tree": true
+  },
+  {
+    "url": "explorer.js?v=3df700e0caa6",
+    "path": "explorer/explorer.js",
+    "present_in_tree": true
+  },
+  {
+    "url": "seed-sets.js?v=8e2992836961",
+    "path": "explorer/seed-sets.js",
+    "present_in_tree": true
+  },
+  {
+    "url": "solution-selection.js?v=0286f112abec",
+    "path": "explorer/solution-selection.js",
+    "present_in_tree": true
+  },
+  {
+    "url": "application.js?v=v4en",
+    "path": "explorer/application.js",
+    "present_in_tree": true
+  }
+]

@@ -1,0 +1,324 @@
+[
+  {
+    "file": "ALLOWANCE_RESULTS.csv",
+    "source": "docs\\scientific-final\\analysis\\RESULTADOS_PRESUPUESTOS.csv",
+    "rows": 1080,
+    "source_rows": 1080,
+    "common_columns": 22,
+    "keys": null,
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "BY_SIZE.csv",
+    "source": "docs\\scientific-final\\analysis\\TABLAS_ARTICULO\\BY_SIZE.csv",
+    "rows": 72,
+    "source_rows": 72,
+    "common_columns": 12,
+    "keys": [
+      "size",
+      "strategy",
+      "premium_budget",
+      "metric"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "DOMAIN_AGGREGATES_27.csv",
+    "source": "deliverables\\overleaf-supervisor-review-v2\\analysis\\DOMAIN_AGGREGATES_27.csv",
+    "rows": 27,
+    "source_rows": 27,
+    "common_columns": 8,
+    "keys": [
+      "case"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "EPSILON_ORIGINAL.csv",
+    "source": "paper\\vehicles\\supplementary\\data\\EPSILON_ORIGINAL.csv",
+    "rows": 405,
+    "source_rows": 405,
+    "common_columns": 13,
+    "keys": [
+      "case",
+      "seed",
+      "q"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "EPSILON_SEARCHES.csv",
+    "source": "docs\\scientific-final\\analysis\\SUBPROBLEMAS_EPSILON.csv",
+    "rows": 405,
+    "source_rows": 405,
+    "common_columns": 12,
+    "keys": [
+      "case",
+      "seed",
+      "job"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "FINAL_INVENTORY.csv",
+    "source": "docs\\scientific-final\\analysis\\INVENTARIO_DEFINITIVO.csv",
+    "rows": 27,
+    "source_rows": 27,
+    "common_columns": 6,
+    "keys": [
+      "case"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "FINAL_RESULTS_135.csv",
+    "source": "docs\\scientific-final\\source\\FINAL_RESULTS_135.csv",
+    "rows": 135,
+    "source_rows": 135,
+    "common_columns": 12,
+    "keys": [
+      "case",
+      "seed"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "H_COMPONENTS_5PCT_270.csv",
+    "source": "deliverables\\overleaf-supervisor-review-v2\\analysis\\H_COMPONENTS_5PCT_270.csv",
+    "rows": 270,
+    "source_rows": 270,
+    "common_columns": 12,
+    "keys": [
+      "case",
+      "seed",
+      "strategy"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "H_COMPONENT_SUMMARY.csv",
+    "source": "deliverables\\overleaf-supervisor-review-v2\\analysis\\H_COMPONENT_SUMMARY.csv",
+    "rows": 6,
+    "source_rows": 6,
+    "common_columns": 6,
+    "keys": [
+      "mode",
+      "strategy"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "INITIAL_POOLS.csv",
+    "source": "paper\\vehicles\\supplementary\\data\\INITIAL_POOLS.csv",
+    "rows": 135,
+    "source_rows": 135,
+    "common_columns": 6,
+    "keys": [
+      "case",
+      "seed"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "MODEL_METADATA.csv",
+    "source": "docs\\scientific-final\\analysis\\MODEL_METADATA.csv",
+    "rows": 6,
+    "source_rows": 6,
+    "common_columns": 8,
+    "keys": [
+      "unit",
+      "group"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "MODEL_PARAMETERS.csv",
+    "source": "docs\\scientific-final\\analysis\\MODEL_PARAMETERS.csv",
+    "rows": 45,
+    "source_rows": 45,
+    "common_columns": 6,
+    "keys": [
+      "unit",
+      "group",
+      "variable"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "OPERATIONAL_PARAMETERS.csv",
+    "source": "docs\\scientific-final\\analysis\\OPERATIONAL_PARAMETERS.csv",
+    "rows": 27,
+    "source_rows": 27,
+    "common_columns": 8,
+    "keys": [
+      "case"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "PAIRED_5PCT_135.csv",
+    "source": "deliverables\\overleaf-supervisor-review-v2\\analysis\\PAIRED_5PCT_135.csv",
+    "rows": 135,
+    "source_rows": 135,
+    "common_columns": 10,
+    "keys": [
+      "case",
+      "seed"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "PAIRED_COMPARISONS.csv",
+    "source": "docs\\scientific-final\\analysis\\COMPARACIONES_EMPAREJADAS.csv",
+    "rows": 270,
+    "source_rows": 270,
+    "common_columns": 10,
+    "keys": [
+      "case",
+      "seed",
+      "strategy"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "RUN_BASES_AND_METRICS.csv",
+    "source": "paper\\vehicles\\supplementary\\data\\RUN_BASES_AND_METRICS.csv",
+    "rows": 1215,
+    "source_rows": 1215,
+    "common_columns": 21,
+    "keys": [
+      "case",
+      "seed",
+      "job"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "SEEDS_AND_COSTS_27.csv",
+    "source": "deliverables\\overleaf-supervisor-review-v2\\analysis\\SEEDS_AND_COSTS_27.csv",
+    "rows": 27,
+    "source_rows": 27,
+    "common_columns": 13,
+    "keys": [
+      "case"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "SEED_ROBUSTNESS.csv",
+    "source": "docs\\scientific-final\\analysis\\ROBUSTEZ_SEMILLAS.csv",
+    "rows": 648,
+    "source_rows": 648,
+    "common_columns": 12,
+    "keys": null,
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "SELECTED_OPERATIONAL_SUMMARY.csv",
+    "source": "deliverables\\overleaf-supervisor-review-v2\\analysis\\SELECTED_OPERATIONAL_SUMMARY.csv",
+    "rows": 6,
+    "source_rows": 6,
+    "common_columns": 6,
+    "keys": [
+      "mode",
+      "strategy"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "TEMPORAL_VALIDATION_6.csv",
+    "source": "deliverables\\overleaf-supervisor-review-v2\\analysis\\TEMPORAL_VALIDATION_6.csv",
+    "rows": 6,
+    "source_rows": 6,
+    "common_columns": 11,
+    "keys": [
+      "unit",
+      "group"
+    ],
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "VALIDATION_COMPARISONS_ORIGINAL.csv",
+    "source": "deliverables\\overleaf-supervisor-review-v2\\analysis\\VALIDATION_COMPARISONS_ORIGINAL.csv",
+    "rows": 42,
+    "source_rows": 42,
+    "common_columns": 2,
+    "keys": null,
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  },
+  {
+    "file": "VALIDATION_METRICS_ORIGINAL.csv",
+    "source": "deliverables\\overleaf-supervisor-review-v2\\analysis\\VALIDATION_METRICS_ORIGINAL.csv",
+    "rows": 54,
+    "source_rows": 54,
+    "common_columns": 1,
+    "keys": null,
+    "status": "MATCH",
+    "different_cells": 0,
+    "missing_rows": [],
+    "examples": []
+  }
+]

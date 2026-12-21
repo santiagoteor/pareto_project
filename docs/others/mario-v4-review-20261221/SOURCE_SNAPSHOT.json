@@ -1,0 +1,95 @@
+{
+  "repository": "Mariosoto709/vehicles_suplemmentary",
+  "commit": "87fc03d8f4ec51b77f417345a40ab5a010844b4e",
+  "redistributed_remote_payloads": false,
+  "tables": {
+    "ALLOWANCE_RESULTS.csv": {
+      "sha256": "7050913c108b9175a7ce8b1b8f3deef9253a7a1fb83f2ee1222fee94f2427981",
+      "bytes": 415447
+    },
+    "BY_SIZE.csv": {
+      "sha256": "995615cc9c89069ca0d3714be740d6b75876e5cdeacd7231ac8142e4b7bf2f3e",
+      "bytes": 10526
+    },
+    "DOMAIN_AGGREGATES_27.csv": {
+      "sha256": "c3e1e78e4358dfd55e252b22d4b13558b97658e4a2cf391b124a4fb058f05b29",
+      "bytes": 2266
+    },
+    "EPSILON_ORIGINAL.csv": {
+      "sha256": "040ef5978abe9242fecabfa145bf84bdb3aea94f7f2519e2ae45c603705e75b9",
+      "bytes": 63071
+    },
+    "EPSILON_SEARCHES.csv": {
+      "sha256": "f114f7d5fd90a6e4d7707341d163f785b7bada37f512445f7775cf0268d70569",
+      "bytes": 63285
+    },
+    "FINAL_INVENTORY.csv": {
+      "sha256": "d991d8d26f9bc31a236ee9f50b188aa60e2cc32ae05670eaa660f25606d38a6c",
+      "bytes": 1514
+    },
+    "FINAL_RESULTS_135.csv": {
+      "sha256": "edb3db385318f782dee03ba448f4e3281144778422efbfcab8f45b217b944729",
+      "bytes": 17871
+    },
+    "H_COMPONENTS_5PCT_270.csv": {
+      "sha256": "5112d3d7d74820941e79331171e05e03a44d8664823ef70a9eaf8e65d61b9696",
+      "bytes": 75466
+    },
+    "H_COMPONENT_SUMMARY.csv": {
+      "sha256": "ac1496e3b1cf559981214045be94df4634465b123fe8e950935ecf7fe6ed4122",
+      "bytes": 499
+    },
+    "INITIAL_POOLS.csv": {
+      "sha256": "65da622a28de0a80dcfe7c116cf21aad94246d40acec34a8337088066a570ab2",
+      "bytes": 5190
+    },
+    "MODEL_METADATA.csv": {
+      "sha256": "87c78a5a3d1a092ae2248eded74bfd691d96fccde857105723528fb6690de075",
+      "bytes": 569
+    },
+    "MODEL_PARAMETERS.csv": {
+      "sha256": "baf49224b5e1dc19098c3eda5fe99414d16d0316cc532683778b5118c5332550",
+      "bytes": 4182
+    },
+    "OPERATIONAL_PARAMETERS.csv": {
+      "sha256": "348e72be5e5d8bb4995822aa32c7e110aeca980b0b063566ab8bdec32da8e0ea",
+      "bytes": 1529
+    },
+    "PAIRED_5PCT_135.csv": {
+      "sha256": "fc7798316a052353a0d89010d551d2e0091b39a33a7e8364c9f21fefc7bcd1cf",
+      "bytes": 34388
+    },
+    "PAIRED_COMPARISONS.csv": {
+      "sha256": "4417d3ff782dbca33dc86b7b7d4787458864e330ca8e72e2d17c2931bd13870b",
+      "bytes": 39905
+    },
+    "RUN_BASES_AND_METRICS.csv": {
+      "sha256": "6db944570fc9fa73eacf7c13d498f4cd2637bf6d749ed2c059689e48b4f15555",
+      "bytes": 337532
+    },
+    "SEEDS_AND_COSTS_27.csv": {
+      "sha256": "0df5ce86d8c5d71775c769b4bb4029efa02dd05b2151a4d76431bd49dae3f698",
+      "bytes": 8216
+    },
+    "SEED_ROBUSTNESS.csv": {
+      "sha256": "961811413c8651e9590eb37fb0ee4996ccbc33a9dd4ded7ffd11390e8b3eb47c",
+      "bytes": 99546
+    },
+    "SELECTED_OPERATIONAL_SUMMARY.csv": {
+      "sha256": "825a5c7c8ad8247ca99f02447d294662ab3240bcfe76926f7c0a72a045935226",
+      "bytes": 316
+    },
+    "TEMPORAL_VALIDATION_6.csv": {
+      "sha256": "0fc50f517f3dd6dcb1a50df5a0c6c3509db340b583e57b4c8cd1bc7d15cc4a10",
+      "bytes": 1199
+    },
+    "VALIDATION_COMPARISONS_ORIGINAL.csv": {
+      "sha256": "02187681a818fe33eaf377d719709e3bbb60bd26a9180a6ec052515b692ff6f6",
+      "bytes": 5949
+    },
+    "VALIDATION_METRICS_ORIGINAL.csv": {
+      "sha256": "e9efc9112a30f14bcac26a3c806b3db1666ab7a6aee2c06dc8567fb2dbf113f2",
+      "bytes": 6396
+    }
+  }
+}

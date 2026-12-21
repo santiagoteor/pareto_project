@@ -1,0 +1,61 @@
+{
+  "selection": "min H subject to C<=cap+1e-8; ties by C,id; common reference A chosen as documented in script; diagnostic signs use 1e-7 pp",
+  "summary": {
+    "C-0.01": {
+      "runs": 135,
+      "median_runs_pp": 1.982444913920721,
+      "median_domains_pp": 2.148308802979278,
+      "domain_better": 21,
+      "domain_equal": 6,
+      "domain_worse": 0
+    },
+    "C-0.05": {
+      "runs": 135,
+      "median_runs_pp": 4.270355635687209,
+      "median_domains_pp": 4.144891513491342,
+      "domain_better": 23,
+      "domain_equal": 4,
+      "domain_worse": 0
+    },
+    "C-0.1": {
+      "runs": 135,
+      "median_runs_pp": 4.270355635687209,
+      "median_domains_pp": 4.144891513491342,
+      "domain_better": 24,
+      "domain_equal": 3,
+      "domain_worse": 0
+    },
+    "weighted_sum-0.05": {
+      "runs": 135,
+      "median_runs_pp": 4.167568425839511,
+      "median_domains_pp": 4.144891513491342,
+      "domain_better": 23,
+      "domain_equal": 4,
+      "domain_worse": 0
+    },
+    "epsilon_constraint-0.05": {
+      "runs": 128,
+      "median_runs_pp": 4.351641206854228,
+      "median_domains_pp": 4.432926778021247,
+      "domain_better": 24,
+      "domain_equal": 3,
+      "domain_worse": 0
+    },
+    "common_cheapest_A": {
+      "runs": 135,
+      "median_runs_pp": 3.9629794366215707,
+      "median_domains_pp": 3.9629794366215707,
+      "domain_better": 22,
+      "domain_equal": 4,
+      "domain_worse": 1
+    },
+    "common_median_H_A": {
+      "runs": 135,
+      "median_runs_pp": 5.218847792566304,
+      "median_domains_pp": 5.218847792566304,
+      "domain_better": 23,
+      "domain_equal": 4,
+      "domain_worse": 0
+    }
+  }
+}

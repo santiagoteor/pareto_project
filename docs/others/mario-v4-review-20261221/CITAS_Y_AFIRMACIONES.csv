@@ -1,0 +1,11 @@
+citation_key,doi,section,supported_claim,limitation,reading,status
+Ren2025Proposal,10.1016/j.artint.2024.104260,4.2,Label fronts and cost-unique Pareto vectors,Different state space; not a proof of our evaluator,metadata/abstract/selected sections; no full reading asserted,published journal
+Basso2026Proposal,10.1007/s10479-026-07457-7,Discussion,Label extension effort,Machine-learning priority not adopted,metadata/abstract/selected sections; no full reading asserted,published journal
+Chen2025Proposal,10.1016/j.compenvurbsys.2025.102271,6.3 / Discussion,Connectivity and safety associations depend on metric/context,No causal Barcelona infrastructure conclusion,metadata/abstract/selected sections; no full reading asserted,published journal
+Zhang2025Proposal,10.1016/j.displa.2025.103088,2.3,Prior multiobjective efficiency/crash-related route selection,Different expressway/exposure setting,metadata/abstract/selected sections; no full reading asserted,published journal
+Archetti2014Proposal,10.1007/s13675-014-0030-7,2.2,Heuristic/exact hybrid methods,Does not validate this DP,metadata/abstract/selected sections; no full reading asserted,published journal
+Ahmadi2025RCSPProposal,10.4230/LIPIcs.ESA.2025.97,4.2,Resource-constrained label search and pruning,Not our fixed-sequence implementation,metadata/abstract/selected sections; no full reading asserted,published proceedings
+Kavta2025SafetyProposal,10.1016/j.trc.2025.105272,Introduction / 2.3,Delivery riders consider safety/efficiency tradeoffs,"Stated preferences, not observed crash reduction",metadata/abstract/selected sections; no full reading asserted,published journal
+Petersen2025PullProposal,10.48550/arXiv.2511.01397,Optional technical discussion,Label storage and computation,Preprint; no performance transfer,metadata/abstract/selected sections; no full reading asserted,preprint
+BenTicha2017Proposal,10.1016/j.cor.2017.06.024,2.2,Alternative physical paths change VRP outcomes,VRPTW not our full model,metadata/abstract/selected sections; no full reading asserted,published journal
+Garaix2010Proposal,10.1016/j.ejor.2009.10.002,2.2 / 4.2,Fixed-sequence arc selection with alternative paths,State sufficiency must still be shown for our episodes,metadata/abstract/selected sections; no full reading asserted,published journal

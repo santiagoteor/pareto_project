@@ -1,0 +1,194 @@
+[
+  {
+    "runtime": "scientific-final-20261205-unified-r3",
+    "capacity": 2,
+    "duration_limit": 480,
+    "exclude_origin": false,
+    "vectors": 2,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-unified-r3",
+    "capacity": 2,
+    "duration_limit": 480,
+    "exclude_origin": true,
+    "vectors": 2,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-unified-r3",
+    "capacity": 2,
+    "duration_limit": 9,
+    "exclude_origin": false,
+    "vectors": 0,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-unified-r3",
+    "capacity": 2,
+    "duration_limit": 9,
+    "exclude_origin": true,
+    "vectors": 0,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-unified-r3",
+    "capacity": 1,
+    "duration_limit": 480,
+    "exclude_origin": false,
+    "vectors": 4,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-unified-r3",
+    "capacity": 1,
+    "duration_limit": 480,
+    "exclude_origin": true,
+    "vectors": 4,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-b04-recovery",
+    "capacity": 2,
+    "duration_limit": 480,
+    "exclude_origin": false,
+    "vectors": 2,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-b04-recovery",
+    "capacity": 2,
+    "duration_limit": 480,
+    "exclude_origin": true,
+    "vectors": 2,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-b04-recovery",
+    "capacity": 2,
+    "duration_limit": 9,
+    "exclude_origin": false,
+    "vectors": 0,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-b04-recovery",
+    "capacity": 2,
+    "duration_limit": 9,
+    "exclude_origin": true,
+    "vectors": 0,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-b04-recovery",
+    "capacity": 1,
+    "duration_limit": 480,
+    "exclude_origin": false,
+    "vectors": 4,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-b04-recovery",
+    "capacity": 1,
+    "duration_limit": 480,
+    "exclude_origin": true,
+    "vectors": 4,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-pending-recovery-r4",
+    "capacity": 2,
+    "duration_limit": 480,
+    "exclude_origin": false,
+    "vectors": 2,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-pending-recovery-r4",
+    "capacity": 2,
+    "duration_limit": 480,
+    "exclude_origin": true,
+    "vectors": 2,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-pending-recovery-r4",
+    "capacity": 2,
+    "duration_limit": 9,
+    "exclude_origin": false,
+    "vectors": 0,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-pending-recovery-r4",
+    "capacity": 2,
+    "duration_limit": 9,
+    "exclude_origin": true,
+    "vectors": 0,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-pending-recovery-r4",
+    "capacity": 1,
+    "duration_limit": 480,
+    "exclude_origin": false,
+    "vectors": 4,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261205-pending-recovery-r4",
+    "capacity": 1,
+    "duration_limit": 480,
+    "exclude_origin": true,
+    "vectors": 4,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261206-logical-od-recovery-r7",
+    "capacity": 2,
+    "duration_limit": 480,
+    "exclude_origin": false,
+    "vectors": 2,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261206-logical-od-recovery-r7",
+    "capacity": 2,
+    "duration_limit": 480,
+    "exclude_origin": true,
+    "vectors": 2,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261206-logical-od-recovery-r7",
+    "capacity": 2,
+    "duration_limit": 9,
+    "exclude_origin": false,
+    "vectors": 0,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261206-logical-od-recovery-r7",
+    "capacity": 2,
+    "duration_limit": 9,
+    "exclude_origin": true,
+    "vectors": 0,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261206-logical-od-recovery-r7",
+    "capacity": 1,
+    "duration_limit": 480,
+    "exclude_origin": false,
+    "vectors": 4,
+    "equal": true
+  },
+  {
+    "runtime": "scientific-final-20261206-logical-od-recovery-r7",
+    "capacity": 1,
+    "duration_limit": 480,
+    "exclude_origin": true,
+    "vectors": 4,
+    "equal": true
+  }
+]

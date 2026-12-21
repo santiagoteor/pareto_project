@@ -1,0 +1,173 @@
+{
+  "scope": "Own audit/consolidation files only; no licence change; excludes this manifest itself to avoid self hashing",
+  "files": {
+    "docs/others/mario-v4-review-20261221/README.md": {
+      "bytes": 2839,
+      "sha256": "6f2ef8305fc7e830d18da3b6cddc29200c044fe11e2b0384f3b74248956ee7cb"
+    },
+    "docs/others/mario-v4-review-20261221/RESPUESTA_A_MARIO_20261221.md": {
+      "bytes": 20617,
+      "sha256": "9639d1b13fb13ec94f133b674c5783e010947838df2219c713bc7cd92a9c60b9"
+    },
+    "docs/others/mario-v4-review-20261221/AUDITORIA_PROGRAMACION_DINAMICA.md": {
+      "bytes": 9307,
+      "sha256": "d4bedc19efeeb36f6a859d7d6fa14a72ea16f34369fe948fbdca550ce62691ff"
+    },
+    "docs/others/mario-v4-review-20261221/BIBLIOGRAFIA_2025_2026.md": {
+      "bytes": 8208,
+      "sha256": "216adbd24c91ad005c9be10dac645bb9b93b6fd622964b6fc2c9ebe5e1d1689f"
+    },
+    "docs/others/mario-v4-review-20261221/REFERENCIAS_PROPUESTAS.bib": {
+      "bytes": 3870,
+      "sha256": "0a6b0d7f13d9e518822c447bfa38a94c430df91238fa34076608b85c0193ab5b"
+    },
+    "docs/others/mario-v4-review-20261221/CITAS_Y_AFIRMACIONES.csv": {
+      "bytes": 2314,
+      "sha256": "35c340d31315917ee6036ecc94646322d517239a4d995ce6f206b84923658c75"
+    },
+    "docs/others/mario-v4-review-20261221/BIBLIOGRAPHIC_EVIDENCE_PUBLIC.json": {
+      "bytes": 10346,
+      "sha256": "7719a539d6ff7c41bf9c27a1e7d29d607f473b62b5f93d2262fcb8ed1ed5fc03"
+    },
+    "docs/others/mario-v4-review-20261221/SOURCE_SNAPSHOT.json": {
+      "bytes": 3433,
+      "sha256": "8c55c587e3d9c1373348521f15a9dda083a191add5dc2807b9a85abc690416f0"
+    },
+    "docs/others/mario-v4-review-20261221/TABLE_COMPARISON.json": {
+      "bytes": 7736,
+      "sha256": "fa4a4d168950bcdfbf7f3bdd8530973cef170a26091935df74ed155d3ed46b75"
+    },
+    "docs/others/mario-v4-review-20261221/S25_CROSSCHECK.csv": {
+      "bytes": 51080,
+      "sha256": "d4a578eab10037bebd65add2fbb9e2c9a1727e3d1683844aa9a1c9ee8c2c76ac"
+    },
+    "docs/others/mario-v4-review-20261221/S25_CROSSCHECK.json": {
+      "bytes": 1723,
+      "sha256": "816d6195f26386dc60a895c9363fafa884ff6fa4c722f3dc041ba0055f231ac2"
+    },
+    "docs/others/mario-v4-review-20261221/PATH_REJECTIONS_27.csv": {
+      "bytes": 8074,
+      "sha256": "94eb4fb3ad4314f7b6b65ef045e8fdcfa4f7d5af925e590f7606b990052117c4"
+    },
+    "docs/others/mario-v4-review-20261221/PATH_REJECTION_DETAILS.json": {
+      "bytes": 382399,
+      "sha256": "b42b1b77f57669cdcddc3c4c5da31396248023d6b6d983dcedd6b84e0fbb1592"
+    },
+    "docs/others/mario-v4-review-20261221/ECONOMIC_REJECTED_EXAMPLES.json": {
+      "bytes": 3815,
+      "sha256": "031c8b85c49030675807e07ca56eb1a8442b57b0c4476bd637fa95bc4ab66518"
+    },
+    "docs/others/mario-v4-review-20261221/DP_TEST_RESULTS.json": {
+      "bytes": 4505,
+      "sha256": "4e56b02d1a92421ea1a8d9399419104f1c1f480fb950fbfbbf6f68377ace24de"
+    },
+    "docs/others/mario-v4-review-20261221/CODE_LOCATIONS.csv": {
+      "bytes": 4670,
+      "sha256": "e91b5d4a3b4dede982ce0474064f5fc5c8683ed81beb9898ac988dc971264df0"
+    },
+    "docs/others/mario-v4-review-20261221/CURRENT_MACHINE.json": {
+      "bytes": 698,
+      "sha256": "dc480a133e2b69f8d73b2c793371f483667e21a132ed9016c9ddf3b1b2b7ee43"
+    },
+    "docs/others/mario-v4-review-20261221/DOMAIN_ARTIFACTS.json": {
+      "bytes": 34297,
+      "sha256": "6247df31b1e421f0a9bb41798c9dd50ed83d175ca27f46d10f8bb291d8fb7d36"
+    },
+    "docs/others/mario-v4-review-20261221/EXPORTS.json": {
+      "bytes": 274477,
+      "sha256": "3f3dd3dd6216b4e2d65956f3eb761523e5de983059884c108eb4fa55e8eda5dc"
+    },
+    "docs/others/mario-v4-review-20261221/EXPLORER_LINKS.json": {
+      "bytes": 3370,
+      "sha256": "c5620562b182ff1e9a4cf3b1b45b441e077cb9e42d578bb1bc877d1c5975ce16"
+    },
+    "docs/others/mario-v4-review-20261221/PRESERVATION.json": {
+      "bytes": 615,
+      "sha256": "2674febc76b4efd9b23cf9798319cae4fafc5edb4e927bb196c30d247a48f501"
+    },
+    "docs/others/mario-v4-review-20261221/R3_DIRECTORY_INVENTORY.json": {
+      "bytes": 975,
+      "sha256": "5d53e537cba2aac43ef061f56c8551107fcb2bb0c65def79b03f1eabe259135d"
+    },
+    "docs/others/mario-v4-review-20261221/READ_ONLY_SUMMARY.json": {
+      "bytes": 122,
+      "sha256": "4745fc23356cbee7b2c3db1c0e65d332a0cc21f2966958badef1ada788e5f589"
+    },
+    "docs/others/mario-v4-review-20261221/audit_rejections.py": {
+      "bytes": 3256,
+      "sha256": "064f9a57ffc1eaf93d222d4fef7f665fd7dcbd04863fc9d905a1068324e1483c"
+    },
+    "docs/others/mario-v4-review-20261221/audit_s25.py": {
+      "bytes": 2717,
+      "sha256": "029765091a255310368a1317a5f990e186aed4b0fb630fe15a6a8c8ac620d18a"
+    },
+    "docs/others/mario-v4-review-20261221/audit_sources.py": {
+      "bytes": 3515,
+      "sha256": "983cf5887bc87c433f3d6c365e8ca0e11afe8eaa37465ec3ac22658894680c40"
+    },
+    "docs/others/mario-v4-review-20261221/audit_tables.py": {
+      "bytes": 3312,
+      "sha256": "245a2f78ec5f825820015358dbf868420c35dcb3aefc04ec1aca11d89a87d1b0"
+    },
+    "docs/others/mario-v4-review-20261221/test_dp_audit.py": {
+      "bytes": 3797,
+      "sha256": "c4fc73fed73deb102b5730adc3ef847628079b5ea1fad79dcfd39a56120c1147"
+    },
+    "docs/others/mario-v4-review-20261221/verify_bibliography.py": {
+      "bytes": 1567,
+      "sha256": "55eb8dc265bae7760dda4e796f0c9a5be216d900ccfd4653c30889d6f66edc11"
+    },
+    "docs/others/mario-v4-review-20261221/fetch_mario_tables.py": {
+      "bytes": 917,
+      "sha256": "a2d8e4ab628974f6fa87eb08778b2c5ab90589c714b2316d9738f27d538ce116"
+    },
+    "deliverables/mario-v4-scientific-consolidation-20261221/GUIA_REPRODUCCION_MARIO.md": {
+      "bytes": 5756,
+      "sha256": "48bcfae2732d9068819215a63e58fcfe43dc96c9502e8b3d10d6ad604ba9f919"
+    },
+    "deliverables/mario-v4-scientific-consolidation-20261221/LEEME_MARIO.md": {
+      "bytes": 1785,
+      "sha256": "ae5befd156be15a23c1c630297b687844502ac3f2afe9d50648fbc993d5f1c9a"
+    },
+    "deliverables/mario-v4-scientific-consolidation-20261221/PENDIENTES_HUMANOS.md": {
+      "bytes": 1350,
+      "sha256": "41348031eb4a624828447ff035df60e1c9867028adb6a9b37ac38bed3dcf3b0d"
+    },
+    "deliverables/mario-v4-scientific-consolidation-20261221/PROPUESTAS_CAMBIOS_V4.md": {
+      "bytes": 11855,
+      "sha256": "ea4580f340f1f5822184fff8b49ca8aefee9187d8a7f16ac5a358025fdfe5e01"
+    },
+    "deliverables/mario-v4-scientific-consolidation-20261221/RESUMEN_EJECUTIVO.md": {
+      "bytes": 1659,
+      "sha256": "cbf36c003c5f577bdef22d56b462a73c2b234826f1b34c39e91d0e57ec26e216"
+    },
+    "docs/others/mario-v4-review-20261221/consolidate_delivery.py": {
+      "bytes": 7199,
+      "sha256": "8296507520b5c3078b66c5a064d4fb1a5e9ef70b6b8c6aa08da8bdd79c84e397"
+    },
+    "docs/others/mario-v4-review-20261221/validate_consolidation.py": {
+      "bytes": 5258,
+      "sha256": "e326ff378409453f9a75d5ed2d3d852b692d25e63e697413734c75d1156ad3a2"
+    },
+    "deliverables/mario-v4-scientific-consolidation-20261221/PUBLICATION_FILES.json": {
+      "bytes": 2984,
+      "sha256": "ae818a0ae5ef65dea0d3e8b8757ba3c7821ae712c8fb90f86a0e06bf9bf02ac8"
+    },
+    "deliverables/mario-v4-scientific-consolidation-20261221/CONSOLIDATION_VALIDATION.json": {
+      "bytes": 3160,
+      "sha256": "367ad2dc042c0e41b639f67eca7daaa1302785b58bba5441a68dce8fe8aa94af"
+    },
+    "docs/others/mario-v4-review-20261221/.gitattributes": {
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    "deliverables/mario-v4-scientific-consolidation-20261221/.gitattributes": {
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    "deliverables/mario-v4-scientific-consolidation-20261221/verify_delivery.py": {
+      "bytes": 429,
+      "sha256": "90060e088b7b99c3d5b7402655268e3713794bc86d882fed737c7b91fe54c721"
+    }
+  }
+}
